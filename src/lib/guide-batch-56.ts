@@ -48,12 +48,13 @@ const drafts: Draft[] = [
       requiresSpecialPermission: false,
       checkedOn: "2026-12-02",
       reviewBy: "2027-01-31",
-      accessUrl: "https://maisonantoine.be/",
+      accessUrl:
+        "https://www.bruxelleseuropejourdan.be/shops/maison-antoine-fr",
       sources: [
         {
-          title: "Maison Antoine: opening and location",
-          url: "https://maisonantoine.be/",
-          note: "The shop confirms its opening information and takeaway address at 1 Place Jourdan.",
+          title: "Brussels Europe Jourdan: Maison Antoine",
+          url: "https://www.bruxelleseuropejourdan.be/shops/maison-antoine-fr",
+          note: "The neighbourhood association lists the friterie, address and contact information.",
         },
         {
           title: "Visit Brussels: Maison Antoine on Place Jourdan",
