@@ -238,13 +238,15 @@ export function TripPlanner({
                 requestAnimationFrame(() => {
                   const stops = document.getElementById("your-plan-stops");
                   stops?.focus({ preventScroll: true });
-                  stops?.scrollIntoView({ block: "start" });
+                  document
+                    .getElementById("trip-proposal-result")
+                    ?.scrollIntoView({ block: "center" });
                 });
               }
               setChoices({});
               setProposalMessage(
                 added
-                  ? `${added} ${added === 1 ? "experience added" : "experiences added"} to your plan below. Your existing stops and notes stay as they were.`
+                  ? `${added} ${added === 1 ? "experience added" : "experiences added"} to your plan.`
                   : "No new stops added. Choose an experience and its day, or check whether your plan has reached 100 stops.",
               );
             }}
@@ -348,7 +350,6 @@ export function TripPlanner({
                 </a>
               </div>
             )}
-            {proposalMessage && <p role="status">{proposalMessage}</p>}
           </form>
         </details>
       )}
@@ -471,6 +472,11 @@ export function TripPlanner({
             </p>
           ))}
         </div>
+      )}
+      {proposalMessage && (
+        <p id="trip-proposal-result" role="status">
+          {proposalMessage}
+        </p>
       )}
       <ol
         className="trip-entries"

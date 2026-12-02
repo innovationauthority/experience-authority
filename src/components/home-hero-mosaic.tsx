@@ -39,8 +39,7 @@ function HeroStory({
           src={imageSource(item.image)}
           alt={item.imageAlt}
           fill
-          loading={primary ? "eager" : "lazy"}
-          fetchPriority={primary ? "high" : undefined}
+          preload={primary}
           sizes={
             primary
               ? item.coverSizes
