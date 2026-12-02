@@ -408,21 +408,26 @@ export const guideBatch45: PublicExperience[] = [
     humanReturn:
       "The skyline can stay familiar while your position within it becomes less predictable.",
     responsibility:
-      "The Trust’s seasonal Brooklyn service ended on 1 November. The Manhattan ferry continues, and NYC Ferry currently uses Pier 101 during Yankee Pier works. Check your chosen operator’s schedule and bike rules. Leave space for walkers on shared paths.",
+      "The Trust’s seasonal Brooklyn service ended on 1 November. NYC Ferry uses Pier 101 during Yankee Pier works. Check both ferry legs, daylight and bike availability before committing to the ride.",
     evidence:
-      "The Trust documents public cycle paths and bike options. Its visitor notice explains the pier change and current opening hours. EA has not ridden the routes or tested a hire.",
+      "The Trust documents public cycle paths and bike options. Its visitor information explains winter hours and separates the two ferry services. EA has not ridden the routes or tested a hire.",
     duration: "Allow a morning or afternoon including independent ferry travel",
     participation: "Self-directed cycling on permitted public paths",
     access:
-      "Use the Trust’s visitor page to plan the ferry and check bicycle hire separately. The island currently lists 7 am to 6 pm hours. Check both your outward and return sailings. No EA ferry or bicycle booking.",
+      "Use the Trust’s visitor page to plan the ferry and check bicycle hire separately. From Labor Day through Memorial Day the Trust lists 7 am to 6 pm island hours. Check both your outward and return sailings. No EA ferry or bicycle booking.",
     guideReview: {
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-11-25",
+      checkedOn: "2026-12-02",
+      reviewBy: "2027-01-15",
       accessUrl: "https://www.govisland.com/things-to-do/recreation/citi-bike",
       sources: [
+        {
+          title: "Governors Island: ferry routes and timetables",
+          url: "https://www.govisland.com/plan-your-visit/ferry",
+          note: "The Trust publishes the current pier change, seasonal routes and separate ticket arrangements.",
+        },
         {
           title: "Governors Island: cycling and Citi Bike",
           url: "https://www.govisland.com/things-to-do/recreation/citi-bike",
@@ -431,7 +436,7 @@ export const guideBatch45: PublicExperience[] = [
         {
           title: "Governors Island: current visitor information",
           url: "https://www.govisland.com/plan-your-visit",
-          note: "Visitor information lists island hours, the Manhattan ferry and the move of NYC Ferry service from Yankee Pier to Pier 101.",
+          note: "The Trust lists winter island hours and the Manhattan ferry from 10 South Street.",
         },
       ],
     },

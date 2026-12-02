@@ -171,6 +171,7 @@ const designGuideSlugs = [
   "watch-a-sports-car-take-shape-in-malvern",
   "read-a-century-of-car-design-in-turin",
   "look-at-the-shape-before-the-label-in-antwerp",
+  "antwerp-sint-annatunnel-wooden-escalators",
   "learn-to-read-a-chair-in-copenhagen",
   "meet-berlin-in-a-cabinet-of-ordinary-things",
   "put-the-gods-back-among-the-machines",

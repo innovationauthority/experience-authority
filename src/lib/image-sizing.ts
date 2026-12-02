@@ -15,5 +15,5 @@ export function homeCoverPhotoSizes(src: string) {
   const size = (dimensions as Record<string, number[]>)[src];
   if (!size) return "(max-width: 700px) 700px, 1100px";
   const croppedWidth = Math.ceil(310 * (size[0] / size[1]));
-  return `(max-width: 700px) max(calc(100vw - 40px), ${croppedWidth}px), 1100px`;
+  return `(max-width: 700px) max(calc(100vw - 40px), ${Math.round(croppedWidth * 0.9)}px), 1100px`;
 }

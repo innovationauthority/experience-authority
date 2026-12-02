@@ -12,15 +12,10 @@ export type HomeBrowseGroup = {
   items: CardExperience[];
 };
 
-export function HomeBrowse({
-  groups,
-  latestDate,
-}: {
-  groups: HomeBrowseGroup[];
-  latestDate?: string;
-}) {
+export function HomeBrowse({ groups }: { groups: HomeBrowseGroup[] }) {
   const [active, setActive] = useState(groups[0]?.slug);
   const [limit, setLimit] = useState(3);
+  const [expanded, setExpanded] = useState(false);
   const group = groups.find((entry) => entry.slug === active) || groups[0];
   if (!group) return null;
   return (
@@ -34,6 +29,7 @@ export function HomeBrowse({
           onChange={(event) => {
             setActive(event.target.value);
             setLimit(3);
+            setExpanded(false);
           }}
         >
           {groups.map((entry) => (
@@ -57,6 +53,7 @@ export function HomeBrowse({
             onClick={() => {
               setActive(entry.slug);
               setLimit(3);
+              setExpanded(false);
             }}
           >
             {entry.name}
@@ -64,10 +61,14 @@ export function HomeBrowse({
         ))}
       </div>
       <span className="sr-only" role="status">
-        {group.name}, showing {Math.min(limit, group.items.length)} experiences.
+        {group.name}.
       </span>
       <div id="home-browse-results" aria-label={group.name}>
-        <div className="experience-grid" key={group.slug}>
+        <div
+          className="experience-grid"
+          data-mobile-preview={!expanded}
+          key={group.slug}
+        >
           {group.items.slice(0, limit).map((item, index) => (
             <ExperienceCardView
               key={item.id}
@@ -81,10 +82,25 @@ export function HomeBrowse({
           <p className="small-note">
             {group.name}: {Math.min(limit, group.items.length)} experiences
           </p>
+          {group.items.length > 1 && (
+            <button
+              type="button"
+              className="button button-paper home-browse-mobile-more"
+              aria-controls="home-browse-results"
+              aria-expanded={expanded}
+              onClick={() => {
+                setExpanded(!expanded);
+                setLimit(3);
+              }}
+            >
+              {expanded ? "Show fewer experiences" : "Show more experiences"}
+            </button>
+          )}
           {limit < group.items.length && (
             <button
               type="button"
-              className="button button-paper"
+              className="button button-paper home-browse-next"
+              data-mobile-expanded={expanded}
               onClick={() => setLimit(limit + 3)}
             >
               Show three more
@@ -102,19 +118,6 @@ export function HomeBrowse({
             →
           </Link>
         </div>
-        {latestDate && (
-          <p className="home-release-date">
-            Latest guides added{" "}
-            <time dateTime={latestDate}>
-              {new Date(`${latestDate}T12:00:00Z`).toLocaleDateString("en-GB", {
-                day: "numeric",
-                month: "long",
-                year: "numeric",
-                timeZone: "UTC",
-              })}
-            </time>
-          </p>
-        )}
       </div>
     </div>
   );

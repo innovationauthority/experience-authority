@@ -82,6 +82,11 @@ export function TripPlanner({
     try {
       localStorage.setItem(storageKey, JSON.stringify(next));
       setMessage("Plan saved in this browser.");
+      const previousStops = new Set(trip.entries.map(({ id }) => id)).size;
+      const nextStops = new Set(next.entries.map(({ id }) => id)).size;
+      if (previousStops < 2 && nextStops >= 2) {
+        trackEaEvent("journey_two_distinct_stops");
+      }
     } catch {
       setMessage(
         "Could not save on this device. Download a copy before leaving.",

@@ -19,7 +19,12 @@ import {
 import { StructuredData } from "@/components/structured-data";
 import { destinationCoverage } from "@/lib/destinations";
 import { DestinationBrowser } from "@/components/destination-browser";
-import { cityChapters, resolveCityChapters } from "@/lib/city-chapters";
+import {
+  chapterDestinationCount,
+  chapterHref,
+  cityChapters,
+  resolveCityChapters,
+} from "@/lib/city-chapters";
 import { CityChapterSection } from "@/components/city-chapter";
 import { ChapterPreview } from "@/components/chapter-preview";
 import { guideMediaFor } from "@/lib/media";
@@ -88,6 +93,25 @@ export default async function Place({ params }: Props) {
         chapter.regions.includes(region) ||
         chapter.slug === area?.slug),
   );
+  const cityCards = region
+    ? []
+    : chapters
+        .flatMap((chapter) => {
+          const media = chapter.stops
+            .map(({ item }) => guideMediaFor(item.id))
+            .find(Boolean);
+          return media
+            ? [
+                {
+                  chapter,
+                  media,
+                  count: chapterDestinationCount(chapter, items),
+                },
+              ]
+            : [];
+        })
+        .sort((a, b) => b.count - a.count)
+        .slice(0, 3);
   const openingChapter = region ? chapters[0] : undefined;
   const localEdits = region
     ? resolveCityEdits(orderedExperiences).filter(
@@ -181,14 +205,57 @@ export default async function Place({ params }: Props) {
           </p>
         </>
       )}
-      {!region && (
-        <nav className="region-links" aria-label="Regions">
-          {place.regions.map((entry) => (
-            <Link key={entry.slug} href={`/places/${place.slug}/${entry.slug}`}>
-              {entry.name} ↗
-            </Link>
-          ))}
-        </nav>
+      {cityCards.length > 0 && (
+        <section
+          className="place-city-starts country-city-starts"
+          aria-labelledby="country-city-starts"
+        >
+          <h2 id="country-city-starts">Start with a city</h2>
+          <div className="place-city-grid">
+            {cityCards.map(({ chapter, media }) => {
+              const href = chapterHref(chapter).split("#")[0];
+              return (
+                <article key={chapter.slug}>
+                  <div>
+                    <div className="place-city-photo">
+                      <Link href={href} aria-label={`Explore ${chapter.name}`}>
+                        <Photo
+                          src={media.src}
+                          alt=""
+                          sizes="(max-width: 700px) 45vw, 33vw"
+                        />
+                      </Link>
+                    </div>
+                    <div className="country-city-credit">
+                      <ImageCredit media={media} />
+                    </div>
+                  </div>
+                  <div>
+                    <h3>
+                      <Link href={href}>{chapter.name} ↗</Link>
+                    </h3>
+                    <p>{chapter.intro.split(/(?<=[.!?])\s+/)[0]}</p>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      )}
+      {!region && place.regions.length > 0 && (
+        <details className="guide-link-index" open={cityCards.length === 0}>
+          <summary>All cities and regions in {placeName}</summary>
+          <nav className="region-links" aria-label="Regions">
+            {place.regions.map((entry) => (
+              <Link
+                key={entry.slug}
+                href={`/places/${place.slug}/${entry.slug}`}
+              >
+                {entry.name} ↗
+              </Link>
+            ))}
+          </nav>
+        </details>
       )}
       {localEdits.length > 0 ? (
         <CityEdits edits={localEdits} />

@@ -283,11 +283,6 @@
 .home-edition .experience-card-compact .card-image {
   aspect-ratio: 1.4;
 }
-.home-release-date {
-  margin-top: 0;
-  color: var(--ea-stone);
-  font-size: 12px;
-}
 .home-edition .home-daily-feature {
   margin-top: 0;
   padding-block: 36px;
@@ -402,5 +397,18 @@
   }
   .home-edition .prototype-hero-search button {
     flex: 0 0 44px;
+  }
+}
+
+.home-edition .home-browse-mobile-more {
+  display: none;
+}
+@media (max-width: 700px) {
+  #home-browse-results [data-mobile-preview="true"] > :nth-child(n + 2),
+  .home-edition .home-browse-next[data-mobile-expanded="false"] {
+    display: none;
+  }
+  .home-edition .home-browse-mobile-more {
+    display: inline-flex;
   }
 }

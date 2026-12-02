@@ -345,9 +345,15 @@ export const guideBatch44: PublicExperience[] = [
       "Supervised beginner surf practice, adjusted to ability and conditions",
     access:
       "Use the school's official group-lesson booking link and confirm the meeting point in Carcavelos, arrival time and cancellation terms. Travel from Lisbon is separate. No EA booking or partnership is implied.",
-    guideReview: review(
-      "public_programme",
-      [
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-02",
+      reviewBy: "2027-01-15",
+      accessUrl:
+        "https://carcavelossurfschool.com/surf-classes/surf-lessons-carcavelos/",
+      sources: [
         {
           title: "Carcavelos Surf School: group lesson",
           url: "https://carcavelossurfschool.com/surf-classes/surf-lessons-carcavelos/",
@@ -359,8 +365,7 @@ export const guideBatch44: PublicExperience[] = [
           note: "Operator's institutional and instructor context, not independent safety assessment.",
         },
       ],
-      "2026-11-15",
-    ),
+    },
   },
   {
     id: "chicago-kayak",

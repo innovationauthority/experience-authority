@@ -2332,7 +2332,7 @@ const records: EditionGuide[] = [
     title: "Cross under the Scheldt on Antwerp’s wooden escalator route",
     summary:
       "Antwerp’s pedestrian tunnel makes crossing the Scheldt a change in rhythm. Descend from the old town, walk below the river and reappear on the other bank.",
-    field: "play",
+    field: "witness",
     place: "Antwerp",
     country: "Belgium",
     countrySlug: "belgium",

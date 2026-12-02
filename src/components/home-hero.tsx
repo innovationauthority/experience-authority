@@ -54,8 +54,8 @@ export function HomeHero({
             <em>from within.</em>
           </h1>
           <p className="prototype-hero-lead">
-            Food, art and unexpected ways into a place. Chosen with care, ready
-            to explore.
+            Find a place through its food, art and people. Save the experiences
+            that make a day yours.
           </p>
           <HomeDiscovery
             items={items.map(

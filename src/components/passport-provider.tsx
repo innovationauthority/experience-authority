@@ -179,7 +179,11 @@ export function ExperienceActions({
         disabled={!ready}
         className={compact ? "icon-button save-button" : "button button-dark"}
         aria-pressed={saved}
-        aria-label={`${saved ? "Unsave" : "Save"} ${item.title}`}
+        aria-label={
+          compact
+            ? `${saved ? "Unsave" : "Save"} ${item.title}`
+            : `${saved ? "Saved to Passport" : "Save to Passport"}: ${item.title}`
+        }
         onClick={() => setStage(item.id, saved ? undefined : "saved")}
       >
         <Bookmark

@@ -82,12 +82,14 @@ export function NewGuideBrowser({
   return (
     <div className="new-guide-browser">
       <div className="new-guide-tools">
-        <div className="new-guide-summary">
-          <p>
-            <strong>{weekCount}</strong>{" "}
-            {weekCount === 1 ? "new guide" : "new guides"} in the past 7 days
-          </p>
-        </div>
+        {weekCount > 0 && (
+          <div className="new-guide-summary">
+            <p>
+              <strong>{weekCount}</strong>{" "}
+              {weekCount === 1 ? "new guide" : "new guides"} in the past 7 days
+            </p>
+          </div>
+        )}
         <details className="new-filter-disclosure">
           <summary>
             Filter by date, interest or place

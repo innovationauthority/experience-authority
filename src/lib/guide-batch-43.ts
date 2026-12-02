@@ -187,9 +187,14 @@ export const guideBatch43: PublicExperience[] = [
     participation: "Supervised glassblowing of a small object",
     access:
       "Reserve a hot-shop slot directly with PRAGL and confirm English instruction, collection and current safety terms. Its Old Town location is not a walk-in guarantee for a session. No EA booking or partnership is implied.",
-    guideReview: review(
-      "public_programme",
-      [
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-02",
+      reviewBy: "2027-01-31",
+      accessUrl: "https://www.pragl.glass/cenik-a-rezervace",
+      sources: [
         {
           title: "PRAGL: prices and reservations",
           url: "https://www.pragl.glass/cenik-a-rezervace",
@@ -201,8 +206,7 @@ export const guideBatch43: PublicExperience[] = [
           note: "City tourism description and exact studio context.",
         },
       ],
-      "2026-11-20",
-    ),
+    },
   },
   {
     id: "kanazawa-hakuichi-gold-leaf",
@@ -279,9 +283,14 @@ export const guideBatch43: PublicExperience[] = [
     participation: "Guided brushwork on dó paper. No papermaking is included",
     access:
       "Use the Zó Project request form and specify 189 Trích Sài Street, Tây Hồ, Hanoi. Confirm availability and fee before arranging travel. No EA booking or partnership is implied.",
-    guideReview: review(
-      "public_programme",
-      [
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-02",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://www.zoproject.com/service-page/calligraphy",
+      sources: [
         {
           title: "Zó Project: Calligraphy",
           url: "https://www.zoproject.com/service-page/calligraphy",
@@ -293,8 +302,7 @@ export const guideBatch43: PublicExperience[] = [
           note: "The organisation's description of handmade dó paper and its cultural context.",
         },
       ],
-      "2026-11-20",
-    ),
+    },
   },
   {
     id: "copenhagen-copenhill-ski",
@@ -482,9 +490,14 @@ export const guideBatch43: PublicExperience[] = [
     participation: "Self-guided heritage visit, not a hospital tour",
     access:
       "Buy the self-guided ticket through Sant Pau and enter at C. Sant Antoni Maria Claret 167. Check current spaces, hours and accessibility before travelling. No EA booking or partnership is implied.",
-    guideReview: review(
-      "public_admission",
-      [
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-02",
+      reviewBy: "2027-01-31",
+      accessUrl: "https://santpaubarcelona.org/visita/visita-lliure/",
+      sources: [
         {
           title: "Sant Pau: self-guided visit",
           url: "https://santpaubarcelona.org/visita/visita-lliure/",
@@ -496,8 +509,7 @@ export const guideBatch43: PublicExperience[] = [
           note: "Opening, address and current visitor conditions, separate from the route description.",
         },
       ],
-      "2026-11-20",
-    ),
+    },
   },
   {
     id: "porto-casa-da-musica-tour",

@@ -42,18 +42,26 @@ const drafts: Draft[] = [
     participation: "An ordinary takeaway purchase and self-directed tasting",
     access:
       "Use Maison Antoine's official information for the Place Jourdan kiosk. Order and pay directly. There is no hosted tasting, reserved café table or priority queue attached to this guide. No EA booking is provided.",
-    guideReview: review("public_hospitality", [
-      [
-        "Maison Antoine: location and opening",
-        "https://www.maisonantoine.be/index.php",
-        "Primary listing for the public Place Jourdan kiosk.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-02",
+      reviewBy: "2027-01-31",
+      accessUrl: "https://maisonantoine.be/",
+      sources: [
+        {
+          title: "Maison Antoine: opening and location",
+          url: "https://maisonantoine.be/",
+          note: "The shop confirms its opening information and takeaway address at 1 Place Jourdan.",
+        },
+        {
+          title: "Visit Brussels: Maison Antoine on Place Jourdan",
+          url: "https://www.visit.brussels/fr/visiteurs/que-faire/brussels-real-secrets/maison-antoine-place-jourdan",
+          note: "The city tourism office describes the friterie, its square and local café context.",
+        },
       ],
-      [
-        "Maison Antoine: family history",
-        "https://maisonantoine.be/index.php/notre-histoire",
-        "Operator account of the business from 1948. No comparative quality ranking is adopted.",
-      ],
-    ]),
+    },
   },
   {
     id: "istanbul-karakoy-baklava",

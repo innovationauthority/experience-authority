@@ -28,16 +28,12 @@ import {
   chapterDestinationCount,
   resolveCityChapters,
 } from "@/lib/city-chapters";
-import { publishedReleases } from "@/lib/releases";
 import {
   selectHomeEdit,
   selectHomeDay,
   homeInterestCoverSlugs,
 } from "@/lib/home-edit";
-import {
-  pageMetadata,
-  SITE_DESCRIPTION,
-} from "@/lib/seo";
+import { pageMetadata, SITE_DESCRIPTION } from "@/lib/seo";
 
 export const metadata = {
   ...pageMetadata(
@@ -60,7 +56,6 @@ export default function Home() {
   const dayChapter = dayEdit?.chapter;
   const dayPhotoItem = dayEdit?.photoItem;
   const dayPhoto = dayPhotoItem && guideMediaFor(dayPhotoItem.id);
-  const latestRelease = publishedReleases(experiences, today)[0];
   const dayOffset =
     Math.floor(Date.parse(today) / 86400000) % featuredChapterSlugs.length;
   const dailyPlaces = [
@@ -174,7 +169,7 @@ export default function Home() {
   const groups: HomeBrowseGroup[] = [
     {
       slug: "edit",
-      name: "The EA edit",
+      name: "Editor’s picks",
       href: "/explore",
       items: homeEdit.slice(0, 6).map(toCardExperience),
     },
@@ -206,7 +201,53 @@ export default function Home() {
             href="/explore"
             link="All experiences"
           />
-          <HomeBrowse groups={groups} latestDate={latestRelease?.date} />
+          <HomeBrowse groups={groups} />
+        </section>
+      )}
+      {dayEdit && dayChapter && (
+        <section
+          className="section wrap home-day-plan"
+          aria-labelledby="home-day-title"
+        >
+          {dayPhoto && dayPhotoItem && (
+            <div className="home-day-photo">
+              <Link
+                href={`/experiences/${dayPhotoItem.slug}`}
+                aria-label={`Explore ${dayPhotoItem.title}`}
+              >
+                <Photo
+                  src={dayPhoto.src}
+                  alt={dayPhoto.alt}
+                  sizes="(max-width: 700px) 100vw, 40vw"
+                />
+              </Link>
+              <ImageCredit media={dayPhoto} />
+            </div>
+          )}
+          <div className="home-day-intro">
+            <p className="eyebrow">Make it a day / {dayChapter.name}</p>
+            <h2 id="home-day-title">{dayEdit.title}</h2>
+            <p>{dayChapter.intro}</p>
+            <a
+              className="button button-dark"
+              href={`/plan?chapter=${dayChapter.slug}#main`}
+            >
+              Make this day yours <ArrowRight size={18} aria-hidden="true" />
+            </a>
+          </div>
+          <ol className="home-day-stops">
+            {dayChapter.stops.map((stop, index) => (
+              <li key={stop.slug}>
+                <Link href={`/experiences/${stop.slug}`}>
+                  <span aria-hidden="true">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  {dayEdit.labels[index]}{" "}
+                  <ArrowRight size={16} aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ol>
         </section>
       )}
       {discovery && showDiscovery && (
@@ -255,8 +296,7 @@ export default function Home() {
       {featuredChapterCards.length > 0 && (
         <section className="section wrap home-destinations">
           <SectionHeading
-            eyebrow="Start with a place"
-            title="Make a place your own."
+            title="Explore by city"
             href="/places"
             link="All destinations"
           />
@@ -304,58 +344,10 @@ export default function Home() {
           </div>
         </section>
       )}
-      {dayEdit && dayChapter && (
-        <section
-          className="section wrap home-day-plan"
-          aria-labelledby="home-day-title"
-        >
-          {dayPhoto && dayPhotoItem && (
-            <div className="home-day-photo">
-              <Link
-                href={`/experiences/${dayPhotoItem.slug}`}
-                aria-label={`Explore ${dayPhotoItem.title}`}
-              >
-                <Photo
-                  src={dayPhoto.src}
-                  alt={dayPhoto.alt}
-                  sizes="(max-width: 700px) 100vw, 40vw"
-                />
-              </Link>
-              <ImageCredit media={dayPhoto} />
-            </div>
-          )}
-          <div className="home-day-intro">
-            <p className="eyebrow">Make it a day / {dayChapter.name}</p>
-            <h2 id="home-day-title">{dayEdit.title}</h2>
-            <p>{dayChapter.intro}</p>
-            <a
-              className="button button-dark"
-              href={`/plan?chapter=${dayChapter.slug}#main`}
-            >
-              See the day & make it yours{" "}
-              <ArrowRight size={18} aria-hidden="true" />
-            </a>
-          </div>
-          <ol className="home-day-stops">
-            {dayChapter.stops.map((stop, index) => (
-              <li key={stop.slug}>
-                <Link href={`/experiences/${stop.slug}`}>
-                  <span aria-hidden="true">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  {dayEdit.labels[index]}{" "}
-                  <ArrowRight size={16} aria-hidden="true" />
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </section>
-      )}
       {homePathways.length > 0 && (
         <section className="section wrap home-collections">
           <SectionHeading
-            eyebrow="EA collections"
-            title="Follow what interests you."
+            title="Explore the collections"
             href="/collections"
             link="All collections"
           />

@@ -1,6 +1,117 @@
 import type { GuideReview } from "./catalog";
 /** Prior source reviews retained for historical eligibility checks, never a fallback for expired current evidence. */
 export const guideReviewHistory: Record<string, GuideReview[]> = {
+  "make-a-brussels-pause-out-of-a-portion-of-frites": [
+    {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-10-21",
+      reviewBy: "2027-01-18",
+      accessUrl: "https://www.maisonantoine.be/index.php",
+      sources: [
+        {
+          title: "Maison Antoine: location and opening",
+          url: "https://www.maisonantoine.be/index.php",
+          note: "Primary listing for the public Place Jourdan kiosk.",
+        },
+        {
+          title: "Maison Antoine: family history",
+          url: "https://maisonantoine.be/index.php/notre-histoire",
+          note: "Operator account of the business from 1948. No comparative quality ranking is adopted.",
+        },
+      ],
+    },
+  ],
+  "meet-lisbons-coast-on-a-surfboard": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-10-07",
+      reviewBy: "2026-11-15",
+      accessUrl:
+        "https://carcavelossurfschool.com/surf-classes/surf-lessons-carcavelos/",
+      sources: [
+        {
+          title: "Carcavelos Surf School: group lesson",
+          url: "https://carcavelossurfschool.com/surf-classes/surf-lessons-carcavelos/",
+          note: "Exact public group product, 90-minute duration, 12-plus age, equipment and cancellation terms.",
+        },
+        {
+          title: "Carcavelos Surf School: school context",
+          url: "https://carcavelossurfschool.com/about-us/",
+          note: "Operator's institutional and instructor context, not independent safety assessment.",
+        },
+      ],
+    },
+  ],
+  "read-care-in-sant-paus-courtyards": [
+    {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-27",
+      reviewBy: "2026-11-20",
+      accessUrl: "https://santpaubarcelona.org/visita/visita-lliure/",
+      sources: [
+        {
+          title: "Sant Pau: self-guided visit",
+          url: "https://santpaubarcelona.org/visita/visita-lliure/",
+          note: "Official mapped visitor route, duration and ticket access.",
+        },
+        {
+          title: "Sant Pau: prepare your visit",
+          url: "https://santpaubarcelona.org/en/prepara-la-teva-visita/",
+          note: "Opening, address and current visitor conditions, separate from the route description.",
+        },
+      ],
+    },
+  ],
+  "let-a-brush-meet-do-paper": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-27",
+      reviewBy: "2026-11-20",
+      accessUrl: "https://www.zoproject.com/service-page/calligraphy",
+      sources: [
+        {
+          title: "Zó Project: Calligraphy",
+          url: "https://www.zoproject.com/service-page/calligraphy",
+          note: "Direct session length, materials, booking route and location options.",
+        },
+        {
+          title: "Zó Project: about the paper and its makers",
+          url: "https://www.zoproject.com/about-us",
+          note: "The organisation's description of handmade dó paper and its cultural context.",
+        },
+      ],
+    },
+  ],
+  "give-molten-glass-your-first-breath": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-27",
+      reviewBy: "2026-11-20",
+      accessUrl: "https://www.pragl.glass/cenik-a-rezervace",
+      sources: [
+        {
+          title: "PRAGL: prices and reservations",
+          url: "https://www.pragl.glass/cenik-a-rezervace",
+          note: "Direct hot-shop format, duration, price, age guidance and collection terms.",
+        },
+        {
+          title: "Prague City Tourism: PRAGL",
+          url: "https://prague.eu/en/objevujte/pragl-prague-glass-experience/",
+          note: "City tourism description and exact studio context.",
+        },
+      ],
+    },
+  ],
   "follow-the-building-around-the-music": [
     {
       "basis": "public_sources",
@@ -869,6 +980,26 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
     }
   ],
   "ride-new-yorks-island-without-the-traffic": [
+    {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-11-04",
+      reviewBy: "2026-11-25",
+      accessUrl: "https://www.govisland.com/things-to-do/recreation/citi-bike",
+      sources: [
+        {
+          title: "Governors Island: cycling and Citi Bike",
+          url: "https://www.govisland.com/things-to-do/recreation/citi-bike",
+          note: "The Trust lists car-free paths, docking points and bicycle options.",
+        },
+        {
+          title: "Governors Island: current visitor information",
+          url: "https://www.govisland.com/plan-your-visit",
+          note: "The Trust lists winter hours, the Manhattan ferry from 10 South Street and a separate route to NYC Ferry information.",
+        },
+      ],
+    },
     {
       "basis": "public_sources",
       "scope": "public_admission",
