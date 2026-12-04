@@ -34,6 +34,15 @@ import { edition20261027 } from "./discovery-batch-58";
 /** Publication dates are distinct from source-check dates. Older undated guides are not backfilled. */
 export const guideReleases = [
   {
+    date: "2026-12-04",
+    slugs: [
+      "miami-vizcaya-stone-barge-from-the-terrace",
+      "miami-calle-ocho-cafecito-and-cubano",
+      "bologna-mercato-delle-erbe-from-stall-to-lunch",
+      "bologna-read-how-a-musical-instrument-was-made",
+    ],
+  },
+  {
     date: "2026-11-20",
     slugs: [
       ...Object.values(edition77).flat(),

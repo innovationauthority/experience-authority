@@ -17,7 +17,7 @@ import { addPassportGuides, type PassportData } from "../src/lib/passport";
 
 test("Complete local chapters offer real contrasting experiences and planning constraints", () => {
   const resolved = resolveCityChapters(publicGuides);
-  assert.equal(resolved.length, 54);
+  assert.equal(resolved.length, 56);
   for (const chapter of resolved) {
     assert.ok(chapter.stops.length >= 2);
     assert.equal(
@@ -193,4 +193,26 @@ test("saving a chapter is atomic, validates IDs and preserves stages, comparison
   });
   assert.deepEqual(before.saved, { first: "experienced", second: "return-to" });
   assert.deepEqual(addPassportGuides(after, ["third"], ["third"]), after);
+});
+
+test("Miami and Bologna each gain a full day from two new guides and an existing anchor", () => {
+  const chaptersOn = (date: string) =>
+    resolveCityChapters(
+      publicGuides.filter((guide) => canPublishGuide(guide, date)),
+    );
+  const before = chaptersOn("2026-12-03");
+  const current = chaptersOn("2026-12-04");
+  for (const slug of ["miami", "bologna"]) {
+    assert.ok(!before.some((chapter) => chapter.slug === slug), slug);
+    const day = current.find((chapter) => chapter.slug === slug);
+    assert.ok(day, slug);
+    assert.equal(day.stops.length, 3);
+    assert.equal(
+      day.stops.filter(
+        ({ item }) => item.guideReview?.checkedOn === "2026-12-04",
+      ).length,
+      2,
+    );
+    assert.ok(day.stops.some(({ item }) => item.field === "taste"));
+  }
 });

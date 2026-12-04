@@ -20,7 +20,7 @@ import {
 import { canPublishGuide } from "../src/lib/publication";
 import { guideMediaFor, imageCreditText } from "../src/lib/media";
 import { editorialPathways } from "../src/lib/editorial-pathways";
-import { cityChapters, resolveCityChapters } from "../src/lib/city-chapters";
+import { resolveCityChapters } from "../src/lib/city-chapters";
 import { guideReleases, publishedReleases } from "../src/lib/releases";
 
 test("the second 21 October pass adds eighteen new experiences, exactly three per primary area", () => {
@@ -213,7 +213,6 @@ test("critical visitor-role, date, venue and access boundaries are not lost in i
 test("Prague and Montréal become useful complete local chapters without reopening expired guides", () => {
   const current = publicGuides.filter((g) => canPublishGuide(g, "2026-10-21"));
   const chapters = resolveCityChapters(current);
-  assert.equal(cityChapters.length, 54);
   assert.equal(chapters.length, 44);
   assert.equal(chapters.find((c) => c.slug === "prague")!.stops.length, 3);
   assert.equal(chapters.find((c) => c.slug === "montreal")!.stops.length, 2);

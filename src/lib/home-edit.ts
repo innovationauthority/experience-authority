@@ -86,6 +86,18 @@ export function selectHomeEdit(
 
 const dayEdits = [
   {
+    slug: "miami",
+    photoSlug: "miami-vizcaya-stone-barge-from-the-terrace",
+    title: "A day in Miami, from stone to light.",
+    labels: ["Vizcaya’s stone ship", "Lunch on Calle Ocho", "Light in Allapattah"],
+  },
+  {
+    slug: "bologna",
+    photoSlug: "bologna-read-how-a-musical-instrument-was-made",
+    title: "A day in Bologna, from carved wood to strings.",
+    labels: ["The anatomical theatre", "Lunch at Erbe", "A violin maker’s tools"],
+  },
+  {
     slug: "bath",
     photoSlug: "meet-baths-warm-water-under-open-sky",
     title: "A day in Bath, from stars to steam.",

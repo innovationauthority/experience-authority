@@ -16,6 +16,64 @@ export type CityChapter = {
 /** Authored local combinations. These are ideas to adapt, not timed or bookable packages. */
 export const cityChapters: readonly CityChapter[] = [
   {
+    slug: "miami",
+    name: "Miami",
+    country: "united-states",
+    regions: ["miami"],
+    title: "From Biscayne Bay to a room made of light",
+    intro:
+      "Start with a stone ship on Biscayne Bay. Take a coffee and lunch break on Calle Ocho, then give an artwork time to change around you in Allapattah.",
+    pace: "Start at Vizcaya in the morning. Keep lunch flexible and book Superblue for the late afternoon. Check Vizcaya’s Tuesday and December closures.",
+    planning:
+      "On a day when Vizcaya is open, aim for a 10:00 arrival and allow 90 minutes to two hours. Leave room for a separate ride to 3555 SW 8th Street, a coffee at the window and lunch in the restaurant. Book Superblue on NW 23rd Street around 15:30 or later, subject to availability, and give it about 90 minutes. These stops span three neighbourhoods. Check travel between each pair of addresses and leave extra room for traffic or a wait at lunch. Vizcaya is closed Tuesdays and has posted closures on 11 to 15 and 25 December 2026.",
+    stops: [
+      {
+        slug: "miami-vizcaya-stone-barge-from-the-terrace",
+        moment: "Morning by the stone barge",
+        why: "Read a waterfront ornament as a piece of protection for the home behind it.",
+      },
+      {
+        slug: "miami-calle-ocho-cafecito-and-cubano",
+        moment: "Cafecito and lunch on Calle Ocho",
+        why: "Try a short stop at a walk-up window before sitting down for the pressed sandwich.",
+      },
+      {
+        slug: "let-light-change-the-room-in-miami",
+        moment: "Late afternoon at Superblue",
+        why: "In Allapattah, stand still for one sequence before moving through the rest of the exhibition.",
+      },
+    ],
+  },
+  {
+    slug: "bologna",
+    name: "Bologna",
+    country: "italy",
+    regions: ["bologna"],
+    title: "A wooden theatre, a market lunch and the tools behind a violin",
+    intro:
+      "Book a morning in the Archiginnasio’s wooden theatre. Browse the Erbe stalls before lunch, then follow a string from the instrument case to a violin maker’s tools at Palazzo Sanguinetti.",
+    pace: "Choose Tuesday through Saturday for the best overlap. Walk between stops in the historic centre and plan for the music museum after 14:30 on weekdays.",
+    planning:
+      "Book the anatomical theatre around 10:30 and allow about an hour. Walk from Piazza Galvani via the central streets to Via Ugo Bassi for lunch around noon. Leave time to browse the stalls and eat. Return east through the centre to Strada Maggiore, aiming for about 15:00 at the music museum. Allow at least an hour inside. The theatre requires advance online reservation, the market’s retail stalls have separate hours and both museums can change their holiday schedules.",
+    stops: [
+      {
+        slug: "read-a-bologna-lecture-room-carved-in-wood",
+        moment: "Morning in the anatomical theatre",
+        why: "See how seating and carved figures direct attention to the centre of a teaching room.",
+      },
+      {
+        slug: "bologna-mercato-delle-erbe-from-stall-to-lunch",
+        moment: "Lunch at Mercato delle Erbe",
+        why: "Ask about the ageing of Parmigiano at Barbieri, then order a sealed crescione from Sfarinà in the market.",
+      },
+      {
+        slug: "bologna-read-how-a-musical-instrument-was-made",
+        moment: "Afternoon at the Museo della Musica",
+        why: "Follow the workshop tools back to something you can see in a finished instrument.",
+      },
+    ],
+  },
+  {
     slug: "antwerp",
     name: "Antwerp",
     country: "belgium",

@@ -136,6 +136,7 @@ export const interests: readonly Interest[] = [
 ];
 /** Visitor navigation is independent of the six historical publishing allocations. */
 const designGuideSlugs = [
+  "miami-vizcaya-stone-barge-from-the-terrace",
   ...edition77["design-innovation"],
   ...edition76["design-innovation"],
   "singapore-red-dot-compare-design-objects",

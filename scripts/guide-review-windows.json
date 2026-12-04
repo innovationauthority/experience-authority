@@ -1,4 +1,28 @@
 {
+  "/experiences/miami-vizcaya-stone-barge-from-the-terrace": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-states",
+    "regionSlug": "miami"
+  },
+  "/experiences/miami-calle-ocho-cafecito-and-cubano": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-states",
+    "regionSlug": "miami"
+  },
+  "/experiences/bologna-mercato-delle-erbe-from-stall-to-lunch": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-24",
+    "countrySlug": "italy",
+    "regionSlug": "bologna"
+  },
+  "/experiences/bologna-read-how-a-musical-instrument-was-made": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-24",
+    "countrySlug": "italy",
+    "regionSlug": "bologna"
+  },
   "/experiences/hondarribia-fishing-port-and-grilled-fish": {
     "availableFrom": "2026-11-20",
     "reviewBy": "2027-01-08",

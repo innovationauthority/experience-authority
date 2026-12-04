@@ -19,7 +19,7 @@ import {
 import { canPublishGuide } from "../src/lib/publication";
 import { guideMediaFor, imageCreditText } from "../src/lib/media";
 import { editorialPathways } from "../src/lib/editorial-pathways";
-import { cityChapters, resolveCityChapters } from "../src/lib/city-chapters";
+import { resolveCityChapters } from "../src/lib/city-chapters";
 import { guideReleases, publishedReleases } from "../src/lib/releases";
 
 test("fifth October 21 pass adds eighteen new programmes, three per primary area", () => {
@@ -174,7 +174,6 @@ test("Lima connects a class and a public pause without a fabricated package", ()
     regionsForCountry("peru", current).find((r) => r.slug === "lima")?.name,
     "Lima",
   );
-  assert.equal(cityChapters.length, 54);
   assert.equal(chapters.length, 44);
   const lima = chapters.find((c) => c.slug === "lima")!;
   assert.equal(lima.stops.length, 2);

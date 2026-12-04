@@ -1,6 +1,13 @@
 /** Content hashes keep replaced photographs consistent across responsive image caches.
  * The media test requires an update when an original file changes. */
 export const imageRevisions: Record<string, string> = {
+  "/images/guides/miami-vizcaya-stone-barge-from-the-terrace.jpg":
+    "474407454fbf",
+  "/images/guides/miami-calle-ocho-cafecito-and-cubano.jpg": "639806c4acfa",
+  "/images/guides/bologna-mercato-delle-erbe-from-stall-to-lunch.jpg":
+    "6ca5175dd515",
+  "/images/guides/bologna-read-how-a-musical-instrument-was-made.jpg":
+    "b56b04c808de",
   "/images/guides/sainte-suzanne-follow-reunion-vanilla.jpg": "cb024404133e",
   "/images/guides/kotohira-knead-sanuki-udon.jpg": "878b79c10f52",
   "/images/guides/kanazawa-dt-suzuki-water-mirror.jpg": "16a2545f079c",
@@ -849,7 +856,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "d40e5b6c6971";
+export const imageEdition = "4383f51c189d";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

@@ -271,7 +271,11 @@ export default async function Experience({ params, searchParams }: Props) {
                 Visit official website <span aria-hidden="true">↗</span>
                 <span className="sr-only"> (opens a new tab)</span>
               </a>
-              <span className="small-note">Book directly with the host.</span>
+              <span className="small-note">
+                {item.guideReview.scope === "public_hospitality"
+                  ? "Check hours and reservations with the host."
+                  : "Book directly with the host."}
+              </span>
             </div>
           )}
         </header>

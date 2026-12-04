@@ -57,6 +57,58 @@ export type DiscoveryProfile = {
 /** Editorial planning lenses, based on the scope and duration stated in each guide.
  * These are not live session lengths, availability or suitability guarantees. */
 export const discoveryProfiles: Record<string, DiscoveryProfile> = {
+  "miami-vizcaya-stone-barge-from-the-terrace": {
+    modes: ["outdoors", "watch-listen"],
+    time: "half-day",
+    keywords: [
+      "Vizcaya",
+      "Coconut Grove",
+      "Biscayne Bay",
+      "stone barge",
+      "architecture",
+      "breakwater",
+      "garden",
+    ],
+  },
+  "miami-calle-ocho-cafecito-and-cubano": {
+    modes: ["at-table"],
+    time: "short",
+    keywords: [
+      "Little Havana",
+      "Calle Ocho",
+      "Versailles",
+      "ventanita",
+      "cafecito",
+      "Cuban coffee",
+      "Cubano",
+      "sandwich",
+    ],
+  },
+  "bologna-mercato-delle-erbe-from-stall-to-lunch": {
+    modes: ["at-table"],
+    time: "short",
+    keywords: [
+      "Bologna",
+      "Mercato delle Erbe",
+      "Via Ugo Bassi",
+      "market lunch",
+      "fresh pasta",
+      "food market",
+    ],
+  },
+  "bologna-read-how-a-musical-instrument-was-made": {
+    modes: ["watch-listen"],
+    time: "short",
+    keywords: [
+      "Museo della Musica",
+      "Palazzo Sanguinetti",
+      "Boschereccia",
+      "harp",
+      "violin",
+      "Otello Bignami",
+      "instrument maker",
+    ],
+  },
   ...discoveryBatch77,
   ...discoveryBatch76,
   "antwerp-red-star-line-follow-a-passenger": {

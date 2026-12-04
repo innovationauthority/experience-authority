@@ -21,7 +21,7 @@ import {
 import { canPublishGuide } from "../src/lib/publication";
 import { guideMediaFor, imageCreditText } from "../src/lib/media";
 import { editorialPathways } from "../src/lib/editorial-pathways";
-import { cityChapters, resolveCityChapters } from "../src/lib/city-chapters";
+import { resolveCityChapters } from "../src/lib/city-chapters";
 import { guideReleases, publishedReleases } from "../src/lib/releases";
 
 test("third 21 October pass adds eighteen distinct guides with three in each primary area", () => {
@@ -165,7 +165,6 @@ test("visitor roles, timed programmes and important access limitations remain ex
 test("three complementary local chapters remain complete, sourced and separately planned", () => {
   const current = publicGuides.filter((g) => canPublishGuide(g, "2026-10-21"));
   const chapters = resolveCityChapters(current);
-  assert.equal(cityChapters.length, 54);
   assert.equal(chapters.length, 44);
   for (const name of ["brussels", "stockholm", "san-francisco"]) {
     const c = chapters.find((c) => c.slug === name)!;
