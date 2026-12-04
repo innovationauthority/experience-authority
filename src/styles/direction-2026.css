@@ -692,6 +692,8 @@ h3,
 }
 
 .compass-browser .results-line {
+  position: relative;
+  z-index: 1;
   margin-block: 22px 24px;
 }
 
