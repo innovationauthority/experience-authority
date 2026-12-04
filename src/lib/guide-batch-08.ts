@@ -62,7 +62,7 @@ export const guideBatch08: PublicExperience[] = [
     slug: "set-one-bell-in-motion",
     title: "Set one bell in motion",
     summary:
-      "Enter a Cambridge ringing room for a one-hour public introduction, then try the rope that turns tuned church bells into a pattern made by a team.",
+      "Enter a Cambridge ringing room for an introductory public session, then try the rope that turns tuned church bells into a pattern made by a team.",
     field: "learn",
     place: "Cambridge",
     country: "United Kingdom",
@@ -72,7 +72,7 @@ export const guideBatch08: PublicExperience[] = [
     demo: false,
     ...guideImage("cambridge-st-clements-bells"),
     kernel:
-      "Book the weekday Ringing Experience at St Clement's through its public online route. The centre lists the visitor session from 14:00 to 15:00 every weekday afternoon. It introduces how English church bells are rung, explains change ringing and lets visitors try under guidance. One hour is an encounter with the movement and shared timing, not a claim to independent bell handling.",
+      "Book the weekday Ringing Experience at St Clement's through its public online route. The centre opens to visitors from 14:00 to 15:00 on weekdays and describes the introduction itself as half an hour. It introduces how English church bells are rung, explains change ringing and lets visitors try under guidance. Use the guided trial to notice how the movement of one rope fits the timing of the other bells.",
     rootedness:
       "The Central Council of Church Bell Ringers traces change ringing to the full-wheel systems that gave ringers control over when each bell sounds. A band begins with rounds, then changes the order through called or learned sequences. The sound belongs to coordination across the room rather than one dramatic pull.",
     shift:
@@ -82,9 +82,9 @@ export const guideBatch08: PublicExperience[] = [
     responsibility:
       "Use the centre's public booking page and confirm the current session before travel. Follow the instructor's position, grip and release directions exactly. Do not pull, step beneath or handle a rope without instruction. Ask the centre about stair access or other mobility needs before booking. Keep photography secondary and ask before including other visitors or ringers.",
     evidence:
-      "St Clement's current site publishes a one-hour weekday visitor experience and an online booking link. The Central Council explains the mechanics and team structure of change ringing, but does not assess this centre or session. EA has not joined the programme or inspected the ringing room. The photograph shows experienced ringers at St Kentigern's Church in Crosthwaite, not St Clement's, a visitor session or an EA visit.",
+      "St Clement's publishes the weekday opening window, half-hour introduction and online booking link. The Central Council explains the mechanics and team structure of change ringing, but does not assess this centre or session. EA has not joined the programme or inspected the ringing room. The photograph shows the ropes and chamber at St Clement’s. The centre’s public session and booking details were checked again on 4 December 2026.",
     duration:
-      "One hour. The current visitor session is listed from 14:00 to 15:00",
+      "Allow about 30 minutes for the introduction, within the centre’s weekday visitor hour.",
     participation:
       "Instructor-led public introduction with an opportunity to try bell handling",
     access:
@@ -93,14 +93,19 @@ export const guideBatch08: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://bells-of-st-clements.org.uk/",
       sources: [
         {
           title: "St Clement's Ringing Centre: public ringing experience",
           url: "https://bells-of-st-clements.org.uk/",
-          note: "Current first-party visitor offer with location, weekday 14:00 to 15:00 timing, experience description and a public online booking link.",
+          note: "Current first-party visitor offer with location, weekday 14:00 to 15:00 timing and public booking. The learning page describes the introduction’s duration.",
+        },
+        {
+          title: "St Clement’s Ringing Centre: learning and session details",
+          url: "https://bells-of-st-clements.org.uk/learning-at-st-clements-ringing-hub/",
+          note: "The centre’s current half-hour visitor format and option to try ringing.",
         },
         {
           title: "Central Council of Church Bell Ringers: what is bell ringing",

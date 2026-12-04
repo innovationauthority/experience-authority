@@ -42,8 +42,8 @@ test("Arcachon stays a bay-wide chapter regardless of guide order or a more spec
   }
 });
 
-test("guide set contains 845 distinct, sourced public experiences, not Selected or demo records", () => {
-  assert.equal(publicGuides.length, 845);
+test("guide set contains 1051 distinct, sourced public experiences, not Selected or demo records", () => {
+  assert.equal(publicGuides.length, 1051);
   assert.equal(
     new Set(publicGuides.map((p) => p.id)).size,
     publicGuides.length,
@@ -435,22 +435,22 @@ test("new regions are derived from real coverage and recommendations favour a re
       .map((r) => r.slug)
       .sort(),
     [
-    "beppu",
-    "echizen",
-    "fukuoka",
-    "hokkaido",
-    "ikeda",
-    "kagawa",
-    "kamakura",
-    "kanazawa",
+      "beppu",
+      "echizen",
+      "fukuoka",
+      "hokkaido",
+      "ikeda",
+      "kagawa",
+      "kamakura",
+      "kanazawa",
       "karuizawa",
       "kasukabe",
-    "kinosaki",
+      "kinosaki",
       "koyasan",
       "kumano-kodo",
       "kyoto",
       "matsuyama",
-    "nagoya",
+      "nagoya",
       "naoshima",
       "nara",
       "osaka",
@@ -535,10 +535,15 @@ test("connected guides prefer local contrast and label wider geography honestly"
   const xochimilco = publicGuides.find(
     (guide) => guide.slug === "mexico-city-grown-on-water",
   )!;
+  const xochimilcoConnections = connectedExperiences(xochimilco, publicGuides);
   assert.ok(
-    connectedExperiences(xochimilco, publicGuides)
+    xochimilcoConnections
       .slice(0, 2)
-      .every((connection) => connection.scope === "connected_area"),
+      .every(
+        (connection) =>
+          connection.scope === "same_area" &&
+          connection.item.regionSlug === "xochimilco",
+      ),
   );
 
   const coneyIsland = publicGuides.find(

@@ -6,9 +6,11 @@ export const mediaBatch39: readonly GuideMedia[] = [
     src: "/images/guides/panauti-community-table.jpg",
     alt: "A smiling Panauti Community Homestay host places bowls of a home-cooked meal on a low table.",
     title: "A meal served at Panauti Community Homestay",
-    photographer: "Community Homestay Network. Individual photographer not named",
+    photographer:
+      "Community Homestay Network. Individual photographer not named",
     sourceUrl: "https://communityhomestay.com/homestays/panauti",
-    licenseName: "Official programme photograph. Reuse rights not independently cleared",
+    licenseName:
+      "Official programme photograph. Reuse rights not independently cleared",
     licenseUrl: "https://communityhomestay.com/homestays/panauti",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
@@ -23,23 +25,26 @@ export const mediaBatch39: readonly GuideMedia[] = [
   },
   {
     guideId: "chinchero-cttc-weaving-demonstration",
-    src: "/images/guides/chinchero-weaving-demonstration.jpg",
-    alt: "Seven Chinchero weavers in red and black clothing spin pale and coloured fibre together outside their association.",
-    title: "Weavers at the Away Riqcharicheq association",
-    photographer: "Center for Traditional Textiles of Cusco. Individual photographer not named",
-    sourceUrl: "https://www.textilescusco.org/special-activity-detail/weaving-demostration/3",
-    licenseName: "Official programme photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.textilescusco.org/special-activity-detail/weaving-demostration/3",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-09-19",
+    title:
+      "A textile maker in the Chinchero area demonstrates natural materials beside bowls of wool and dye",
+    src: "/images/guides/chinchero-cttc-weaving-demonstration.jpg",
+    alt: "A textile maker in the Chinchero area demonstrates natural materials beside bowls of wool and dye.",
+    photographer: "Murray Foubister",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Chinchero_area%E2%80%A6textiles_demo_%288443415499%29.jpg",
+    licenseName: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-04",
+    firstPublishedOn: "2026-09-20",
+    depiction:
+      "A 2012 textile demonstration in the Chinchero area. The image illustrates the process and does not identify a particular CTTC session. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-19",
+      checkedOn: "2026-12-04",
       rationale:
-        "The unusually wide line of working hands makes spinning communal and specific. Dress, fibre and repeated gesture create a strong editorial rhythm without generic Sacred Valley scenery.",
+        "A 2012 textile demonstration in the Chinchero area. The image illustrates the process and does not identify a particular CTTC session.",
     },
-    depiction:
-      "Weavers at CTTC's Away Riqcharicheq association in Chinchero. It does not name each weaver, guarantee the same hosts or process on a future visit or prove an EA visit. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "niue-a5-plantation-uga-tour",
@@ -47,9 +52,12 @@ export const mediaBatch39: readonly GuideMedia[] = [
     alt: "Niue guide Tony smiles behind two large blue and orange coconut crabs held forward beneath dense forest foliage.",
     title: "Tony with uga in Niue",
     photographer: "Niue Tourism. Individual photographer not named",
-    sourceUrl: "https://www.niueisland.com/discover-niue/blog/post/discover-why-niue-is-a-gem-for-unique-holidays-in-the-south-pacific",
-    licenseName: "Official destination photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.niueisland.com/discover-niue/blog/post/discover-why-niue-is-a-gem-for-unique-holidays-in-the-south-pacific",
+    sourceUrl:
+      "https://www.niueisland.com/discover-niue/blog/post/discover-why-niue-is-a-gem-for-unique-holidays-in-the-south-pacific",
+    licenseName:
+      "Official destination photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.niueisland.com/discover-niue/blog/post/discover-why-niue-is-a-gem-for-unique-holidays-in-the-south-pacific",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
     visualReview: {
@@ -68,7 +76,8 @@ export const mediaBatch39: readonly GuideMedia[] = [
     title: "Live music at Le Metalo",
     photographer: "Le Metalo. Individual photographer not named",
     sourceUrl: "https://lemetalo.cv/",
-    licenseName: "Official venue photograph. Reuse rights not independently cleared",
+    licenseName:
+      "Official venue photograph. Reuse rights not independently cleared",
     licenseUrl: "https://lemetalo.cv/",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
@@ -86,9 +95,11 @@ export const mediaBatch39: readonly GuideMedia[] = [
     src: "/images/guides/wadi-rum-camp-night.jpg",
     alt: "A dense field of stars hangs above the dark sandstone silhouettes surrounding a camp in Wadi Rum.",
     title: "Night above Real Bedouin Experience camp",
-    photographer: "Real Bedouin Experience Tours and Camp. Individual photographer not named",
+    photographer:
+      "Real Bedouin Experience Tours and Camp. Individual photographer not named",
     sourceUrl: "https://www.wadirum-jordan.com/overnight-stay.html",
-    licenseName: "Official operator photograph. Reuse rights not independently cleared",
+    licenseName:
+      "Official operator photograph. Reuse rights not independently cleared",
     licenseUrl: "https://www.wadirum-jordan.com/overnight-stay.html",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",

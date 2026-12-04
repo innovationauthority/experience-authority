@@ -1,3 +1,4 @@
+import { mediaBatch79 } from "./media-batch-79";
 import { mediaBatch78 } from "./media-batch-78";
 import { mediaBatch77 } from "./media-batch-77";
 import { mediaBatch76 } from "./media-batch-76";
@@ -89,6 +90,7 @@ export type GuideMedia = {
 };
 
 export const publicGuideMedia: readonly GuideMedia[] = [
+  ...mediaBatch79,
   ...mediaBatch78,
   ...mediaBatch77,
   ...mediaBatch76,
@@ -627,24 +629,26 @@ export const publicGuideMedia: readonly GuideMedia[] = [
   },
   {
     guideId: "cambridge-st-clements-bells",
+    title:
+      "Bell ropes hang in a circle over the stair and stained glass at St Clement’s ringing chamber in Cambridge",
     src: "/images/guides/cambridge-bell-ringing.jpg",
-    alt: "A group of bell ringers work different ropes in a timber-lined church ringing room seen from above.",
-    title: "Bell ringing at Crosthwaite, Keswick",
-    photographer: "Dougsim",
+    alt: "Bell ropes hang in a circle over the stair and stained glass at St Clement’s ringing chamber in Cambridge.",
+    photographer: "Stephen Craven",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Bell_ringing_at_Crosthwaite,_Keswick.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://commons.wikimedia.org/wiki/File:St_Clement%27s_church%2C_ringing_chamber_-_geograph.org.uk_-_7797480.jpg",
+    licenseName: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-09-12",
+    rightsCheckedOn: "2026-12-04",
+    firstPublishedOn: "2026-09-12",
+    depiction:
+      "The actual ringing chamber with the practice ropes, documented from inside St Clement’s Church. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-12",
+      checkedOn: "2026-12-04",
       rationale:
-        "The overhead view connects ten bodies, separate ropes and shared timing in one architectural frame, making coordination immediately legible.",
+        "The actual ringing chamber with the practice ropes, documented from inside St Clement’s Church.",
     },
-    depiction:
-      "Carlisle Diocesan Guild bell ringers at St Kentigern's Church, Crosthwaite, during their 2017 annual meeting. It does not depict St Clement's, a visitor session or an EA visit. The source image was resized for web delivery and remains available under CC BY-SA 4.0.",
   },
   {
     guideId: "porto-vidra-tile-painting",

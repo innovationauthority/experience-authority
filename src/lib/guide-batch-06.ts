@@ -85,7 +85,7 @@ export const guideBatch06: PublicExperience[] = [
     responsibility:
       "Follow the guide's route, vehicle and handling decisions without exception. Never chase, touch or feed an animal yourself. Do not step across untouched dunes for a photograph or disclose sensitive wildlife locations. Confirm heat, clothing, mobility, pickup, payment and cancellation details directly. Animals are wild and any sighting can be brief or absent.",
     evidence:
-      "The operator's current page establishes the route, morning duration, pickup area, group format, languages, practical preparation and rates valid through October 2026. Namibia's official visitor guide describes Swakopmund as an access point for Namib desert activities. These are provider and destination sources, not an independent ecology or animal-welfare review. EA has not joined the tour or assessed its guides. The photograph shows a Namaqua chameleon in the Namib, not an animal found on this tour.",
+      "The operator describes the morning route, terrain, pickup area and practical terms. A separate local booking directory lists the same named operator for the 2026–27 season. The operator’s published rate table expired in October, so confirm the current amount directly. EA checked these public sources. The photograph records a Namaqua chameleon in the Namib.",
     duration:
       "A morning. The current page lists 08:00 to between 12:00 and 13:00",
     participation:
@@ -96,14 +96,19 @@ export const guideBatch06: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://www.livingdesertnamibia.com/what-we-offer",
       sources: [
         {
           title: "Living Desert Adventures: public tour description",
           url: "https://www.livingdesertnamibia.com/what-we-offer",
-          note: "Current first-party description of route, duration, pickup, group size, languages, preparation, rates and booking contact. Wildlife sightings are not independently verified.",
+          note: "First-party route, duration, pickup, group size, languages and booking contact. Ask the operator for an up-to-date fare.",
+        },
+        {
+          title: "Info-Namibia: Living Desert Adventures",
+          url: "https://www.info-namibia.com/activities-and-places-of-interest/swakopmund/living-desert-adventures",
+          note: "The local directory lists Chris Nel’s named tour through October 2027. Its quoted price is an indication only.",
         },
         {
           title: "Namibia Tourism Board: Explore Namibia visitor guide",

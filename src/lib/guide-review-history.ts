@@ -1,6 +1,155 @@
 import type { GuideReview } from "./catalog";
 /** Prior source reviews retained for historical eligibility checks, never a fallback for expired current evidence. */
 export const guideReviewHistory: Record<string, GuideReview[]> = {
+  "listen-for-the-turn-inside-mugham": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-15",
+      reviewBy: "2026-12-14",
+      accessUrl:
+        "https://azerbaijan.travel/azerbaijani-mugham-sanctuary-of-music",
+      sources: [
+        {
+          title:
+            "Azerbaijan Tourism Board: Azerbaijani mugham sanctuary of music",
+          url: "https://azerbaijan.travel/azerbaijani-mugham-sanctuary-of-music",
+          note: "Current official visitor introduction to mugham, its principal modes, the International Mugham Center and periodic performance format. It is not a live timetable.",
+        },
+        {
+          title: "Azerbaijan Tourism Board: Mugam, Azerbaijan Music",
+          url: "https://azerbaijan.travel/new-event-calendar/mugam-azerbaijan-music",
+          note: "Current dated listing for a 23 September 2026 public concert at Show Gallery, with named instruments, singer, age guidance and direct ticket route. It does not establish later performances.",
+        },
+        {
+          title: "Wikimedia Commons: Malik Mansurov Mugam Quartet",
+          url: "https://commons.wikimedia.org/wiki/File:Malik_Mansurov_Mugam_Quartet_(Azerbaijan)_(2).jpg",
+          note: "Image record identifying Elekes Andor's 2017 photograph of the Azerbaijani ensemble performing in Budapest and documenting its CC BY-SA 4.0 licence.",
+        },
+      ],
+    },
+  ],
+  "stay-for-the-session": [
+    {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-12",
+      reviewBy: "2026-12-11",
+      accessUrl: "https://www.gusoconnorsdoolin.com/traditional-irish-music",
+      sources: [
+        {
+          title: "Gus O'Connor's: traditional Irish music sessions",
+          url: "https://www.gusoconnorsdoolin.com/traditional-irish-music",
+          note: "First-party current session frequency, open format, lack of individual microphones and public venue details. It does not guarantee a particular line-up.",
+        },
+        {
+          title: "Ireland's National Inventory: Irish traditional music",
+          url: "https://nationalinventoryich.ccs.gov.ie/irish-traditional-music/",
+          note: "State cultural context for the session, oral transmission, musicians and audience. It does not review this pub or a particular performance.",
+        },
+        {
+          title: "County Clare: Doolin",
+          url: "https://www.clare.ie/places/?_location=north-clare&_type=all-towns-and-villages&filter=true",
+          note: "Official county destination context identifying Doolin with traditional music sessions. It is not programme evidence for Gus O'Connor's.",
+        },
+      ],
+    },
+  ],
+  "naoshima-chichu-daylight": [
+    {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-11-03",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://benesse-artsite.jp/en/art/chichu.html",
+      sources: [
+        {
+          title: "Primary museum scope and admission",
+          url: "https://benesse-artsite.jp/en/art/chichu.html",
+          note: "Primary museum scope and admission.",
+        },
+        {
+          title: "Primary general visitor information",
+          url: "https://benesse-artsite.jp/en/general-information.html",
+          note: "Primary general visitor information.",
+        },
+      ],
+    },
+  ],
+  "read-the-desert-at-ground-level": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-12",
+      reviewBy: "2026-12-11",
+      accessUrl: "https://www.livingdesertnamibia.com/what-we-offer",
+      sources: [
+        {
+          title: "Living Desert Adventures: public tour description",
+          url: "https://www.livingdesertnamibia.com/what-we-offer",
+          note: "Current first-party description of route, duration, pickup, group size, languages, preparation, rates and booking contact. Wildlife sightings are not independently verified.",
+        },
+        {
+          title: "Namibia Tourism Board: Explore Namibia visitor guide",
+          url: "https://visitnamibia.com.na/wp-content/uploads/2023/02/explore-namibia.pdf",
+          note: "Official national destination context for Swakopmund and public activities in the Namib landscape. It does not review this operator or guarantee access.",
+        },
+      ],
+    },
+  ],
+  "set-one-bell-in-motion": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-12",
+      reviewBy: "2026-12-11",
+      accessUrl: "https://bells-of-st-clements.org.uk/",
+      sources: [
+        {
+          title: "St Clement's Ringing Centre: public ringing experience",
+          url: "https://bells-of-st-clements.org.uk/",
+          note: "Current first-party visitor offer with location, weekday 14:00 to 15:00 timing, experience description and a public online booking link.",
+        },
+        {
+          title: "Central Council of Church Bell Ringers: what is bell ringing",
+          url: "https://cccbr.org.uk/bellringing/what-is-bell-ringing/",
+          note: "Primary field-body explanation of full-circle change ringing, rounds, rows, methods and the practice as a coordinated team activity. It does not review the visitor programme.",
+        },
+      ],
+    },
+  ],
+  "brasilia-clube-do-choro-live": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-11-04",
+      reviewBy: "2026-12-04",
+      accessUrl: "https://clubedochoro.com.br/conteudo/programacao-eventos/",
+      sources: [
+        {
+          title: "Clube do Choro concert programme",
+          url: "https://clubedochoro.com.br/conteudo/programacao-eventos/",
+          note: "Current club calendar with shows in several genres.",
+        },
+        {
+          title: "Complexo Cultural do Choro",
+          url: "https://complexodochoro.com.br/",
+          note: "Documents the Choro Livre series, school and venue.",
+        },
+        {
+          title: "Iphan choro dossier",
+          url: "https://bcr.iphan.gov.br/wp-content/uploads/tainacan-items/65968/105869/01_Dossie_Tecnico.pdf",
+          note: "Institutional context for choro in Brasília and the club’s history.",
+        },
+      ],
+    },
+  ],
   "draw-a-small-shape-in-flame": [
     {
       basis: "public_sources",

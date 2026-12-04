@@ -1,3 +1,4 @@
+import { discoveryBatch79 } from "./discovery-batch-79";
 import { discoveryBatch77 } from "./discovery-batch-77";
 import { discoveryBatch76 } from "./discovery-batch-76";
 import { discoveryBatch69 } from "./discovery-batch-69";
@@ -57,6 +58,41 @@ export type DiscoveryProfile = {
 /** Editorial planning lenses, based on the scope and duration stated in each guide.
  * These are not live session lengths, availability or suitability guarantees. */
 export const discoveryProfiles: Record<string, DiscoveryProfile> = {
+  ...discoveryBatch79,
+  "nice-follow-a-colour-through-the-matisse-collection": {
+    modes: ["watch-listen"],
+    time: "own-pace",
+    keywords: [
+      "Nice",
+      "Cimiez",
+      "Musée Matisse",
+      "colour",
+      "painting",
+      "printmaking",
+    ],
+  },
+  "nice-two-shores-from-castle-hill": {
+    modes: ["outdoors"],
+    time: "own-pace",
+    keywords: [
+      "Nice",
+      "Colline du Château",
+      "Castle Hill",
+      "Port Lympia",
+      "Baie des Anges",
+    ],
+  },
+  "toronto-great-hall-to-the-concourse": {
+    modes: ["watch-listen"],
+    time: "short",
+    keywords: [
+      "Toronto",
+      "Union Station",
+      "Great Hall",
+      "concourse",
+      "railway architecture",
+    ],
+  },
   "quebec-city-read-the-river-in-two-museum-rooms": {
     modes: ["watch-listen"],
     time: "short",

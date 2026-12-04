@@ -1,3 +1,4 @@
+import { guideBatch79 } from "./guide-batch-79";
 import { guideBatch78 } from "./guide-batch-78";
 import { guideBatch77 } from "./guide-batch-77";
 import { guideBatch76 } from "./guide-batch-76";
@@ -101,6 +102,7 @@ const common = {
 } as const;
 
 const publicGuideDrafts: PublicExperience[] = [
+  ...guideBatch79,
   ...guideBatch78,
   ...guideBatch77,
   ...guideBatch76,

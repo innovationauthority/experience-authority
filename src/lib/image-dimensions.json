@@ -1,4 +1,12 @@
 {
+  "/images/guides/aachen-read-two-front-pages-in-pontstrasse.jpg": [
+    1800,
+    1193
+  ],
+  "/images/guides/aachen-stand-inside-the-palace-chapel.jpg": [
+    1800,
+    1213
+  ],
   "/images/guides/aarhus-dokk1-public-library-tour.jpg": [
     1600,
     1071
@@ -11,13 +19,41 @@
     1200,
     1600
   ],
+  "/images/guides/accra-read-a-courtyard-at-osu-castle.jpg": [
+    1800,
+    587
+  ],
+  "/images/guides/accra-read-a-goldweight-at-the-national-museum.jpg": [
+    1800,
+    1554
+  ],
+  "/images/guides/accra-taste-waakye-before-mixing-the-sides.jpg": [
+    1800,
+    1350
+  ],
   "/images/guides/addis-coffee-ceremony.jpg": [
     1800,
     1199
   ],
+  "/images/guides/adelaide-compare-a-museum-seed-with-a-model.jpg": [
+    1800,
+    1200
+  ],
   "/images/guides/adelaide-jamfactory-glass.jpg": [
     1920,
     1280
+  ],
+  "/images/guides/adelaide-order-pasta-at-a-market-counter.jpg": [
+    1200,
+    1200
+  ],
+  "/images/guides/ahmedabad-find-the-order-inside-a-gujarati-thali.jpg": [
+    1800,
+    1304
+  ],
+  "/images/guides/ahmedabad-look-up-through-the-levels-at-asarwa.jpg": [
+    1800,
+    1245
   ],
   "/images/guides/ajman-dhow-builder.jpg": [
     1600,
@@ -26,6 +62,14 @@
   "/images/guides/alboraya-daniel-horchata.jpg": [
     1800,
     1350
+  ],
+  "/images/guides/alboraya-follow-the-carraixet-out-of-the-fields.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/alboraya-see-where-the-port-joins-the-square.jpg": [
+    1800,
+    1349
   ],
   "/images/guides/allgaeu-thalkirchdorf-viehscheid.jpg": [
     3000,
@@ -91,6 +135,14 @@
     1920,
     1920
   ],
+  "/images/guides/apia-follow-the-forest-path-up-mount-vaea.jpg": [
+    1800,
+    1013
+  ],
+  "/images/guides/apia-look-from-the-veranda-into-vailima.jpg": [
+    1800,
+    1350
+  ],
   "/images/guides/appenzell-cheese-production.jpg": [
     2560,
     1707
@@ -107,13 +159,41 @@
     1050,
     787
   ],
+  "/images/guides/ashanti-follow-a-royal-object-through-manhyia.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/ashanti-stamp-an-adinkra-print-at-ntonso.jpg": [
+    1800,
+    1200
+  ],
   "/images/guides/asturias-trabanco-cider.jpg": [
     850,
     938
   ],
+  "/images/guides/asuncion-club-walkers-terere.jpg": [
+    1800,
+    1621
+  ],
+  "/images/guides/asuncion-fit-an-old-house-into-a-changing-city.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/asuncion-follow-the-bay-from-the-costanera.jpg": [
+    1800,
+    1019
+  ],
   "/images/guides/asuncion-walkers.webp": [
     1024,
     682
+  ],
+  "/images/guides/aswan-follow-the-shade-across-botanical-island.jpg": [
+    1800,
+    1135
+  ],
+  "/images/guides/aswan-look-for-the-cut-that-stopped-an-obelisk.jpg": [
+    1017,
+    1800
   ],
   "/images/guides/aswan-nile-feluccas.jpg": [
     1920,
@@ -167,9 +247,17 @@
     1153,
     716
   ],
+  "/images/guides/baku-follow-a-carpet-to-its-edges.jpg": [
+    1200,
+    1800
+  ],
   "/images/guides/baku-mugham-kamancha.jpg": [
     1800,
     1350
+  ],
+  "/images/guides/baku-ride-the-grade-above-the-boulevard.jpg": [
+    1174,
+    1800
   ],
   "/images/guides/bali-john-hardy-customisation.jpg": [
     1511,
@@ -218,6 +306,18 @@
   "/images/guides/bangkok-yunomori-sukhumvit-baths.jpg": [
     1350,
     900
+  ],
+  "/images/guides/barbados-ask-what-is-on-the-grill-at-oistins.jpg": [
+    548,
+    782
+  ],
+  "/images/guides/barbados-follow-the-south-coast-at-hastings.jpg": [
+    1800,
+    590
+  ],
+  "/images/guides/barbados-read-a-prison-yard-at-the-garrison.jpg": [
+    1800,
+    1350
   ],
   "/images/guides/barbados-road-tennis.jpg": [
     548,
@@ -287,9 +387,17 @@
     1800,
     1200
   ],
+  "/images/guides/beppu-cook-lunch-over-kannawas-steam.jpg": [
+    1200,
+    1800
+  ],
   "/images/guides/beppu-takegawara-hot-sand-bath.jpg": [
     1920,
     1280
+  ],
+  "/images/guides/beppu-tuck-the-last-strip-into-a-flower-basket.jpg": [
+    1137,
+    506
   ],
   "/images/guides/berlin-claerchens-ballroom.jpg": [
     1166,
@@ -323,9 +431,25 @@
     1920,
     1280
   ],
+  "/images/guides/bettys-bay-follow-the-dry-side-of-the-dunes.jpg": [
+    1800,
+    1195
+  ],
+  "/images/guides/bettys-bay-watch-the-penguins-own-the-shore.jpg": [
+    1800,
+    1069
+  ],
   "/images/guides/biarritz-basque-pelota.jpg": [
     1400,
     2100
+  ],
+  "/images/guides/biarritz-taste-what-the-fish-hall-has-today.jpg": [
+    1800,
+    1204
+  ],
+  "/images/guides/biarritz-watch-the-coast-change-from-the-light.jpg": [
+    1800,
+    406
   ],
   "/images/guides/bilbao-artxanda-funicular.jpg": [
     1800,
@@ -342,6 +466,14 @@
   "/images/guides/billund-lego-test-driver.jpg": [
     1200,
     672
+  ],
+  "/images/guides/bizerte-read-the-reeds-from-ichkeul-trail.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/bizerte-read-the-vieux-port-from-the-bridge.jpg": [
+    1800,
+    1200
   ],
   "/images/guides/bogota-catacion-plus.jpg": [
     1800,
@@ -387,6 +519,14 @@
     1600,
     1068
   ],
+  "/images/guides/bordeaux-read-the-concrete-behind-the-projection.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/bordeaux-taste-the-basin-at-the-capucins.jpg": [
+    1800,
+    1800
+  ],
   "/images/guides/boulogne-albert-kahn-gardens.jpg": [
     1800,
     1350
@@ -394,6 +534,22 @@
   "/images/guides/brasilia-clube-do-choro-live.jpg": [
     1080,
     720
+  ],
+  "/images/guides/brasilia-compare-the-two-houses-under-the-domes.jpg": [
+    1800,
+    1198
+  ],
+  "/images/guides/brasilia-follow-the-cerrado-out-of-the-open.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/brno-find-the-sky-inside-kravi-hora.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/brno-read-the-arches-in-the-water-tanks.jpg": [
+    1350,
+    1800
   ],
   "/images/guides/broc-maison-cailler-chocolate-tasting.jpg": [
     1280,
@@ -406,6 +562,14 @@
   "/images/guides/brooklyn-royal-palms-shuffleboard.jpg": [
     1600,
     1067
+  ],
+  "/images/guides/brumadinho-compare-two-minas-bean-dishes-at-lunch.jpg": [
+    1800,
+    1197
+  ],
+  "/images/guides/brumadinho-count-the-ridges-from-serra-da-moeda.jpg": [
+    1800,
+    1203
   ],
   "/images/guides/brumadinho-inhotim-colour.jpg": [
     1920,
@@ -430,6 +594,14 @@
   "/images/guides/brussels-mim-listen-to-instruments.jpg": [
     1446,
     1920
+  ],
+  "/images/guides/bucharest-hear-the-hall-after-the-first-note.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/bucharest-read-the-house-inside-the-museum.jpg": [
+    1800,
+    1440
   ],
   "/images/guides/bucharest-therme-palm.jpg": [
     1200,
@@ -511,6 +683,14 @@
     1600,
     1200
   ],
+  "/images/guides/busan-follow-the-suyeong-waterline-at-naru-park.jpg": [
+    1400,
+    932
+  ],
+  "/images/guides/busan-read-the-wire-factory-at-f1963.jpg": [
+    1400,
+    862
+  ],
   "/images/guides/busan-spa-land.jpg": [
     1180,
     786
@@ -520,8 +700,16 @@
     1349
   ],
   "/images/guides/cambridge-bell-ringing.jpg": [
-    1920,
-    1277
+    1800,
+    1350
+  ],
+  "/images/guides/cambridge-move-the-cursor-on-an-old-screen.jpg": [
+    1800,
+    1195
+  ],
+  "/images/guides/cambridge-see-the-backs-from-river-height.jpg": [
+    1800,
+    1350
   ],
   "/images/guides/cape-town-athletic-jazz.jpg": [
     1920,
@@ -595,6 +783,10 @@
     1440,
     900
   ],
+  "/images/guides/chinchero-cttc-weaving-demonstration.jpg": [
+    1800,
+    1200
+  ],
   "/images/guides/chinchero-weaving-demonstration.jpg": [
     1268,
     362
@@ -602,6 +794,14 @@
   "/images/guides/chios-mastiha-tree.jpg": [
     2200,
     1422
+  ],
+  "/images/guides/clare-compare-the-hearths-at-bunratty.jpg": [
+    1800,
+    1201
+  ],
+  "/images/guides/clare-read-the-burren-between-the-cracks.jpg": [
+    1800,
+    1198
   ],
   "/images/guides/clermont-ferrand-bal-barre-bourree.jpg": [
     698,
@@ -626,6 +826,14 @@
   "/images/guides/compare-the-structure-of-two-indian-textiles-in-ahmedabad.jpg": [
     1336,
     1600
+  ],
+  "/images/guides/conaripe-follow-calafquen-from-the-town-shore.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/conaripe-hear-the-hosts-tell-pucuras-story.jpg": [
+    1080,
+    720
   ],
   "/images/guides/conaripe-termas-geometricas.jpg": [
     1600,
@@ -686,6 +894,14 @@
   "/images/guides/dearborn-ford-rouge-assembly.jpg": [
     1800,
     1202
+  ],
+  "/images/guides/delft-find-the-lean-in-the-oude-kerk.jpg": [
+    1200,
+    1800
+  ],
+  "/images/guides/delft-follow-the-light-in-vermeers-rooms.jpg": [
+    1800,
+    1350
   ],
   "/images/guides/delft-tile-painting.jpg": [
     1600,
@@ -767,6 +983,22 @@
     1800,
     1200
   ],
+  "/images/guides/dubrovnik-compare-a-ships-tools-at-st-john.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/dubrovnik-find-the-grain-holes-at-rupe.jpg": [
+    1024,
+    1365
+  ],
+  "/images/guides/dunedin-find-a-shop-front-on-wheels-at-toitu.jpg": [
+    1800,
+    1195
+  ],
+  "/images/guides/dunedin-find-a-train-on-the-station-floor.jpg": [
+    1800,
+    1350
+  ],
   "/images/guides/echizen-forge-santoku-knife.jpg": [
     1280,
     853
@@ -822,6 +1054,14 @@
   "/images/guides/faroe-chain-dance.jpg": [
     1930,
     1287
+  ],
+  "/images/guides/fez-follow-the-water-into-jnan-sbil.jpg": [
+    1800,
+    1018
+  ],
+  "/images/guides/fez-follow-the-wood-around-nejjarine.jpg": [
+    1800,
+    1195
   ],
   "/images/guides/fez-zellige-workshop.jpg": [
     1650,
@@ -915,6 +1155,14 @@
     1200,
     630
   ],
+  "/images/guides/garden-route-find-a-flower-built-for-visitors.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/garden-route-follow-the-wheels-under-a-steam-engine.jpg": [
+    1800,
+    1199
+  ],
   "/images/guides/geneva-bains-des-paquis-sauna.jpg": [
     1600,
     1067
@@ -922,6 +1170,14 @@
   "/images/guides/geneva-initium-watchmaking.jpg": [
     800,
     800
+  ],
+  "/images/guides/george-town-find-materials-at-hin-bus-depot.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/george-town-watch-a-house-use-its-open-sky.jpg": [
+    1800,
+    1195
   ],
   "/images/guides/ghent-design-museum-new-wing.jpg": [
     1400,
@@ -934,6 +1190,14 @@
   "/images/guides/girona-celler-can-roca.jpg": [
     1920,
     835
+  ],
+  "/images/guides/girona-follow-light-into-a-moving-picture.jpg": [
+    1800,
+    1205
+  ],
+  "/images/guides/girona-follow-water-through-the-hortes.jpg": [
+    1800,
+    1013
   ],
   "/images/guides/gisakura-tea.jpg": [
     1500,
@@ -962,6 +1226,14 @@
   "/images/guides/grasse-galimard-perfume.jpg": [
     1024,
     683
+  ],
+  "/images/guides/grasse-look-for-fragonard-in-the-cathedral.jpg": [
+    1205,
+    1800
+  ],
+  "/images/guides/grasse-read-a-provence-table-through-ceramics.jpg": [
+    1800,
+    1200
   ],
   "/images/guides/haida-heritage-centre.jpg": [
     1500,
@@ -1063,6 +1335,10 @@
     1600,
     1066
   ],
+  "/images/guides/hoi-an-follow-the-light-through-tan-ky.jpg": [
+    1800,
+    1193
+  ],
   "/images/guides/hoi-an-quiet-teahouse.jpg": [
     1800,
     1013
@@ -1070,6 +1346,10 @@
   "/images/guides/hoi-an-taboo-bamboo.jpg": [
     1200,
     806
+  ],
+  "/images/guides/hoi-an-taste-cao-lau-for-the-noodles-first.jpg": [
+    1800,
+    1205
   ],
   "/images/guides/hoi-an-thanh-truc-lantern.jpg": [
     956,
@@ -1155,6 +1435,14 @@
     1800,
     1200
   ],
+  "/images/guides/istria-follow-a-herbal-brandy-through-buzet.jpg": [
+    1800,
+    1015
+  ],
+  "/images/guides/istria-read-a-letter-between-roc-and-hum.jpg": [
+    1800,
+    1200
+  ],
   "/images/guides/istria-truffle-handler.jpg": [
     1000,
     1500
@@ -1166,6 +1454,14 @@
   "/images/guides/jaipur-blue-pottery-making.jpg": [
     1152,
     648
+  ],
+  "/images/guides/jaipur-break-open-a-pyaaz-kachori.jpg": [
+    1350,
+    1800
+  ],
+  "/images/guides/jaipur-read-time-in-a-sundials-shadow.jpg": [
+    1800,
+    1350
   ],
   "/images/guides/jamaica-appleton.jpg": [
     994,
@@ -1179,9 +1475,33 @@
     1600,
     1067
   ],
+  "/images/guides/jeju-follow-the-black-shore-at-handam.jpg": [
+    1800,
+    1287
+  ],
+  "/images/guides/jeju-taste-abalone-porridge-in-aewol.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/jerez-listen-for-the-answer-at-a-tabanco.jpg": [
+    1350,
+    1800
+  ],
   "/images/guides/jerez-tio-pepe.jpg": [
     2048,
     1536
+  ],
+  "/images/guides/jerez-watch-the-city-move-in-a-dark-room.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/johannesburg-buy-in-season-at-victoria-yards.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/johannesburg-hear-a-live-voice-in-newtown.jpg": [
+    1350,
+    1800
   ],
   "/images/guides/johannesburg-origins-rock-art.jpg": [
     1800,
@@ -1194,6 +1514,14 @@
   "/images/guides/kakheti-qvevri-cellar.jpg": [
     1800,
     1200
+  ],
+  "/images/guides/kamakura-choose-how-the-shirasu-reaches-the-bowl.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/kamakura-cross-the-spur-behind-the-great-buddha.jpg": [
+    1800,
+    1350
   ],
   "/images/guides/kampong-ayer-water-lanes.jpg": [
     1920,
@@ -1210,6 +1538,14 @@
   "/images/guides/kanazawa-tsuda-mizuhiki.jpg": [
     1800,
     1201
+  ],
+  "/images/guides/kaohsiung-choose-a-seafood-lunch-on-cijin.jpg": [
+    1800,
+    1142
+  ],
+  "/images/guides/kaohsiung-follow-the-port-tracks-across-hamasen.jpg": [
+    1800,
+    1356
   ],
   "/images/guides/karuizawa-tombo-no-yu-forest-bath.jpg": [
     1140,
@@ -1231,9 +1567,21 @@
     2000,
     1510
   ],
+  "/images/guides/kigali-coil-sisal-at-the-nyamirambo-womens-centre.jpg": [
+    1800,
+    1200
+  ],
   "/images/guides/kigali-nyandungu-wetland.jpg": [
     1600,
     1066
+  ],
+  "/images/guides/kigali-taste-a-coffee-before-making-your-blend.jpg": [
+    1600,
+    1067
+  ],
+  "/images/guides/kingston-break-through-the-crust-of-a-patty.jpg": [
+    1800,
+    1676
   ],
   "/images/guides/kingston-dub-club.jpg": [
     1800,
@@ -1243,17 +1591,37 @@
     1920,
     1280
   ],
+  "/images/guides/kingston-walk-a-green-place-on-old-hope-road.jpg": [
+    1800,
+    1199
+  ],
   "/images/guides/kirstenbosch-canopy-path.jpg": [
     2000,
     1328
+  ],
+  "/images/guides/kobarid-follow-the-valley-across-a-museum-map.jpg": [
+    1800,
+    1368
   ],
   "/images/guides/kobarid-hisa-franko.jpg": [
     1600,
     1066
   ],
+  "/images/guides/kobarid-walk-into-the-limestone-room-at-kozjak.jpg": [
+    1350,
+    1800
+  ],
   "/images/guides/konigil-mulberry-paper.jpg": [
     1100,
     733
+  ],
+  "/images/guides/kopavogur-follow-the-karsnes-shore.jpg": [
+    1800,
+    1774
+  ],
+  "/images/guides/kopavogur-read-an-island-in-rock.jpg": [
+    1350,
+    1800
   ],
   "/images/guides/kopavogur-sky-lagoon.jpg": [
     1600,
@@ -1263,9 +1631,17 @@
     1920,
     1280
   ],
+  "/images/guides/koyasan-follow-the-stones-at-banryutei.jpg": [
+    1800,
+    1350
+  ],
   "/images/guides/koyasan-temple-stay.jpg": [
     1920,
     1280
+  ],
+  "/images/guides/koyasan-walk-okunoin-before-the-last-bridge.jpg": [
+    1800,
+    1195
   ],
   "/images/guides/krakow-hejnal-listening.jpg": [
     900,
@@ -1359,9 +1735,17 @@
     1000,
     665
   ],
+  "/images/guides/lafayette-break-a-boudin-biscuit-downtown.jpg": [
+    1800,
+    1350
+  ],
   "/images/guides/lafayette-cajun-dance.jpg": [
     1800,
     979
+  ],
+  "/images/guides/lafayette-read-the-joins-at-vermilionville.jpg": [
+    1800,
+    1205
   ],
   "/images/guides/laguardia-ysios-vineyard-tasting.jpg": [
     1500,
@@ -1383,9 +1767,25 @@
     2400,
     3593
   ],
+  "/images/guides/las-vegas-find-green-at-red-spring.jpg": [
+    1800,
+    1199
+  ],
+  "/images/guides/las-vegas-follow-a-quiet-phrase-at-reynolds-hall.jpg": [
+    1460,
+    1800
+  ],
   "/images/guides/las-vegas-pinball-hall-machines.jpg": [
-    1280,
-    960
+    1800,
+    1080
+  ],
+  "/images/guides/lausanne-follow-a-repeat-in-the-art-brut-collection.jpg": [
+    1800,
+    1591
+  ],
+  "/images/guides/lausanne-follow-the-two-spirals-at-sauvabelin.jpg": [
+    1800,
+    1200
   ],
   "/images/guides/lausanne-olympic-park-steps-from-the-lake.jpg": [
     1600,
@@ -1398,6 +1798,14 @@
   "/images/guides/leave-room-for-devotion.jpg": [
     1800,
     2250
+  ],
+  "/images/guides/leipzig-follow-a-sound-through-the-gewandhaus.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/leipzig-follow-paper-through-a-printing-press.jpg": [
+    1800,
+    1071
   ],
   "/images/guides/lima-central-ecosystems-menu.jpg": [
     1280,
@@ -1422,6 +1830,14 @@
   "/images/guides/linz-ars-deep-space.jpg": [
     1800,
     1198
+  ],
+  "/images/guides/linz-find-two-ways-of-seeing-the-body-at-lentos.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/linz-ride-line-50-up-postlingberg.jpg": [
+    1350,
+    1800
   ],
   "/images/guides/lisbon-aguas-livres-valley.jpg": [
     1200,
@@ -1506,6 +1922,14 @@
   "/images/guides/locarno-lido-lake-thermal-pool.jpg": [
     1600,
     1000
+  ],
+  "/images/guides/lofoten-follow-a-harbour-built-between-islands.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/lofoten-see-why-a-church-needed-so-many-seats.jpg": [
+    1200,
+    1800
   ],
   "/images/guides/lofoten-skrei-exhibition.jpg": [
     1200,
@@ -1619,6 +2043,22 @@
     1050,
     700
   ],
+  "/images/guides/luang-prabang-find-the-food-morning-starts-with.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/luang-prabang-follow-one-pool-into-the-next.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/lucerne-find-the-seam-of-the-bourbaki-panorama.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/lucerne-follow-a-mountain-railway-without-leaving-the-room.jpg": [
+    1800,
+    1200
+  ],
   "/images/guides/lucerne-sgv-lake-cruise.jpg": [
     1800,
     1198
@@ -1723,6 +2163,10 @@
     1068,
     800
   ],
+  "/images/guides/mclaren-vale-ride-the-line-between-two-towns.jpg": [
+    1800,
+    1350
+  ],
   "/images/guides/medellin-arvi-cable.jpg": [
     1800,
     1012
@@ -1778,6 +2222,26 @@
   "/images/guides/melbourne-urbnsurf-beginner.jpg": [
     1600,
     800
+  ],
+  "/images/guides/memphis-hear-the-band-take-up-a-phrase-on-beale.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/memphis-taste-the-ribs-with-and-without-sauce.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/mendoza-find-the-edge-of-a-lake-built-in-dry-land.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/mendoza-go-below-plaza-independencia-for-art.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/mendoza-read-the-ground-beneath-the-cabildo.jpg": [
+    1200,
+    1800
   ],
   "/images/guides/mexico-city-anahuacalli.jpg": [
     1800,
@@ -1851,9 +2315,33 @@
     1920,
     1280
   ],
+  "/images/guides/mindelo-read-the-island-by-the-market-counter.jpg": [
+    1800,
+    1193
+  ],
+  "/images/guides/mindelo-read-the-port-in-the-museum-of-the-sea.jpg": [
+    480,
+    720
+  ],
+  "/images/guides/minneapolis-cross-with-the-falls-in-view.jpg": [
+    1800,
+    968
+  ],
+  "/images/guides/minneapolis-hear-the-next-band-at-the-entry.jpg": [
+    1800,
+    1013
+  ],
   "/images/guides/minneapolis-mill-city-flour-tower.jpg": [
     1600,
     1067
+  ],
+  "/images/guides/modena-compare-engines-in-the-old-workshop.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/modena-compare-fresh-pasta-at-albinelli.jpg": [
+    1800,
+    1350
   ],
   "/images/guides/modena-giusti-barrels.jpg": [
     1800,
@@ -1862,6 +2350,14 @@
   "/images/guides/moldova-grape-harvest.jpg": [
     1620,
     1080
+  ],
+  "/images/guides/molinos-read-the-thick-walls-at-san-pedro.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/molinos-try-a-saltena-pastry-from-an-earthen-oven.jpg": [
+    1800,
+    1197
   ],
   "/images/guides/montevideo-candombe.jpg": [
     2200,
@@ -1943,6 +2439,18 @@
     1920,
     1362
   ],
+  "/images/guides/mumbai-find-the-turn-in-the-oval-facades.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/mumbai-read-a-city-story-in-the-mumbai-gallery.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/mumbai-taste-the-tart-berries-in-a-parsi-pulao.jpg": [
+    1800,
+    1242
+  ],
   "/images/guides/munich-bmw-plant.jpg": [
     1920,
     2000
@@ -1951,9 +2459,25 @@
     1024,
     663
   ],
+  "/images/guides/nacka-find-the-crane-above-the-culture-house.jpg": [
+    1800,
+    1323
+  ],
+  "/images/guides/nacka-follow-the-yellow-marks-around-kalltorpssjon.jpg": [
+    1800,
+    1302
+  ],
   "/images/guides/nacka-hellasgarden-sauna.jpg": [
     1800,
     1125
+  ],
+  "/images/guides/nagoya-eat-hitsumabushi-three-ways.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/nagoya-watch-a-loom-at-toyotas-old-mill.jpg": [
+    1800,
+    1190
   ],
   "/images/guides/nairobi-karura-forest-trails.jpg": [
     1800,
@@ -1975,9 +2499,29 @@
     1314,
     1305
   ],
+  "/images/guides/nantes-order-from-an-art-nouveau-brasserie.jpg": [
+    1800,
+    1335
+  ],
+  "/images/guides/nantes-trace-a-biscuit-back-to-a-metal-mould.jpg": [
+    1800,
+    1228
+  ],
+  "/images/guides/nantes-watch-a-press-pull-an-image-into-paper.jpg": [
+    1800,
+    1200
+  ],
   "/images/guides/naoshima-chichu-daylight.jpg": [
     1600,
     1200
+  ],
+  "/images/guides/naoshima-follow-the-time-displays-inside-kadoya.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/naoshima-watch-a-ferry-port-under-one-roof.jpg": [
+    1200,
+    1800
   ],
   "/images/guides/naples-avpn-pizza-day.jpg": [
     1800,
@@ -2023,6 +2567,14 @@
     1024,
     768
   ],
+  "/images/guides/nassau-pick-a-bahamian-artist-and-go-back.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/nassau-see-how-a-carved-passage-changes-the-city.jpg": [
+    1800,
+    1093
+  ],
   "/images/guides/new-orleans-bacchanal.jpg": [
     1296,
     729
@@ -2034,6 +2586,14 @@
   "/images/guides/new-orleans-preservation-ensemble.jpg": [
     1960,
     1280
+  ],
+  "/images/guides/new-plymouth-look-through-te-rewa-rewa.jpg": [
+    1800,
+    1094
+  ],
+  "/images/guides/new-plymouth-read-the-rock-at-puke-ariki.jpg": [
+    1800,
+    1200
   ],
   "/images/guides/new-york-artechouse-twilight-zone.jpg": [
     1600,
@@ -2075,9 +2635,17 @@
     1800,
     1200
   ],
+  "/images/guides/nice-follow-a-colour-through-the-matisse-collection.jpg": [
+    1800,
+    1195
+  ],
   "/images/guides/nice-socca-chez-pipo.jpg": [
     1800,
     1350
+  ],
+  "/images/guides/nice-two-shores-from-castle-hill.jpg": [
+    1350,
+    1800
   ],
   "/images/guides/niue-uga-forest.jpg": [
     1919,
@@ -2086,6 +2654,14 @@
   "/images/guides/noto-sicilia-almond-granita.jpg": [
     1772,
     1181
+  ],
+  "/images/guides/oahu-read-hawaiian-hall-across-three-floors.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/oahu-stop-beside-the-stream-at-liliuokalani-garden.jpg": [
+    1800,
+    1350
   ],
   "/images/guides/oaxaca-mezcal-palenque.jpg": [
     1600,
@@ -2255,6 +2831,14 @@
     1920,
     1280
   ],
+  "/images/guides/parma-read-the-boxes-at-teatro-regio.jpg": [
+    1800,
+    1201
+  ],
+  "/images/guides/parma-read-the-wood-and-depth-at-farnese.jpg": [
+    1800,
+    1200
+  ],
   "/images/guides/parma-san-pier-damiani.jpg": [
     1920,
     1440
@@ -2279,6 +2863,14 @@
     1152,
     768
   ],
+  "/images/guides/pittsburgh-follow-iron-into-a-casting-mould.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/pittsburgh-watch-the-cable-drive-at-duquesne.jpg": [
+    1800,
+    1356
+  ],
   "/images/guides/poitiers-futuroscope-motion-images.jpg": [
     1800,
     1350
@@ -2287,9 +2879,21 @@
     1800,
     2604
   ],
+  "/images/guides/port-willunga-trace-the-jetty-to-the-sea.jpg": [
+    1800,
+    1013
+  ],
   "/images/guides/portland-oaks-park-public-roller-skate.jpg": [
     1280,
     720
+  ],
+  "/images/guides/portland-rise-from-the-waterfront-in-a-tram.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/portland-slow-your-step-in-the-tea-garden.jpg": [
+    1800,
+    1200
   ],
   "/images/guides/porto-bolhao-market.jpg": [
     2000,
@@ -2359,6 +2963,14 @@
     1240,
     827
   ],
+  "/images/guides/puebla-compare-moles-in-three-bites.jpg": [
+    1800,
+    1246
+  ],
+  "/images/guides/puebla-read-the-room-built-around-books.jpg": [
+    1205,
+    1800
+  ],
   "/images/guides/puebla-talavera.jpg": [
     2400,
     1600
@@ -2387,6 +2999,14 @@
     1800,
     1013
   ],
+  "/images/guides/queenstown-walk-the-shore-both-ways.jpg": [
+    1800,
+    1800
+  ],
+  "/images/guides/queenstown-watch-the-earnslaw-engines-turn.jpg": [
+    1800,
+    1350
+  ],
   "/images/guides/quito-toak-chocolate-art.jpg": [
     1600,
     1240
@@ -2395,9 +3015,17 @@
     1920,
     1312
   ],
+  "/images/guides/ravenna-follow-the-turn-in-san-vitales-gold.jpg": [
+    1800,
+    1793
+  ],
   "/images/guides/ravenna-koko-mosaic.jpg": [
     1800,
     1800
+  ],
+  "/images/guides/ravenna-read-classe-from-the-sugar-works.jpg": [
+    1280,
+    828
   ],
   "/images/guides/read-a-pre-columbian-textile-by-following-one-thread-in-lima.jpg": [
     1050,
@@ -2418,6 +3046,14 @@
   "/images/guides/read-the-change-from-coastal-fynbos-to-mountain-shade-above-bettys-bay.jpg": [
     1050,
     851
+  ],
+  "/images/guides/reunion-follow-the-coast-from-bel-air-light.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/reunion-watch-niagara-appear-beyond-the-cane.jpg": [
+    1800,
+    1201
   ],
   "/images/guides/reykjavik-harpa-symphony.jpg": [
     1920,
@@ -2487,6 +3123,14 @@
     2000,
     1333
   ],
+  "/images/guides/rotorua-see-which-cuts-come-first-at-te-puia.jpg": [
+    1800,
+    1193
+  ],
+  "/images/guides/rotorua-walk-the-museums-story-outside.jpg": [
+    1800,
+    1200
+  ],
   "/images/guides/rotterdam-depot-boijmans-art-storage.jpg": [
     1760,
     1173
@@ -2499,13 +3143,21 @@
     1800,
     1200
   ],
+  "/images/guides/sacred-valley-follow-brine-into-the-maras-pans.jpg": [
+    1406,
+    1800
+  ],
+  "/images/guides/sacred-valley-read-the-rings-at-moray.jpg": [
+    1800,
+    923
+  ],
   "/images/guides/saint-nazaire-airbus-atlantic-fuselage.jpg": [
     1920,
     1280
   ],
   "/images/guides/sainte-suzanne-follow-reunion-vanilla.jpg": [
-    1920,
-    1247
+    1716,
+    1800
   ],
   "/images/guides/salford-rhs-bridgewater.jpg": [
     1600,
@@ -2519,7 +3171,23 @@
     2200,
     1650
   ],
+  "/images/guides/salzburg-follow-beer-from-brewhouse-to-bottle.jpg": [
+    1800,
+    1197
+  ],
   "/images/guides/salzburg-furst-mozartkugel.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/salzburg-look-from-the-cathedral-loft.jpg": [
+    1800,
+    1475
+  ],
+  "/images/guides/samarkand-order-plov-before-the-pot-empties.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/samarkand-read-the-arc-under-kuhak-hill.jpg": [
     1800,
     1350
   ],
@@ -2555,6 +3223,14 @@
     1800,
     958
   ],
+  "/images/guides/santa-fe-ask-for-red-and-green-on-one-plate.jpg": [
+    1350,
+    1800
+  ],
+  "/images/guides/santa-fe-follow-the-shadow-into-an-adobe-courtyard.jpg": [
+    1800,
+    1350
+  ],
   "/images/guides/santa-fe-meow-wolf-house.jpg": [
     1800,
     1200
@@ -2568,8 +3244,24 @@
     2400
   ],
   "/images/guides/santos-coffee-exchange-cup.jpg": [
-    1280,
-    960
+    1800,
+    1247
+  ],
+  "/images/guides/santos-notice-the-forest-beside-the-beach.jpg": [
+    1350,
+    1800
+  ],
+  "/images/guides/santos-read-a-tool-at-the-port-museum.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/sao-lourenco-go-by-steam-into-the-mantiqueira.jpg": [
+    1800,
+    1202
+  ],
+  "/images/guides/sao-lourenco-order-cheese-bread-with-the-coffee.jpg": [
+    1800,
+    1200
   ],
   "/images/guides/sao-paulo-sesc-pompeia-evening.jpg": [
     1800,
@@ -2582,6 +3274,14 @@
   "/images/guides/sao-tome-cacao-pod.jpg": [
     1600,
     2400
+  ],
+  "/images/guides/sao-tome-follow-the-bay-from-the-public-marginal.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/sao-tome-read-a-defence-from-the-museum-court.jpg": [
+    1800,
+    1200
   ],
   "/images/guides/sarajevo-bosnian-coffee.png": [
     1125,
@@ -2707,9 +3407,17 @@
     900,
     600
   ],
+  "/images/guides/sharjah-follow-the-sky-from-astrolabe-to-dome.jpg": [
+    1394,
+    1800
+  ],
   "/images/guides/sharjah-rain-room-slow-walk.jpg": [
     1800,
     1350
+  ],
+  "/images/guides/sharjah-read-the-waterline-from-a-wasit-hide.jpg": [
+    1800,
+    1013
   ],
   "/images/guides/shimamoto-yamazaki-monozukuri.jpg": [
     1600,
@@ -2807,6 +3515,14 @@
     1920,
     1280
   ],
+  "/images/guides/sinj-follow-a-clay-pipe-back-to-grad.jpg": [
+    1027,
+    600
+  ],
+  "/images/guides/sinj-see-the-cetina-plain-from-grad.jpg": [
+    1800,
+    751
+  ],
   "/images/guides/skopje-filigree.jpg": [
     1800,
     1253
@@ -2859,9 +3575,17 @@
     1600,
     1200
   ],
+  "/images/guides/stuttgart-follow-the-vine-rows-up-from-uhlbach.jpg": [
+    1800,
+    1196
+  ],
   "/images/guides/stuttgart-porsche-factory-walk.jpg": [
     1600,
     1200
+  ],
+  "/images/guides/stuttgart-read-a-curve-between-two-galleries.jpg": [
+    1800,
+    1126
   ],
   "/images/guides/suchitoto-indigo-workshop.jpg": [
     1440,
@@ -2870,6 +3594,14 @@
   "/images/guides/sundholl-reykjavik-exterior.jpg": [
     1800,
     957
+  ],
+  "/images/guides/swakopmund-taste-kabeljou-at-the-jetty.jpg": [
+    1800,
+    971
+  ],
+  "/images/guides/swakopmund-trace-the-wagon-out-of-the-port.jpg": [
+    1800,
+    1197
   ],
   "/images/guides/swim-beside-the-atlantic-at-sea-point-pavilion.jpg": [
     1050,
@@ -2931,6 +3663,14 @@
     2000,
     1166
   ],
+  "/images/guides/takaoka-find-the-firebreak-in-a-street-wall.jpg": [
+    1800,
+    1013
+  ],
+  "/images/guides/takaoka-follow-three-gates-into-a-courtyard.jpg": [
+    1800,
+    1350
+  ],
   "/images/guides/takaoka-nousaku.jpg": [
     1640,
     1080
@@ -2963,6 +3703,14 @@
     1760,
     1173
   ],
+  "/images/guides/tartu-choose-a-pastry-across-from-the-university.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/tartu-read-a-garment-across-the-urals.jpg": [
+    1200,
+    1800
+  ],
   "/images/guides/tartu-typa-handmade-paper.jpg": [
     1800,
     1200
@@ -2983,6 +3731,14 @@
     1050,
     700
   ],
+  "/images/guides/tbilisi-follow-silk-from-cocoon-to-cloth.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/tbilisi-try-khinkali-with-and-without-herbs.jpg": [
+    1000,
+    666
+  ],
   "/images/guides/teshima-art-museum-water.jpg": [
     1280,
     960
@@ -2994,6 +3750,14 @@
   "/images/guides/tirana-evening-xhiro.jpg": [
     2200,
     1237
+  ],
+  "/images/guides/tirana-pick-a-morning-bite-at-the-new-bazaar.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/tirana-watch-the-grid-fall-away-on-the-dajti-lift.jpg": [
+    1800,
+    1350
   ],
   "/images/guides/tiritiri-matangi-listen-on-replanted-island.jpg": [
     1920,
@@ -3087,9 +3851,17 @@
     1920,
     1000
   ],
+  "/images/guides/toronto-great-hall-to-the-concourse.jpg": [
+    1800,
+    1200
+  ],
   "/images/guides/toronto-rex-jazz-set.jpg": [
     1800,
     1200
+  ],
+  "/images/guides/toronto-taste-peameal-at-the-south-market.jpg": [
+    1476,
+    973
   ],
   "/images/guides/toronto-wards-island-walk.jpg": [
     1800,
@@ -3112,8 +3884,8 @@
     714
   ],
   "/images/guides/trace-the-glass-wall-around-brnos-onyx-living-room.jpg": [
-    1050,
-    698
+    1800,
+    1350
   ],
   "/images/guides/trace-the-old-path-of-iron-at-carrie-blast-furnaces.jpg": [
     1050,
@@ -3155,9 +3927,25 @@
     1000,
     667
   ],
+  "/images/guides/ubud-follow-the-campuhan-ridge-between-the-valleys.jpg": [
+    1201,
+    1800
+  ],
+  "/images/guides/ubud-pound-a-paste-before-the-meal.jpg": [
+    1800,
+    1350
+  ],
   "/images/guides/ubud-widya-batik-cap.jpg": [
     1024,
     1280
+  ],
+  "/images/guides/uji-cross-the-river-by-the-small-islands.jpg": [
+    1350,
+    1800
+  ],
+  "/images/guides/uji-grind-tencha-and-whisk-the-matcha-yourself.jpg": [
+    1800,
+    1200
   ],
   "/images/guides/uji-nintendo-big-controller.jpg": [
     1160,
@@ -3283,6 +4071,14 @@
     1920,
     1280
   ],
+  "/images/guides/vorumaa-follow-the-town-to-the-tamula-bridge.jpg": [
+    1800,
+    1200
+  ],
+  "/images/guides/vorumaa-read-the-town-in-the-schoolhouse.jpg": [
+    1800,
+    1013
+  ],
   "/images/guides/wadden-mudflat-walk.jpg": [
     1900,
     1267
@@ -3355,9 +4151,37 @@
     1280,
     1249
   ],
+  "/images/guides/xochimilco-ask-what-grows-in-the-shade.jpg": [
+    1350,
+    1800
+  ],
   "/images/guides/xochimilco-chinampa-trajinera.jpg": [
     2400,
     3000
+  ],
+  "/images/guides/xochimilco-find-the-birds-at-the-reed-edge.jpg": [
+    1800,
+    1350
+  ],
+  "/images/guides/xochimilco-open-a-tlapique-at-the-market.jpg": [
+    1800,
+    1321
+  ],
+  "/images/guides/yarra-follow-the-waterworks-into-a-garden.jpg": [
+    1350,
+    1800
+  ],
+  "/images/guides/yarra-make-a-chocolate-bar-near-yarra-glen.jpg": [
+    1800,
+    722
+  ],
+  "/images/guides/yogyakarta-follow-a-puppet-through-the-lit-screen.jpg": [
+    1800,
+    1344
+  ],
+  "/images/guides/yogyakarta-taste-the-sweet-heat-of-gudeg.jpg": [
+    1800,
+    1350
   ],
   "/images/guides/yoichi-nikka-coal-fired-stills.jpg": [
     1600,
@@ -3366,6 +4190,14 @@
   "/images/guides/york-chocolate.jpg": [
     2400,
     1600
+  ],
+  "/images/guides/york-compare-the-two-sides-of-the-city-wall.jpg": [
+    1800,
+    1113
+  ],
+  "/images/guides/york-follow-mallards-streamlined-outline.jpg": [
+    1800,
+    1442
   ],
   "/images/guides/zagreb-broken-relationships.jpg": [
     1800,

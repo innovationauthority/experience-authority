@@ -1,3 +1,4 @@
+import { destinationDepthChapters } from "./destination-depth-chapters";
 import type { PublicExperience } from "./catalog";
 import { localDayChapters } from "./local-day-chapters";
 
@@ -21,6 +22,37 @@ export const cityChapters: readonly CityChapter[] = [
     ...chapter,
     publishedOn: "2026-12-04",
   })),
+  ...destinationDepthChapters,
+  {
+    slug: "nice",
+    publishedOn: "2026-12-04",
+    name: "Nice",
+    country: "france",
+    regions: ["nice"],
+    title: "Cimiez colour, a hot socca and two waterfronts",
+    intro:
+      "Start above the city in Matisse’s galleries. Come down to the port for lunch before looking back over both shores of Nice.",
+    pace: "Wednesday to Sunday outside holiday closures gives the museum and the rue Bavastro kitchen a shared day.",
+    planning:
+      "Start at the Musée Matisse around 10:00. Leave Cimiez in time for a separate bus or taxi journey to Chez Pipo, where lunch service runs from 11:30 to 14:30. Leave room for a queue and order the socca while it is hot. Spend the afternoon on Castle Hill, comparing the port and the open bay. Check the seasonal park closure and accessibility of your chosen approach before setting out.",
+    stops: [
+      {
+        slug: "nice-follow-a-colour-through-the-matisse-collection",
+        moment: "Morning in Cimiez",
+        why: "Find a colour that changes character between a painted surface and a print.",
+      },
+      {
+        slug: "taste-nice-in-a-hot-piece-of-socca",
+        moment: "Lunch near the port",
+        why: "Break the chickpea pancake while the edge is still crisp.",
+      },
+      {
+        slug: "nice-two-shores-from-castle-hill",
+        moment: "Afternoon on Castle Hill",
+        why: "Find the entrance of the port, then trace the long curve of the bay.",
+      },
+    ],
+  },
   {
     slug: "quebec-city",
     name: "Québec City",

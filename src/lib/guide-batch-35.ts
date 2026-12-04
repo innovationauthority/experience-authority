@@ -76,41 +76,44 @@ export const guideBatch35: PublicExperience[] = [
     demo: false,
     ...guideImage("baku-public-mugham"),
     kernel:
-      "Begin with Azerbaijan Tourism Board's introduction to the seven principal mugham modes and the relationship between singer and accompanying instruments. Then choose only a specifically listed public performance. On the source-check date, the board's calendar includes a ticketed Mugham programme in Baku on 23 September 2026 with a khananda singer, tar and kamancha. A different date may bring a different ensemble, venue and form. The useful continuity is attentive listening, not pretending that one concert completes the tradition.",
+      "Start with the Azerbaijan Tourism Board’s introduction to mugham. Pick a current public concert and follow how the voice and accompanying instruments hold and then vary a phrase. The International Mugham Center lists a ticketed Mugham Evening on 23 December 2026. Other dates may bring different performers or programmes.",
     rootedness:
-      "Azerbaijani mugham is an improvised modal tradition carried through vocal and instrumental performance. The International Mugham Center in Baku is a dedicated performance venue, and the tourism board describes concerts and mugham nights there as periodic rather than continuous inventory. The current September listing is at Show Gallery, not at the centre. Keeping those locations separate matters. The city offers a living performance ecology, not one permanent show staged on demand.",
-    shift:
-      "From hearing unfamiliar ornament as decoration to following how performers hold, vary and answer a musical path in real time.",
+      "Azerbaijani mugham is an improvised modal tradition carried by singers and instrumentalists. Baku’s International Mugham Center has a public stage devoted to the form. It can also host concerts in other genres, so use the title and details of the exact performance.",
+    shift: "Follow the musical choices performers make in the room.",
     humanReturn:
-      "Another concert may become more absorbing when you listen for negotiation between performers instead of waiting only for a recognisable melody.",
+      "Listen for the moment when one part of the ensemble hands a phrase to another.",
     responsibility:
-      "Use a current event listing and ticket page, not an old calendar result. Confirm venue, time, language, age guidance, seating and arrival requirements before payment. The cited 23 September 2026 programme is one current option and must not be treated as a recurring schedule. Keep phones dark and silent, follow the venue's recording rules and do not describe a performance you did not attend. The photograph shows Malik Mansurov's Azerbaijani mugham quartet performing in Budapest in 2017. It does not show Baku, the cited concert, its listed performers or EA attendance.",
+      "Confirm the venue, age rule, language, programme and recording policy before paying. The December listing is one current option and can change. The photograph shows an Azerbaijani mugham quartet performing in Budapest in 2017, not the selected Baku concert.",
     evidence:
-      "Azerbaijan Tourism Board currently describes the International Mugham Center, the main mugham modes and periodic public performances. Its separate event calendar publishes a ticketed Baku concert for 23 September 2026 with a singer, tar and kamancha and a direct ticket route. Wikimedia Commons documents Elekes Andor's exact 2017 performance photograph under CC BY-SA 4.0. These sources support a current public listening route, not continuous daily programming, English interpretation, a fixed ensemble or EA attendance.",
+      "The Azerbaijan Tourism Board explains mugham and the International Mugham Center. The venue’s ticket calendar lists current public dates and its December Mugham Evening listing gives the start time, language and age guidance. EA has not attended the performance.",
     duration:
-      "Use the running time and arrival instruction on the exact event ticket. Do not infer one performance's duration from another listing",
+      "Allow the event’s listed running time and arrive early enough to find your seat.",
     participation:
-      "Ticketed public listening. No backstage access, performer meeting, lesson, recording permission or interpretation in English is implied",
+      "Public ticketed performance. Interpretation, recording and backstage access depend on the venue.",
     access:
-      "Start with the tourism board's mugham introduction, then select a current official event and ticket route. Recheck the venue carefully because programmes move. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title:
-          "Azerbaijan Tourism Board: Azerbaijani mugham sanctuary of music",
-        url: "https://azerbaijan.travel/azerbaijani-mugham-sanctuary-of-music",
-        note: "Current official visitor introduction to mugham, its principal modes, the International Mugham Center and periodic performance format. It is not a live timetable.",
-      },
-      {
-        title: "Azerbaijan Tourism Board: Mugam, Azerbaijan Music",
-        url: "https://azerbaijan.travel/new-event-calendar/mugam-azerbaijan-music",
-        note: "Current dated listing for a 23 September 2026 public concert at Show Gallery, with named instruments, singer, age guidance and direct ticket route. It does not establish later performances.",
-      },
-      {
-        title: "Wikimedia Commons: Malik Mansurov Mugam Quartet",
-        url: "https://commons.wikimedia.org/wiki/File:Malik_Mansurov_Mugam_Quartet_(Azerbaijan)_(2).jpg",
-        note: "Image record identifying Elekes Andor's 2017 photograph of the Azerbaijani ensemble performing in Budapest and documenting its CC BY-SA 4.0 licence.",
-      },
-    ]),
+      "Pick a public Mugham Evening from the International Mugham Center’s live ticket calendar. On the checked date the 23 December listing at 19:00 showed Azerbaijani and ages six and over. No EA booking or commission.",
+    guideReview: {
+      ...review("public_programme", [
+        {
+          title: "International Mugham Center: upcoming public events",
+          url: "https://iticket.az/en/venues/international-mugham-center",
+          note: "The venue’s listing on its ticket agent, with dates and programme titles.",
+        },
+        {
+          title: "iTicket: Mugham Evening, 23 December 2026",
+          url: "https://iticket.az/en/events/concerts/mugham-evening515/272313",
+          note: "Specific public event, venue, language and age guidance. A single dated performance.",
+        },
+        {
+          title:
+            "Azerbaijan Tourism Board: Azerbaijani mugham sanctuary of music",
+          url: "https://azerbaijan.travel/azerbaijani-mugham-sanctuary-of-music",
+          note: "Public visitor introduction and cultural context.",
+        },
+      ]),
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+    },
   },
   {
     id: "trinidad-steelpan-making-tour",

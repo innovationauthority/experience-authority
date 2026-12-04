@@ -24,25 +24,26 @@ export const mediaBatch69: readonly GuideMedia[] = [
   },
   {
     guideId: "santos-coffee-exchange-cup",
+    title:
+      "The former Santos Coffee Exchange trading room seen from above, with its windows and vaulted ceiling",
     src: "/images/guides/santos-coffee-exchange-cup.jpg",
-    title: "The former trading room at the Coffee Exchange in Santos.",
-    alt: "The former trading room at the Coffee Exchange in Santos.",
-    photographer: "Berenice Kauffmann Abud",
+    alt: "The former Santos Coffee Exchange trading room seen from above, with its windows and vaulted ceiling.",
+    photographer: "Haroldo Kinder",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Bolsa_Oficial_de_Caf%C3%A9_-_Sala_do_Preg%C3%A3o.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bolsa_do_Cafe_interna.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-04",
+    rightsCheckedOn: "2026-12-04",
     firstPublishedOn: "2026-11-04",
+    depiction:
+      "The same trading room from above. The brighter view keeps the room and the exchange’s upper interior legible across card crops. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-04",
       rationale:
-        "The frame depicts the documented subject or its named venue. The former trading room at the Coffee Exchange in Santos.",
+        "The same trading room from above. The brighter view keeps the room and the exchange’s upper interior legible across card crops.",
     },
-    depiction:
-      "The former trading room at the Coffee Exchange in Santos. Resized for web display.",
   },
   {
     guideId: "dublin-guinness-storehouse-grain-to-glass",
@@ -293,26 +294,25 @@ export const mediaBatch69: readonly GuideMedia[] = [
   },
   {
     guideId: "las-vegas-pinball-hall-machines",
-    src: "/images/guides/las-vegas-pinball-hall-machines.jpg",
     title:
-      "The Pinball Hall of Fame’s South Las Vegas Boulevard building after its 2021 move.",
-    alt: "The Pinball Hall of Fame’s South Las Vegas Boulevard building after its 2021 move.",
-    photographer: "Fugugames",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Pinball_Hall_of_Fame_front.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      "A row of illuminated pinball playfields inside an earlier Pinball Hall of Fame location in Las Vegas",
+    src: "/images/guides/las-vegas-pinball-hall-machines.jpg",
+    alt: "A row of illuminated pinball playfields inside an earlier Pinball Hall of Fame location in Las Vegas.",
+    photographer: "pony rojo",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Pinball_HOF_2.jpg",
+    licenseName: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-04",
+    rightsCheckedOn: "2026-12-04",
     firstPublishedOn: "2026-11-04",
+    depiction:
+      "Historical photograph of the collection in Las Vegas. It does not show the current premises or establish which cabinets are operational today. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-04",
       rationale:
-        "The frame depicts the documented subject or its named venue. The Pinball Hall of Fame’s South Las Vegas Boulevard building after its 2021 move.",
+        "Historical photograph of the collection in Las Vegas. It does not show the current premises or establish which cabinets are operational today.",
     },
-    depiction:
-      "The Pinball Hall of Fame’s South Las Vegas Boulevard building after its 2021 move. Resized for web display.",
   },
   {
     guideId: "portland-oaks-park-public-roller-skate",

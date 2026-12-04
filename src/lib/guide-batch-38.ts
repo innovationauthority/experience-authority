@@ -358,7 +358,7 @@ export const guideBatch38: PublicExperience[] = [
     humanReturn:
       "You may remember tereré less as a flavour than as a rhythm by which a warm city makes room for conversation.",
     responsibility:
-      "Confirm the current departure day, time, language, meeting point, heat plan, accessibility and whether visitors should bring water or tereré equipment. Never ask to share from another person's vessel. The photograph shows SENATUR's public walking programme, not a promised tereré exchange, named participants or an EA visit.",
+      "Confirm the current departure day, time, language, meeting point, heat plan, accessibility and whether visitors should bring water or tereré equipment. Never ask to share from another person's vessel. The photograph shows equipment for making tereré. It does not depict a stop, participant or tasting on the public walk.",
     evidence:
       "Visit Paraguay currently lists a weekday guided walking programme from Turista Róga and explicitly names tereré, hospitality and Guaraní among the everyday traditions interpreted on the route. UNESCO provides cultural context for tereré and poha ñana. These sources support the public walk and contextual learning. They do not establish a tasting, private sharing circle or EA attendance.",
     duration:
@@ -371,7 +371,7 @@ export const guideBatch38: PublicExperience[] = [
       {
         title: "Visit Paraguay: Club de Caminantes",
         url: "https://visitparaguay.travel/routes/club-de-caminantes",
-        note: "Current SENATUR route with weekday departure, meeting point, contact and tereré context. It is also the exact photograph source.",
+        note: "Current SENATUR route with weekday departure, meeting point, contact and tereré context.",
       },
       {
         title: "UNESCO: practices and knowledge of tereré",

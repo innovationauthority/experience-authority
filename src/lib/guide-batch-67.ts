@@ -1024,19 +1024,24 @@ const drafts = [
     shift: "Other nights offer a different way to hear the room.",
     humanReturn: "A phrase or rhythm you heard in the room.",
     evidence:
-      "The sources describe ticketed live-music audience in Brasília. This guide is based on published information. EA has not attended or assessed the programme in person.",
+      "The venue’s December programme and public ticket listings were checked again on 4 December 2026. This guide is based on published information. EA has not attended or assessed the programme in person.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-04",
-      accessUrl: "https://clubedochoro.com.br/conteudo/programacao-eventos/",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-08",
+      accessUrl: "https://clubedochoro.com.br/",
       sources: [
         {
           title: "Clube do Choro concert programme",
-          url: "https://clubedochoro.com.br/conteudo/programacao-eventos/",
-          note: "Current club calendar with shows in several genres.",
+          url: "https://clubedochoro.com.br/",
+          note: "Dated performance announcements from the venue.",
+        },
+        {
+          title: "Clube do Choro venue ticket listings",
+          url: "https://www.bilheteriadigital.com/clubedochoro",
+          note: "Upcoming ticketed shows are listed by the venue’s ticket seller.",
         },
         {
           title: "Complexo Cultural do Choro",

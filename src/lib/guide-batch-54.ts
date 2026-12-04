@@ -272,9 +272,9 @@ const drafts: Draft[] = [
     regionSlug: "nantes",
     place: "Nantes, Île de Nantes",
     summary:
-      "Board the Grand Éléphant at Les Machines de l'île and watch a wooden and steel creature carry passengers through Nantes' former shipyard landscape.",
+      "When passenger rides resume, board the Grand Éléphant to see a wooden and steel machine at work in Nantes’s former shipyards. Rides are suspended through 26 February 2027 for maintenance.",
     kernel:
-      "Choose a confirmed elephant departure and arrive at the indicated boarding point. Once aboard, look at the visible mechanism as well as the city outside. A leg that seems almost animal from the ground becomes a sequence of joints and controlled movements at close range. Listen to the machinist where you can, then notice how slowly the landscape passes. The ride is short enough to leave time to watch another departure from the public area, where the scale of what carried you becomes clearer.",
+      "Once the operator resumes rides and confirms a departure, arrive at the indicated boarding point. Once aboard, look at the visible mechanism as well as the city outside. A leg that seems almost animal from the ground becomes a sequence of joints and controlled movements at close range. Listen to the machinist where you can, then notice how slowly the landscape passes. The ride is short enough to leave time to watch another departure from the public area, where the scale of what carried you becomes clearer.",
     rootedness:
       "Les Machines de l'île occupies a former industrial setting on the Loire. The Grand Éléphant is contemporary mechanical performance, made from wood and metal rather than a living animal. Its interest lies in the city's reuse of making, engineering and spectacle, not in a claim that this is an old local transport tradition. The official description gives a roughly 30-minute ride on one of several routes, with an elevated view over the former shipyards.",
     shift:
@@ -284,11 +284,11 @@ const drafts: Draft[] = [
     responsibility:
       "Operation depends on weather and maintenance. Check the date, departure and boarding arrangements before travelling. The terrace is reached by stairs, so discuss mobility needs directly rather than assuming every level is accessible. Children under 13 need accompaniment under the published admission rule. Follow the machinist's instructions and keep clear of moving machinery. Other attractions, including the gallery and carousel, have separate ticket arrangements. Do not interpret a general site pass as a guaranteed elephant seat or a single route as the only itinerary.",
     evidence:
-      "The operator's elephant and ticket pages establish the mechanical ride, approximate duration, weather dependency and admission format. EA has not ridden the machine, inspected its operation or assessed an individual departure's accessibility.",
+      "The operator's elephant and ticket pages establish the mechanical ride, approximate duration, weather dependency and admission format. EA checked the operator’s maintenance notice and the city’s closure report on 4 December 2026. EA has not ridden the machine or assessed an individual departure’s accessibility.",
     duration: "Ride approximately 30 minutes, plus boarding time",
     participation: "A ticketed ride on a mechanical sculpture",
     access:
-      "Book the Grand Éléphant through Les Machines de l'île's official ticketing or ask its same-day ticket office about remaining places. Use the stated meeting point at Parc des Chantiers. No onward transport, gallery admission or EA package is implied.",
+      "Passenger rides are suspended from 2 November 2026 through 26 February 2027 for maintenance. Check the operator’s reopening notice before booking. Once rides resume, use the departure’s stated meeting point at Parc des Chantiers. Gallery admission and other visits have separate arrangements.",
     guideReview: review("public_programme", [
       [
         "Les Machines de l'île: Grand Éléphant",
@@ -299,6 +299,16 @@ const drafts: Draft[] = [
         "Les Machines de l'île: prices and ticket offices",
         "https://www.lesmachines-nantes.fr/en/practical/prices-ticket-offices/",
         "Specific ride booking and accompanying-adult conditions.",
+      ],
+      [
+        "Les Machines de l’île: Grand Éléphant maintenance notice",
+        "https://www.lesmachines-nantes.fr/maintenance-du-grand-elephant/",
+        "The operator identifies the suspension of all passenger rides and the planned reopening window.",
+      ],
+      [
+        "Nantes Métropole: four months of Grand Éléphant maintenance",
+        "https://metropole.nantes.fr/actualites/le-grand-elephant-se-retire-pour-quatre-mois-de-maintenance",
+        "The city confirms there are no rides from 2 November 2026 through 26 February 2027.",
       ],
     ]),
   },

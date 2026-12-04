@@ -130,7 +130,7 @@ export const guideBatch05: PublicExperience[] = [
     demo: false,
     ...guideImage("lofoten-skrei-museum"),
     kernel:
-      "Begin with The Otolith, SKREI’s main exhibition, then decide whether to continue into the Lofoten Museum, aquarium or Espolin Gallery. The combined site is designed for independent public visiting and offers separate or combined admission. Use the museum’s current page for hours, tickets and transport before making the journey to Kabelvåg.",
+      "Begin with The Otolith, SKREI’s main exhibition. Museum Nord lists seasonal closures at the Lofoten Museum, aquarium and Espolin Gallery during parts of winter. Check each venue’s opening dates before adding it. Use the museum’s current page for hours, tickets and transport to Kabelvåg.",
     rootedness:
       "Visit Lofoten describes skrei as central to the archipelago’s economy and culture, with the winter fishery shaping coastal life over centuries. The museum is a public interpretation of that relationship. It is not a substitute for the people who work at sea, and a visitor does not gain authority over their knowledge by completing an exhibition.",
     shift:

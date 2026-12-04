@@ -160,24 +160,24 @@ export const mediaBatch38: readonly GuideMedia[] = [
   },
   {
     guideId: "asuncion-club-walkers-terere",
-    src: "/images/guides/asuncion-walkers.webp",
-    alt: "A SENATUR guide and three participants laugh together during the public Club de Caminantes walk in central Asunción.",
-    title: "Club de Caminantes in Asunción",
-    photographer: "SENATUR Paraguay. Individual photographer not named",
-    sourceUrl: "https://visitparaguay.travel/routes/club-de-caminantes",
-    licenseName:
-      "Official destination photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://visitparaguay.travel/routes/club-de-caminantes",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-09-19",
+    title: "An iced pitcher and metal drinking cup used for Paraguayan tereré",
+    src: "/images/guides/asuncion-club-walkers-terere.jpg",
+    alt: "An iced pitcher and metal drinking cup used for Paraguayan tereré.",
+    photographer: "Overkill53",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Terer%C3%A9.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-04",
+    firstPublishedOn: "2026-09-19",
+    depiction:
+      "The equipment and cold preparation of tereré. A photograph of the practice as context for the public walk. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-19",
+      checkedOn: "2026-12-04",
       rationale:
-        "The guide and participants appear mid-conversation rather than posed against a monument. The frame makes the social character of the public walk immediately legible.",
+        "The equipment and cold preparation of tereré. A photograph of the practice as context for the public walk.",
     },
-    depiction:
-      "SENATUR's Club de Caminantes in Asunción. It does not identify participants, depict a tereré exchange, guarantee a future route or language or prove an EA visit. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "arta-regulated-whale-shark-tour",

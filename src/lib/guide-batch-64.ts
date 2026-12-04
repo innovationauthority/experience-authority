@@ -412,17 +412,18 @@ const drafts = [
     humanReturn:
       "A route worth remembering for the details you notice between stops.",
     responsibility:
-      "Reserve timed admission and allow for the journey across the island. Follow room-specific photography and access rules.",
+      "Reserve timed admission and allow for the journey across the island. Chichu is scheduled to be closed from January 12 through March 19, 2027. Follow current gallery photography and access rules.",
     evidence:
-      "Benesse Art Site Naoshima documents the building, permanent collection and timed admission. EA has not visited or verified the light at a particular hour.",
+      "Benesse documents the building, timed admission and the extended 2027 maintenance closure. The visit guide is grounded in those public sources.",
     duration: "Allow time for timed admission and an unhurried visit",
     participation: "Independent museum visit",
-    access: "Use the Benesse Art Site Naoshima official timed admission route.",
+    access:
+      "Use Benesse’s timed admission route and check the opening calendar before booking ferries.",
     guideReview: {
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-03",
+      checkedOn: "2026-12-04",
       reviewBy: "2027-01-15",
       accessUrl: "https://benesse-artsite.jp/en/art/chichu.html",
       sources: [
@@ -435,6 +436,11 @@ const drafts = [
           title: "Primary general visitor information",
           url: "https://benesse-artsite.jp/en/general-information.html",
           note: "Primary general visitor information.",
+        },
+        {
+          title: "Benesse: Chichu extended maintenance closure",
+          url: "https://benesse-artsite.jp/en/news/20260525-3517.html",
+          note: "The museum is scheduled to close from January 12 through March 19, 2027.",
         },
       ],
     },

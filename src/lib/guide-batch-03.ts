@@ -141,8 +141,8 @@ const guideBatch03Candidates: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_hospitality",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://www.gusoconnorsdoolin.com/traditional-irish-music",
       sources: [
         {

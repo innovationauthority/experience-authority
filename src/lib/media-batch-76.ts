@@ -29,19 +29,30 @@ function photograph(photo: SourcePhoto): GuideMedia {
   };
 }
 
-export const mediaBatch76 = [
-  photograph({
+export const mediaBatch76: readonly GuideMedia[] = [
+  {
     guideId: "sainte-suzanne-follow-reunion-vanilla",
-    title: "The Grand Hazier estate in Sainte-Suzanne",
-    alt: "The pale Grand Hazier house sits behind a lawn and mature trees under a broken sky.",
-    photographer: "Olaf2",
+    title:
+      "A vanilla worker on Réunion sorts dark pods by hand across a wooden work surface",
+    src: "/images/guides/sainte-suzanne-follow-reunion-vanilla.jpg",
+    alt: "A vanilla worker on Réunion sorts dark pods by hand across a wooden work surface.",
+    photographer: "Josélito Tirados",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Domaine_du_Grand_Hazier_2024_08.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:Trieur_de_vanille_-_La_R%C3%A9union.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-04",
+    firstPublishedOn: "2026-11-20",
     depiction:
-      "The estate that houses La Vanilleraie. The photograph places the visit on the grounds of Grand Hazier. Resized for web with responsive crops.",
-  }),
+      "Documentary photograph of vanilla sorting on Réunion in 2004. It illustrates the island’s practice and does not identify this worker as an employee of Grand Hazier. Resized for web and cropped where needed.",
+    visualReview: {
+      outcome: "approved",
+      checkedOn: "2026-12-04",
+      rationale:
+        "Documentary photograph of vanilla sorting on Réunion in 2004. It illustrates the island’s practice and does not identify this worker as an employee of Grand Hazier.",
+    },
+  },
   photograph({
     guideId: "kotohira-knead-sanuki-udon",
     title: "Nakano Udon School in Kotohira",

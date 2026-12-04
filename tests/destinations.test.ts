@@ -11,8 +11,8 @@ import { canPublishGuide } from "../src/lib/publication";
 
 test("destination browsing keeps country and city scopes exact, with honest wider-country options", () => {
   const japan = destinationCoverage(publicGuides, "japan");
-  assert.equal(japan.local.length, 69);
-  assert.equal(japan.categories.length, 7);
+  assert.equal(japan.local.length, 83);
+  assert.equal(japan.categories.length, 8);
   const kyoto = destinationCoverage(publicGuides, "japan", "kyoto");
   assert.equal(kyoto.local.length, 15);
   assert.equal(kyoto.elsewhere.length, japan.local.length - kyoto.local.length);
@@ -63,7 +63,7 @@ test("visitor interests can overlap without duplicating the source record", () =
   );
   assert.equal(
     destinationCoverage(publicGuides, "south-africa").local.length,
-    18,
+    24,
   );
   for (const guide of publicGuides)
     assert.ok(discoveryProfiles[guide.slug], guide.slug);
@@ -90,7 +90,7 @@ test("unsequenced local planning keeps available guides inside one real destinat
       choices.length,
     );
   }
-  assert.equal(destinationPlanGuides(current, "france/nice").length, 1);
+  assert.equal(destinationPlanGuides(current, "france/nice").length, 3);
   assert.equal(destinationPlanGuides(current, "japan/kyoto").length, 6);
   for (const invalid of [
     "japan",
@@ -116,10 +116,10 @@ test("Singapore offers twenty guides across visitor interests without inflating 
 });
 
 test("the new edition deepens familiar routes and opens new countries without geographic leakage", () => {
-  assert.equal(destinationCoverage(publicGuides, "mexico").local.length, 17);
+  assert.equal(destinationCoverage(publicGuides, "mexico").local.length, 22);
   assert.equal(
     destinationCoverage(publicGuides, "united-kingdom").local.length,
-    46,
+    50,
   );
   assert.equal(
     destinationCoverage(publicGuides, "argentina", "salta").local.length,
@@ -141,12 +141,12 @@ test("the new edition deepens familiar routes and opens new countries without ge
   );
   assert.equal(
     destinationCoverage(publicGuides, "south-korea").local.length,
-    22,
+    26,
   );
   assert.equal(destinationCoverage(publicGuides, "finland").local.length, 12);
   assert.equal(
     destinationCoverage(publicGuides, "morocco", "fez").local.length,
-    1,
+    3,
   );
   assert.equal(
     destinationCoverage(publicGuides, "uruguay", "montevideo").local.length,
@@ -154,7 +154,7 @@ test("the new edition deepens familiar routes and opens new countries without ge
   );
   assert.equal(
     destinationCoverage(publicGuides, "croatia", "istria").local.length,
-    1,
+    3,
   );
   assert.equal(
     destinationCoverage(publicGuides, "australia", "mossman-gorge").local

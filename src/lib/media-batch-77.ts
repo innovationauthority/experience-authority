@@ -508,25 +508,26 @@ export const mediaBatch77: GuideMedia[] = [
   },
   {
     guideId: "trace-the-glass-wall-around-brnos-onyx-living-room",
+    title:
+      "Glass walls meet the onyx partition in the main living room at Villa Tugendhat",
     src: "/images/guides/trace-the-glass-wall-around-brnos-onyx-living-room.jpg",
-    title: "Villa Tugendhat",
-    alt: "The street-level entrance and covered approach at Villa Tugendhat. The main living room is on a different level.",
-    photographer: "Petr1987",
+    alt: "Glass walls meet the onyx partition in the main living room at Villa Tugendhat.",
+    photographer: "Mike Duchstein",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Vila_Tugendhat_exterior_Dvorak3.JPG",
+      "https://commons.wikimedia.org/wiki/File:Villa_Tugendhat_Haus_house_Brno_Br%C3%BCnn_Bauhaus_classic_living_room_MD284.jpg",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    rightsCheckedOn: "2026-12-04",
     firstPublishedOn: "2026-11-20",
+    depiction:
+      "The actual living level with the onyx wall and view to the garden. The building is shown as arranged in the photograph. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-04",
       rationale:
-        "The street-level entrance and covered approach at Villa Tugendhat. The main living room is on a different level. Resized for web.",
+        "The actual living level with the onyx wall and view to the garden. The building is shown as arranged in the photograph.",
     },
-    depiction:
-      "The street-level entrance and covered approach at Villa Tugendhat. The main living room is on a different level. Resized for web.",
   },
   {
     guideId: "read-mechanical-time-at-la-chaux-de-fonds-carillon",

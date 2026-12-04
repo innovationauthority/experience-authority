@@ -83,7 +83,7 @@ export const guideBatch39: PublicExperience[] = [
     humanReturn:
       "A woven border may become less like ornament once you have seen how fibre, tension and memory have to agree.",
     responsibility:
-      "Check the current day, hours, language, group size, contribution or purchase expectations and transport before leaving Cusco. Ask before photographing weavers or close pattern details. Do not copy, publish or commercialise a motif without permission and context. The photograph shows CTTC's real Chinchero demonstration, but not a guaranteed host, group or EA visit.",
+      "Check the current day, hours, language, group size, contribution or purchase expectations and transport before leaving Cusco. Ask before photographing weavers or close pattern details. Do not copy, publish or commercialise a motif without permission and context. The photograph illustrates textile preparation in the Chinchero area. Check with CTTC for the current host and the exact demonstration.",
     evidence:
       "CTTC currently publishes a daily weaving demonstration in Chinchero with directions and a process spanning spinning, natural dyeing and weaving. Peru's official tourism site provides wider place context. These sources support a public artisan-centred observation. They do not promise a hands-on lesson, identify the weaver for a future visit, verify income distribution or prove EA attendance.",
     duration:
@@ -94,9 +94,10 @@ export const guideBatch39: PublicExperience[] = [
       "Use CTTC's current activity page and directions to reach the Chinchero association. Confirm group arrangements directly. No EA booking or commission.",
     guideReview: review("public_observation", [
       {
-        title: "Center for Traditional Textiles of Cusco: weaving demonstration",
+        title:
+          "Center for Traditional Textiles of Cusco: weaving demonstration",
         url: "https://www.textilescusco.org/special-activity-detail/weaving-demostration/3",
-        note: "Current direct page with the association, process, daily hours, directions and exact programme photograph.",
+        note: "Current direct page with the association, process, daily hours and directions.",
       },
       {
         title: "Peru Travel: discover Chinchero",

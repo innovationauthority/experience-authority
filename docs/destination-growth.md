@@ -20,6 +20,16 @@ Treat this as a deliberate editorial rhythm rather than a one-time mixture. A re
 
 Look for the combination of food, making/learning, movement or water, culture/performance, and rest or a distinctive stay where genuinely place-rooted and publicly available. Do not force every destination into every category. Publish only after the usual evidence, access-scope, photography and freshness checks pass. No new contact, partnership, consent claim, licence purchase or booking is implied by this plan.
 
+## Balance across the catalogue and featured surfaces
+
+Review the live catalogue before choosing new guides. Count unique public guides by country, local area and primary Compass interest. Record single-guide areas, areas with useful multi-stop days and guides approaching their next source check. Compare the proposed change against that baseline and check what visitors will actually see on Home, Today, Compass, Places and Collections.
+
+- **Place.** Give familiar entry points and overlooked places editorial space. Prioritise additions that complete a realistic visit in an existing area. Check travel between stops before treating anything at regional scale as a local continuation.
+- **Activity.** Look at the mix of what visitors do, such as making, tasting, moving, listening, observing or resting. Review the primary interest once per guide. Keep secondary interests for discovery and account for near-duplicates across venues.
+- **Practical choice.** Check free and paid options, walk-up and booked access, indoor and outdoor options, short visits and longer commitments, physical demands and seasonal availability. Record those details only where the evidence supports them. Match days to overlapping schedules.
+- **Editorial prominence.** Check the first set of cards a visitor sees for repeated cities, subjects and photographs. Look for meaningful variety across featured surfaces over successive editions. Keep same-place recommendations focused on how well the stops fit together.
+- **Quality and continuity.** Give each selected area’s existing guide the same review as each addition. Check official access, source dates, local relevance, photo subject and credit. Track impending losses as well as additions. Use imbalances to steer research toward better choices.
+
 ## Visitor usefulness
 
 Each addition should answer what the visitor actually does, why it belongs here, who may enjoy it, how long to allow when officially supported, how public access works, what needs checking, and what the photograph depicts. Surface uncertainty rather than inventing accessibility, age suitability, live prices, current capacity or travel times.
