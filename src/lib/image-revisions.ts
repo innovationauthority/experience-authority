@@ -1,6 +1,53 @@
 /** Content hashes keep replaced photographs consistent across responsive image caches.
  * The media test requires an update when an original file changes. */
 export const imageRevisions: Record<string, string> = {
+  "/images/guides/oaxaca-follow-a-fret-around-a-mitla-courtyard.jpg":
+    "da45cd947a99",
+  "/images/guides/oaxaca-follow-naturally-dyed-thread-to-a-loom.jpg":
+    "4d9e3b211cf5",
+  "/images/guides/st-louis-find-the-hotel-stone-in-a-public-park.jpg":
+    "552b75b800bb",
+  "/images/guides/st-louis-take-a-route-through-a-reused-warehouse.jpg":
+    "78b2a8825704",
+  "/images/guides/noto-find-the-faces-under-the-balconies.jpg": "bd40335d4816",
+  "/images/guides/noto-follow-the-coast-to-the-vendicari-tonnara.jpg":
+    "546522c0eff5",
+  "/images/guides/dundee-find-the-waterline-in-a-design-museum.jpg":
+    "5e6e37d43e61",
+  "/images/guides/dundee-look-for-the-ice-in-discoverys-timbers.jpg":
+    "da2d647b9d59",
+  "/images/guides/mainz-shop-the-morning-market-in-season.jpg": "1930c770c475",
+  "/images/guides/mainz-find-a-roman-sanctuary-below-a-shopping-street.jpg":
+    "c3bcb0ba3e03",
+  "/images/guides/gaia-start-with-the-fishing-gear-in-afurada.jpg":
+    "292dff819a5d",
+  "/images/guides/gaia-find-the-slope-from-a-cable-car.jpg": "d6b11e192a87",
+  "/images/guides/bandung-read-gedung-sate-through-its-model.jpg":
+    "8181c2d12f6b",
+  "/images/guides/bandung-try-batagor-with-the-sauce-on-the-side.jpg":
+    "e0c54677c999",
+  "/images/guides/kuopio-read-the-shoreline-from-puijo.jpg": "1dde90c3f0fa",
+  "/images/guides/kuopio-cut-into-a-kalakukko-crust.jpg": "ee66c658c5bd",
+  "/images/guides/norrkoping-follow-the-water-between-the-mills.jpg":
+    "4fc873271e82",
+  "/images/guides/norrkoping-find-an-ordinary-object-in-a-museum-of-work.jpg":
+    "1b18540d5549",
+  "/images/guides/pinglin-see-how-a-tea-roller-works.jpg": "45dcd898a0ef",
+  "/images/guides/pinglin-watch-a-current-from-the-fern-walk.jpg":
+    "0496765c516d",
+  "/images/guides/des-moines-decide-where-the-capitol-dome-begins.jpg":
+    "d2c1083ebfcb",
+  "/images/guides/des-moines-follow-food-science-into-an-old-library.jpg":
+    "51f6c03a0254",
+  "/images/guides/vila-franca-read-the-islet-from-the-hillside-steps.jpg":
+    "a89300084a20",
+  "/images/guides/vila-franca-follow-the-shelter-from-corpo-santo.jpg":
+    "c6849b215f0b",
+  "/images/guides/torshavn-follow-the-harbour-edge-through-tinganes.jpg":
+    "5149c767e6a8",
+  "/images/guides/torshavn-follow-a-mark-in-the-national-museum.jpg":
+    "f0fca18f672c",
+  "/images/guides/torshavn-find-a-faroese-record-in-tutl.jpg": "7f7cb983ec28",
   "/images/guides/chinchero-cttc-weaving-demonstration.jpg": "40cbb2b2b39f",
   // Revisions for additional local guides.
   "/images/guides/toronto-taste-peameal-at-the-south-market.jpg":
@@ -1290,7 +1337,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "59a0410549f4";
+export const imageEdition = "946e5ccadeca";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

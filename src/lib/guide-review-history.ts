@@ -1,6 +1,99 @@
 import type { GuideReview } from "./catalog";
 /** Prior source reviews retained for historical eligibility checks, never a fallback for expired current evidence. */
 export const guideReviewHistory: Record<string, GuideReview[]> = {
+  "follow-the-agave-into-the-still": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.maldeamor.com/",
+      "sources": [
+        {
+          "title": "Mal de Amor: palenque and public experiences",
+          "url": "https://www.maldeamor.com/",
+          "note": "Current first-party description of El Arte del Mezcal, duration, location, reservation route and the operator's stated production sequence."
+        },
+        {
+          "title": "Oaxaca Tourism: Ruta del Mezcal",
+          "url": "https://www.oaxaca.travel/index.php/es/sitios-de-interes-es/rutas-tursiticas-es/ruta-del-mezcal",
+          "note": "Official state tourism context locating Santiago Matatlán within the mezcal route and identifying palenques as a visitor-facing part of the town."
+        }
+      ]
+    }
+  ],
+  "step-from-smoke-sauna-into-the-lake": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.rauhalahti.fi/en/jatkankamppa/traditional-finnish-evenings/",
+      "sources": [
+        {
+          "title": "Rauhalahti: Traditional Finnish Evenings",
+          "url": "https://www.rauhalahti.fi/en/jatkankamppa/traditional-finnish-evenings/",
+          "note": "Official current programme with Tuesday schedule, duration, smoke sauna, optional swimming, buffet, music and booking information."
+        },
+        {
+          "title": "Rauhalahti: Jätkänkämppä lodge",
+          "url": "https://www.rauhalahti.fi/en/jatkankamppa/",
+          "note": "Official venue context for the lakeside log building and smoke sauna. It is not an independent assessment of cultural depth, safety or access."
+        }
+      ]
+    }
+  ],
+  "mainz-gutenberg-druckladen-type-and-ink": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-04",
+      "reviewBy": "2026-12-15",
+      "accessUrl": "https://www.mainz.de/microsite/gutenberg-museum/Bildung_Vermittlung/druckladen",
+      "sources": [
+        {
+          "title": "Gutenberg Museum Druckladen",
+          "url": "https://www.mainz.de/microsite/gutenberg-museum/Bildung_Vermittlung/druckladen",
+          "note": "Practical printing, visitor age and the workshop’s own details."
+        },
+        {
+          "title": "Gutenberg Museum visitor service",
+          "url": "https://www.mainz.de/en/microsite/gutenberg-museum/Museum/besucherservice",
+          "note": "Current context for the separate exhibition and the workshop."
+        }
+      ]
+    }
+  ],
+  "make-tea-before-taipei-drinks-it": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-14",
+      "reviewBy": "2026-12-13",
+      "accessUrl": "https://newtaipei.travel/en/attractions/detail/400319",
+      "sources": [
+        {
+          "title": "New Taipei City Travel: Green Light Tea Plantation",
+          "url": "https://newtaipei.travel/en/attractions/detail/400319",
+          "note": "Current official tourism listing naming the farm and owner, with year-round appointment status and advance-reservation tea-picking and tea-production experiences."
+        },
+        {
+          "title": "New Taipei City Travel: Pinglin",
+          "url": "https://newtaipei.travel/en/regional/sightseeing/30",
+          "note": "Official destination context connecting Pinglin's livelihoods with tea and distinguishing farms, the museum, farmers' association and food routes."
+        },
+        {
+          "title": "New Taipei City Travel: 2026 low-carbon routes",
+          "url": "https://newtaipei.travel/zh-tw/news/detail/3538",
+          "note": "Current 2026 tourism-department report and exact-source photograph of a separate tea-picking activity in Pinglin. It is media context, not evidence of the Green Light session."
+        }
+      ]
+    }
+  ],
   "listen-for-the-turn-inside-mugham": [
     {
       basis: "public_sources",

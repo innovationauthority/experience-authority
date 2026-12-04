@@ -568,8 +568,8 @@ const drafts = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-15",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl:
         "https://www.mainz.de/microsite/gutenberg-museum/Bildung_Vermittlung/druckladen",
       sources: [

@@ -147,22 +147,26 @@ export const guideBatch26: PublicExperience[] = [
       "Host-led tea picking and the production steps confirmed for that reservation, followed by tasting",
     access:
       "Use the Green Light Tea Plantation page to contact the farm and arrange the experience before travel. The listing contains differing telephone fields, so confirm that you have reached the named farm and record the agreed date, price and inclusions. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "New Taipei City Travel: Green Light Tea Plantation",
-        url: "https://newtaipei.travel/en/attractions/detail/400319",
-        note: "Current official tourism listing naming the farm and owner, with year-round appointment status and advance-reservation tea-picking and tea-production experiences.",
-      },
-      {
-        title: "New Taipei City Travel: Pinglin",
-        url: "https://newtaipei.travel/en/regional/sightseeing/30",
-        note: "Official destination context connecting Pinglin's livelihoods with tea and distinguishing farms, the museum, farmers' association and food routes.",
-      },
-      {
-        title: "New Taipei City Travel: 2026 low-carbon routes",
-        url: "https://newtaipei.travel/zh-tw/news/detail/3538",
-        note: "Current 2026 tourism-department report and exact-source photograph of a separate tea-picking activity in Pinglin. It is media context, not evidence of the Green Light session.",
-      },
-    ]),
+    guideReview: {
+      ...review("public_programme", [
+        {
+          title: "New Taipei City Travel: Green Light Tea Plantation",
+          url: "https://newtaipei.travel/en/attractions/detail/400319",
+          note: "Current official tourism listing naming the farm and owner, with year-round appointment status and advance-reservation tea-picking and tea-production experiences.",
+        },
+        {
+          title: "New Taipei City Travel: Pinglin",
+          url: "https://newtaipei.travel/en/regional/sightseeing/30",
+          note: "Official destination context connecting Pinglin's livelihoods with tea and distinguishing farms, the museum, farmers' association and food routes.",
+        },
+        {
+          title: "New Taipei City Travel: 2026 low-carbon routes",
+          url: "https://newtaipei.travel/zh-tw/news/detail/3538",
+          note: "Current 2026 tourism-department report and exact-source photograph of a separate tea-picking activity in Pinglin. It is media context, not evidence of the Green Light session.",
+        },
+      ]),
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+    },
   },
 ];

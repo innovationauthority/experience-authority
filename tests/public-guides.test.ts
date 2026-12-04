@@ -42,8 +42,8 @@ test("Arcachon stays a bay-wide chapter regardless of guide order or a more spec
   }
 });
 
-test("guide set contains 1051 distinct, sourced public experiences, not Selected or demo records", () => {
-  assert.equal(publicGuides.length, 1051);
+test("guide set contains 1078 distinct, sourced public experiences, not Selected or demo records", () => {
+  assert.equal(publicGuides.length, 1078);
   assert.equal(
     new Set(publicGuides.map((p) => p.id)).size,
     publicGuides.length,
@@ -493,34 +493,26 @@ test("connected guides prefer local contrast and label wider geography honestly"
     (guide) => guide.slug === "taste-what-time-does-to-port",
   )!;
   const gaiaConnections = connectedExperiences(gaia, publicGuides);
-  assert.ok(
-    [
-      "paint-the-pattern-you-noticed",
-      "hear-the-church-before-you-climb",
-      "follow-the-building-around-the-music",
-      "hear-the-room-you-came-to-see-in-porto",
-      "meet-portos-trees-at-canopy-height",
-      "follow-a-camera-through-portos-former-prison",
-      "fit-a-silver-thread-into-portos-filigree",
-    ].includes(gaiaConnections[0].item.slug),
-  );
-  assert.equal(gaiaConnections[0].scope, "connected_area");
-  assert.equal(gaiaConnections[0].label, "Porto and Gaia");
-  assert.equal(gaiaConnections[0].href, "/places/portugal");
-  assert.notEqual(gaiaConnections[0].item.field, gaia.field);
-  assert.ok(
-    gaiaConnections.every(
-      (connection) => connection.scope === "connected_area",
+  assert.deepEqual(
+    new Set(
+      gaiaConnections.slice(0, 2).map((connection) => connection.item.slug),
     ),
+    new Set([
+      "gaia-start-with-the-fishing-gear-in-afurada",
+      "gaia-find-the-slope-from-a-cable-car",
+    ]),
   );
-  assert.ok(
-    gaiaConnections.some((connection) =>
-      [
-        "follow-the-building-around-the-music",
-        "follow-a-camera-through-portos-former-prison",
-      ].includes(connection.item.slug),
-    ),
-  );
+  for (const connection of gaiaConnections.slice(0, 2)) {
+    assert.equal(connection.scope, "same_area");
+    assert.equal(connection.label, "More in Vila Nova de Gaia");
+    assert.equal(connection.href, "/places/portugal/vila-nova-de-gaia");
+    assert.notEqual(connection.item.field, gaia.field);
+  }
+  for (const connection of gaiaConnections.slice(2)) {
+    assert.equal(connection.scope, "connected_area");
+    assert.equal(connection.label, "Porto and Gaia");
+    assert.equal(connection.href, "/places/portugal");
+  }
 
   const istanbul = publicGuides.find(
     (guide) => guide.slug === "marble-steam-istanbul",

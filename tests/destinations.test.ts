@@ -116,10 +116,10 @@ test("Singapore offers twenty guides across visitor interests without inflating 
 });
 
 test("the new edition deepens familiar routes and opens new countries without geographic leakage", () => {
-  assert.equal(destinationCoverage(publicGuides, "mexico").local.length, 22);
+  assert.equal(destinationCoverage(publicGuides, "mexico").local.length, 24);
   assert.equal(
     destinationCoverage(publicGuides, "united-kingdom").local.length,
-    50,
+    52,
   );
   assert.equal(
     destinationCoverage(publicGuides, "argentina", "salta").local.length,
@@ -143,7 +143,7 @@ test("the new edition deepens familiar routes and opens new countries without ge
     destinationCoverage(publicGuides, "south-korea").local.length,
     26,
   );
-  assert.equal(destinationCoverage(publicGuides, "finland").local.length, 12);
+  assert.equal(destinationCoverage(publicGuides, "finland").local.length, 14);
   assert.equal(
     destinationCoverage(publicGuides, "morocco", "fez").local.length,
     3,
@@ -164,6 +164,6 @@ test("the new edition deepens familiar routes and opens new countries without ge
   assert.equal(
     destinationCoverage(publicGuides, "portugal", "vila-nova-de-gaia").local
       .length,
-    1,
+    3,
   );
 });

@@ -1,4 +1,166 @@
 {
+  "/experiences/oaxaca-follow-a-fret-around-a-mitla-courtyard": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "mexico",
+    "regionSlug": "oaxaca"
+  },
+  "/experiences/oaxaca-follow-naturally-dyed-thread-to-a-loom": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "mexico",
+    "regionSlug": "oaxaca"
+  },
+  "/experiences/st-louis-find-the-hotel-stone-in-a-public-park": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-states",
+    "regionSlug": "st-louis"
+  },
+  "/experiences/st-louis-take-a-route-through-a-reused-warehouse": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-states",
+    "regionSlug": "st-louis"
+  },
+  "/experiences/noto-find-the-faces-under-the-balconies": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "italy",
+    "regionSlug": "noto"
+  },
+  "/experiences/noto-follow-the-coast-to-the-vendicari-tonnara": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "italy",
+    "regionSlug": "noto"
+  },
+  "/experiences/dundee-find-the-waterline-in-a-design-museum": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "dundee"
+  },
+  "/experiences/dundee-look-for-the-ice-in-discoverys-timbers": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "dundee"
+  },
+  "/experiences/mainz-shop-the-morning-market-in-season": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "germany",
+    "regionSlug": "mainz"
+  },
+  "/experiences/mainz-find-a-roman-sanctuary-below-a-shopping-street": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "germany",
+    "regionSlug": "mainz"
+  },
+  "/experiences/gaia-start-with-the-fishing-gear-in-afurada": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "portugal",
+    "regionSlug": "vila-nova-de-gaia"
+  },
+  "/experiences/gaia-find-the-slope-from-a-cable-car": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "portugal",
+    "regionSlug": "vila-nova-de-gaia"
+  },
+  "/experiences/bandung-read-gedung-sate-through-its-model": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "indonesia",
+    "regionSlug": "bandung"
+  },
+  "/experiences/bandung-try-batagor-with-the-sauce-on-the-side": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "indonesia",
+    "regionSlug": "bandung"
+  },
+  "/experiences/kuopio-read-the-shoreline-from-puijo": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "finland",
+    "regionSlug": "kuopio"
+  },
+  "/experiences/kuopio-cut-into-a-kalakukko-crust": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "finland",
+    "regionSlug": "kuopio"
+  },
+  "/experiences/norrkoping-follow-the-water-between-the-mills": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "sweden",
+    "regionSlug": "norrkoping"
+  },
+  "/experiences/norrkoping-find-an-ordinary-object-in-a-museum-of-work": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "sweden",
+    "regionSlug": "norrkoping"
+  },
+  "/experiences/pinglin-see-how-a-tea-roller-works": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "taiwan",
+    "regionSlug": "pinglin"
+  },
+  "/experiences/pinglin-watch-a-current-from-the-fern-walk": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "taiwan",
+    "regionSlug": "pinglin"
+  },
+  "/experiences/des-moines-decide-where-the-capitol-dome-begins": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-states",
+    "regionSlug": "des-moines"
+  },
+  "/experiences/des-moines-follow-food-science-into-an-old-library": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-states",
+    "regionSlug": "des-moines"
+  },
+  "/experiences/vila-franca-read-the-islet-from-the-hillside-steps": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "portugal",
+    "regionSlug": "vila-franca-do-campo"
+  },
+  "/experiences/vila-franca-follow-the-shelter-from-corpo-santo": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "portugal",
+    "regionSlug": "vila-franca-do-campo"
+  },
+  "/experiences/torshavn-follow-the-harbour-edge-through-tinganes": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "faroe-islands",
+    "regionSlug": "torshavn"
+  },
+  "/experiences/torshavn-follow-a-mark-in-the-national-museum": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "faroe-islands",
+    "regionSlug": "torshavn"
+  },
+  "/experiences/torshavn-find-a-faroese-record-in-tutl": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "faroe-islands",
+    "regionSlug": "torshavn"
+  },
   "/experiences/toronto-taste-peameal-at-the-south-market": {
     "availableFrom": "2026-12-04",
     "reviewBy": "2027-01-15",
@@ -2076,8 +2238,8 @@
     "regionSlug": "amsterdam"
   },
   "/experiences/mainz-gutenberg-druckladen-type-and-ink": {
-    "availableFrom": "2026-11-04",
-    "reviewBy": "2026-12-15",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
     "countrySlug": "germany",
     "regionSlug": "mainz"
   },
@@ -5784,8 +5946,8 @@
     "regionSlug": "jatiluwih"
   },
   "/experiences/make-tea-before-taipei-drinks-it": {
-    "availableFrom": "2026-09-14",
-    "reviewBy": "2026-12-13",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
     "countrySlug": "taiwan",
     "regionSlug": "pinglin"
   },
@@ -6024,8 +6186,8 @@
     "regionSlug": "busan"
   },
   "/experiences/step-from-smoke-sauna-into-the-lake": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
     "countrySlug": "finland",
     "regionSlug": "kuopio"
   },
@@ -6066,8 +6228,8 @@
     "regionSlug": "malta-and-gozo"
   },
   "/experiences/follow-the-agave-into-the-still": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
     "countrySlug": "mexico",
     "regionSlug": "oaxaca"
   },

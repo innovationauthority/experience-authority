@@ -93,8 +93,8 @@ export const guideBatch13: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl:
         "https://www.rauhalahti.fi/en/jatkankamppa/traditional-finnish-evenings/",
       sources: [

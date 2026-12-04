@@ -136,6 +136,12 @@ export const interests: readonly Interest[] = [
 ];
 /** Visitor navigation is independent of the six historical publishing allocations. */
 const designGuideSlugs = [
+  "st-louis-take-a-route-through-a-reused-warehouse",
+  "dundee-find-the-waterline-in-a-design-museum",
+  "dundee-look-for-the-ice-in-discoverys-timbers",
+  "bandung-read-gedung-sate-through-its-model",
+  "pinglin-see-how-a-tea-roller-works",
+  "des-moines-decide-where-the-capitol-dome-begins",
   // Local design guides.
   "nagoya-watch-a-loom-at-toyotas-old-mill",
   "salzburg-follow-beer-from-brewhouse-to-bottle",
@@ -1418,6 +1424,18 @@ export const territories = [
 ] as const;
 // Area labels can differ from a guide's specific site. Never let the last guide rename the area.
 const additionalRegionNames: Readonly<Record<string, string>> = {
+  "mexico/oaxaca": "Oaxaca",
+  "united-states/st-louis": "St Louis",
+  "united-kingdom/dundee": "Dundee",
+  "germany/mainz": "Mainz",
+  "portugal/vila-nova-de-gaia": "Vila Nova de Gaia",
+  "indonesia/bandung": "Bandung",
+  "finland/kuopio": "Kuopio",
+  "sweden/norrkoping": "Norrköping",
+  "taiwan/pinglin": "Pinglin",
+  "united-states/des-moines": "Des Moines",
+  "portugal/vila-franca-do-campo": "Vila Franca do Campo",
+  "faroe-islands/torshavn": "Tórshavn",
   "italy/noto": "Noto",
   "italy/ravenna": "Ravenna",
   "estonia/tartu": "Tartu",
