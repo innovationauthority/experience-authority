@@ -182,7 +182,7 @@ test("new programme boundaries protect dates, visitor roles, access and separate
 
 test("local depth connects real choices without reopening expired evidence", () => {
   const current = publicGuides.filter((g) => canPublishGuide(g, "2026-10-20")),
-    chapters = resolveCityChapters(current);
+    chapters = resolveCityChapters(current, "2026-10-20");
   assert.equal(chapters.length, 30);
   assert.equal(chapters.find((c) => c.slug === "new-orleans")!.stops.length, 3);
   const amsterdam = chapters.find((c) => c.slug === "amsterdam-waterland")!;

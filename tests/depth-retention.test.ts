@@ -14,10 +14,11 @@ import {
 } from "../src/lib/daily-discovery";
 import { publishedReleases, recentGuideReleases } from "../src/lib/releases";
 import { addPassportGuides, type PassportData } from "../src/lib/passport";
+import { localDayChapters } from "../src/lib/local-day-chapters";
 
 test("Complete local chapters offer real contrasting experiences and planning constraints", () => {
   const resolved = resolveCityChapters(publicGuides);
-  assert.equal(resolved.length, 58);
+  assert.equal(resolved.length, 66);
   for (const chapter of resolved) {
     assert.ok(chapter.stops.length >= 2);
     assert.equal(
@@ -199,6 +200,7 @@ test("Miami and Bologna each gain a full day from two new guides and an existing
   const chaptersOn = (date: string) =>
     resolveCityChapters(
       publicGuides.filter((guide) => canPublishGuide(guide, date)),
+      date,
     );
   const before = chaptersOn("2026-12-03");
   const current = chaptersOn("2026-12-04");
@@ -249,6 +251,27 @@ test("Québec City and Fukuoka gain three-stop days with practical access bounda
     assert.equal(
       sameArea.filter((guide) => guide.guideReview?.checkedOn === date).length,
       2,
+    );
+  }
+});
+
+test("the eight new city days appear together and require every reviewed stop", () => {
+  const date = "2026-12-04";
+  const current = publicGuides.filter((guide) => canPublishGuide(guide, date));
+  const before = resolveCityChapters(current, "2026-12-03");
+  const after = resolveCityChapters(current, date);
+  assert.equal(localDayChapters.length, 8);
+  for (const { slug, stops } of localDayChapters) {
+    assert.ok(!before.some((chapter) => chapter.slug === slug), slug);
+    assert.equal(
+      after.find((chapter) => chapter.slug === slug)?.stops.length,
+      3,
+    );
+    const incomplete = current.filter((guide) => guide.slug !== stops[0].slug);
+    assert.ok(
+      !resolveCityChapters(incomplete, date).some(
+        (chapter) => chapter.slug === slug,
+      ),
     );
   }
 });

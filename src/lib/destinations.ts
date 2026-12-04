@@ -29,3 +29,30 @@ export function destinationCoverage(
     : [];
   return { local, categories, elsewhere };
 }
+
+/** Unsequenced planning choices for one actual destination, never a country-wide plan. */
+export function destinationPlanGuides(
+  items: PublicExperience[],
+  destination: string | string[] | undefined,
+) {
+  if (typeof destination !== "string") return [];
+  const [country, region, extra] = destination.split("/");
+  if (!country || !region || extra !== undefined) return [];
+
+  const local = items.filter(
+    (item) =>
+      item.status === "public_guide" &&
+      item.guideReview &&
+      item.countrySlug === country &&
+      item.regionSlug === region,
+  );
+  const firstByField = new Map<PublicExperience["field"], PublicExperience>();
+  for (const item of local) {
+    if (!firstByField.has(item.field)) firstByField.set(item.field, item);
+  }
+  const distinct = new Set(firstByField.values());
+  return [...distinct, ...local.filter((item) => !distinct.has(item))].slice(
+    0,
+    6,
+  );
+}

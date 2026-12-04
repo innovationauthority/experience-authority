@@ -207,7 +207,7 @@ test("new visitor roles and current operating constraints stay explicit", () => 
 
 test("five new local chapters connect different roles without re-opening expired source windows", () => {
   const current = publicGuides.filter((g) => canPublishGuide(g, "2026-10-21"));
-  const chapters = resolveCityChapters(current);
+  const chapters = resolveCityChapters(current, "2026-10-21");
   assert.equal(chapters.length, 44);
   for (const slug of ["berlin", "hanoi", "edinburgh", "madrid", "florence"]) {
     const c = chapters.find((c) => c.slug === slug)!;

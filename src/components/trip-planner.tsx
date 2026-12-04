@@ -29,6 +29,7 @@ export type JourneyProposal = {
   slug: string;
   name: string;
   pace: string;
+  destinationHref?: string;
   choices: { id: string; role: string; note: string }[];
 };
 export function TripPlanner({
@@ -253,26 +254,39 @@ export function TripPlanner({
   const sharedStops = sharedTripFragment(
     trip.entries.filter(({ id }) => items.some((item) => item.id === id)),
   );
+  const directFromDestination = Boolean(proposal?.destinationHref);
+  const showTripIntro = hasDraft || !directFromDestination;
+  const ProposalHeading = showTripIntro ? "h3" : "h2";
+  const ChoiceHeading = showTripIntro ? "h4" : "h3";
   return (
-    <section className="trip-planner" aria-labelledby="trip-title">
-      <div className={`trip-intro${hasDraft ? " trip-intro-compact" : ""}`}>
-        <p className="eyebrow">From curiosity to a plan</p>
-        <h2 id="trip-title">
-          {hasDraft
-            ? "Your days, your pace."
-            : proposal
-              ? `Your version of ${proposal.name}.`
-              : "Start with something you saved."}
-        </h2>
-        <p>Choose an anchor, add a contrast and leave time between them.</p>
-        <p className="small-note">
-          Saved on this device. Check availability and book directly with each
-          host.
-        </p>
-      </div>
+    <section
+      className="trip-planner"
+      aria-labelledby={showTripIntro ? "trip-title" : "trip-proposal-title"}
+    >
+      {showTripIntro && (
+        <div className={`trip-intro${hasDraft ? " trip-intro-compact" : ""}`}>
+          <p className="eyebrow">From curiosity to a plan</p>
+          <h2 id="trip-title">
+            {hasDraft
+              ? "Your days, your pace."
+              : proposal
+                ? `Your version of ${proposal.name}.`
+                : "Start with something you saved."}
+          </h2>
+          <p>Choose an anchor, add a contrast and leave time between them.</p>
+          <p className="small-note">
+            Saved on this device. Check availability and book directly with each
+            host.
+          </p>
+        </div>
+      )}
       {proposal && (
         <details className="trip-proposal-fold" open={!hasDraft}>
-          <summary>Choose from the {proposal.name} edit</summary>
+          <summary>
+            {proposal.destinationHref
+              ? `Start in ${proposal.name}`
+              : `Choose from the ${proposal.name} edit`}
+          </summary>
           <form
             className="trip-proposal"
             aria-labelledby="trip-proposal-title"
@@ -315,16 +329,25 @@ export function TripPlanner({
           >
             <div className="trip-proposal-heading">
               <p className="eyebrow">A starting point / {proposal.name}</p>
-              <h3 id="trip-proposal-title">
-                Choose what belongs in your stay.
-              </h3>
+              <ProposalHeading id="trip-proposal-title">
+                {directFromDestination
+                  ? "Add guides to your plan."
+                  : "Choose what belongs in your stay."}
+              </ProposalHeading>
               <p>{proposal.pace}</p>
               <p className="small-note">
-                Choose only what fits. Alternative outings can have separate
-                days. Check each venue and arrange travel independently.
+                {directFromDestination
+                  ? "Saved in this browser. Check dates and access with each venue."
+                  : "Choose only what fits. Alternative outings can have separate days. Check each venue and arrange travel independently."}
               </p>
+              {proposal.destinationHref && (
+                <Link className="text-link" href={proposal.destinationHref}>
+                  See all guides in {proposal.name} ↗
+                </Link>
+              )}
             </div>
-            {Object.keys(choices).length === 0 &&
+            {!proposal.destinationHref &&
+              Object.keys(choices).length === 0 &&
               proposal.choices.some(
                 ({ id }) => !trip.entries.some((entry) => entry.id === id),
               ) && (
@@ -374,11 +397,11 @@ export function TripPlanner({
                     )}
                     <div className="trip-choice-body">
                       <p className="eyebrow">{choice.role}</p>
-                      <h4>
+                      <ChoiceHeading>
                         <Link href={`/experiences/${item.slug}`}>
                           {item.title} ↗
                         </Link>
-                      </h4>
+                      </ChoiceHeading>
                       <p>{choice.note}</p>
                       <p className="small-note">{item.duration}</p>
                       <label className="trip-choice-select">

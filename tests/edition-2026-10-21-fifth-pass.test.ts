@@ -169,7 +169,7 @@ test("current closures, specific workshop formats and source conflicts stay visi
 });
 test("Lima connects a class and a public pause without a fabricated package", () => {
   const current = publicGuides.filter((g) => canPublishGuide(g, "2026-10-21"));
-  const chapters = resolveCityChapters(current);
+  const chapters = resolveCityChapters(current, "2026-10-21");
   assert.equal(
     regionsForCountry("peru", current).find((r) => r.slug === "lima")?.name,
     "Lima",

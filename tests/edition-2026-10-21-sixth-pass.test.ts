@@ -143,7 +143,7 @@ test("temporary closures and the boundaries of reconstructed or scheduled experi
 
 test("Athens links contrasting local experiences without claiming a shared booking", () => {
   const current = publicGuides.filter((g) => canPublishGuide(g, "2026-10-21"));
-  const chapters = resolveCityChapters(current);
+  const chapters = resolveCityChapters(current, "2026-10-21");
   assert.equal(chapters.length, 44);
   const athens = chapters.find((c) => c.slug === "athens")!;
   assert.equal(athens.stops.length, 2);

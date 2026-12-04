@@ -142,7 +142,7 @@ test("operating and participation boundaries stay explicit", () => {
 
 test("Ljubljana links contrasting local experiences without claiming a shared booking", () => {
   const current = publicGuides.filter((g) => canPublishGuide(g, "2026-10-21"));
-  const chapters = resolveCityChapters(current);
+  const chapters = resolveCityChapters(current, "2026-10-21");
   assert.equal(chapters.length, 44);
   const ljubljana = chapters.find((c) => c.slug === "ljubljana")!;
   assert.equal(ljubljana.stops.length, 3);

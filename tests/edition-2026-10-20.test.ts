@@ -188,7 +188,7 @@ test("programme boundaries keep the actual role, branch, season and conditions v
 });
 test("local chapters connect real choices and never fabricate a combined itinerary", () => {
   const current = publicGuides.filter((g) => canPublishGuide(g, "2026-10-20"));
-  const chapters = resolveCityChapters(current);
+  const chapters = resolveCityChapters(current, "2026-10-20");
   assert.equal(chapters.length, 30);
   for (const [slug, count] of [
     ["buenos-aires", 4],

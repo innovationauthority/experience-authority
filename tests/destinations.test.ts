@@ -1,9 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { destinationCoverage } from "../src/lib/destinations";
+import {
+  destinationCoverage,
+  destinationPlanGuides,
+} from "../src/lib/destinations";
 import { interests, matchesInterest } from "../src/lib/catalog";
 import { matchesFinder, discoveryProfiles } from "../src/lib/experience-finder";
 import { publicGuides } from "../src/lib/public-guides";
+import { canPublishGuide } from "../src/lib/publication";
 
 test("destination browsing keeps country and city scopes exact, with honest wider-country options", () => {
   const japan = destinationCoverage(publicGuides, "japan");
@@ -63,6 +67,39 @@ test("visitor interests can overlap without duplicating the source record", () =
   );
   for (const guide of publicGuides)
     assert.ok(discoveryProfiles[guide.slug], guide.slug);
+});
+
+test("unsequenced local planning keeps available guides inside one real destination", () => {
+  const current = publicGuides.filter((guide) =>
+    canPublishGuide(guide, "2026-12-04"),
+  );
+  const areas = new Set(
+    current.map((guide) => `${guide.countrySlug}/${guide.regionSlug}`),
+  );
+  for (const area of areas) {
+    const choices = destinationPlanGuides(current, area);
+    assert.ok(choices.length >= 1 && choices.length <= 6, area);
+    assert.ok(
+      choices.every(
+        (guide) => `${guide.countrySlug}/${guide.regionSlug}` === area,
+      ),
+      area,
+    );
+    assert.equal(
+      new Set(choices.map((guide) => guide.id)).size,
+      choices.length,
+    );
+  }
+  assert.equal(destinationPlanGuides(current, "france/nice").length, 1);
+  assert.equal(destinationPlanGuides(current, "japan/kyoto").length, 6);
+  for (const invalid of [
+    "japan",
+    "japan/kyoto/nara",
+    "france/kyoto",
+    ["japan/kyoto"],
+  ]) {
+    assert.deepEqual(destinationPlanGuides(current, invalid), []);
+  }
 });
 
 test("Singapore offers twenty guides across visitor interests without inflating its guide count", () => {

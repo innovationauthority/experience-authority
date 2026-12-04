@@ -93,9 +93,15 @@ export default async function Place({ params }: Props) {
         chapter.regions.includes(region) ||
         chapter.slug === area?.slug),
   );
+  const distinctChapterDestinations = new Map(
+    chapters
+      .slice()
+      .reverse()
+      .map((chapter) => [chapterHref(chapter).split("#")[0], chapter]),
+  );
   const cityCards = region
     ? []
-    : chapters
+    : [...distinctChapterDestinations.values()]
         .flatMap((chapter) => {
           const media = chapter.stops
             .map(({ item }) => guideMediaFor(item.id))
@@ -113,6 +119,7 @@ export default async function Place({ params }: Props) {
         .sort((a, b) => b.count - a.count)
         .slice(0, 3);
   const openingChapter = region ? chapters[0] : undefined;
+  const featuredDay = openingChapter?.publishedOn ? openingChapter : undefined;
   const localEdits = region
     ? resolveCityEdits(orderedExperiences).filter(
         (edit) =>
@@ -123,7 +130,13 @@ export default async function Place({ params }: Props) {
   const openingItem =
     openingChapter?.stops.find(({ item }) => guideMediaFor(item.id))?.item ||
     items[0];
-  const openingMedia = region && openingItem && guideMediaFor(openingItem.id);
+  const planRegion =
+    region || (place.regions.length === 1 ? place.regions[0].slug : undefined);
+  const planForArea =
+    !demoMode && planRegion && !chapters.length && items.length > 0;
+  const openingMedia =
+    (region || planForArea) && openingItem && guideMediaFor(openingItem.id);
+  const singleGuide = items.length === 1 ? items[0] : undefined;
   return (
     <div className="wrap page-section destination-page">
       <StructuredData
@@ -152,13 +165,15 @@ export default async function Place({ params }: Props) {
           title={`${placeName}.`}
         >
           <p>
-            {localEdits.length
-              ? `Choose your version of ${placeName}: ${localEdits.length} editorial starting points, with ${items.length} experiences to explore by interest. Pick an anchor, find a contrast and make the days your own.`
-              : openingChapter
-                ? openingChapter.intro.split(/(?<=[.!?])\s+/)[0]
-                : region
-                  ? `Explore ${placeName} through ${items.length === 1 ? "a locally rooted experience" : "locally rooted experiences"}, with practical details and sources to help you plan.`
-                  : place.intro}
+            {featuredDay
+              ? featuredDay.intro.split(/(?<=[.!?])\s+/)[0]
+              : localEdits.length
+                ? `Choose your version of ${placeName}: ${localEdits.length} editorial starting points, with ${items.length} experiences to explore by interest. Pick an anchor, find a contrast and make the days your own.`
+                : openingChapter
+                  ? openingChapter.intro.split(/(?<=[.!?])\s+/)[0]
+                  : planForArea && openingItem
+                    ? openingItem.summary
+                    : place.intro}
           </p>
         </PageIntro>
         {openingMedia && (
@@ -177,8 +192,55 @@ export default async function Place({ params }: Props) {
             <ImageCredit media={openingMedia} />
           </figure>
         )}
-        {openingChapter && localEdits.length === 0 && (
+        {openingChapter && (featuredDay || localEdits.length === 0) && (
           <ChapterPreview chapter={openingChapter} />
+        )}
+        {planForArea && (
+          <section
+            className="chapter-preview destination-plan-preview"
+            aria-labelledby="destination-plan-title"
+          >
+            <div className="chapter-preview-heading">
+              <div>
+                <h2 id="destination-plan-title">Plan your visit</h2>
+                {singleGuide ? (
+                  <>
+                    <p>{singleGuide.participation}</p>
+                    <p className="small-note">{singleGuide.duration}</p>
+                  </>
+                ) : (
+                  <p>
+                    Pick from the {items.length} local guides and give each its
+                    own time in your plan.
+                  </p>
+                )}
+              </div>
+              <Link
+                className="button button-dark"
+                href={{
+                  pathname: "/plan",
+                  query: { destination: `${country}/${planRegion}` },
+                }}
+              >
+                {singleGuide
+                  ? "Plan around this guide"
+                  : "Choose guides for your plan"}{" "}
+                →
+              </Link>
+            </div>
+            <Link
+              className="text-link"
+              href={
+                singleGuide
+                  ? `/experiences/${singleGuide.slug}#sources`
+                  : "#local-guides"
+              }
+            >
+              {singleGuide
+                ? "Read the guide and sources ↗"
+                : "Browse all local guides ↓"}
+            </Link>
+          </section>
         )}
       </div>
       {place.image && (
@@ -332,7 +394,7 @@ export default async function Place({ params }: Props) {
           </div>
         </section>
       )}
-      {items.length > 0 && chapters.length === 0 && (
+      {demoMode && items.length > 0 && chapters.length === 0 && (
         <section className="place-essay" aria-labelledby="place-plan-title">
           <div>
             <p className="eyebrow">Build around one good reason</p>

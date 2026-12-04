@@ -1,6 +1,6 @@
 import { resolveCityEdits } from "@/lib/city-edits";
 import Link from "next/link";
-import { TripPlanner } from "@/components/trip-planner";
+import { TripPlanner, type JourneyProposal } from "@/components/trip-planner";
 import { getExperiences } from "@/lib/data";
 import { resolveCityChapters } from "@/lib/city-chapters";
 import { pageMetadata } from "@/lib/seo";
@@ -8,6 +8,8 @@ import { Photo, ImageCredit } from "@/components/editorial";
 import { guideMediaFor } from "@/lib/media";
 import { regionDisplayName } from "@/lib/catalog";
 import { toPlanExperience } from "@/lib/catalog-projections";
+import { destinationPlanGuides } from "@/lib/destinations";
+import { orderExperienceDirectory } from "@/lib/home-curation";
 import {
   chapterStartingPoints,
   featuredChapterSlugs,
@@ -26,10 +28,16 @@ export default async function PlanPage({
     add?: string | string[];
     chapter?: string | string[];
     edit?: string | string[];
+    destination?: string | string[];
   }>;
 }) {
   const items = getExperiences();
-  const { add, chapter: chapterSlug, edit: editSlug } = await searchParams;
+  const {
+    add,
+    chapter: chapterSlug,
+    edit: editSlug,
+    destination,
+  } = await searchParams;
   const suggestedItemId =
     typeof add === "string" && items.some((item) => item.id === add)
       ? add
@@ -40,13 +48,23 @@ export default async function PlanPage({
       ? allChapters.find((entry) => entry.slug === chapterSlug)
       : undefined;
   const chapters = featuredChapterSlugs.flatMap(
-    (slug) => allChapters.find((entry) => entry.slug === slug) || [],
+    (slug) =>
+      allChapters.find((entry) => entry.slug === slug) ??
+      allChapters.find(
+        (entry) => entry.regions.length === 1 && entry.regions[0] === slug,
+      ) ??
+      [],
   );
   const selectedEdit =
     typeof editSlug === "string"
       ? resolveCityEdits(items).find((edit) => edit.slug === editSlug)
       : undefined;
-  const proposal = selectedEdit
+  const localGuides =
+    destination && !selectedEdit && !selectedChapter
+      ? destinationPlanGuides(orderExperienceDirectory(items), destination)
+      : [];
+  const localAnchor = localGuides[0];
+  const proposal: JourneyProposal | undefined = selectedEdit
     ? {
         slug: selectedEdit.slug,
         name: selectedEdit.name,
@@ -57,21 +75,42 @@ export default async function PlanPage({
           note: stop.note,
         })),
       }
-    : selectedChapter && {
-        slug: selectedChapter.slug,
-        name: selectedChapter.name,
-        pace: selectedChapter.pace,
-        choices: selectedChapter.stops.map((stop) => {
-          const starter = chapterStartingPoints(selectedChapter).find(
-            (choice) => choice.slug === stop.slug,
-          );
-          return {
-            id: stop.item.id,
-            role: starter?.role || stop.moment,
-            note: starter?.note || stop.why,
-          };
-        }),
-      };
+    : selectedChapter
+      ? {
+          slug: selectedChapter.slug,
+          name: selectedChapter.name,
+          pace: selectedChapter.pace,
+          choices: selectedChapter.stops.map((stop) => {
+            const starter = chapterStartingPoints(selectedChapter).find(
+              (choice) => choice.slug === stop.slug,
+            );
+            return {
+              id: stop.item.id,
+              role: starter?.role || stop.moment,
+              note: starter?.note || stop.why,
+            };
+          }),
+        }
+      : localAnchor
+        ? {
+            slug: `area-${localAnchor.countrySlug}/${localAnchor.regionSlug}`,
+            name: regionDisplayName(
+              localAnchor.countrySlug,
+              localAnchor.regionSlug,
+              localAnchor.place,
+            ),
+            pace:
+              localGuides.length === 1
+                ? "Choose the day you want to go."
+                : "Choose the stops you want and give each a day.",
+            destinationHref: `/places/${localAnchor.countrySlug}/${localAnchor.regionSlug}`,
+            choices: localGuides.map((item) => ({
+              id: item.id,
+              role: item.place,
+              note: item.participation,
+            })),
+          }
+        : undefined;
   const initialIds = new Set([
     suggestedItemId,
     ...(proposal ? proposal.choices.map(({ id }) => id) : []),
