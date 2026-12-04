@@ -546,6 +546,7 @@ body {
 .home-edition .prototype-hero-sides > figure {
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto;
+  border: 1px solid color-mix(in srgb, var(--ea-ink) 22%, var(--ea-paper));
   background: var(--ea-paper);
 }
 .home-edition .prototype-hero-sides figcaption {
