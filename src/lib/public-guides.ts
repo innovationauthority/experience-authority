@@ -309,18 +309,22 @@ const publicGuideDrafts: PublicExperience[] = [
       "Use the organiser’s normal booking process. Follow the instructor’s safety decisions and stay within the agreed lesson. Water conditions and suitability matter. Read the current requirements before choosing a session. EA does not assess individual fitness or guarantee a route.",
     evidence:
       "The organiser’s public pages establish the lesson format, traditional craft and access route. EA has not attended, independently assessed instruction or verified the association’s wider impact. The perspective described here is an editorial interpretation, not a promised outcome.",
-    duration: "About 90 minutes. Confirm the chosen lesson",
+    duration: "80 minutes for the introductory rowing lesson",
     participation: "Instructor-led rowing lesson",
     access:
       "Publicly offered paid lesson with advance booking through Row Venice. Current prices, conditions and availability are on the official site. No EA booking or affiliation.",
-    guideReview: review(
-      "public_programme",
-      "https://rowvenice.org/venetian-rowing-lessons/",
-      [
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
+      accessUrl: "https://rowvenice.org/venetian-rowing-lessons/",
+      sources: [
         {
           title: "Row Venice: lessons and rates",
           url: "https://rowvenice.org/venetian-rowing-lessons/",
-          note: "Advertised lesson formats, duration and direct booking route.",
+          note: "Row Venice lists an 80-minute introduction with a moored practice before the boat departs.",
         },
         {
           title: "Row Venice: association and activity",
@@ -328,7 +332,7 @@ const publicGuideDrafts: PublicExperience[] = [
           note: "The organiser’s account of its instructors, traditional craft and teaching activity. It is not independent impact evidence.",
         },
       ],
-    ),
+    },
   },
   {
     ...common,

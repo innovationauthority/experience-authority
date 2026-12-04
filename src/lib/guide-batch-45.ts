@@ -740,18 +740,26 @@ export const guideBatch45: PublicExperience[] = [
       "Quiet in-room reading and consultation under public library rules",
     access:
       "Check Biblioteca Vasconcelos's current visitor and in-room service information. Published hours are daily, 08:30 to 19:30, subject to notices. Ask staff about the material or accommodation you need. No EA loan, tour, reserved seat or partnership is implied.",
-    guideReview: review("public_admission", [
-      {
-        title: "Biblioteca Vasconcelos: in-room consultation",
-        url: "https://www.bibliotecavasconcelos.gob.mx/prestamo-en-sala.php",
-        note: "Free open-stack consultation, daily hours, three-book limit, return carts and garden-borrowing boundary.",
-      },
-      {
-        title: "Biblioteca Vasconcelos: history",
-        url: "https://www.bibliotecavasconcelos.gob.mx/historia.php",
-        note: "Official public-library and architectural history. No permission for intrusive reader photography is inferred.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
+      accessUrl: "https://bibliotecavasconcelos.gob.mx/prestamo-en-sala.php",
+      sources: [
+        {
+          title: "Biblioteca Vasconcelos: in-room consultation",
+          url: "https://bibliotecavasconcelos.gob.mx/prestamo-en-sala.php",
+          note: "The library describes open-stack reading and lists its usual daily hours. Check notices for your visit.",
+        },
+        {
+          title: "Biblioteca Vasconcelos: history",
+          url: "https://www.bibliotecavasconcelos.gob.mx/historia.php",
+          note: "Official public-library and architectural history. No permission for intrusive reader photography is inferred.",
+        },
+      ],
+    },
   },
   {
     id: "nashville-songwriter-session",

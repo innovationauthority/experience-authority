@@ -134,7 +134,6 @@ export function HomeDiscovery({ items }: { items: DiscoveryItem[] }) {
           setOpen(false);
       }}
     >
-      <p className="home-discovery-prompt">Where would you like to explore?</p>
       <form
         action="/explore"
         method="get"
@@ -192,7 +191,7 @@ export function HomeDiscovery({ items }: { items: DiscoveryItem[] }) {
           aria-autocomplete="list"
           autoComplete="off"
           maxLength={200}
-          placeholder="Find a place or activity"
+          placeholder="Try Kyoto, pottery or jazz"
         />
         <button type="submit" aria-label="Search all experiences">
           <ArrowRight size={22} aria-hidden="true" />

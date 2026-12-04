@@ -144,24 +144,32 @@ export const guideBatch46: PublicExperience[] = [
     duration: "Around 3.5 hours for the morning market-and-cooking format",
     participation: "Group market visit, instructed cooking and a meal",
     access:
-      "Book the named morning Valencian workshop through the operator's official booking link. Check the actual date and meeting instructions. No EA booking, private kitchen access or partnership is implied.",
-    guideReview: review("public_programme", [
-      {
-        title: "My First Paella: public workshop",
-        url: "https://myfirstpaella.es/paella-workshop/",
-        note: "Morning and evening meeting points, ingredients and recipe options.",
-      },
-      {
-        title: "My First Paella: public booking",
-        url: "https://fareharbor.com/embeds/book/myfirstpaella/?full-items=yes",
-        note: "Distinct morning 3.5-hour and evening 3-hour products verified in the public booking interface.",
-      },
-      {
-        title: "Spain tourism: Russafa paella experience",
-        url: "https://www.spain.info/en/activities/valencian-paella-visit-ruzafa-market/",
-        note: "Official tourism listing with provider-supplied programme information and Sunday market closure.",
-      },
-    ]),
+      "Choose the 11:00 market-and-cooking workshop. It meets at San Valero church. The 17:00 class meets in the teaching kitchen and does not offer the same market visit. Confirm the date and meeting address when booking.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
+      accessUrl: "https://myfirstpaella.es/paella-workshop/",
+      sources: [
+        {
+          title: "My First Paella: public workshop",
+          url: "https://myfirstpaella.es/paella-workshop/",
+          note: "The operator lists separate meeting points for the 11:00 market format and the 17:00 kitchen format.",
+        },
+        {
+          title: "My First Paella: public booking",
+          url: "https://fareharbor.com/embeds/book/myfirstpaella/?full-items=yes",
+          note: "Distinct morning 3.5-hour and evening 3-hour products verified in the public booking interface.",
+        },
+        {
+          title: "Spain tourism: Russafa paella experience",
+          url: "https://www.spain.info/en/activities/valencian-paella-visit-ruzafa-market/",
+          note: "Official tourism listing with provider-supplied programme information and Sunday market closure.",
+        },
+      ],
+    },
   },
   {
     id: "bagru-qala",
@@ -336,19 +344,28 @@ export const guideBatch46: PublicExperience[] = [
     duration: "Allow 1 to 2 hours for a chosen section and pauses",
     participation: "Self-directed cycling on permitted public paths",
     access:
-      "Use the official Turia map and current signs to choose entry and exit points. Public garden access does not include equipment, instruction or attraction tickets. No EA route supervision or booking is implied.",
-    guideReview: review("public_observation", [
-      {
-        title: "Visit València: Turia Garden",
-        url: "https://www.visitvalencia.com/en/what-to-do-valencia/nature-in-valencia/parks-and-gardens-valencia/turia-gardens",
-        note: "Former riverbed, cycling, landmarks and public access.",
-      },
-      {
-        title: "Visit València: Green River route",
-        url: "https://www.visitvalencia.com/en/green-routes",
-        note: "The tourist board's public walking and cycling itinerary and access information, not an EA surface inspection.",
-      },
-    ]),
+      "Choose a section from the city's park information and follow the current signs. The city identifies a cycle lane in section 2 near the Casa del Agua. Arrange your own bicycle and check for temporary diversions.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
+      accessUrl:
+        "https://jardins.valencia.es/es/jardin/jardin-del-turia-tramos-1-2-3",
+      sources: [
+        {
+          title: "Jardins de València: Turia Garden sections 1–3",
+          url: "https://jardins.valencia.es/es/jardin/jardin-del-turia-tramos-1-2-3",
+          note: "The city describes access and the cycle lane in section 2.",
+        },
+        {
+          title: "Visit València: Green River route",
+          url: "https://www.visitvalencia.com/en/green-routes",
+          note: "The tourist board's public walking and cycling itinerary and access information, not an EA surface inspection.",
+        },
+      ],
+    },
   },
   {
     id: "london-thames-riverbus",

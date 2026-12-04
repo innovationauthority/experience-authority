@@ -44,12 +44,14 @@ export function Photo({
   src,
   alt,
   priority = false,
+  fetchPriority,
   className = "",
   sizes = "(max-width: 700px) 100vw, 50vw",
 }: {
   src: string;
   alt: string;
   priority?: boolean;
+  fetchPriority?: "high" | "low";
   className?: string;
   sizes?: string;
 }) {
@@ -59,6 +61,8 @@ export function Photo({
       alt={alt}
       fill
       priority={priority}
+      fetchPriority={fetchPriority}
+      loading={fetchPriority === "high" && !priority ? "eager" : undefined}
       sizes={sizes}
       className={`editorial-photo ${className}`}
     />

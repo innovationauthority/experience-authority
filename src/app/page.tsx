@@ -189,6 +189,7 @@ export default function Home() {
         items={experiences}
         heroEditions={availableHeroEditions}
         initialHeroIndex={initialHeroIndex}
+        day={dayChapter && { name: dayChapter.name, slug: dayChapter.slug }}
       />
       {groups.length > 0 && (
         <section
@@ -232,7 +233,7 @@ export default function Home() {
               className="button button-dark"
               href={`/plan?chapter=${dayChapter.slug}#main`}
             >
-              Make this day yours <ArrowRight size={18} aria-hidden="true" />
+              Use this day <ArrowRight size={18} aria-hidden="true" />
             </a>
           </div>
           <ol className="home-day-stops">

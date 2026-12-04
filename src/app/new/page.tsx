@@ -6,6 +6,7 @@ import { isDiscoverable, pageMetadata } from "@/lib/seo";
 import { toCardExperience } from "@/lib/catalog-projections";
 import { NewGuideBrowser } from "@/components/new-guide-browser";
 import { editionDate } from "@/lib/daily-discovery";
+import { browseInterests, matchesInterest } from "@/lib/catalog";
 import { firstVerifiedOn } from "@/lib/guide-review-history";
 
 const spotlightOrder = [
@@ -25,13 +26,27 @@ const reviewSpotlights = new Set([
   "watch-a-stage-made-of-water",
 ]);
 
-function orderRelease<T extends { slug: string }>(guides: T[]) {
+function orderRelease<
+  T extends Parameters<typeof matchesInterest>[0] & { slug: string },
+>(guides: T[]) {
   const rank = new Map(spotlightOrder.map((slug, index) => [slug, index]));
-  return [...guides].sort(
+  const ordered = [...guides].sort(
     (a, b) =>
       (rank.get(a.slug) ?? Number.MAX_SAFE_INTEGER) -
       (rank.get(b.slug) ?? Number.MAX_SAFE_INTEGER),
   );
+  const first: T[] = [];
+  const interests = new Set<string>();
+  for (const guide of ordered) {
+    const interest = browseInterests.find((entry) =>
+      matchesInterest(guide, entry),
+    )?.slug;
+    if (!interest || interests.has(interest)) continue;
+    first.push(guide);
+    interests.add(interest);
+    if (first.length === 3) break;
+  }
+  return [...first, ...ordered.filter((guide) => !first.includes(guide))];
 }
 
 export const metadata = pageMetadata(
@@ -95,6 +110,18 @@ export default function NewGuides() {
       </PageIntro>
       <NewGuideBrowser
         today={today}
+        reviewedPlaces={reviewed
+          .filter((item) => {
+            const checkedOn = item.guideReview!.checkedOn;
+            return checkedOn >= recentFrom && firstVerifiedOn(item) < checkedOn;
+          })
+          .map(({ id, slug, title, countrySlug, regionSlug }) => ({
+            id,
+            slug,
+            title,
+            countrySlug,
+            regionSlug,
+          }))}
         allPlaces={experiences.map(({ id, countrySlug, regionSlug }) => ({
           id,
           countrySlug,

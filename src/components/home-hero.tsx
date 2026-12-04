@@ -1,3 +1,4 @@
+import { HomeDayLink } from "./passport-return";
 import { HomeDiscovery } from "./home-discovery";
 import { HomeHeroMosaic, type HomeHeroStory } from "./home-hero-mosaic";
 import Link from "next/link";
@@ -15,10 +16,12 @@ export function HomeHero({
   items,
   heroEditions,
   initialHeroIndex,
+  day,
 }: {
   items: PublicExperience[];
   heroEditions: PublicExperience[][];
   initialHeroIndex: number;
+  day?: { name: string; slug: string };
 }) {
   const mosaicEditions = heroEditions.flatMap((edition) => {
     const stories = edition.flatMap((item) => {
@@ -47,7 +50,6 @@ export function HomeHero({
     <>
       <section className="prototype-hero" aria-labelledby="home-title">
         <div className="prototype-hero-copy">
-          <p className="eyebrow">Places. People. Ways in.</p>
           <h1 id="home-title">
             <span className="home-title-line">Experience</span>{" "}
             <span className="home-title-line">the world</span>{" "}
@@ -80,6 +82,7 @@ export function HomeHero({
               }),
             )}
           />
+          <HomeDayLink day={day} />
         </div>
         <HomeHeroMosaic
           editions={mosaicEditions}
@@ -92,7 +95,6 @@ export function HomeHero({
       >
         {[
           ["Sources in every guide", "/method"],
-          ["Plan a journey", "/plan"],
           ["Daily discovery", "/today"],
         ].map(([title, href]) => (
           <Link href={href} key={title}>

@@ -9,7 +9,10 @@ import {
 export function cardPlanning(item: PublicExperience) {
   if (item.demo || item.status !== "public_guide") return null;
   const profile = discoveryProfiles[item.slug];
-  const time = timeFits.find((choice) => choice.value === profile?.time)?.label;
+  const time =
+    item.slug === "istanbul-nardis-jazz"
+      ? "Evening concert"
+      : timeFits.find((choice) => choice.value === profile?.time)?.label;
   const mode = participationModes.find(
     (choice) => choice.value === profile?.modes[0],
   )?.label;

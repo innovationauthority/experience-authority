@@ -14,6 +14,8 @@ export type TripEntry = {
   stage?: TripStage;
 };
 export type Trip = { name: string; logistics: string; entries: TripEntry[] };
+export const TRIP_STORAGE_KEY = "ea:trip:v1";
+export const TRIP_UPDATED_EVENT = "ea:trip-updated";
 export const emptyTrip: Trip = {
   name: "My next journey",
   logistics: "",
@@ -52,6 +54,33 @@ export function mergeTripStops(
     entries.push({ id: entry.id, day: entry.day, note: "", stage: "idea" });
   }
   return { ...trip, entries };
+}
+
+export function sharedTripFragment(entries: TripEntry[]) {
+  return entries
+    .slice(0, 100)
+    .filter(
+      ({ id, day }) =>
+        isLocalGuideId(id) && Number.isInteger(day) && day >= 1 && day <= 60,
+    )
+    .map(({ id, day }) => `${day}:${id}`)
+    .join(",");
+}
+
+export function readSharedTrip(fragment: string) {
+  if (fragment.length > 17000) return [];
+  const entries = fragment
+    .replace(/^#/, "")
+    .split(",", 100)
+    .map((part) => {
+      const [day, id, extra] = part.split(":");
+      return {
+        day: Number(day),
+        id: /^\d{1,2}$/.test(day) && !extra ? id : "",
+      };
+    })
+    .filter(({ day }) => day >= 1 && day <= 60);
+  return sanitizeTrip({ entries }).entries;
 }
 
 export function sanitizeTrip(value: unknown): Trip {

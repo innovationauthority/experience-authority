@@ -45,24 +45,32 @@ export const guideBatch21: PublicExperience[] = [
     participation:
       "Hands-on pasta making followed by the meal prepared in the class",
     access:
-      "Use Pastificio Faini's current courses page to choose the full public experience and its live booking route. Confirm whether the session is at Via dei Latini or Via dei Sabelli, along with its date, price, language, menu, age guidance and dietary arrangements before paying. A video, tasting or shorter format is not the same class. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Pastificio Faini: current pasta experiences",
-        url: "https://pastificiofaini.com/",
-        note: "First-party overview of the professional-lab and historic-kitchen formats, three-hour method, pasta shapes, sauces, meal and stated language options.",
-      },
-      {
-        title: "Pastificio Faini: courses and booking route",
-        url: "https://pastificiofaini.com/?page_id=3519",
-        note: "First-party course selection and booking hand-off. Live dates, prices, address and exact inclusions must be confirmed there before payment.",
-      },
-      {
-        title: "Pastificio Faini: about the school",
-        url: "https://pastificiofaini.com/?page_id=3505",
-        note: "The school's own account of Emanuele Faini, the former pasta laboratory and development of the visitor method. It is not independent quality assessment.",
-      },
-    ]),
+      "Book the full hands-on course and confirm whether it meets at Via dei Latini or Via dei Sabelli. The school lists a membership form with no separate charge. Confirm the session length, language, age guidance and any dietary needs directly before paying. No EA booking.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
+      accessUrl: "https://pastificiofaini.com/",
+      sources: [
+        {
+          title: "Pastificio Faini: current pasta experiences",
+          url: "https://pastificiofaini.com/",
+          note: "The school describes the hands-on formats at both addresses and states that membership registration carries no separate charge.",
+        },
+        {
+          title: "Pastificio Faini: courses and booking route",
+          url: "https://pastificiofaini.com/?page_id=3519",
+          note: "First-party course selection and booking hand-off. Live dates, prices, address and exact inclusions must be confirmed there before payment.",
+        },
+        {
+          title: "Pastificio Faini: about the school",
+          url: "https://pastificiofaini.com/?page_id=3505",
+          note: "The school's own account of Emanuele Faini, the former pasta laboratory and development of the visitor method. It is not independent quality assessment.",
+        },
+      ],
+    },
   },
   {
     id: "rome-appia-antica-cycle",
@@ -96,28 +104,37 @@ export const guideBatch21: PublicExperience[] = [
       "Independent cycling or a currently offered guided ride on the public route",
     access:
       "Begin with the official park information and service-centre pages. Bicycle rental is listed at Via Appia Antica 58/60, with seasonal opening hours and guided options that require a separate current check. Confirm identification, deposit, equipment, route, price and return time directly with the service before committing. Entry to individual archaeological sites may require a separate ticket. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Appia Antica Archaeological Park: visitor information",
-        url: "https://www.parcoarcheologicoappiaantica.it/il-parco/informazioni-del-parco/",
-        note: "Official current arrival, park map, bicycle rental, ticket, accessibility, food, animal and live closure information for planning the public visit.",
-      },
-      {
-        title: "Appia Antica service centre",
-        url: "https://www.parcoarcheologicoappiaantica.it/luoghi/via-appia-antica/centro-servizi-appia-antica/",
-        note: "Official listing of the information point, seasonal hours, bicycle hire and public guided options on foot, by bicycle and electric minicar.",
-      },
-      {
-        title: "Appia Antica Archaeological Park: Via Appia Antica",
-        url: "https://www.parcoarcheologicoappiaantica.it/luoghi/via-appia-antica/",
-        note: "Official description of the surviving road, its Rome alignment, public map and the monuments visible along the preserved section.",
-      },
-      {
-        title: "UNESCO World Heritage Centre: Via Appia. Regina Viarum",
-        url: "https://whc.unesco.org/en/list/1708",
-        note: "Primary heritage record for the 2024 inscription, the road's construction from 312 BCE and its long role in movement, engineering and exchange.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
+      accessUrl:
+        "https://www.parcoarcheologicoappiaantica.it/il-parco/informazioni-del-parco/",
+      sources: [
+        {
+          title: "Appia Antica Archaeological Park: visitor information",
+          url: "https://www.parcoarcheologicoappiaantica.it/il-parco/informazioni-del-parco/",
+          note: "The park lists seasonal site hours and bicycle rental at Via Appia Antica 58/60. Confirm rental and monument admission separately.",
+        },
+        {
+          title: "Appia Antica service centre",
+          url: "https://www.parcoarcheologicoappiaantica.it/luoghi/via-appia-antica/centro-servizi-appia-antica/",
+          note: "Official listing of the information point, seasonal hours, bicycle hire and public guided options on foot, by bicycle and electric minicar.",
+        },
+        {
+          title: "Appia Antica Archaeological Park: Via Appia Antica",
+          url: "https://www.parcoarcheologicoappiaantica.it/luoghi/via-appia-antica/",
+          note: "Official description of the surviving road, its Rome alignment, public map and the monuments visible along the preserved section.",
+        },
+        {
+          title: "UNESCO World Heritage Centre: Via Appia. Regina Viarum",
+          url: "https://whc.unesco.org/en/list/1708",
+          note: "Primary heritage record for the 2024 inscription, the road's construction from 312 BCE and its long role in movement, engineering and exchange.",
+        },
+      ],
+    },
   },
   {
     id: "rome-centrale-montemartini",
@@ -149,28 +166,37 @@ export const guideBatch21: PublicExperience[] = [
     participation:
       "Self-guided public museum visit, with occasional separate activities listed by the museum",
     access:
-      "Check the museum's practical-information and notices pages before travel. Current public hours are listed from Tuesday to Sunday, with last admission one hour before closing. Buy the relevant dated ticket through the museum's official route or at the ticket office under its current terms. Temporary exhibitions can change the ticket and visitor flow. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Centrale Montemartini: practical information",
-        url: "https://centralemontemartini.org/en/informazioni_pratiche/orari_e_indirizzi",
-        note: "Official current address, opening hours, closure days, last admission, visitor-service links and instruction to check live notices.",
-      },
-      {
-        title: "Centrale Montemartini: tickets",
-        url: "https://centralemontemartini.org/en/informazioni_pratiche/biglietti",
-        note: "Official current public ticket routes, purchase conditions and changing exhibition inclusions. Prices should be checked again for the chosen date.",
-      },
-      {
-        title: "Musei in Comune: the power plant",
-        url: "https://www.museiincomuneroma.it/en/infopage/power-plant",
-        note: "Rome's municipal museum account of the 1912 generating plant, its machinery, decommissioning and later conversion into an exhibition space.",
-      },
-      {
-        title: "Musei in Comune: Centrale Montemartini",
-        url: "https://www.museiincomuneroma.it/en/centrale-montemartini",
-        note: "Official collection and museum overview, including the relationship between classical sculpture, archaeological excavation and the industrial building.",
-      },
-    ]),
+      "The museum lists Tuesday to Sunday opening and last entry one hour before closing. December 24 and 31 have shorter hours and December 25 is closed. Consult the current notices for your date before buying a ticket. No EA booking.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
+      accessUrl:
+        "https://centralemontemartini.org/en/informazioni_pratiche/orari_e_indirizzi",
+      sources: [
+        {
+          title: "Centrale Montemartini: practical information",
+          url: "https://centralemontemartini.org/en/informazioni_pratiche/orari_e_indirizzi",
+          note: "The museum lists its regular hours, last admission and December holiday exceptions.",
+        },
+        {
+          title: "Centrale Montemartini: tickets",
+          url: "https://centralemontemartini.org/en/informazioni_pratiche/biglietti",
+          note: "Official current public ticket routes, purchase conditions and changing exhibition inclusions. Prices should be checked again for the chosen date.",
+        },
+        {
+          title: "Musei in Comune: the power plant",
+          url: "https://www.museiincomuneroma.it/en/infopage/power-plant",
+          note: "Rome's municipal museum account of the 1912 generating plant, its machinery, decommissioning and later conversion into an exhibition space.",
+        },
+        {
+          title: "Musei in Comune: Centrale Montemartini",
+          url: "https://www.museiincomuneroma.it/en/centrale-montemartini",
+          note: "Official collection and museum overview, including the relationship between classical sculpture, archaeological excavation and the industrial building.",
+        },
+      ],
+    },
   },
 ];

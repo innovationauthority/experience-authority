@@ -40,7 +40,7 @@ export const participationModes = [
 ] as const;
 export const timeFits = [
   { value: "short", label: "A short visit" },
-  { value: "half-day", label: "A morning or afternoon" },
+  { value: "half-day", label: "Up to half a day" },
   { value: "full-day", label: "Most of the day" },
   { value: "own-pace", label: "At my own pace" },
   { value: "calendar", label: "Check programme dates" },

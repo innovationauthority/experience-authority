@@ -99,19 +99,27 @@ export const guideBatch14: PublicExperience[] = [
     participation:
       "Ticketed spectator attendance at a professional lucha libre event",
     access:
-      "Use the official programme and select Arena México, not another CMLL venue. Cards and times can change. EA does not sell tickets or receive commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "CMLL: current event programme",
-        url: "https://cmll.com/cartelera/",
-        note: "Current promoter listings identify venue, date, start time and the official ticket route. The programme explicitly remains subject to changes.",
-      },
-      {
-        title: "CMLL: Arena México",
-        url: "https://cmll.com/arenas/arena-mexico/",
-        note: "First-party venue identity, address, historical context and photographs. This is not an independent review of a show or seat.",
-      },
-    ]),
+      "Filter the official programme for Arena México and check the venue and start time for your date. Recent listings include a Friday evening show and an earlier Sunday programme. The line-up and times can change.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2026-12-31",
+      accessUrl: "https://cmll.com/cartelera/",
+      sources: [
+        {
+          title: "CMLL: current event programme",
+          url: "https://cmll.com/cartelera/",
+          note: "The CMLL calendar identifies the venue, date and time for each performance and links to ticket sales.",
+        },
+        {
+          title: "CMLL: Arena México",
+          url: "https://cmll.com/arenas/arena-mexico/",
+          note: "First-party venue identity, address, historical context and photographs. This is not an independent review of a show or seat.",
+        },
+      ],
+    },
   },
   {
     ...common,

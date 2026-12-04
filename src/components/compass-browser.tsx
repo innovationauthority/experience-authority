@@ -45,13 +45,30 @@ const resultsPageSize = 18;
 export function CompassBrowser({
   items,
   initialQuery,
-  surpriseDetails,
 }: {
   items: CardExperience[];
   initialQuery: FinderQuery;
-  surpriseDetails: Record<string, SurpriseDetails>;
 }) {
   const [query, setQuery] = useState(initialQuery);
+  const [surpriseDetails, setSurpriseDetails] =
+    useState<Record<string, SurpriseDetails>>();
+  const [surpriseError, setSurpriseError] = useState(false);
+  const [surpriseAttempt, setSurpriseAttempt] = useState(0);
+  const surprise = query.surprise === "1";
+  useEffect(() => {
+    if (!surprise || surpriseDetails) return;
+    const controller = new AbortController();
+    fetch("/api/discovery-details", { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw new Error("Discovery details unavailable");
+        return response.json();
+      })
+      .then(setSurpriseDetails)
+      .catch(() => {
+        if (!controller.signal.aborted) setSurpriseError(true);
+      });
+    return () => controller.abort();
+  }, [surprise, surpriseDetails, surpriseAttempt]);
   const [hydrated, setHydrated] = useState(false);
   const [visibleCount, setVisibleCount] = useState(resultsPageSize);
   const hasMounted = useRef(false);
@@ -95,10 +112,9 @@ export function CompassBrowser({
     [items, query],
   );
   const visibleMatches = matches.slice(0, visibleCount);
-  const surprise = query.surprise === "1";
   const surpriseMatches = surprise
     ? matches.flatMap(({ item, index }) => {
-        const details = surpriseDetails[item.id];
+        const details = surpriseDetails?.[item.id];
         return details ? [{ item, index, details }] : [];
       })
     : [];
@@ -311,6 +327,22 @@ export function CompassBrowser({
           )}
         </details>
       </form>
+      <label className="compass-interest-select">
+        <span className="sr-only">Choose an interest</span>
+        <select
+          value={query.interest || ""}
+          onChange={(event) =>
+            change({ ...query, interest: event.target.value, field: "" })
+          }
+        >
+          <option value="">All interests</option>
+          {activeInterests.map((interest) => (
+            <option key={interest.slug} value={interest.slug}>
+              {interest.name}
+            </option>
+          ))}
+        </select>
+      </label>
       <nav
         ref={interestNav}
         className="interest-shortcuts"
@@ -383,21 +415,41 @@ export function CompassBrowser({
         )}
       </div>
       {surprise ? (
-        <SurpriseDiscovery
-          key={JSON.stringify({ ...query, view: "" })}
-          matches={surpriseMatches}
-          returnTo={returnTo}
-        />
+        surpriseDetails ? (
+          <SurpriseDiscovery
+            key={JSON.stringify({ ...query, view: "" })}
+            matches={surpriseMatches}
+            returnTo={returnTo}
+          />
+        ) : surpriseError ? (
+          <p role="status">
+            Couldn’t load the discoveries.{" "}
+            <button
+              type="button"
+              className="button button-outline"
+              onClick={() => {
+                setSurpriseError(false);
+                setSurpriseAttempt((value) => value + 1);
+              }}
+            >
+              Try again
+            </button>
+          </p>
+        ) : (
+          <p role="status">Finding a discovery…</p>
+        )
       ) : matches.length ? (
         <div
           className={`experience-grid ${query.view === "list" ? "list-view" : ""}`}
         >
           <h2 className="sr-only">Experiences in this direction</h2>
-          {visibleMatches.map(({ item, index }) => (
+          {visibleMatches.map(({ item, index }, position) => (
             <ExperienceCardView
               key={item.id}
               item={item}
               index={index}
+              eager={position === 0}
+              animatePhoto
               returnTo={returnTo}
             />
           ))}

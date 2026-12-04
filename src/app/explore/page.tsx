@@ -5,8 +5,6 @@ import { getExperiences } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo";
 import { orderExperienceDirectory } from "@/lib/home-curation";
 import { readFinderQuery } from "@/lib/experience-finder";
-import { canSurprise } from "@/lib/discovery-choices";
-import { guideMediaFor } from "@/lib/media";
 import { toCardExperience } from "@/lib/catalog-projections";
 
 type Props = {
@@ -27,7 +25,7 @@ export default async function Explore({ searchParams }: Props) {
   return (
     <div className="wrap page-section compass-page">
       <PageIntro eyebrow="Find your way in" title="Compass.">
-        <p>Find a place, follow a curiosity, make the time your own.</p>
+        <p>Find experiences by place, interest or time.</p>
         <p className="compass-context">
           Practical details and sources in every guide.{" "}
           <Link href="/method">How we work ↗</Link>
@@ -35,16 +33,6 @@ export default async function Explore({ searchParams }: Props) {
       </PageIntro>
       <CompassBrowser
         initialQuery={query}
-        surpriseDetails={Object.fromEntries(
-          items.flatMap((item) =>
-            canSurprise(
-              item,
-              guideMediaFor(item.id)?.visualReview?.outcome === "approved",
-            )
-              ? [[item.id, [item.duration, item.participation] as const]]
-              : [],
-          ),
-        )}
         items={items.map(toCardExperience)}
       />
     </div>

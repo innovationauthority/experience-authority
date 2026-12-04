@@ -33,7 +33,7 @@ export function proxy(request: NextRequest) {
   response.headers.set("Cache-Control", "private, no-store");
   if (
     !indexingEnabled() ||
-    ["/passport", "/suggest", "/corrections"].includes(
+    ["/passport", "/plan/shared", "/suggest", "/corrections"].includes(
       request.nextUrl.pathname,
     ) ||
     request.nextUrl.search

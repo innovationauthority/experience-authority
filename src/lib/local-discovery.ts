@@ -3,7 +3,7 @@ import { discoveryProfiles } from "./discovery-profiles";
 
 export const localTimeChoices = [
   { value: "short", label: "A short visit" },
-  { value: "half-day", label: "A morning or afternoon" },
+  { value: "half-day", label: "Up to half a day" },
   { value: "own-pace", label: "At your own pace" },
 ] as const;
 

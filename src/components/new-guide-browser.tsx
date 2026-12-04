@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import {
   browseInterests as interests,
@@ -37,10 +38,18 @@ export function NewGuideBrowser({
   items,
   allPlaces,
   today,
+  reviewedPlaces = [],
 }: {
   items: ReleaseItem[];
   allPlaces: Pick<DiscoveryChoice, "id" | "countrySlug" | "regionSlug">[];
   today: string;
+  reviewedPlaces?: {
+    id: string;
+    title: string;
+    slug: string;
+    countrySlug: string;
+    regionSlug: string;
+  }[];
 }) {
   const { data, ready } = usePassport();
   const [editionCount, setEditionCount] = useState(1);
@@ -57,6 +66,9 @@ export function NewGuideBrowser({
       areas.has(areaKey(item) || "") &&
       !saved.includes(item.id),
   );
+  const savedPlaceReviews = reviewedPlaces
+    .filter((item) => areas.has(areaKey(item) || ""))
+    .slice(0, 3);
   const selectedInterest = interestForSlug(interest);
   const visible = items.filter(
     (item) =>
@@ -81,6 +93,29 @@ export function NewGuideBrowser({
 
   return (
     <div className="new-guide-browser">
+      {ready && areas.size > 0 && (
+        <aside id="saved-places" className="saved-place-updates">
+          <h2>In your saved places</h2>
+          {savedPlaceReviews.length ? (
+            <ul>
+              {savedPlaceReviews.map((item) => (
+                <li key={item.id}>
+                  <Link href={`/experiences/${item.slug}`}>
+                    {item.title} · Sources checked →
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            !inSavedPlaces.length && (
+              <p>
+                No recent updates here.{" "}
+                <Link href="/today">See today’s discovery →</Link>
+              </p>
+            )
+          )}
+        </aside>
+      )}
       <div className="new-guide-tools">
         {weekCount > 0 && (
           <div className="new-guide-summary">

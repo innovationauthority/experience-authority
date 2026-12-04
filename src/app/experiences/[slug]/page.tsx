@@ -1,3 +1,4 @@
+import { ViewTransition } from "react";
 import Link from "next/link";
 import { guidePhotoSizes } from "@/lib/image-sizing";
 import { notFound } from "next/navigation";
@@ -188,7 +189,6 @@ export default async function Experience({ params, searchParams }: Props) {
             text={item.summary}
             url={`https://experienceauthority.com/experiences/${item.slug}`}
           />
-          <ExperienceActions item={item} compact />
         </div>
       </div>
       <section
@@ -197,13 +197,19 @@ export default async function Experience({ params, searchParams }: Props) {
       >
         <figure className="prototype-detail-photo">
           {item.image ? (
-            <Photo
-              src={item.image}
-              alt={item.imageAlt}
-              priority
-              className={`photo-${item.id}`}
-              sizes={guidePhotoSizes(item.image)}
-            />
+            <ViewTransition
+              name={`ea-guide-photo-${item.slug}`}
+              default="none"
+              share="ea-guide-photo"
+            >
+              <Photo
+                src={item.image}
+                alt={item.imageAlt}
+                priority
+                className={`photo-${item.id}`}
+                sizes={guidePhotoSizes(item.image)}
+              />
+            </ViewTransition>
           ) : item.status === "public_guide" ? (
             <GuideArt item={item} />
           ) : (
@@ -255,15 +261,9 @@ export default async function Experience({ params, searchParams }: Props) {
           </dl>
           {item.guideReview && (
             <div className="detail-start-actions">
-              <Link
-                className="button button-dark"
-                href={`/plan?add=${encodeURIComponent(item.id)}`}
-              >
-                Plan this experience ↗
-              </Link>
-              <ExperienceActions item={item} />
+              <ExperienceActions item={item} guidePrimary />
               <a
-                className="button button-outline"
+                className="text-link"
                 href={item.guideReview.accessUrl}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -271,9 +271,7 @@ export default async function Experience({ params, searchParams }: Props) {
                 Visit official website <span aria-hidden="true">↗</span>
                 <span className="sr-only"> (opens a new tab)</span>
               </a>
-              <span className="small-note">
-                Save an idea or start a day. Book directly with the host.
-              </span>
+              <span className="small-note">Book directly with the host.</span>
             </div>
           )}
         </header>
@@ -457,12 +455,12 @@ export default async function Experience({ params, searchParams }: Props) {
                   : "No access offered"}
               </dd>
             </dl>
-            <ExperienceActions item={item} />
+            <ExperienceActions item={item} guidePrimary />
             <Link
               className="text-link"
               href={`/plan?add=${encodeURIComponent(item.id)}`}
             >
-              Plan this experience ↗
+              Open in planner →
             </Link>
             {item.guideReview ? (
               <a className="text-link" href="#practical-fit">

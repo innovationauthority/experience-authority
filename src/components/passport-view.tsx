@@ -124,7 +124,7 @@ export function PassportView({ view }: { view: string }) {
       ) : !ready || (needsCatalogue && !catalogue) ? (
         <p role="status">Opening your local Passport…</p>
       ) : view === "plan" ? (
-        <TripPlanner items={items} />
+        <TripPlanner initialItems={items} catalogueIncluded />
       ) : view === "compare" ? (
         compared.length ? (
           <>

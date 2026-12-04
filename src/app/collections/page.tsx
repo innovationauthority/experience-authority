@@ -12,7 +12,7 @@ export default function Collections() {
   const items = getExperiences();
   return (
     <div className="wrap page-section">
-      <PageIntro eyebrow="Connections, not checklists" title="Follow a thread.">
+      <PageIntro eyebrow="EA Collections" title="Explore by theme.">
         <p>
           Curated pathways that connect places through a question, a way of
           moving or the kind of day you want. Editorial sequences, never

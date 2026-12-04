@@ -72,6 +72,10 @@ export default async function PlanPage({
           };
         }),
       };
+  const initialIds = new Set([
+    suggestedItemId,
+    ...(proposal ? proposal.choices.map(({ id }) => id) : []),
+  ]);
   const startingPlaces = [
     "follow-the-art-beyond-the-room-in-tokyo",
     "taste-singapore-in-another-form",
@@ -93,12 +97,14 @@ export default async function PlanPage({
         </Link>
       </div>
       <TripPlanner
-        items={items.map(toPlanExperience)}
+        initialItems={items
+          .filter((item) => initialIds.has(item.id))
+          .map(toPlanExperience)}
         suggestedItemId={suggestedItemId}
         proposal={proposal || undefined}
         startingPlaces={
           <div className="journey-place-grid">
-            {startingPlaces.map(({ item, media }) => {
+            {startingPlaces.map(({ item, media }, index) => {
               const name = regionDisplayName(
                 item.countrySlug,
                 item.regionSlug,
@@ -122,7 +128,8 @@ export default async function PlanPage({
                       <Photo
                         src={media.src}
                         alt={media.alt}
-                        sizes="(max-width: 700px) 100vw, 33vw"
+                        fetchPriority={index === 0 ? "high" : undefined}
+                        sizes="(max-width: 700px) 45vw, 25vw"
                       />
                     </Link>
                     <ImageCredit media={media} />

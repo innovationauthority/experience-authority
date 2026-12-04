@@ -63,7 +63,7 @@ export function journeyDayWarnings(
       "Four or more experiences leave less room for meals, queues and travel. Consider moving an anchor to another day.",
     );
   const substantial = selected.filter((item) =>
-    ["A morning or afternoon", "Most of the day", "Stay the night"].includes(
+    ["Up to half a day", "Most of the day", "Stay the night"].includes(
       item.planning?.time || "",
     ),
   );

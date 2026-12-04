@@ -8,6 +8,9 @@ import { Photo, ImageCredit } from "./editorial-ui";
 import type { PlanExperience } from "@/lib/catalog-projections";
 import {
   emptyTrip,
+  sharedTripFragment,
+  TRIP_STORAGE_KEY,
+  TRIP_UPDATED_EVENT,
   hasTripDraft,
   mergeTripStops,
   sanitizeTrip,
@@ -22,7 +25,6 @@ import {
 } from "@/lib/journey-suggestions";
 import { trackEaEvent } from "@/lib/analytics";
 
-const storageKey = "ea:trip:v1";
 export type JourneyProposal = {
   slug: string;
   name: string;
@@ -30,12 +32,14 @@ export type JourneyProposal = {
   choices: { id: string; role: string; note: string }[];
 };
 export function TripPlanner({
-  items,
+  initialItems,
+  catalogueIncluded = false,
   startingPlaces,
   suggestedItemId,
   proposal,
 }: {
-  items: PlanExperience[];
+  initialItems: PlanExperience[];
+  catalogueIncluded?: boolean;
   startingPlaces?: ReactNode;
   suggestedItemId?: string;
   proposal?: JourneyProposal;
@@ -45,6 +49,39 @@ export function TripPlanner({
   const [trip, setTrip] = useState<Trip>(emptyTrip);
   const [ready, setReady] = useState(false);
   const [message, setMessage] = useState("");
+  const [catalogue, setCatalogue] = useState<PlanExperience[]>();
+  const [catalogueError, setCatalogueError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  const needsCatalogue =
+    !catalogueIncluded &&
+    ready &&
+    passportReady &&
+    (trip.entries.length > 0 || Object.keys(data.saved).length > 0);
+  const items = catalogue || initialItems;
+  useEffect(() => {
+    if (
+      !ready ||
+      (needsCatalogue && !catalogue) ||
+      !trip.entries.length ||
+      location.hash !== "#your-plan-stops"
+    )
+      return;
+    document.getElementById("your-plan-stops")?.scrollIntoView();
+  }, [ready, needsCatalogue, catalogue, trip.entries.length]);
+  useEffect(() => {
+    if (!needsCatalogue || catalogue) return;
+    const controller = new AbortController();
+    fetch("/api/passport-catalogue?view=plan", { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw new Error("Catalogue unavailable");
+        return response.json();
+      })
+      .then(setCatalogue)
+      .catch(() => {
+        if (!controller.signal.aborted) setCatalogueError(true);
+      });
+    return () => controller.abort();
+  }, [needsCatalogue, catalogue, attempt]);
   const [includeNotes, setIncludeNotes] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
   const [choices, setChoices] = useState<Record<string, string>>({});
@@ -56,7 +93,7 @@ export function TripPlanner({
   useEffect(() => {
     try {
       const stored = sanitizeTrip(
-        JSON.parse(localStorage.getItem(storageKey) || "null"),
+        JSON.parse(localStorage.getItem(TRIP_STORAGE_KEY) || "null"),
       );
       setTrip(stored);
       setActiveDay(stored.entries[0]?.day || 1);
@@ -67,7 +104,7 @@ export function TripPlanner({
     }
     setReady(true);
     function sync(event: StorageEvent) {
-      if (event.key !== storageKey && event.key !== null) return;
+      if (event.key !== TRIP_STORAGE_KEY && event.key !== null) return;
       try {
         setTrip(sanitizeTrip(JSON.parse(event.newValue || "null")));
       } catch {
@@ -80,7 +117,8 @@ export function TripPlanner({
   function update(next: Trip) {
     setTrip(next);
     try {
-      localStorage.setItem(storageKey, JSON.stringify(next));
+      localStorage.setItem(TRIP_STORAGE_KEY, JSON.stringify(next));
+      window.dispatchEvent(new Event(TRIP_UPDATED_EVENT));
       setMessage("Plan saved in this browser.");
       const previousStops = new Set(trip.entries.map(({ id }) => id)).size;
       const nextStops = new Set(next.entries.map(({ id }) => id)).size;
@@ -141,8 +179,29 @@ export function TripPlanner({
   ].sort((a, b) => a - b);
   const localIdeas = journeySuggestions(trip, items, activeDay);
   const suggested = items.find((item) => item.id === suggestedItemId);
-  if (!ready || !passportReady)
+  if ((!ready || !passportReady) && (suggested || proposal))
     return <p role="status">Opening your journey…</p>;
+  if (
+    needsCatalogue &&
+    !catalogue &&
+    trip.entries.some(({ id }) => !initialItems.some((item) => item.id === id))
+  )
+    return catalogueError ? (
+      <p role="status">
+        The catalogue couldn’t load. Your plan is still saved here.{" "}
+        <button
+          className="button button-outline"
+          onClick={() => {
+            setCatalogueError(false);
+            setAttempt((value) => value + 1);
+          }}
+        >
+          Try again
+        </button>
+      </p>
+    ) : (
+      <p role="status">Opening your saved stops…</p>
+    );
   // Never hide or replace an existing draft, including a notes-only journey.
   const hasDraft = hasTripDraft(trip);
   if (!hasDraft && available.length === 0 && !suggested && !proposal)
@@ -191,6 +250,9 @@ export function TripPlanner({
         {message && <p role="status">{message}</p>}
       </section>
     );
+  const sharedStops = sharedTripFragment(
+    trip.entries.filter(({ id }) => items.some((item) => item.id === id)),
+  );
   return (
     <section className="trip-planner" aria-labelledby="trip-title">
       <div className={`trip-intro${hasDraft ? " trip-intro-compact" : ""}`}>
@@ -262,6 +324,29 @@ export function TripPlanner({
                 days. Check each venue and arrange travel independently.
               </p>
             </div>
+            {Object.keys(choices).length === 0 &&
+              proposal.choices.some(
+                ({ id }) => !trip.entries.some((entry) => entry.id === id),
+              ) && (
+                <button
+                  className="button button-dark"
+                  type="button"
+                  onClick={() => {
+                    setChoices(
+                      Object.fromEntries(
+                        proposal.choices
+                          .filter(
+                            ({ id }) =>
+                              !trip.entries.some((entry) => entry.id === id),
+                          )
+                          .map(({ id }) => [id, String(activeDay)]),
+                      ),
+                    );
+                  }}
+                >
+                  Select all stops for day {activeDay}
+                </button>
+              )}
             <div className="trip-proposal-choices">
               {proposal.choices.map((choice) => {
                 const item = items.find((entry) => entry.id === choice.id);
@@ -721,45 +806,57 @@ export function TripPlanner({
             />
           </label>
           <div className="trip-export">
+            {sharedStops && (
+              <ShareButton
+                title="A journey through Experience Authority"
+                url={`${window.location.origin}/plan/shared#${sharedStops}`}
+                label="Share a link to this plan"
+              />
+            )}
             <button
               type="button"
-              className="button button-dark"
+              className="button button-paper"
               onClick={download}
             >
               Download my plan ↓
             </button>
-            <button
-              type="button"
-              className="button button-paper"
-              onClick={() => {
-                trackEaEvent("journey_export", { method: "print" });
-                window.print();
-              }}
-            >
-              Print or save as PDF ↗
-            </button>
-            <ShareButton
-              title="A journey through Experience Authority"
-              text={tripText(trip, items, includeNotes)}
-              label="Share this plan"
-            />
-            <label className="trip-share-notes">
-              <input
-                type="checkbox"
-                checked={includeNotes}
-                onChange={(event) => setIncludeNotes(event.target.checked)}
-              />
-              Include my journey name, planning status and private notes when
-              sharing
-            </label>
-            <p className="small-note">
-              Sharing sends a text copy, not a public editable page. Download
-              includes your notes. Sharing excludes them unless you choose
-              otherwise.
-            </p>
+            {sharedStops && (
+              <p className="small-note">
+                Anyone with the link can see the available stops in order. Your
+                private notes stay here.
+              </p>
+            )}
             <details className="trip-share-preview">
-              <summary>Preview the text to share</summary>
-              <pre>{tripText(trip, items, includeNotes)}</pre>
+              <summary>More sharing and export options</summary>
+              <button
+                type="button"
+                className="button button-paper"
+                onClick={() => {
+                  trackEaEvent("journey_export", { method: "print" });
+                  window.print();
+                }}
+              >
+                Print or save as PDF
+              </button>
+              <label className="trip-share-notes">
+                <input
+                  type="checkbox"
+                  checked={includeNotes}
+                  onChange={(event) => setIncludeNotes(event.target.checked)}
+                />
+                Include my journey name, planning status and private notes in
+                the shared text
+              </label>
+              <ShareButton
+                title="A journey through Experience Authority"
+                text={tripText(trip, items, includeNotes)}
+                label="Share as text"
+              />
+              <p className="small-note">Downloads include your notes.</p>
+              <details className="trip-share-preview">
+                <summary>Preview the text to share</summary>
+                <pre>{tripText(trip, items, includeNotes)}</pre>
+              </details>
             </details>
           </div>
           <div className="trip-reset">

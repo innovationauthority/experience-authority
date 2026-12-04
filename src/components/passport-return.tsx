@@ -2,30 +2,76 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { usePassport } from "./passport-provider";
-import { hasTripDraft, sanitizeTrip } from "@/lib/trip";
+import { ArrowRight } from "lucide-react";
+import {
+  hasTripDraft,
+  sanitizeTrip,
+  TRIP_STORAGE_KEY,
+  TRIP_UPDATED_EVENT,
+  type Trip,
+} from "@/lib/trip";
+import { trackEaEvent } from "@/lib/analytics";
 
-export function PassportReturn() {
-  const { data, ready } = usePassport();
-  const count = Object.keys(data.saved).length;
-  const [hasJourney, setHasJourney] = useState(false);
+function useStoredTrip() {
+  const [trip, setTrip] = useState<Trip>();
   useEffect(() => {
     function read() {
       try {
-        setHasJourney(
-          hasTripDraft(
-            sanitizeTrip(
-              JSON.parse(localStorage.getItem("ea:trip:v1") || "null"),
-            ),
+        setTrip(
+          sanitizeTrip(
+            JSON.parse(localStorage.getItem(TRIP_STORAGE_KEY) || "null"),
           ),
         );
       } catch {
-        setHasJourney(false);
+        setTrip(undefined);
       }
     }
     read();
     window.addEventListener("storage", read);
-    return () => window.removeEventListener("storage", read);
+    window.addEventListener(TRIP_UPDATED_EVENT, read);
+    return () => {
+      window.removeEventListener("storage", read);
+      window.removeEventListener(TRIP_UPDATED_EVENT, read);
+    };
   }, []);
+  return trip;
+}
+
+export function HomeDayLink({ day }: { day?: { name: string; slug: string } }) {
+  const trip = useStoredTrip();
+  const draft = trip && hasTripDraft(trip);
+  const count = trip?.entries.length || 0;
+  return (
+    <Link
+      className="home-day-shortcut"
+      href={
+        draft
+          ? "/plan#your-plan-stops"
+          : day
+            ? `/plan?chapter=${day.slug}`
+            : "/plan"
+      }
+      onClick={() => {
+        if (draft) trackEaEvent("journey_resume");
+      }}
+    >
+      <span>
+        {draft
+          ? `Continue your plan${count ? ` · ${count} ${count === 1 ? "stop" : "stops"}` : ""}`
+          : day
+            ? `A day in ${day.name}`
+            : "Plan a journey"}
+      </span>
+      <ArrowRight aria-hidden="true" size={17} />
+    </Link>
+  );
+}
+
+export function PassportReturn() {
+  const { data, ready } = usePassport();
+  const count = Object.keys(data.saved).length;
+  const trip = useStoredTrip();
+  const hasJourney = Boolean(trip && hasTripDraft(trip));
   return (
     <aside className="passport-return" aria-label="Your next step">
       <div>
@@ -59,8 +105,8 @@ export function PassportReturn() {
           →
         </Link>
         {ready && count > 0 && (
-          <Link className="text-link" href="/new">
-            See what's new in your saved places →
+          <Link className="text-link" href="/new#saved-places">
+            See what’s new in your saved places →
           </Link>
         )}
       </div>

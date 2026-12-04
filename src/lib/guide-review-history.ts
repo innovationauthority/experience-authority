@@ -1,6 +1,344 @@
 import type { GuideReview } from "./catalog";
 /** Prior source reviews retained for historical eligibility checks, never a fallback for expired current evidence. */
 export const guideReviewHistory: Record<string, GuideReview[]> = {
+  "draw-a-small-shape-in-flame": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-13",
+      reviewBy: "2026-12-12",
+      accessUrl: "https://huangxiaozhe.com/workshop",
+      sources: [
+        {
+          title: "Huang Xiaozhe: Venice glass workshops",
+          url: "https://huangxiaozhe.com/workshop",
+          note: "First-party public offer for the two-hour beginner experience, participant limit, inclusions and reservation route. Longer course techniques are not promised for the introductory session.",
+        },
+        {
+          title: "Huang Xiaozhe: the artist and process",
+          url: "https://huangxiaozhe.com/about",
+          note: "Artist's account of a Venice-based glass practice, materials, shaping and cooling. Used as first-party context, not independent assessment of teaching.",
+        },
+      ],
+    },
+  ],
+  "venice-through-an-oar": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-12",
+      reviewBy: "2026-12-11",
+      accessUrl: "https://rowvenice.org/venetian-rowing-lessons/",
+      sources: [
+        {
+          title: "Row Venice: lessons and rates",
+          url: "https://rowvenice.org/venetian-rowing-lessons/",
+          note: "Advertised lesson formats, duration and direct booking route.",
+        },
+        {
+          title: "Row Venice: association and activity",
+          url: "https://rowvenice.org/",
+          note: "The organiser’s account of its instructors, traditional craft and teaching activity. It is not independent impact evidence.",
+        },
+      ],
+    },
+  ],
+  "hear-the-arena-answer-back": [
+    {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-12",
+      reviewBy: "2026-12-11",
+      accessUrl: "https://cmll.com/cartelera/",
+      sources: [
+        {
+          title: "CMLL: current event programme",
+          url: "https://cmll.com/cartelera/",
+          note: "Current promoter listings identify venue, date, start time and the official ticket route. The programme explicitly remains subject to changes.",
+        },
+        {
+          title: "CMLL: Arena México",
+          url: "https://cmll.com/arenas/arena-mexico/",
+          note: "First-party venue identity, address, historical context and photographs. This is not an independent review of a show or seat.",
+        },
+      ],
+    },
+  ],
+  "pause-to-read-beneath-mexico-citys-suspended-shelves": [
+    {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-10-14",
+      reviewBy: "2026-12-10",
+      accessUrl:
+        "https://www.bibliotecavasconcelos.gob.mx/prestamo-en-sala.php",
+      sources: [
+        {
+          title: "Biblioteca Vasconcelos: in-room consultation",
+          url: "https://www.bibliotecavasconcelos.gob.mx/prestamo-en-sala.php",
+          note: "Free open-stack consultation, daily hours, three-book limit, return carts and garden-borrowing boundary.",
+        },
+        {
+          title: "Biblioteca Vasconcelos: history",
+          url: "https://www.bibliotecavasconcelos.gob.mx/historia.php",
+          note: "Official public-library and architectural history. No permission for intrusive reader photography is inferred.",
+        },
+      ],
+    },
+  ],
+  "ride-the-avenue-when-the-cars-step-aside": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-12",
+      reviewBy: "2026-12-11",
+      accessUrl:
+        "https://semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
+      sources: [
+        {
+          title: "Mexico City Mobility Secretariat: Muévete en Bici",
+          url: "https://semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
+          note: "Official current schedule, weekly route link, eligible non-motorised modes and programme information. The route and exceptions must be checked again before use.",
+        },
+        {
+          title: "Mexico City government: Sunday ride participation record",
+          url: "https://www.jefaturadegobierno.cdmx.gob.mx/comunicacion/nota/paseo-dominical-muevete-en-bici-logra-record-de-asistencia-con-144-mil-486-visitantes-que-promueven-la-movilidad-sustentable",
+          note: "Official city context for the scale and public-space purpose of the Sunday ride. It is historical context, not a current route or attendance guarantee.",
+        },
+      ],
+    },
+  ],
+  "mexico-city-grown-on-water": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-12",
+      reviewBy: "2026-12-11",
+      accessUrl: "https://www.kalmekak.mx/recorridos",
+      sources: [
+        {
+          title: "Kalmekak: agrotourism programme in Xochimilco",
+          url: "https://www.kalmekak.mx/recorridos",
+          note: "First-party itinerary, schedule, duration, group threshold, transport and reservation terms. Promotional quality and impact claims are not treated as EA findings.",
+        },
+        {
+          title: "Xochimilco borough: tourism and the chinampa landscape",
+          url: "https://www.xochimilco.cdmx.gob.mx/turismo-2/",
+          note: "Local-government context for the canals, agricultural chinampas, public embarkation points and protected landscape. It does not validate Kalmekak.",
+        },
+      ],
+    },
+  ],
+  "read-the-landscape-one-grain-at-a-time": [
+    {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-13",
+      reviewBy: "2026-12-12",
+      accessUrl: "https://ladunedupilat.com/en/preparation/visit-advice/",
+      sources: [
+        {
+          title: "Grand Site Dune du Pilat: prepare your visit",
+          url: "https://ladunedupilat.com/en/preparation/visit-advice/",
+          note: "Site-manager advice on arrival, crowding, weather, heat, water and the physical demands of walking in sand.",
+        },
+        {
+          title: "Grand Site Dune du Pilat: how the dune moves",
+          url: "https://ladunedupilat.com/je-decouvre/grand-site/la-dune-du-pilat/",
+          note: "Official explanation of formation and ongoing wind-driven inland movement. No fixed height or annual movement rate is implied by this guide.",
+        },
+        {
+          title: "Grand Site Dune du Pilat: current regulations",
+          url: "https://ladunedupilat.com/en/preparation/regulation/",
+          note: "Manager's published restrictions, current closure orders, fire and habitat protection, recreational drone ban and separate Banc d'Arguin reserve rules.",
+        },
+        {
+          title: "Grand Site Dune du Pilat: accessibility",
+          url: "https://ladunedupilat.com/en/preparation/accessibility-for-all/",
+          note: "Distinguishes the accessible reception and interpretation facilities from the inaccessible summit and seasonal stair access.",
+        },
+      ],
+    },
+  ],
+  "meet-the-bay-on-its-working-hours": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-13",
+      reviewBy: "2026-12-12",
+      accessUrl:
+        "https://www.arcachon.com/tourisme/je-decouvre/les-incontournables-du-bassin/le-pescatourisme/",
+      sources: [
+        {
+          title:
+            "Arcachon Destination: oyster-farming outings and reservations",
+          url: "https://www.arcachon.com/tourisme/je-decouvre/les-incontournables-du-bassin/le-pescatourisme/",
+          note: "Official tourism page distinguishes oyster-farming trips from fishing trips, links the 2026 brochure and gives the current oyster reservation route.",
+        },
+        {
+          title: "Arcachon Bay: June 2026 professional outing brochure (PDF)",
+          url: "https://www.arcachon.com/app/uploads/arcachon/2026/05/Plaquette_4volets_pescatourisme_2026-DG-OK-1.pdf",
+          note: "Four-page brochure visually checked. The oyster column specifies three to six hours and tasting. The roster separates departure ports and languages. Reservation and cancellation conditions are explicit.",
+        },
+        {
+          title: "Regional shellfish committee: get on board",
+          url: "https://huitres-arcachon-capferret.fr/en/get-on-board/",
+          note: "First-party explanation of accompanying a professional to the oyster beds and the relationship between ports, channels and the tide. Not an EA assessment of sustainability or product quality.",
+        },
+      ],
+    },
+  ],
+  "put-the-gods-back-among-the-machines": [
+    {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-13",
+      reviewBy: "2026-12-12",
+      accessUrl:
+        "https://centralemontemartini.org/en/informazioni_pratiche/orari_e_indirizzi",
+      sources: [
+        {
+          title: "Centrale Montemartini: practical information",
+          url: "https://centralemontemartini.org/en/informazioni_pratiche/orari_e_indirizzi",
+          note: "Official current address, opening hours, closure days, last admission, visitor-service links and instruction to check live notices.",
+        },
+        {
+          title: "Centrale Montemartini: tickets",
+          url: "https://centralemontemartini.org/en/informazioni_pratiche/biglietti",
+          note: "Official current public ticket routes, purchase conditions and changing exhibition inclusions. Prices should be checked again for the chosen date.",
+        },
+        {
+          title: "Musei in Comune: the power plant",
+          url: "https://www.museiincomuneroma.it/en/infopage/power-plant",
+          note: "Rome's municipal museum account of the 1912 generating plant, its machinery, decommissioning and later conversion into an exhibition space.",
+        },
+        {
+          title: "Musei in Comune: Centrale Montemartini",
+          url: "https://www.museiincomuneroma.it/en/centrale-montemartini",
+          note: "Official collection and museum overview, including the relationship between classical sculpture, archaeological excavation and the industrial building.",
+        },
+      ],
+    },
+  ],
+  "ride-the-road-rome-built-to-leave-it": [
+    {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-13",
+      reviewBy: "2026-12-12",
+      accessUrl:
+        "https://www.parcoarcheologicoappiaantica.it/il-parco/informazioni-del-parco/",
+      sources: [
+        {
+          title: "Appia Antica Archaeological Park: visitor information",
+          url: "https://www.parcoarcheologicoappiaantica.it/il-parco/informazioni-del-parco/",
+          note: "Official current arrival, park map, bicycle rental, ticket, accessibility, food, animal and live closure information for planning the public visit.",
+        },
+        {
+          title: "Appia Antica service centre",
+          url: "https://www.parcoarcheologicoappiaantica.it/luoghi/via-appia-antica/centro-servizi-appia-antica/",
+          note: "Official listing of the information point, seasonal hours, bicycle hire and public guided options on foot, by bicycle and electric minicar.",
+        },
+        {
+          title: "Appia Antica Archaeological Park: Via Appia Antica",
+          url: "https://www.parcoarcheologicoappiaantica.it/luoghi/via-appia-antica/",
+          note: "Official description of the surviving road, its Rome alignment, public map and the monuments visible along the preserved section.",
+        },
+        {
+          title: "UNESCO World Heritage Centre: Via Appia. Regina Viarum",
+          url: "https://whc.unesco.org/en/list/1708",
+          note: "Primary heritage record for the 2024 inscription, the road's construction from 312 BCE and its long role in movement, engineering and exchange.",
+        },
+      ],
+    },
+  ],
+  "make-pasta-until-the-sauce-makes-sense": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-13",
+      reviewBy: "2026-12-12",
+      accessUrl: "https://pastificiofaini.com/",
+      sources: [
+        {
+          title: "Pastificio Faini: current pasta experiences",
+          url: "https://pastificiofaini.com/",
+          note: "First-party overview of the professional-lab and historic-kitchen formats, three-hour method, pasta shapes, sauces, meal and stated language options.",
+        },
+        {
+          title: "Pastificio Faini: courses and booking route",
+          url: "https://pastificiofaini.com/?page_id=3519",
+          note: "First-party course selection and booking hand-off. Live dates, prices, address and exact inclusions must be confirmed there before payment.",
+        },
+        {
+          title: "Pastificio Faini: about the school",
+          url: "https://pastificiofaini.com/?page_id=3505",
+          note: "The school's own account of Emanuele Faini, the former pasta laboratory and development of the visitor method. It is not independent quality assessment.",
+        },
+      ],
+    },
+  ],
+  "cycle-valencias-former-river": [
+    {
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-10-17",
+      reviewBy: "2026-12-10",
+      accessUrl:
+        "https://www.visitvalencia.com/en/what-to-do-valencia/nature-in-valencia/parks-and-gardens-valencia/turia-gardens",
+      sources: [
+        {
+          title: "Visit València: Turia Garden",
+          url: "https://www.visitvalencia.com/en/what-to-do-valencia/nature-in-valencia/parks-and-gardens-valencia/turia-gardens",
+          note: "Former riverbed, cycling, landmarks and public access.",
+        },
+        {
+          title: "Visit València: Green River route",
+          url: "https://www.visitvalencia.com/en/green-routes",
+          note: "The tourist board's public walking and cycling itinerary and access information, not an EA surface inspection.",
+        },
+      ],
+    },
+  ],
+  "follow-valencias-rice-from-market-to-pan": [
+    {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-10-17",
+      reviewBy: "2026-12-10",
+      accessUrl: "https://myfirstpaella.es/paella-workshop/",
+      sources: [
+        {
+          title: "My First Paella: public workshop",
+          url: "https://myfirstpaella.es/paella-workshop/",
+          note: "Morning and evening meeting points, ingredients and recipe options.",
+        },
+        {
+          title: "My First Paella: public booking",
+          url: "https://fareharbor.com/embeds/book/myfirstpaella/?full-items=yes",
+          note: "Distinct morning 3.5-hour and evening 3-hour products verified in the public booking interface.",
+        },
+        {
+          title: "Spain tourism: Russafa paella experience",
+          url: "https://www.spain.info/en/activities/valencian-paella-visit-ruzafa-market/",
+          note: "Official tourism listing with provider-supplied programme information and Sunday market closure.",
+        },
+      ],
+    },
+  ],
   "montreal-casa-del-popolo-concert": [
     {
       basis: "public_sources",
@@ -1933,25 +2271,45 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
   ],
   "watch-valencia-settle-water-in-public": [
     {
-      "basis": "public_sources",
-      "scope": "public_observation",
-      "requiresSpecialPermission": false,
-      "checkedOn": "2026-09-27",
-      "reviewBy": "2026-10-20",
-      "accessUrl": "https://tribunaldelasaguas.org/visitas-al-tribunal/",
-      "sources": [
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-11-04",
+      reviewBy: "2026-12-10",
+      accessUrl: "https://tribunaldelasaguas.org/visitas-al-tribunal/",
+      sources: [
         {
-          "title": "Tribunal de les Aigües: public visits",
-          "url": "https://tribunaldelasaguas.org/visitas-al-tribunal/",
-          "note": "Public observation rules, normal time, place and holiday exception."
+          title: "Tribunal de les Aigües: public visits",
+          url: "https://tribunaldelasaguas.org/visitas-al-tribunal/",
+          note: "The tribunal confirms the Thursday noon public sitting at the Apostles Door and explains holiday exceptions.",
         },
         {
-          "title": "UNESCO: Irrigators' tribunals",
-          "url": "https://ich.unesco.org/en/RL/irrigators-tribunals-of-the-spanish-mediterranean-coast-the-council-of-wise-men-of-the-plain-of-murcia-and-the-water-tribunal-of-the-plain-of-valencia-00171",
-          "note": "Independent heritage context for the continuing water courts."
-        }
-      ]
-    }
+          title: "UNESCO: Irrigators' tribunals",
+          url: "https://ich.unesco.org/en/RL/irrigators-tribunals-of-the-spanish-mediterranean-coast-the-council-of-wise-men-of-the-plain-of-murcia-and-the-water-tribunal-of-the-plain-of-valencia-00171",
+          note: "UNESCO documents the irrigation tribunals and their public community role.",
+        },
+      ],
+    },
+    {
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-27",
+      reviewBy: "2026-10-20",
+      accessUrl: "https://tribunaldelasaguas.org/visitas-al-tribunal/",
+      sources: [
+        {
+          title: "Tribunal de les Aigües: public visits",
+          url: "https://tribunaldelasaguas.org/visitas-al-tribunal/",
+          note: "Public observation rules, normal time, place and holiday exception.",
+        },
+        {
+          title: "UNESCO: Irrigators' tribunals",
+          url: "https://ich.unesco.org/en/RL/irrigators-tribunals-of-the-spanish-mediterranean-coast-the-council-of-wise-men-of-the-plain-of-murcia-and-the-water-tribunal-of-the-plain-of-valencia-00171",
+          note: "Independent heritage context for the continuing water courts.",
+        },
+      ],
+    },
   ],
   "leave-space-for-a-free-concourse-set": [
     {

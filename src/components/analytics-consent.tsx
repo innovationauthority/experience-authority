@@ -57,6 +57,7 @@ function safeReferrer() {
 
 export function AnalyticsConsent({ measurementId }: { measurementId: string }) {
   const pathname = usePathname();
+  const panel = useRef<HTMLElement>(null);
   const started = useRef(false);
   const [ready, setReady] = useState(false);
   const [choice, setChoice] = useState<AnalyticsConsentChoice | null>(null);
@@ -145,10 +146,56 @@ export function AnalyticsConsent({ measurementId }: { measurementId: string }) {
     }
   }
 
-  if (!ready || (choice !== null && !preferencesOpen)) return null;
+  const visible = ready && (choice === null || preferencesOpen);
+  useEffect(() => {
+    const element = panel.current;
+    if (!element || !visible) return;
+    const root = document.documentElement;
+    const resize = () => {
+      const covered = innerHeight - element.getBoundingClientRect().top;
+      root.style.setProperty(
+        "--consent-clearance",
+        `${Math.ceil(covered) + 12}px`,
+      );
+    };
+    const reveal = (event: FocusEvent) => {
+      const target = event.target;
+      if (!(target instanceof HTMLElement) || element.contains(target)) return;
+      requestAnimationFrame(() => {
+        if (document.activeElement !== target || !element.isConnected) return;
+        const bounds = target.getBoundingClientRect();
+        const consent = element.getBoundingClientRect();
+        if (
+          bounds.bottom > consent.top - 8 &&
+          bounds.left < consent.right &&
+          bounds.right > consent.left &&
+          bounds.top < innerHeight
+        ) {
+          window.scrollBy({
+            top: bounds.bottom - consent.top + 12,
+            behavior: "instant",
+          });
+        }
+      });
+    };
+    const observer = new ResizeObserver(resize);
+    observer.observe(element);
+    resize();
+    window.addEventListener("resize", resize);
+    document.addEventListener("focusin", reveal);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", resize);
+      document.removeEventListener("focusin", reveal);
+      root.style.removeProperty("--consent-clearance");
+    };
+  }, [visible]);
+
+  if (!visible) return null;
 
   return (
     <aside
+      ref={panel}
       className="analytics-consent"
       role="dialog"
       aria-labelledby="analytics-consent-title"

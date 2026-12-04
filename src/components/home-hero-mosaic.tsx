@@ -171,7 +171,11 @@ export function HomeHeroMosaic({
 
   return (
     <div className="prototype-hero-rotator">
-      <div className="prototype-hero-mosaic" key={index} aria-busy={busy}>
+      <div
+        className={`prototype-hero-mosaic${index !== initialIndex % editions.length ? " hero-story-selected" : ""}`}
+        key={index}
+        aria-busy={busy}
+      >
         {main && <HeroStory item={main} primary />}
         <div className="prototype-hero-sides" ref={sideStories}>
           {upper && <HeroStory item={upper} />}

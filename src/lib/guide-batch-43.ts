@@ -780,19 +780,19 @@ export const guideBatch43: PublicExperience[] = [
     participation:
       "Respectful public observation, not a staged tour or audience role",
     access:
-      "Go to the Apostles Door of Valencia Cathedral after checking the tribunal's current holiday notice. Ordinary observation needs no paid booking. No EA partnership is implied.",
+      "The public sitting usually starts at noon on Thursday at the Apostles Door of Valencia Cathedral. No ticket is needed. A holiday often moves it to Wednesday. Check the tribunal’s own notices before going.",
     guideReview: {
       basis: "public_sources",
       scope: "public_observation",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-10",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
       accessUrl: "https://tribunaldelasaguas.org/visitas-al-tribunal/",
       sources: [
         {
           title: "Tribunal de les Aigües: public visits",
           url: "https://tribunaldelasaguas.org/visitas-al-tribunal/",
-          note: "The tribunal confirms the Thursday noon public sitting at the Apostles Door and explains holiday exceptions.",
+          note: "The tribunal confirms the usual weekly sitting, free observation and the holiday exception.",
         },
         {
           title: "UNESCO: Irrigators' tribunals",

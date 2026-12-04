@@ -205,17 +205,30 @@ export const guideBatch15: PublicExperience[] = [
       "Supervised introductory glass lampworking in a small atelier",
     access:
       "Book directly through the artist's public workshop page. Confirm language, current price, Castello meeting point, cooling time and collection or shipping terms before arranging the rest of your day. EA receives no commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Huang Xiaozhe: Venice glass workshops",
-        url: "https://huangxiaozhe.com/workshop",
-        note: "First-party public offer for the two-hour beginner experience, participant limit, inclusions and reservation route. Longer course techniques are not promised for the introductory session.",
-      },
-      {
-        title: "Huang Xiaozhe: the artist and process",
-        url: "https://huangxiaozhe.com/about",
-        note: "Artist's account of a Venice-based glass practice, materials, shaping and cooling. Used as first-party context, not independent assessment of teaching.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
+      accessUrl: "https://huangxiaozhe.com/workshop",
+      sources: [
+        {
+          title: "Huang Xiaozhe: Venice glass workshops",
+          url: "https://huangxiaozhe.com/workshop",
+          note: "The artist's public listing describes the introductory lampworking workshop in her Castello atelier. Arrange timing and collection directly.",
+        },
+        {
+          title: "Huang Xiaozhe: the artist and process",
+          url: "https://huangxiaozhe.com/about",
+          note: "Artist's account of a Venice-based glass practice, materials, shaping and cooling. Used as first-party context, not independent assessment of teaching.",
+        },
+        {
+          title: "Homo Faber: Huang Xiaozhe’s Venice lampworking workshop",
+          url: "https://www.homofaber.com/en/experiences/murano_glass_lampworking_workshop_in_venice",
+          note: "The craft directory independently identifies the artist, location and introductory format.",
+        },
+      ],
+    },
   },
 ];

@@ -3354,8 +3354,8 @@
     "regionSlug": "lima"
   },
   "/experiences/follow-valencias-rice-from-market-to-pan": {
-    "availableFrom": "2026-10-17",
-    "reviewBy": "2026-12-10",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "spain",
     "regionSlug": "valencia"
   },
@@ -3378,8 +3378,8 @@
     "regionSlug": "kuala-lumpur"
   },
   "/experiences/cycle-valencias-former-river": {
-    "availableFrom": "2026-10-17",
-    "reviewBy": "2026-12-10",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "spain",
     "regionSlug": "valencia"
   },
@@ -3534,8 +3534,8 @@
     "regionSlug": "singapore"
   },
   "/experiences/pause-to-read-beneath-mexico-citys-suspended-shelves": {
-    "availableFrom": "2026-10-14",
-    "reviewBy": "2026-12-10",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "mexico",
     "regionSlug": "mexico-city"
   },
@@ -3756,8 +3756,8 @@
     "regionSlug": "marrakech"
   },
   "/experiences/watch-valencia-settle-water-in-public": {
-    "availableFrom": "2026-11-04",
-    "reviewBy": "2026-12-10",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "spain",
     "regionSlug": "valencia"
   },
@@ -4572,20 +4572,20 @@
     "regionSlug": "new-york-city"
   },
   "/experiences/make-pasta-until-the-sauce-makes-sense": {
-    "availableFrom": "2026-09-13",
-    "reviewBy": "2026-12-12",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "italy",
     "regionSlug": "rome"
   },
   "/experiences/ride-the-road-rome-built-to-leave-it": {
-    "availableFrom": "2026-09-13",
-    "reviewBy": "2026-12-12",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "italy",
     "regionSlug": "rome"
   },
   "/experiences/put-the-gods-back-among-the-machines": {
-    "availableFrom": "2026-09-13",
-    "reviewBy": "2026-12-12",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "italy",
     "regionSlug": "rome"
   },
@@ -4644,14 +4644,14 @@
     "regionSlug": "krakow"
   },
   "/experiences/meet-the-bay-on-its-working-hours": {
-    "availableFrom": "2026-09-13",
-    "reviewBy": "2026-12-12",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2026-12-31",
     "countrySlug": "france",
     "regionSlug": "arcachon-bay"
   },
   "/experiences/read-the-landscape-one-grain-at-a-time": {
-    "availableFrom": "2026-09-13",
-    "reviewBy": "2026-12-12",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "france",
     "regionSlug": "arcachon-bay"
   },
@@ -4686,8 +4686,8 @@
     "regionSlug": "kyoto"
   },
   "/experiences/draw-a-small-shape-in-flame": {
-    "availableFrom": "2026-09-13",
-    "reviewBy": "2026-12-12",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "italy",
     "regionSlug": "venice"
   },
@@ -4698,8 +4698,8 @@
     "regionSlug": "istanbul"
   },
   "/experiences/hear-the-arena-answer-back": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2026-12-31",
     "countrySlug": "mexico",
     "regionSlug": "mexico-city"
   },
@@ -4764,8 +4764,8 @@
     "regionSlug": "istanbul"
   },
   "/experiences/ride-the-avenue-when-the-cars-step-aside": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2026-12-31",
     "countrySlug": "mexico",
     "regionSlug": "mexico-city"
   },
@@ -4956,8 +4956,8 @@
     "regionSlug": "istanbul"
   },
   "/experiences/mexico-city-grown-on-water": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "mexico",
     "regionSlug": "xochimilco"
   },
@@ -4992,8 +4992,8 @@
     "regionSlug": "tampere"
   },
   "/experiences/venice-through-an-oar": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-20",
     "countrySlug": "italy",
     "regionSlug": "venice"
   },

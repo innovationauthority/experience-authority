@@ -1,6 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { emptyTrip, sanitizeTrip, tripText } from "../src/lib/trip";
+import {
+  emptyTrip,
+  sanitizeTrip,
+  tripText,
+  sharedTripFragment,
+  readSharedTrip,
+} from "../src/lib/trip";
 import { publicGuides } from "../src/lib/public-guides";
 
 test("trip data is bounded and retains safe local references independently of publication", () => {
@@ -54,4 +60,17 @@ test("planning status is visitor controlled, allowlisted and private when sharin
   assert.ok(
     tripText(trip, publicGuides, true).includes("I have arranged this"),
   );
+});
+
+test("shared plan links encode only bounded day and guide references", () => {
+  const id = publicGuides[0].id;
+  const fragment = sharedTripFragment([
+    { id, day: 2, note: "PRIVATE", stage: "arranged" },
+  ]);
+  assert.equal(fragment, `2:${id}`);
+  assert.deepEqual(
+    readSharedTrip(`#${fragment},1:${id},100:other,1:../private,0:zero`),
+    [{ id, day: 2, note: "" }],
+  );
+  assert.deepEqual(readSharedTrip("x".repeat(17001)), []);
 });

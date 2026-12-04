@@ -15,7 +15,7 @@ import { CityChapterSection } from "@/components/city-chapter";
 import { getExperiences } from "@/lib/data";
 import { availableDiscoveries, editionDate } from "@/lib/daily-discovery";
 import { resolveCityChapters } from "@/lib/city-chapters";
-import { connectedExperiences } from "@/lib/catalog";
+import { connectedExperiences, regionDisplayName } from "@/lib/catalog";
 import { guideMediaFor } from "@/lib/media";
 import { pageMetadata, SITE_ORIGIN, canonicalUrl } from "@/lib/seo";
 
@@ -79,7 +79,12 @@ export default async function Today({ searchParams }: Props) {
       <PageIntro
         eyebrow={`${current.date === today ? "Daily discovery" : "From the discovery archive"} / ${editionDate(current.date)}`}
         title={current.title}
-      />
+      >
+        <p>
+          {regionDisplayName(item.countrySlug, item.regionSlug, item.place)} ·{" "}
+          {item.title}
+        </p>
+      </PageIntro>
       <article className="daily-feature">
         <div className="daily-photo">
           <DailyGuideLink

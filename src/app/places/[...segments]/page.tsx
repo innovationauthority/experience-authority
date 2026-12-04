@@ -120,14 +120,10 @@ export default async function Place({ params }: Props) {
           (edit.regions.includes(region) || edit.chapter === area?.slug),
       )
     : [];
-  const openingItem = items[0];
-  const openingMedia =
-    region &&
-    !openingChapter &&
-    !localEdits.length &&
-    items.length > 1 &&
-    openingItem &&
-    guideMediaFor(openingItem.id);
+  const openingItem =
+    openingChapter?.stops.find(({ item }) => guideMediaFor(item.id))?.item ||
+    items[0];
+  const openingMedia = region && openingItem && guideMediaFor(openingItem.id);
   return (
     <div className="wrap page-section destination-page">
       <StructuredData
@@ -159,7 +155,7 @@ export default async function Place({ params }: Props) {
             {localEdits.length
               ? `Choose your version of ${placeName}: ${localEdits.length} editorial starting points, with ${items.length} experiences to explore by interest. Pick an anchor, find a contrast and make the days your own.`
               : openingChapter
-                ? openingChapter.intro
+                ? openingChapter.intro.split(/(?<=[.!?])\s+/)[0]
                 : region
                   ? `Explore ${placeName} through ${items.length === 1 ? "a locally rooted experience" : "locally rooted experiences"}, with practical details and sources to help you plan.`
                   : place.intro}
@@ -178,13 +174,11 @@ export default async function Place({ params }: Props) {
                 sizes="(max-width: 700px) 100vw, 50vw"
               />
             </Link>
-            <figcaption>
-              <Link href={`/experiences/${openingItem.slug}`}>
-                {openingItem.title} ↗
-              </Link>
-            </figcaption>
             <ImageCredit media={openingMedia} />
           </figure>
+        )}
+        {openingChapter && localEdits.length === 0 && (
+          <ChapterPreview chapter={openingChapter} />
         )}
       </div>
       {place.image && (
@@ -257,11 +251,7 @@ export default async function Place({ params }: Props) {
           </nav>
         </details>
       )}
-      {localEdits.length > 0 ? (
-        <CityEdits edits={localEdits} />
-      ) : (
-        openingChapter && <ChapterPreview chapter={openingChapter} />
-      )}
+      {localEdits.length > 0 && <CityEdits edits={localEdits} />}
       {!openingChapter && chapters.length > 0 && (
         <nav className="chapter-jumps" aria-label="Local planning ideas">
           {chapters.map((chapter) => (

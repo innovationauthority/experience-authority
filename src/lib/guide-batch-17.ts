@@ -46,23 +46,33 @@ export const guideBatch17: PublicExperience[] = [
       "Hosted observation of oyster farming, with a published tasting",
     access:
       "Book the oyster-farming outing through the official page's central reservation service. Confirm the exact port, departure and return window, current terms and access needs. Departure follows the tide, not a fixed daily tourist schedule. Weather, vessel problems or seasonal work can cancel the outing. This is not the separate professional fishing trip. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Arcachon Destination: oyster-farming outings and reservations",
-        url: "https://www.arcachon.com/tourisme/je-decouvre/les-incontournables-du-bassin/le-pescatourisme/",
-        note: "Official tourism page distinguishes oyster-farming trips from fishing trips, links the 2026 brochure and gives the current oyster reservation route.",
-      },
-      {
-        title: "Arcachon Bay: June 2026 professional outing brochure (PDF)",
-        url: "https://www.arcachon.com/app/uploads/arcachon/2026/05/Plaquette_4volets_pescatourisme_2026-DG-OK-1.pdf",
-        note: "Four-page brochure visually checked. The oyster column specifies three to six hours and tasting. The roster separates departure ports and languages. Reservation and cancellation conditions are explicit.",
-      },
-      {
-        title: "Regional shellfish committee: get on board",
-        url: "https://huitres-arcachon-capferret.fr/en/get-on-board/",
-        note: "First-party explanation of accompanying a professional to the oyster beds and the relationship between ports, channels and the tide. Not an EA assessment of sustainability or product quality.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2026-12-31",
+      accessUrl:
+        "https://www.arcachon.com/tourisme/je-decouvre/les-incontournables-du-bassin/le-pescatourisme/",
+      sources: [
+        {
+          title:
+            "Arcachon Destination: oyster-farming outings and reservations",
+          url: "https://www.arcachon.com/tourisme/je-decouvre/les-incontournables-du-bassin/le-pescatourisme/",
+          note: "The tourism office publishes a distinct booking route for the oyster-farming outing. Confirm the season, tide and departure port with the reservation service.",
+        },
+        {
+          title: "Arcachon Bay: June 2026 professional outing brochure (PDF)",
+          url: "https://www.arcachon.com/app/uploads/arcachon/2026/05/Plaquette_4volets_pescatourisme_2026-DG-OK-1.pdf",
+          note: "Four-page brochure visually checked. The oyster column specifies three to six hours and tasting. The roster separates departure ports and languages. Reservation and cancellation conditions are explicit.",
+        },
+        {
+          title: "Regional shellfish committee: get on board",
+          url: "https://huitres-arcachon-capferret.fr/en/get-on-board/",
+          note: "First-party explanation of accompanying a professional to the oyster beds and the relationship between ports, channels and the tide. Not an EA assessment of sustainability or product quality.",
+        },
+      ],
+    },
   },
   {
     id: "arcachon-dune-du-pilat",
@@ -95,28 +105,36 @@ export const guideBatch17: PublicExperience[] = [
     participation:
       "Independent walking and landscape observation within authorised public areas",
     access:
-      "Use the official visitor page for current access notices, transport, parking and seasonal stair information. Confirm the conditions before travelling. The reception area's discovery facilities offer an alternative if you cannot climb, but not an equivalent summit view. Guided activities require their own reservation. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Grand Site Dune du Pilat: prepare your visit",
-        url: "https://ladunedupilat.com/en/preparation/visit-advice/",
-        note: "Site-manager advice on arrival, crowding, weather, heat, water and the physical demands of walking in sand.",
-      },
-      {
-        title: "Grand Site Dune du Pilat: how the dune moves",
-        url: "https://ladunedupilat.com/je-decouvre/grand-site/la-dune-du-pilat/",
-        note: "Official explanation of formation and ongoing wind-driven inland movement. No fixed height or annual movement rate is implied by this guide.",
-      },
-      {
-        title: "Grand Site Dune du Pilat: current regulations",
-        url: "https://ladunedupilat.com/en/preparation/regulation/",
-        note: "Manager's published restrictions, current closure orders, fire and habitat protection, recreational drone ban and separate Banc d'Arguin reserve rules.",
-      },
-      {
-        title: "Grand Site Dune du Pilat: accessibility",
-        url: "https://ladunedupilat.com/en/preparation/accessibility-for-all/",
-        note: "Distinguishes the accessible reception and interpretation facilities from the inaccessible summit and seasonal stair access.",
-      },
-    ]),
+      "Check access notices, transport and weather before travelling. The site normally installs the dune staircase from April to November. In winter, plan for sand and a steep slope. The reception area offers accessible exhibitions and the site lists separate viewpoints.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
+      accessUrl: "https://ladunedupilat.com/en/preparation/visit-advice/",
+      sources: [
+        {
+          title: "Grand Site Dune du Pilat: prepare your visit",
+          url: "https://ladunedupilat.com/en/preparation/visit-advice/",
+          note: "Site-manager advice on arrival, crowding, weather, heat, water and the physical demands of walking in sand.",
+        },
+        {
+          title: "Grand Site Dune du Pilat: how the dune moves",
+          url: "https://ladunedupilat.com/je-decouvre/grand-site/la-dune-du-pilat/",
+          note: "Official explanation of formation and ongoing wind-driven inland movement. No fixed height or annual movement rate is implied by this guide.",
+        },
+        {
+          title: "Grand Site Dune du Pilat: current regulations",
+          url: "https://ladunedupilat.com/en/preparation/regulation/",
+          note: "Manager's published restrictions, current closure orders, fire and habitat protection, recreational drone ban and separate Banc d'Arguin reserve rules.",
+        },
+        {
+          title: "Grand Site Dune du Pilat: accessibility",
+          url: "https://ladunedupilat.com/en/preparation/accessibility-for-all/",
+          note: "The site describes the seasonal staircase, accessible reception area and alternative viewpoints.",
+        },
+      ],
+    },
   },
 ];

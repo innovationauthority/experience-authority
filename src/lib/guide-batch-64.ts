@@ -1134,14 +1134,14 @@ const drafts = [
       "The room hosts local and visiting musicians. Give yourself time to listen to how a group moves from the tune into improvisation.",
     responsibility:
       "Confirm the current booking method, show date and arrival time directly with the club.",
-    duration: "Confirm times for the chosen show",
+    duration: "Evening. Doors at 20:30, music from 21:30. Check your date.",
     participation: "Reserved live jazz",
     shift: "Pay attention to the detail you would otherwise pass by.",
     humanReturn: "Hear a live jazz set from a shared table in Galata.",
     evidence:
       "The linked public sources describe the format and access. EA has not visited or verified the experience on site.",
     access:
-      "Use the current direct phone/email reservation route. The provider says online ticket sales ended on 24 September.",
+      "Reserve directly by phone or email. The club says it holds reservations until 21:15 and most tables are shared.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",

@@ -300,20 +300,20 @@ export const guideBatch13: PublicExperience[] = [
     participation:
       "Independent cycling, walking, running or skating on the published car-free route",
     access:
-      "Free public route on most Sundays. Check the official weekly map and exceptions before leaving. Bicycle availability is not guaranteed. EA does not organise the ride.",
+      "The mobility secretariat lists the free outing from 08:00 to 14:00 on Sundays except the last Sunday of the month. Check the weekly map and event changes before leaving. Arrange your own bicycle if you want to ride.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2026-12-31",
       accessUrl:
-        "https://semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
+        "https://www.semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
       sources: [
         {
           title: "Mexico City Mobility Secretariat: Muévete en Bici",
-          url: "https://semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
-          note: "Official current schedule, weekly route link, eligible non-motorised modes and programme information. The route and exceptions must be checked again before use.",
+          url: "https://www.semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
+          note: "The mobility secretariat confirms the Sunday window, the last-Sunday exception and the weekly route notice.",
         },
         {
           title: "Mexico City government: Sunday ride participation record",

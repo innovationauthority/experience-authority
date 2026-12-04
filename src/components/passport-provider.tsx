@@ -166,9 +166,11 @@ export function PassportProvider({
 export function ExperienceActions({
   item,
   compact = false,
+  guidePrimary = false,
 }: {
   item: Pick<PublicExperience, "id" | "title">;
   compact?: boolean;
+  guidePrimary?: boolean;
 }) {
   const { data, ready, setStage, toggleCompare } = usePassport();
   const saved = Boolean(data.saved[item.id]);
@@ -193,7 +195,7 @@ export function ExperienceActions({
         />
         {!compact && (saved ? "Saved to Passport" : "Save to Passport")}
       </button>
-      {!compact && (
+      {!compact && !guidePrimary && (
         <button
           disabled={!ready}
           className="button button-outline"
@@ -209,7 +211,7 @@ export function ExperienceActions({
           className="text-link"
           href={`/plan?add=${encodeURIComponent(item.id)}`}
         >
-          Plan this experience ↗
+          {guidePrimary ? "Add to a day →" : "Plan this experience →"}
         </Link>
       )}
     </div>

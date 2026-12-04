@@ -84,19 +84,19 @@ const guideBatch03Candidates: PublicExperience[] = [
     duration: "About five hours including the advertised return transport",
     participation: "Guided boat, breakfast and chinampa activities",
     access:
-      "Publicly bookable paid programme with a stated minimum of five participants. English interpretation is listed on request. Check the current departure, price, inclusions and cancellation terms directly. EA does not arrange the booking.",
+      "The operator lists dawn departures on Thursdays and Sundays and a later Saturday format. The published group range is five to twenty. Request English interpretation when booking and review the minimum-group and cancellation terms before paying.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-20",
       accessUrl: "https://www.kalmekak.mx/recorridos",
       sources: [
         {
           title: "Kalmekak: agrotourism programme in Xochimilco",
           url: "https://www.kalmekak.mx/recorridos",
-          note: "First-party itinerary, schedule, duration, group threshold, transport and reservation terms. Promotional quality and impact claims are not treated as EA findings.",
+          note: "The itinerary confirms the five-hour outing, departure formats, group minimum and interpretation on request.",
         },
         {
           title: "Xochimilco borough: tourism and the chinampa landscape",
