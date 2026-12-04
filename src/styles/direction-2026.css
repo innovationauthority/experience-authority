@@ -1573,14 +1573,18 @@ h3,
 
   .guide-section-nav {
     gap: 0 18px;
-    overflow-x: auto;
-    flex-wrap: nowrap;
-    scrollbar-width: none;
+    flex-wrap: wrap;
   }
 
   .guide-section-nav a {
-    flex: 0 0 auto;
+    min-width: 0;
     font-size: 13px;
+  }
+
+  .chapter-jumps > .text-link {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .experience-page .story-section h2 {

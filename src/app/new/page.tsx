@@ -1,10 +1,12 @@
 import Link from "next/link";
-import { PageIntro } from "@/components/editorial";
+import { ExperienceCard, PageIntro } from "@/components/editorial";
 import { getExperiences } from "@/lib/data";
 import { publishedReleases } from "@/lib/releases";
-import { pageMetadata } from "@/lib/seo";
+import { isDiscoverable, pageMetadata } from "@/lib/seo";
 import { toCardExperience } from "@/lib/catalog-projections";
 import { NewGuideBrowser } from "@/components/new-guide-browser";
+import { editionDate } from "@/lib/daily-discovery";
+import { firstVerifiedOn } from "@/lib/guide-review-history";
 
 const spotlightOrder = [
   "watch-rio-build-the-parade-before-carnaval",
@@ -39,6 +41,24 @@ export default function NewGuides() {
   const entries = releases.flatMap((release) =>
     orderRelease(release.guides).map((item) => ({ item, date: release.date })),
   );
+  const recentFrom = new Date(Date.parse(today) - 14 * 86_400_000)
+    .toISOString()
+    .slice(0, 10);
+  const recentlyChecked = new Map<string, (typeof experiences)[number]>();
+  const reviewed = experiences
+    .filter((item) => item.guideReview && isDiscoverable(item))
+    .sort((a, b) =>
+      b.guideReview!.checkedOn.localeCompare(a.guideReview!.checkedOn),
+    );
+  for (const item of reviewed) {
+    const checkedOn = item.guideReview!.checkedOn;
+    if (checkedOn < recentFrom) break;
+    const place = `${item.countrySlug}/${item.regionSlug}`;
+    if (firstVerifiedOn(item) < checkedOn && !recentlyChecked.has(place)) {
+      recentlyChecked.set(place, item);
+    }
+    if (recentlyChecked.size === 3) break;
+  }
   return (
     <div className="wrap page-section new-guides-page">
       <PageIntro eyebrow="Fresh ways into a place" title="New discoveries.">
@@ -48,6 +68,14 @@ export default function NewGuides() {
           <Link className="text-link" href="/today">
             Daily discovery ↗
           </Link>
+          {recentlyChecked.size > 0 && (
+            <>
+              {" · "}
+              <a className="text-link" href="#recently-checked">
+                Recently checked ↓
+              </a>
+            </>
+          )}
         </p>
       </PageIntro>
       <NewGuideBrowser
@@ -70,6 +98,33 @@ export default function NewGuides() {
       <Link href="/explore" className="text-link">
         Browse all guides ↗
       </Link>
+      {recentlyChecked.size > 0 && (
+        <section
+          className="section"
+          id="recently-checked"
+          aria-labelledby="recently-checked-heading"
+        >
+          <div className="section-heading">
+            <h2 id="recently-checked-heading">Recently checked</h2>
+          </div>
+          <p className="section-note">
+            Existing guides with fresh checks on access and practical details.
+          </p>
+          <div className="experience-grid">
+            {[...recentlyChecked.values()].map((item) => (
+              <div key={item.id}>
+                <p className="eyebrow">
+                  Sources checked{" "}
+                  <time dateTime={item.guideReview!.checkedOn}>
+                    {editionDate(item.guideReview!.checkedOn)}
+                  </time>
+                </p>
+                <ExperienceCard item={item} />
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

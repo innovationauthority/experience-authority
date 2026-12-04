@@ -33,19 +33,19 @@ export const guideBatch11: PublicExperience[] = [
     participation:
       "Guided public beginner workshop using brushes, dye and a chosen stencil",
     access:
-      "Advance reservation through the studio's public workshop form. A submitted form is not a promise of availability. EA does not book or receive commission.",
+      "Request a place through the studio’s public workshop form. A submitted form does not confirm availability. The studio lists a 1 to 3 January closure.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://www.marumasu-nishimuraya.co.jp/en/contact",
       sources: [
         {
           title: "Marumasu Nishimuraya: Kyo-Yuzen Beginner's Course",
           url: "https://www.marumasu-nishimuraya.co.jp/en/private",
-          note: "Current first-party course description with Surikomi Yuzen method, 60 to 90-minute duration, item choices, hours, prices and take-home or later-assembly conditions.",
+          note: "The studio lists the workshop formats, item-specific durations, visitor hours and New Year closure.",
         },
         {
           title: "Marumasu Nishimuraya: workshop reservation form",
@@ -96,8 +96,8 @@ export const guideBatch11: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://kctp.net/en/tour/booking",
       sources: [
         {

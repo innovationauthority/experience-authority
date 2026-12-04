@@ -243,27 +243,28 @@ export const guideBatch13: PublicExperience[] = [
     evidence:
       "Şehir Hatları currently publishes urban ferry timetables and identifies itself as an Istanbul Metropolitan Municipality company providing public sea transport. EA has not taken or assessed a current sailing. The licensed photograph shows a named Şehir Hatları passenger ferry on the Bosphorus at sunset. It does not promise that light, route, vessel, crowd level or an EA visit.",
     duration:
-      "One current urban crossing. Duration varies by route, stops and operating conditions",
+      "Allow roughly 20 to 30 minutes on the ferry from Kadıköy to Karaköy or Eminönü, plus waiting and boarding.",
     participation: "Independent journey on an ordinary public passenger ferry",
     access:
-      "Public transport subject to the current timetable, tariff, pier access and service changes. EA does not sell tickets or receive commission.",
+      "Take a public Şehir Hatları ferry. Check the current Kadıköy, Karaköy and Eminönü timetable for departures serving your pier. Weekend, holiday and weather changes can affect service.",
     guideReview: {
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
-      accessUrl: "https://sehirhatlari.istanbul/en/timetables",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-02-15",
+      accessUrl:
+        "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-karakoy-eminonu-163/",
       sources: [
         {
-          title: "Şehir Hatları: current timetables",
-          url: "https://sehirhatlari.istanbul/en/timetables",
-          note: "Official route and timetable finder for current inner-city, Bosphorus, Golden Horn and island services. Times and operations can change.",
+          title: "Şehir Hatları: Kadıköy, Karaköy and Eminönü timetable",
+          url: "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-karakoy-eminonu-163/",
+          note: "The city operator lists each stop and distinguishes departures with weekend or holiday restrictions.",
         },
         {
-          title: "Şehir Hatları: about the public ferry company",
-          url: "https://sehirhatlari.istanbul/en/corporate/about-us-215",
-          note: "Official company context for municipal ownership, public sea transport, piers, ferries and passenger scale. It is not an independent service review.",
+          title: "Şehir Hatları: winter timetable notice",
+          url: "https://sehirhatlari.istanbul/tr/duyurular/sehir-hatlari-kis-tarifesine-geciyor-3788",
+          note: "The winter timetable applies from 7 September 2026 to 27 June 2027, subject to individual service changes.",
         },
       ],
     },

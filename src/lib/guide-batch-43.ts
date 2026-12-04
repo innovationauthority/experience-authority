@@ -433,9 +433,9 @@ export const guideBatch43: PublicExperience[] = [
     responsibility:
       "Choose the guided kayak option rather than an unaccompanied rental. The operator's current pages differ on tour length, so confirm the exact slot, price, guide, language, age rules and cancellation terms before paying. Children have separate supervision requirements. A buoyancy aid does not make water activity risk-free. Check weather and water conditions, keep the safety briefing, and expect that you may get wet.",
     evidence:
-      "Kayak Sevilla's current public booking page advertises a guided classic route, equipment and an online enquiry-to-payment flow. Its contact page supplies the launch area. The site's 90-minute and two-hour descriptions conflict, so this guide gives no fixed duration. EA has not paddled or assessed its safety. The licensed contextual river photograph is not identified as this operator's group.",
+      "The operator lists a two-hour classic route with equipment and instruction. The contact page gives the launch area. EA has not paddled this route or assessed its safety. The licensed river photograph shows context.",
     duration:
-      "Confirm the exact guided slot, currently described inconsistently as about 90 minutes or two hours",
+      "About two hours for the classic guided route, including instruction.",
     participation: "Guided kayak paddling after a land briefing",
     access:
       "Use the operator's current tour form and confirm the meeting point beside Pabellón de la Navegación in Jardín Americano. No EA booking or partnership is implied.",
@@ -443,14 +443,14 @@ export const guideBatch43: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-04",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://kayaksevilla.com/",
       sources: [
         {
           title: "Kayak Sevilla: guided city tour",
           url: "https://kayaksevilla.com/",
-          note: "The Seville operator lists the public guided kayak tour and practical starting information.",
+          note: "The operator lists the two-hour classic route, equipment and booking process. The extended and sunset options have separate timings.",
         },
         {
           title: "Kayak Sevilla: contact and launch",

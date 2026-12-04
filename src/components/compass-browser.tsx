@@ -17,7 +17,7 @@ import {
   type FinderQuery,
 } from "@/lib/experience-finder";
 import { trackEaEvent } from "@/lib/analytics";
-import { SurpriseDiscovery, type SurpriseItem } from "./surprise-discovery";
+import { SurpriseDiscovery, type SurpriseDetails } from "./surprise-discovery";
 import type { CardExperience } from "@/lib/catalog-projections";
 import { ExperienceCardView } from "./experience-card";
 
@@ -45,11 +45,11 @@ const resultsPageSize = 18;
 export function CompassBrowser({
   items,
   initialQuery,
-  surpriseItems = [],
+  surpriseDetails,
 }: {
   items: CardExperience[];
   initialQuery: FinderQuery;
-  surpriseItems?: SurpriseItem[];
+  surpriseDetails: Record<string, SurpriseDetails>;
 }) {
   const [query, setQuery] = useState(initialQuery);
   const [hydrated, setHydrated] = useState(false);
@@ -96,10 +96,12 @@ export function CompassBrowser({
   );
   const visibleMatches = matches.slice(0, visibleCount);
   const surprise = query.surprise === "1";
-  const surpriseMatches = matches.flatMap(({ item, index }) => {
-    const choice = surpriseItems.find((entry) => entry.slug === item.slug);
-    return choice ? [{ choice, item, index }] : [];
-  });
+  const surpriseMatches = surprise
+    ? matches.flatMap(({ item, index }) => {
+        const details = surpriseDetails[item.id];
+        return details ? [{ item, index, details }] : [];
+      })
+    : [];
   useEffect(() => {
     setVisibleCount(resultsPageSize);
   }, [
@@ -383,18 +385,9 @@ export function CompassBrowser({
       {surprise ? (
         <SurpriseDiscovery
           key={JSON.stringify({ ...query, view: "" })}
-          items={surpriseMatches.map(({ choice }) => choice)}
+          matches={surpriseMatches}
           returnTo={returnTo}
-        >
-          {surpriseMatches.map(({ item, index }) => (
-            <ExperienceCardView
-              key={item.id}
-              item={item}
-              index={index}
-              returnTo={returnTo}
-            />
-          ))}
-        </SurpriseDiscovery>
+        />
       ) : matches.length ? (
         <div
           className={`experience-grid ${query.view === "list" ? "list-view" : ""}`}

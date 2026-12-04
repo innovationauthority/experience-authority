@@ -84,7 +84,7 @@ export const guideBatch09: PublicExperience[] = [
     evidence:
       "The theatre's official site describes the form, venue and public performance schedule. Its linked e-ticket system provides a normal public purchase route, while the current delivery and cancellation policies explain e-ticket entry and the no-cancellation condition after successful payment. EA has not attended, assessed sightlines or reviewed a current programme. The photograph depicts a Thang Long Water Puppet Theatre performance in Hanoi in 2002, not the current production or an EA visit.",
     duration:
-      "Programme-specific. Check the current performance listing before purchase",
+      "50 minutes for the theatre’s listed programme. Check your selected performance.",
     participation: "Seated public performance with live music",
     access:
       "Public paid e-ticket through the theatre's official booking portal, subject to the current seat calendar and terms. EA does not book or receive commission.",
@@ -92,14 +92,14 @@ export const guideBatch09: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-02-15",
       accessUrl: "https://www.nhahatmuaroithanglong.com.vn/",
       sources: [
         {
           title: "Thang Long Water Puppet Theatre: ticket booking",
           url: "https://nhahatmuaroithanglong.vn/en/ticket-book/",
-          note: "Official theatre description of the public performance, water stage, bamboo control rods, concealed puppeteers, live instruments and Hoan Kiem location.",
+          note: "The theatre lists the Hoàn Kiếm address, booking calendar and 50-minute programme.",
         },
         {
           title: "Thang Long Water Puppet Theatre: official e-ticket site",

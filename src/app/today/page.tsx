@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { RevealList } from "@/components/reveal-list";
+import { DailyGuideLink } from "@/components/daily-guide-link";
 import { notFound } from "next/navigation";
 import {
   Photo,
@@ -78,18 +79,17 @@ export default async function Today({ searchParams }: Props) {
       <PageIntro
         eyebrow={`${current.date === today ? "Daily discovery" : "From the discovery archive"} / ${editionDate(current.date)}`}
         title={current.title}
-      >
-        <p>One experience. A different way to see it. A practical next step.</p>
-      </PageIntro>
+      />
       <article className="daily-feature">
         <div className="daily-photo">
-          <Link
+          <DailyGuideLink
             className="daily-photo-link"
-            href={`/experiences/${item.slug}`}
+            guideSlug={item.slug}
+            entry="photograph"
             aria-label={`Read ${item.title}`}
           >
             <Photo src={item.image!} alt={item.imageAlt} priority />
-          </Link>
+          </DailyGuideLink>
           <ImageCredit media={media} />
         </div>
         <div className="daily-story">
@@ -101,9 +101,13 @@ export default async function Today({ searchParams }: Props) {
             <h2>One thing to notice</h2>
             <p>{current.notice}</p>
           </div>
-          <Link className="text-link" href={`/experiences/${item.slug}`}>
-            Read the guide and practical details ↗
-          </Link>
+          <DailyGuideLink
+            className="button button-dark daily-guide-action"
+            guideSlug={item.slug}
+            entry="guide_link"
+          >
+            Read the guide ↗
+          </DailyGuideLink>
           <ExperienceActions item={item} />
         </div>
       </article>
@@ -143,12 +147,10 @@ export default async function Today({ searchParams }: Props) {
           eyebrow="Keep the thread"
           title="The discoveries so far."
           href="/new"
-          link="See genuinely new guides"
+          link="See newly published guides"
         />
         <p id="archive-title" className="section-note">
-          Dated editorial angles on our published guides, not a claim of a new
-          review every day. Editions change at midnight UTC. Earlier ideas
-          remain here to revisit and share.
+          Explore earlier discoveries and share the ones you want to keep.
         </p>
         {previous.length ? (
           <RevealList

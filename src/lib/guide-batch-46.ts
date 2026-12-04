@@ -90,23 +90,31 @@ export const guideBatch46: PublicExperience[] = [
     participation: "Instructed preparation followed by a shared meal",
     access:
       "Request the Peruvian Classics class directly from SkyKitchen and confirm the Miraflores meeting address, date and party size. Read cancellation terms before paying. No market tour, transport or EA reservation is included.",
-    guideReview: review("public_programme", [
-      {
-        title: "SkyKitchen: classes and menus",
-        url: "https://skykitchen.pe/",
-        note: "Peruvian Classics menu, duration, languages and separate add-ons.",
-      },
-      {
-        title: "SkyKitchen: class descriptions",
-        url: "https://skykitchen.pe/classes/",
-        note: "Programme distinctions, not an independent restaurant review.",
-      },
-      {
-        title: "SkyKitchen: reservation conditions",
-        url: "https://skykitchen.pe/contact/",
-        note: "Session times, minimum numbers and advance confirmation.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://skykitchen.pe/",
+      sources: [
+        {
+          title: "SkyKitchen: classes and menus",
+          url: "https://skykitchen.pe/",
+          note: "Peruvian Classics menu, duration, languages and separate add-ons.",
+        },
+        {
+          title: "SkyKitchen: class descriptions",
+          url: "https://skykitchen.pe/classes/",
+          note: "Programme distinctions, not an independent restaurant review.",
+        },
+        {
+          title: "SkyKitchen: reservation conditions",
+          url: "https://skykitchen.pe/contact/",
+          note: "Session times, minimum numbers and advance confirmation.",
+        },
+      ],
+    },
   },
   {
     id: "valencia-my-first-paella",

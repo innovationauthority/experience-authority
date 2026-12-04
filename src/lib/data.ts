@@ -4,7 +4,11 @@ import {
   regionsForCountry,
   type PublicExperience,
 } from "./catalog";
-import { isDemoEnabled, toPublicExperience } from "./publication";
+import {
+  canPublishGuide,
+  isDemoEnabled,
+  toPublicExperience,
+} from "./publication";
 import { publicGuides } from "./public-guides";
 
 export const demoMode = isDemoEnabled(process.env);
@@ -197,6 +201,25 @@ export function getExperiences(): PublicExperience[] {
 }
 export function getExperience(slug: string) {
   return getExperiences().find((p) => p.slug === slug);
+}
+export function getExpiredGuideLocation(slug: string) {
+  if (demoMode) return undefined;
+  const guide = publicGuides.find((item) => item.slug === slug);
+  const review = guide?.guideReview;
+  const today = new Date().toISOString().slice(0, 10);
+  if (
+    !guide ||
+    !review ||
+    review.reviewBy >= today ||
+    !canPublishGuide(guide, review.reviewBy)
+  ) {
+    return undefined;
+  }
+  return {
+    country: guide.country,
+    countrySlug: guide.countrySlug,
+    regionSlug: guide.regionSlug,
+  };
 }
 export function getTerritories() {
   const items = getExperiences();

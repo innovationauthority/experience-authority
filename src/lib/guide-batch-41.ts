@@ -351,8 +351,8 @@ export const guideBatch41: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-04",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://manlysurfschool.com/lessons/adult-group-lesson/",
       sources: [
         {
@@ -449,14 +449,14 @@ export const guideBatch41: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-04",
-      accessUrl: "https://buenosairesbiketours.com/book-now/",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://buenosairesbiketours.com/tours/",
       sources: [
         {
           title: "BA Bikes: South Circuit booking",
-          url: "https://buenosairesbiketours.com/book-now/",
-          note: "Operator currently lists the South Circuit and its booking path.",
+          url: "https://buenosairesbiketours.com/tours/",
+          note: "The operator lists the daily South Circuit of about three and a half hours. Choose that circuit and confirm the current meeting point.",
         },
         {
           title: "BA Bikes: practical questions",
@@ -682,20 +682,20 @@ export const guideBatch41: PublicExperience[] = [
     participation:
       "Public outdoor swimming within the venue's rules. Not a lesson, cold-water induction or guaranteed sauna session",
     access:
-      "Use the City of London’s page for current public sessions, booking and water temperature. Payments are cashless. Check the opening status before setting out. No EA reservation.",
+      "Check the City of London page for shorter winter hours, current water temperature and closures. When summer booking is off, pay by card on arrival. No EA reservation.",
     guideReview: {
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-04",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-02-15",
       accessUrl:
         "https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/parliament-hill-lido",
       sources: [
         {
           title: "City of London: Parliament Hill Lido",
           url: "https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/parliament-hill-lido",
-          note: "The City of London confirms year-round operation, seasonal sessions, cashless payment and possible short-notice closures.",
+          note: "The City of London lists seasonal hours, walk-in access outside the summer booking system, cashless payments and accessibility information.",
         },
         {
           title: "Parliament Hill Lido Users' Group",
@@ -787,7 +787,7 @@ export const guideBatch41: PublicExperience[] = [
       scope: "public_programme",
       requiresSpecialPermission: false,
       checkedOn: "2026-11-04",
-      reviewBy: "2026-12-04",
+      reviewBy: "2026-12-03",
       accessUrl: "https://www.royalgrandpalace.th/en/attraction/khon",
       sources: [
         {
@@ -839,8 +839,8 @@ export const guideBatch41: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-04",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://www.preservationhall.com/calendar/",
       sources: [
         {

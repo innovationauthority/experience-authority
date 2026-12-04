@@ -317,8 +317,8 @@ export const guideBatch42: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-04",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://www.wetlandssafari.nl/nl/english/2025-2/",
       sources: [
         {
@@ -421,8 +421,8 @@ export const guideBatch42: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-04",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://kayakadventures.capetown/cape-town-kayaking",
       sources: [
         {
@@ -759,8 +759,8 @@ export const guideBatch42: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-04",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://www.sloansglasgow.co.uk/ceilidh",
       sources: [
         {

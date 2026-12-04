@@ -43,7 +43,7 @@ export const timeFits = [
   { value: "half-day", label: "A morning or afternoon" },
   { value: "full-day", label: "Most of the day" },
   { value: "own-pace", label: "At my own pace" },
-  { value: "calendar", label: "Let the calendar decide" },
+  { value: "calendar", label: "Check programme dates" },
   { value: "overnight", label: "Stay the night" },
 ] as const;
 type Mode = (typeof participationModes)[number]["value"];

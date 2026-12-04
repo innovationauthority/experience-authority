@@ -45,18 +45,26 @@ export const guideBatch22: PublicExperience[] = [
     participation: "Hands-on bagel making, baking and a shared meal",
     access:
       "Use BagelUp's public class schedule and its live booking route. Check the exact location because the main site describes the format but does not establish one permanent public-class address. Confirm price, inclusions, cancellation terms, age guidance and dietary arrangements before paying. Private experiences are a different offer. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "BagelUp: public classes and current format",
-        url: "https://www.bagelup.com/",
-        note: "First-party description of weekend public classes, hands-on rolling, boiling and baking, the meal, take-home bagels and the current booking route.",
-      },
-      {
-        title: "BagelUp: company and bagel-culture context",
-        url: "https://www.bagelup.com/story",
-        note: "The company's own account of its founders, New York BagelFest and the visitor programme. It is useful for provenance, not independent quality assessment.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://www.bagelup.com/",
+      sources: [
+        {
+          title: "BagelUp: public classes and current format",
+          url: "https://www.bagelup.com/",
+          note: "First-party description of weekend public classes, hands-on rolling, boiling and baking, the meal, take-home bagels and the current booking route.",
+        },
+        {
+          title: "BagelUp: company and bagel-culture context",
+          url: "https://www.bagelup.com/story",
+          note: "The company's own account of its founders, New York BagelFest and the visitor programme. It is useful for provenance, not independent quality assessment.",
+        },
+      ],
+    },
   },
   {
     id: "new-york-brooklyn-seltzer-museum",
@@ -89,23 +97,31 @@ export const guideBatch22: PublicExperience[] = [
       "Guided museum and working-factory visit with any tasting controlled by the host",
     access:
       "Book only a date shown on the museum's live public schedule. Current availability is listed for most Fridays at 1 pm, with occasional additional times and weekends. The museum is at 474 Hemlock Street in Cypress Hills, not central Brooklyn. Confirm the date, price, arrival instructions, accessibility, bathroom status and cancellation terms before travel. Private and self-guided dates are separate offers. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Brooklyn Seltzer Museum: plan your visit",
-        url: "https://brooklynseltzermuseum.org/plan-your-visit/",
-        note: "First-party current hours, public admission, ticket-only access, active-works setting, accessibility notice, address and booking route.",
-      },
-      {
-        title: "Brooklyn Seltzer Museum: current tour overview",
-        url: "https://brooklynseltzermuseum.org/",
-        note: "First-party listing of the public Museum and Factory Tour, typical Friday timing, stated 80-minute duration and current public pricing.",
-      },
-      {
-        title: "Brooklyn Seltzer Museum: about the works",
-        url: "https://brooklynseltzermuseum.org/about-us/",
-        note: "The museum's account of its relationship with Brooklyn Seltzer Boys and Gomberg Seltzer Works, and of the production, science and cultural scope of the tour.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://brooklynseltzermuseum.org/plan-your-visit/",
+      sources: [
+        {
+          title: "Brooklyn Seltzer Museum: plan your visit",
+          url: "https://brooklynseltzermuseum.org/plan-your-visit/",
+          note: "First-party current hours, public admission, ticket-only access, active-works setting, accessibility notice, address and booking route.",
+        },
+        {
+          title: "Brooklyn Seltzer Museum: current tour overview",
+          url: "https://brooklynseltzermuseum.org/",
+          note: "First-party listing of the public Museum and Factory Tour, typical Friday timing, stated 80-minute duration and current public pricing.",
+        },
+        {
+          title: "Brooklyn Seltzer Museum: about the works",
+          url: "https://brooklynseltzermuseum.org/about-us/",
+          note: "The museum's account of its relationship with Brooklyn Seltzer Boys and Gomberg Seltzer Works, and of the production, science and cultural scope of the tour.",
+        },
+      ],
+    },
   },
   {
     id: "new-york-ellis-island-hard-hat",
@@ -139,22 +155,30 @@ export const guideBatch22: PublicExperience[] = [
       "Escorted walking tour through selected unrestored hospital buildings",
     access:
       "Buy the Hard Hat Tour through Save Ellis Island's current ticket route and purchase the required Statue City Cruises ferry ticket separately. The operator currently recommends the 9 am ferry and asks guests to reach the island at least 30 minutes before the tour. Confirm the live schedule, ferry departure, security allowance, footwear, age rule and mobility requirements before paying. Ordinary Ellis Island admission does not include south-side access. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Save Ellis Island: current Hard Hat Tour",
-        url: "https://saveellisisland.org/tour/",
-        note: "First-party current tour length, daily schedule, public ticket route, separate ferry requirement, minimum age and description of the hospital complex.",
-      },
-      {
-        title: "Save Ellis Island: Hard Hat Tour FAQ",
-        url: "https://saveellisisland.org/tour/faq/",
-        note: "First-party route, footwear, hard-hat, distance, stairs, mobility, weather, language, escort and arrival constraints for planning the visit.",
-      },
-      {
-        title: "Save Ellis Island: organisation and preservation role",
-        url: "https://saveellisisland.org/about/",
-        note: "First-party account of the organisation's National Park Service partnership, the 2014 public opening and the preservation purpose supported by the tours.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://saveellisisland.org/tour/",
+      sources: [
+        {
+          title: "Save Ellis Island: current Hard Hat Tour",
+          url: "https://saveellisisland.org/tour/",
+          note: "First-party current tour length, daily schedule, public ticket route, separate ferry requirement, minimum age and description of the hospital complex.",
+        },
+        {
+          title: "Save Ellis Island: Hard Hat Tour FAQ",
+          url: "https://saveellisisland.org/tour/faq/",
+          note: "First-party route, footwear, hard-hat, distance, stairs, mobility, weather, language, escort and arrival constraints for planning the visit.",
+        },
+        {
+          title: "Save Ellis Island: organisation and preservation role",
+          url: "https://saveellisisland.org/about/",
+          note: "First-party account of the organisation's National Park Service partnership, the 2014 public opening and the preservation purpose supported by the tours.",
+        },
+      ],
+    },
   },
 ];

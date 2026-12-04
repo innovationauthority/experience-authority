@@ -252,15 +252,19 @@ const publicGuideDrafts: PublicExperience[] = [
     duration: "Self-paced, within the venue’s current public arrangements",
     participation: "Independent visit to a shared public sauna",
     access:
-      "Go to Pispalan valtatie 9. The Pispala Sauna Association lists regular public sessions on Mondays and Wednesdays from 16:00 to 22:00 and Fridays and Saturdays from 14:00 to 22:00. Check special sessions, holiday hours and public admission with the operator before leaving the centre.",
-    guideReview: review(
-      "public_admission",
-      "https://www.rajaportinsauna.fi/",
-      [
+      "Go to Pispalan valtatie 9. The Pispala Sauna Association lists regular public sessions on Mondays and Wednesdays from 16:00 to 22:00 and Fridays and Saturdays from 14:00 to 22:00. Check special sessions, holiday hours and public admission with the operator before leaving the centre. The association lists no public session on 25 December and a 14:00 to 22:00 session on 1 January.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://www.rajaportinsauna.fi/",
+      sources: [
         {
           title: "Pispala Sauna Association: Rajaportti hours",
           url: "https://www.rajaportinsauna.fi/",
-          note: "Operator’s weekly public hours, address, phone and special session notices in Finnish.",
+          note: "The Pispala Sauna Association lists ordinary public sessions and Christmas and New Year exceptions.",
         },
         {
           title: "Visit Tampere: Pyykkimettä Park",
@@ -278,7 +282,7 @@ const publicGuideDrafts: PublicExperience[] = [
           note: "General visitor guidance on public-sauna etiquette and checking the venue’s current arrangements. It is not Rajaportti-specific access evidence.",
         },
       ],
-    ),
+    },
   },
   {
     ...common,

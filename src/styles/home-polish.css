@@ -412,3 +412,25 @@
     display: inline-flex;
   }
 }
+.home-keep .passport-return {
+  min-height: 0;
+  padding: clamp(24px, 3vw, 36px);
+  border: 1px solid var(--ea-line);
+  background: var(--ea-paper);
+  color: var(--ea-night);
+}
+
+.home-keep .passport-return .eyebrow,
+.home-keep .passport-return p:not(.eyebrow) {
+  color: var(--ea-stone);
+}
+
+.home-keep .passport-return h2 {
+  font-size: clamp(26px, 2.8vw, 38px);
+}
+
+.home-keep .passport-return .button-dark {
+  border-color: var(--ea-night);
+  background: var(--ea-night);
+  color: var(--ea-paper);
+}

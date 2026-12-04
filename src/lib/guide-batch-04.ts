@@ -33,20 +33,20 @@ export const guideBatch04: PublicExperience[] = [
       "As long as you choose to stay, with current hours set by each centre and stall",
     participation: "Independent public dining",
     access:
-      "Ordinary public hospitality. Use the NEA map and current centre information to choose a location, then check a specific stall directly if its opening time matters. EA does not make reservations, sell food or receive commission.",
+      "Use the NEA’s list of markets and hawker centres to pick a stop, then check the centre and the stall you want before travelling. Walk-in access, ordering and hours vary by stall.",
     guideReview: {
       basis: "public_sources",
       scope: "public_hospitality",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
-      accessUrl: "https://www.nea.gov.sg/our-services/hawker-management",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-02-15",
+      accessUrl:
+        "https://www.nea.gov.sg/docs/default-source/hawker-centres-documents/list-of-hcs_-16-november-2026.pdf",
       sources: [
         {
-          title:
-            "National Environment Agency: managing hawker centres and markets",
-          url: "https://www.nea.gov.sg/our-services/hawker-management",
-          note: "Current government overview with a map of managed hawker centres and published closure information. Individual stall schedules and menus still require direct confirmation.",
+          title: "National Environment Agency: markets and hawker centres",
+          url: "https://www.nea.gov.sg/docs/default-source/hawker-centres-documents/list-of-hcs_-16-november-2026.pdf",
+          note: "The November 2026 list names individual centres and addresses. Check the chosen venue and stall for closures or opening times.",
         },
         {
           title: "National Environment Agency: Hawker Culture",
@@ -97,8 +97,8 @@ export const guideBatch04: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-04",
       accessUrl: "https://www.fono.hu/hu/programok/",
       sources: [
         {

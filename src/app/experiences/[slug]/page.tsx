@@ -7,12 +7,17 @@ import {
   ExperienceCard,
   GuideArt,
   ImageCredit,
+  PageIntro,
   Photo,
   SectionHeading,
   StatusBadge,
 } from "@/components/editorial";
-import { getExperience, getExperiences } from "@/lib/data";
-import { compassReturnHref } from "@/lib/experience-finder";
+import {
+  getExperience,
+  getExperiences,
+  getExpiredGuideLocation,
+} from "@/lib/data";
+import { compassReturnHref, finderUrl } from "@/lib/experience-finder";
 import { guideMediaFor } from "@/lib/media";
 import { PhotoViewer } from "@/components/photo-viewer";
 import { ShareButton } from "@/components/share-button";
@@ -36,8 +41,17 @@ type Props = {
   searchParams: Promise<{ from?: string | string[] }>;
 };
 export async function generateMetadata({ params }: Props) {
-  const item = getExperience((await params).slug);
-  if (!item) notFound();
+  const { slug } = await params;
+  const item = getExperience(slug);
+  if (!item) {
+    if (!getExpiredGuideLocation(slug)) notFound();
+    return pageMetadata(
+      "Guide due for review",
+      "This guide’s source check has expired. Find current guides from Experience Authority.",
+      `/experiences/${encodeURIComponent(slug)}`,
+      true,
+    );
+  }
   const protectedStory = item.status === "protected_visibility";
   const metadata = pageMetadata(
     protectedStory ? "A protected story" : item.title,
@@ -62,9 +76,65 @@ export async function generateMetadata({ params }: Props) {
     },
   };
 }
+function ExpiredGuide({
+  location,
+}: {
+  location: NonNullable<ReturnType<typeof getExpiredGuideLocation>>;
+}) {
+  const countryGuides = getExperiences().filter(
+    (item) => item.countrySlug === location.countrySlug && isDiscoverable(item),
+  );
+  const localGuides = countryGuides.filter(
+    (item) => item.regionSlug === location.regionSlug,
+  );
+  const alternatives = (
+    localGuides.length > 0 ? localGuides : countryGuides
+  ).slice(0, 3);
+  const browseHref =
+    countryGuides.length > 0
+      ? finderUrl({
+          place: location.countrySlug,
+          ...(localGuides.length > 0 && { region: location.regionSlug }),
+        })
+      : "/explore";
+  return (
+    <div className="wrap page-section">
+      <PageIntro
+        eyebrow="Catalogue update"
+        title="This guide is due for a source check."
+      >
+        <p>
+          Access information has expired. You can still plan with currently
+          published guides.
+        </p>
+        <Link className="button button-dark" href={browseHref}>
+          {countryGuides.length > 0
+            ? `Explore ${location.country}`
+            : "Open Compass"}
+        </Link>
+      </PageIntro>
+      {alternatives.length > 0 && (
+        <section className="section">
+          <SectionHeading title="Current guides" />
+          <div className="experience-grid">
+            {alternatives.map((item) => (
+              <ExperienceCard key={item.id} item={item} />
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  );
+}
+
 export default async function Experience({ params, searchParams }: Props) {
-  const item = getExperience((await params).slug);
-  if (!item) notFound();
+  const { slug } = await params;
+  const item = getExperience(slug);
+  if (!item) {
+    const location = getExpiredGuideLocation(slug);
+    if (!location) notFound();
+    return <ExpiredGuide location={location} />;
+  }
   const { from } = await searchParams;
   const destinationHref =
     typeof from === "string" &&

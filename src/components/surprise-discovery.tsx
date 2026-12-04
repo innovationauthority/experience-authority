@@ -1,33 +1,33 @@
 "use client";
 
-import { Children, useState, type ReactNode } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Shuffle } from "lucide-react";
-import { nextDiscovery, type DiscoveryChoice } from "@/lib/discovery-choices";
+import { nextDiscovery } from "@/lib/discovery-choices";
 import { usePassport } from "./passport-provider";
 import { ShareButton } from "./share-button";
 import { trackEaEvent } from "@/lib/analytics";
 
-export type SurpriseItem = DiscoveryChoice & {
-  duration: string;
-  participation: string;
-  place: string;
-  localHref: string;
-};
+import type { CardExperience } from "@/lib/catalog-projections";
+import { ExperienceCardView } from "./experience-card";
+
+export type SurpriseDetails = readonly [
+  duration: string,
+  participation: string,
+];
 
 export function SurpriseDiscovery({
-  items,
-  children,
+  matches,
   returnTo,
 }: {
-  items: SurpriseItem[];
-  children: ReactNode;
+  matches: { item: CardExperience; index: number; details: SurpriseDetails }[];
   returnTo: string;
 }) {
   const { data, ready } = usePassport();
   const [seen, setSeen] = useState<string[]>([]);
-  const cards = Children.toArray(children);
-  const current = items.find((item) => item.slug === seen.at(-1));
+  const items = matches.map(({ item }) => item);
+  const match = matches.find(({ item }) => item.slug === seen.at(-1));
+  const current = match?.item;
 
   function discover() {
     const next = nextDiscovery(items, seen, Object.keys(data.saved));
@@ -82,20 +82,26 @@ export function SurpriseDiscovery({
           ? `${current.title}. ${current.place}.`
           : "Choose your first discovery."}
       </p>
-      {current && (
-        <div className="surprise-card">{cards[items.indexOf(current)]}</div>
+      {match && (
+        <div className="surprise-card">
+          <ExperienceCardView
+            item={match.item}
+            index={match.index}
+            returnTo={returnTo}
+          />
+        </div>
       )}
-      {current && (
+      {current && match && (
         <div className="surprise-practical">
           <p className="eyebrow">Make room for it</p>
           <dl>
             <div>
               <dt>Time to allow</dt>
-              <dd>{current.duration}</dd>
+              <dd>{match.details[0]}</dd>
             </div>
             <div>
               <dt>Your part</dt>
-              <dd>{current.participation}</dd>
+              <dd>{match.details[1]}</dd>
             </div>
           </dl>
           <Link
@@ -105,7 +111,10 @@ export function SurpriseDiscovery({
             Read the guide and access details{" "}
             <ArrowRight size={17} aria-hidden="true" />
           </Link>
-          <Link className="text-link" href={current.localHref}>
+          <Link
+            className="text-link"
+            href={`/places/${current.countrySlug}/${current.regionSlug}`}
+          >
             Explore more in {current.place}{" "}
             <ArrowRight size={17} aria-hidden="true" />
           </Link>

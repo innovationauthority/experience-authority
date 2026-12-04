@@ -46,18 +46,27 @@ export const guideBatch15: PublicExperience[] = [
     participation: "Seated listening at a publicly advertised organ programme",
     access:
       "Confirm the date and concert entry terms with Clérigos. The official tower and museum offer is not a substitute for checking music access. EA does not sell tickets or receive commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Clérigos: daily pipe-organ concerts",
-        url: "https://www.torredosclerigos.pt/en/agenda/daily-pipe-organ-concerts/",
-        note: "First-party standing description of the noon concert and approximate duration. Check the current programme because the page also carries a month-specific heading.",
-      },
-      {
-        title: "Clérigos: the architectural complex",
-        url: "https://www.torredosclerigos.pt/en/clerigos-architectural-complex/",
-        note: "Official account of the church and its twin Iberian organs, restoration and daily use. Also identifies the interior photograph and photographer.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl:
+        "https://www.torredosclerigos.pt/en/agenda/daily-pipe-organ-concerts/",
+      sources: [
+        {
+          title: "Clérigos: daily pipe-organ concerts",
+          url: "https://www.torredosclerigos.pt/en/agenda/daily-pipe-organ-concerts/",
+          note: "First-party standing description of the noon concert and approximate duration. Check the current programme because the page also carries a month-specific heading.",
+        },
+        {
+          title: "Clérigos: the architectural complex",
+          url: "https://www.torredosclerigos.pt/en/clerigos-architectural-complex/",
+          note: "Official account of the church and its twin Iberian organs, restoration and daily use. Also identifies the interior photograph and photographer.",
+        },
+      ],
+    },
   },
   {
     ...common,
@@ -87,24 +96,32 @@ export const guideBatch15: PublicExperience[] = [
     duration: "Allow an unhurried hour. Add time if you sit down to eat",
     participation: "Independent market browsing, shopping and optional eating",
     access:
-      "The published market schedule is Monday to Friday 08:00–20:00 and Saturday 08:00–18:00, closed Sundays and public holidays. Recheck before visiting. Restaurants have separate arrangements. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Mercado do Bolhão: visitor information",
-        url: "https://mercadobolhao.pt/en/faqs/",
-        note: "Official market opening hours, Sunday and holiday closures, restaurant distinction and information about entrances and lifts.",
-      },
-      {
-        title: "Mercado do Bolhão: merchants",
-        url: "https://mercadobolhao.pt/en/merchants/",
-        note: "First-party directory of traders and stall categories, used to support an independent ingredient-led visit rather than promise tastings or local provenance.",
-      },
-      {
-        title: "Mercado do Bolhão",
-        url: "https://mercadobolhao.pt/en/",
-        note: "Official market overview and publishing source for the courtyard photograph. Current events are separate from ordinary trading access.",
-      },
-    ]),
+      "The market lists 08:00 to 19:00 on weekdays and 08:00 to 18:00 on Saturdays. It closes on Sundays and public holidays. The restaurants have separate hours. Check the trader’s hours before building a specific stop around it.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-02-15",
+      accessUrl: "https://mercadobolhao.pt/en/faqs/",
+      sources: [
+        {
+          title: "Mercado do Bolhão: visitor information",
+          url: "https://mercadobolhao.pt/en/faqs/",
+          note: "The market lists its weekday and Saturday trading hours, separate restaurant hours, closed days and lift access.",
+        },
+        {
+          title: "Mercado do Bolhão: merchants",
+          url: "https://mercadobolhao.pt/en/merchants/",
+          note: "First-party directory of traders and stall categories, used to support an independent ingredient-led visit rather than promise tastings or local provenance.",
+        },
+        {
+          title: "Mercado do Bolhão",
+          url: "https://mercadobolhao.pt/en/",
+          note: "Official market overview and publishing source for the courtyard photograph. Current events are separate from ordinary trading access.",
+        },
+      ],
+    },
   },
   {
     ...common,
@@ -136,18 +153,26 @@ export const guideBatch15: PublicExperience[] = [
     participation: "Self-guided scent comparison and material displays",
     access:
       "Check Kunjyukan's current opening calendar before visiting. Koh-labo is described as free admission. Factory tours and organised programmes are separate and may need reservations. EA does not handle bookings or receive commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Kunjyukan: Koh-labo",
-        url: "https://kunjyukan.jp/english/facilities/koh-labo.html",
-        note: "First-party description of free permanent access, scent boxes, testers, raw materials and manufacturing displays, with photographs of the actual gallery.",
-      },
-      {
-        title: "Kunjyukan: visitor information and calendar",
-        url: "https://www.kunjyukan.jp/english/",
-        note: "Official opening information and current events. Used to distinguish general exhibition access from scheduled programmes and closures.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://kunjyukan.jp/english/facilities/koh-labo.html",
+      sources: [
+        {
+          title: "Kunjyukan: Koh-labo",
+          url: "https://kunjyukan.jp/english/facilities/koh-labo.html",
+          note: "First-party description of free permanent access, scent boxes, testers, raw materials and manufacturing displays, with photographs of the actual gallery.",
+        },
+        {
+          title: "Kunjyukan: visitor information and calendar",
+          url: "https://www.kunjyukan.jp/english/",
+          note: "Official opening information and current events. Used to distinguish general exhibition access from scheduled programmes and closures.",
+        },
+      ],
+    },
   },
   {
     ...common,

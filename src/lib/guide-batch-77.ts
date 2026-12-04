@@ -8,7 +8,7 @@ type EditionGuide = Omit<
   guideReview: Pick<
     GuideReview,
     "scope" | "accessUrl" | "reviewBy" | "sources"
-  >;
+  > & Partial<Pick<GuideReview, "checkedOn">>;
 };
 const records: EditionGuide[] = [
   {
@@ -943,8 +943,7 @@ const records: EditionGuide[] = [
       "Start with the permanent display and follow one heteronym through an object, manuscript or recording where offered. When you reach the library, give a text more time than the label next to it.",
     rootedness:
       "Pessoa’s former home is in Campo de Ourique. The public house and library offer two different ways to follow his work in the city where he wrote it.",
-    shift:
-      "Listen for what changes when the speaker’s name changes.",
+    shift: "Listen for what changes when the speaker’s name changes.",
     humanReturn:
       "One voice gives you a way into the writing before you try to take in all of Pessoa’s personae.",
     responsibility:
@@ -954,7 +953,8 @@ const records: EditionGuide[] = [
     access:
       "The house museum publishes general opening and guided visit options. Confirm your language and whether you want a tour or a self-guided visit.",
     participation: "Public exhibition or venue visit.",
-    duration: "Check the visit or programme duration before planning.",
+    duration:
+      "Self-paced with standard admission. The house lists 60 minutes for its separate guided visits.",
     guideReview: {
       scope: "public_admission",
       reviewBy: "2027-01-08",
@@ -984,11 +984,10 @@ const records: EditionGuide[] = [
     countrySlug: "new-zealand",
     regionSlug: "new-plymouth",
     kernel:
-      "At the opening programme, wait for Trilogy: A Flip and Two Twisters. Follow the suspended steel with your eyes and listen for how the sound changes as its movement builds.",
+      "Ask which sculptures will run during your visit. Watch one piece through a full cycle and listen for how its speed changes the sound. At the 5 December opening, the gallery schedules Trilogy: A Flip and Two Twisters, with suspended steel that sounds as it moves.",
     rootedness:
       "New Plymouth is home to the gallery and centre dedicated to Len Lye. Its programme gives the movement of his work space and time.",
-    shift:
-      "Hold your place until the machine goes through a second cycle.",
+    shift: "Hold your place until the machine goes through a second cycle.",
     humanReturn:
       "Watching long enough for the movement to repeat lets you hear the sculpture as well as see it.",
     responsibility:
@@ -996,24 +995,26 @@ const records: EditionGuide[] = [
     evidence:
       "The cited visitor sources support the public activity and conditions described here. EA’s review is based on public sources. Check the host’s latest notices for your date.",
     access:
-      "The gallery lists a free public opening on 5 December 2026 from 6 pm and a special performance of Trilogy at 9 pm. Len Lye: Energies runs through 26 April 2027. For another date, check which sculptures the gallery will activate.",
+      "Len Lye: Energies runs from 5 December 2026 to 26 April 2027. Check with the gallery about which sculptures it will activate on your date. The 5 December opening has a separate evening programme.",
     participation:
-      "Attend on the public programme date and use the event’s entry terms.",
-    duration: "Check the visit or programme duration before planning.",
+      "Visit the exhibition and watch and listen at an advertised activation if one is available.",
+    duration:
+      "Self-paced exhibition. Check the gallery’s current notices for any scheduled activation you want to see.",
     guideReview: {
       scope: "public_programme",
-      reviewBy: "2026-12-05",
-      accessUrl: "https://govettbrewster.com/events/event/E32079D3636",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://govettbrewster.com/exhibitions/2026/len-lye-energies",
       sources: [
         {
           title: "Frequency Shift opening programme",
           url: "https://govettbrewster.com/events/event/E32079D3636",
-          note: "Published visitor information for the access described in this guide.",
+          note: "The separate public opening on 5 December includes a scheduled performance of Trilogy.",
         },
         {
           title: "Len Lye: Energies exhibition",
           url: "https://govettbrewster.com/exhibitions/2026/len-lye-energies",
-          note: "Provides background, itinerary or practical details for the visit described here.",
+          note: "The gallery lists the exhibition dates and identifies individual kinetic works. Check activation and access separately for your visit.",
         },
         {
           title: "Gallery visitor information",
@@ -1830,7 +1831,8 @@ const records: EditionGuide[] = [
       "Use the Glasets Hus booking listing for a public hands-on session. The glasshouse publishes general opening separately. Confirm the session language and age conditions in the selected listing.",
     participation:
       "Public craft visit. Check the specific participation format.",
-    duration: "Check the visit or programme duration before planning.",
+    duration:
+      "About 10 to 15 minutes per person at the furnace. Collection is the next day at the earliest, after overnight cooling.",
     guideReview: {
       scope: "public_programme",
       reviewBy: "2027-01-08",
@@ -2124,7 +2126,8 @@ const records: EditionGuide[] = [
     access:
       "Book the appropriate beginner lesson at Easter Compton and check arrival time, wetsuits, swim requirements and the operator’s rules for adults and children.",
     participation: "Public activity with venue-specific conditions.",
-    duration: "Check lesson time and arrival window separately.",
+    duration:
+      "90 minutes for the beginner lesson, including 30 minutes on land. Reach the car park at least an hour before the lesson.",
     guideReview: {
       scope: "public_programme",
       reviewBy: "2027-01-08",
@@ -2308,7 +2311,7 @@ const records: EditionGuide[] = [
     access:
       "Book the public Splashtours departure and check its meeting point and boarding rules. The departure and river route can change.",
     participation: "Public activity with venue-specific conditions.",
-    duration: "Check the visit or programme duration before planning.",
+    duration: "One hour for the standard tour, including both road and river.",
     guideReview: {
       scope: "public_programme",
       reviewBy: "2027-01-08",
@@ -3121,13 +3124,14 @@ const records: EditionGuide[] = [
     humanReturn:
       "The centre gives you enough context to ask better questions about the practice you encounter.",
     responsibility:
-      "Keep the description experiential. The use of herbs is not a claim about treating a condition.",
+      "The programme takes place in a pavilion with limited mobility access. Ask about access or sensitivity to the herbs and confirm current rules. Children need a guardian.",
     evidence:
       "The cited visitor sources support the public activity and conditions described here. EA’s review is based on public sources. Check the host’s latest notices for your date.",
     access:
-      "Use the centre’s working K-Medi visitor pages. It lists on-site, first-come registration on weekends. Check the day’s session and age rules in advance.",
-    participation: "Public pool, bath or park admission.",
-    duration: "Check the visit or programme duration before planning.",
+      "The centre lists sessions from March through November. The foot bath closes from December through February. Register at the first-floor information desk for an available slot and check the day’s latest notice.",
+    participation: "A seated foot bath in a public pavilion.",
+    duration:
+      "About 20 minutes in the public foot bath, plus time to register and visit the museum or market.",
     guideReview: {
       scope: "public_admission",
       reviewBy: "2027-01-08",
@@ -3346,8 +3350,7 @@ const records: EditionGuide[] = [
       "Use the public thermal area and pick one pool to stay in long enough to notice its temperature and sound. Move to another only when you feel like it.",
     rootedness:
       "Aachen’s current thermal facility gives visitors direct access to a city whose public bathing has long been associated with its springs.",
-    shift:
-      "Keep time for the pause between pools.",
+    shift: "Keep time for the pause between pools.",
     humanReturn:
       "The pools give you a way to feel how temperature and time shape a thermal visit.",
     responsibility:
@@ -3357,7 +3360,8 @@ const records: EditionGuide[] = [
     access:
       "Use the operator’s hours, thermal ticket and access rules. The venue lists access from six years old, with a separate sauna area.",
     participation: "Public pool, bath or park admission.",
-    duration: "Check the visit or programme duration before planning.",
+    duration:
+      "The published admission options allow up to 3½ hours, 4½ hours or a day. Choose one and allow time for changing.",
     guideReview: {
       scope: "public_admission",
       reviewBy: "2027-01-08",
@@ -3903,10 +3907,10 @@ export const guideBatch77: PublicExperience[] = records.map(
     demo: false,
     ...guideImage(guide.slug),
     guideReview: {
-      ...guideReview,
       basis: "public_sources",
       requiresSpecialPermission: false,
       checkedOn: "2026-11-20",
+      ...guideReview,
     },
   }),
 );

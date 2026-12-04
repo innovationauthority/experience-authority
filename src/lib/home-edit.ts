@@ -97,6 +97,22 @@ const dayEdits = [
     title: "A day in Antwerp, beyond the shopfronts.",
     labels: ["Passenger stories", "Fashion at MoMu", "The city’s brewery"],
   },
+  {
+    slug: "matsuyama",
+    photoSlug: "matsuyama-castle-follow-the-gates",
+    title: "A day in Matsuyama, from castle gates to hot water.",
+    labels: ["Matsuyama Castle", "The Botchan train", "Dōgo Onsen"],
+  },
+  {
+    slug: "tallinn",
+    photoSlug: "tallinn-lennusadam-lembit-submarine",
+    title: "A day in Tallinn, from marzipan to sauna.",
+    labels: [
+      "Marzipan in Rotermann",
+      "The seaplane hangar",
+      "A neighbourhood sauna",
+    ],
+  },
 ] as const;
 
 export function selectHomeDay(

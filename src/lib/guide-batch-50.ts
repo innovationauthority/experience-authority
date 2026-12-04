@@ -886,9 +886,14 @@ export const guideBatch50: PublicExperience[] = [
       "Choose a dated concert in the official BIMHUIS calendar for Piet Heinkade 3 and read that event's ticket conditions. Concert admission, free events, dinner and other Muziekgebouw events have separate conditions. No EA booking or bundled evening is implied.",
     ...common,
     ...guideImage("amsterdam-bimhuis-concert"),
-    guideReview: review(
-      "public_programme",
-      [
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://www.bimhuis.nl/en/calendar",
+      sources: [
         {
           title: "BIMHUIS: live calendar",
           url: "https://www.bimhuis.nl/en/calendar",
@@ -905,8 +910,6 @@ export const guideBatch50: PublicExperience[] = [
           note: "Official route, seating and assistance arrangements rather than assumed universal access.",
         },
       ],
-      "2026-12-05",
-      "2026-11-05",
-    ),
+    },
   },
 ];

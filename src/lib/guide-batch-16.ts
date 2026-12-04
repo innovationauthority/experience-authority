@@ -43,23 +43,31 @@ export const guideBatch16: PublicExperience[] = [
     participation: "Guided hands-on ceramic mosaic making",
     access:
       "Use the operator's current booking calendar for the two-hour format at C/dels Assaonadors 10. Confirm the object, collection time, language and accessibility before paying, especially near the end of a stay. Park Güell admission is separate and is not included. No EA booking or commission.",
-    guideReview: review([
-      {
-        title: "Mosaiccos: current workshop booking",
-        url: "https://experiencegaudibarcelona.com/es/",
-        note: "First-party two-hour format, materials and finishing, studio address and live booking route. Other workshops on the same page have different terms.",
-      },
-      {
-        title: "Mosaiccos: mosaic classes and collection",
-        url: "https://mosaiccos.com/activity/mosaic-classes/",
-        note: "Operator's explanation of introductory visitor classes, tools and staff grouting, including the need to arrange later collection.",
-      },
-      {
-        title: "Barcelona Turisme: family art workshops",
-        url: "https://www.barcelonaturisme.com/wv3/en/page/5197/.html",
-        note: "Official city tourism context for trencadís and Mosaiccos workshops. Use the operator's current booking terms rather than a tourism listing's price.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://experiencegaudibarcelona.com/es/",
+      sources: [
+        {
+          title: "Mosaiccos: current workshop booking",
+          url: "https://experiencegaudibarcelona.com/es/",
+          note: "First-party two-hour format, materials and finishing, studio address and live booking route. Other workshops on the same page have different terms.",
+        },
+        {
+          title: "Mosaiccos: mosaic classes and collection",
+          url: "https://mosaiccos.com/activity/mosaic-classes/",
+          note: "Operator's explanation of introductory visitor classes, tools and staff grouting, including the need to arrange later collection.",
+        },
+        {
+          title: "Barcelona Turisme: family art workshops",
+          url: "https://www.barcelonaturisme.com/wv3/en/page/5197/.html",
+          note: "Official city tourism context for trencadís and Mosaiccos workshops. Use the operator's current booking terms rather than a tourism listing's price.",
+        },
+      ],
+    },
   },
   {
     status: "public_guide",

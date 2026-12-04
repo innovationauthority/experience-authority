@@ -66,6 +66,9 @@ const timeGatedGuides = Object.entries(reviewWindows)
     ([, window]) => today < window.availableFrom || today > window.reviewBy,
   )
   .map(([path]) => path);
+const expiredGuides = new Set(
+  timeGatedGuides.filter((path) => today > reviewWindows[path].reviewBy),
+);
 const placeWindows = new Map();
 for (const window of Object.values(reviewWindows)) {
   for (const path of [
@@ -299,6 +302,13 @@ for (const path of checkedPaths) {
   const response = await fetch(`${base}${path}`);
   const html = await response.text();
   try {
+    if (process.env.EA_TEST_DEMO !== "true" && expiredGuides.has(path)) {
+      assert.equal(response.status, 200);
+      assert.match(html, /<meta name="robots" content="noindex/);
+      assert.ok(html.includes("This guide is due for a source check."));
+      assert.ok(!html.includes('"@type":"Article"'));
+      continue;
+    }
     if (process.env.EA_TEST_DEMO !== "true" && timeGatedRoutes.has(path)) {
       assert.equal(
         response.status,
@@ -380,9 +390,15 @@ for (const path of checkedPaths) {
           html.includes(article.dateModified),
           "Missing source-check date",
         );
+        const access = html.match(
+          /<a\b[^>]*class="[^"]*\bofficial-access\b[^"]*"[^>]*>/,
+        )?.[0];
+        assert.ok(access, "Missing official access link");
         assert.ok(
-          html.includes("Official access information"),
-          "Missing official access link",
+          article.citation.some((url) =>
+            access.includes(`href="${url.replaceAll("&", "&amp;")}"`),
+          ),
+          "Official access link does not match any cited source",
         );
         assert.ok(
           html.includes("not visited, locally validated or"),
@@ -406,7 +422,7 @@ const unpublishedPaths = [
 ];
 if (process.env.EA_TEST_DEMO !== "true")
   unpublishedPaths.push(
-    ...timeGatedRoutes,
+    ...[...timeGatedRoutes].filter((path) => !expiredGuides.has(path)),
     "/experiences/learning-the-language-of-clay",
     "/experiences/some-stories-need-distance",
     "/places/italy/emilia-romagna",

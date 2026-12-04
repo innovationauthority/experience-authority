@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { guideBatch41 } from "../src/lib/guide-batch-41";
 import { guideBatch40 } from "../src/lib/guide-batch-40";
+import { guideReviewHistory } from "../src/lib/guide-review-history";
 import {
   edition20260924,
   discoveryBatch41,
@@ -92,10 +93,14 @@ test("today's practical boundaries survive the catalogue integration", () => {
     byId("sydney-manly-adult-surf").access,
     /Manly in its online booking system/,
   );
-  assert.equal(
-    byId("sydney-manly-adult-surf").guideReview?.reviewBy,
-    "2026-12-04",
+  const manly = byId("sydney-manly-adult-surf");
+  assert.ok(
+    guideReviewHistory[manly.slug].some(
+      (review) => review.reviewBy === "2026-12-04",
+    ),
   );
+  assert.ok(canPublishGuide(manly, "2026-12-05"));
+  assert.ok(!canPublishGuide(manly, "2027-01-16"));
   assert.match(
     byId("buenos-aires-south-circuit").responsibility,
     /different meeting addresses/,

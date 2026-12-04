@@ -42,24 +42,33 @@ export const guideBatch45: PublicExperience[] = [
     responsibility:
       "Expect egg, milk and wheat ingredients. Ask about allergies, cross-contact, mobility and children's supervision before booking. The English class page and booking listing differ on minimum adult numbers and maximum group size, so confirm the conditions for your actual party. Choose the ninety-minute format, not a longer market-and-meal class. There is no promised professional qualification or particular bakery recipe.",
     evidence:
-      "The school's current English page describes making dough and custard from scratch. Its public booking page shows upcoming October 2026 sessions and age-based tickets. EA has not attended the class or tasted its results. The photograph shows finished examples, not a guaranteed result for every participant.",
+      "The cooking school describes making dough and custard from scratch. Its live booking page lists the public class and age-based tickets. EA has not attended the class or tasted its results. The photograph shows finished examples.",
     duration: "90 minutes on the confirmed class",
     participation:
       "Hands-on pastry preparation and baking with instruction in English",
     access:
       "Book the named experience directly with Cooking Lisbon at Rua Bernardim Ribeiro 9. Confirm your date, party size and dietary needs before payment. No EA booking or provider partnership is implied.",
-    guideReview: review("public_programme", [
-      {
-        title: "Cooking Lisbon: Pastéis de Nata Experience",
-        url: "https://www.cookinglisbon.com/pasteis-de-nata-experience",
-        note: "Current English programme, dough preparation, duration, address and class conditions.",
-      },
-      {
-        title: "Cooking Lisbon: public class booking",
-        url: "https://fareharbor.com/embeds/book/cookinglisbon/items/296222/?full-items=yes&flow=704737",
-        note: "Upcoming October 2026 sessions verified. Group-size conditions differ from the English class page.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl:
+        "https://fareharbor.com/embeds/book/cookinglisbon/items/296222/?full-items=yes&flow=704737",
+      sources: [
+        {
+          title: "Cooking Lisbon: Pastéis de Nata Experience",
+          url: "https://www.cookinglisbon.com/pasteis-de-nata-experience",
+          note: "Cooking Lisbon’s description of the pastry class. Use the live booking listing for dates and party conditions.",
+        },
+        {
+          title: "Cooking Lisbon: public class booking",
+          url: "https://fareharbor.com/embeds/book/cookinglisbon/items/296222/?full-items=yes&flow=704737",
+          note: "Cooking Lisbon’s live booking listing for the 90-minute class. Confirm conditions for the actual party before paying.",
+        },
+      ],
+    },
   },
   {
     id: "penang-keng-kwee-chendul",
@@ -463,7 +472,7 @@ export const guideBatch45: PublicExperience[] = [
     humanReturn:
       "Another city's sports building may become something you can read without knowing the game first.",
     responsibility:
-      "Ball games, food, smoking and bicycles are prohibited inside. Respect closed areas and staff capacity limits. Guided groups can receive priority. There are no visitor toilets or drinking-water facilities, so plan before entering. Ask which viewing areas suit your mobility needs. The October to mid-June schedule is Tuesday to Sunday, 10:00 to 14:00. Summer's later closing does not apply to this October visit.",
+      "Ball games, food, smoking and bicycles are prohibited inside. Respect closed areas and staff capacity limits. Guided groups can receive priority. There are no visitor toilets or drinking-water facilities, so plan before entering. Ask which viewing areas suit your mobility needs. The October to mid-June schedule is Tuesday to Sunday, 10:00 to 14:00. Check the municipal holiday calendar, including closures on 25 December, 1 January and 6 January.",
     evidence:
       "The site's official visitor rules and Madrid's municipal opening notice confirm free public access, seasonal hours and interpretation facilities. EA has not visited or audited accessibility. The documentary court photograph establishes the building's form, not which upper levels are open on a future date.",
     duration: "Choose a short self-paced visit within public opening hours",
@@ -471,18 +480,27 @@ export const guideBatch45: PublicExperience[] = [
       "Architectural observation and interpretation, not playing pelota",
     access:
       "Go to Marqués de Riscal 7 in Chamberí during confirmed public hours. Check closure notices and any separately booked guided activity before travel. No EA guided visit, game, ticket or partnership is implied.",
-    guideReview: review("public_admission", [
-      {
-        title: "Beti Jai: visitor rules and seasonal hours",
-        url: "https://frontonbetijai.es/visita/",
-        note: "Official free access, October to June closing time, prohibited activities and absence of toilets or water.",
-      },
-      {
-        title: "Madrid municipality: public opening of Beti Jai",
-        url: "https://patrimonioypaisaje.madrid.es/portales/monumenta/es/Actividades/Apertura-al-publico-del-fronton-Beti-Jai/?vgnextchannel=5f4c4d5e77b3e610VgnVCM2000001f4a900aRCRD&vgnextfmt=default&vgnextoid=264df65ccdd2e810VgnVCM1000001d4a900aRCRD",
-        note: "Municipal context, public opening and interpretation-centre role.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-02-15",
+      accessUrl:
+        "https://www.madrid.es/portales/munimadrid/es/Fronton-Beti-Jai/?vgnextchannel=76f3efff228fe410VgnVCM2000000c205a0aRCRD&vgnextfmt=default&vgnextoid=f4e1273c8ff5e810VgnVCM1000001d4a900aRCRD",
+      sources: [
+        {
+          title: "City of Madrid: frontón visitor information",
+          url: "https://www.madrid.es/portales/munimadrid/es/Fronton-Beti-Jai/?vgnextchannel=76f3efff228fe410VgnVCM2000000c205a0aRCRD&vgnextfmt=default&vgnextoid=f4e1273c8ff5e810VgnVCM1000001d4a900aRCRD",
+          note: "The city lists public visiting hours and holiday closures, including 25 December, 1 January and 6 January.",
+        },
+        {
+          title: "Madrid municipality: public opening of Beti Jai",
+          url: "https://patrimonioypaisaje.madrid.es/portales/monumenta/es/Actividades/Apertura-al-publico-del-fronton-Beti-Jai/?vgnextchannel=5f4c4d5e77b3e610VgnVCM2000001f4a900aRCRD&vgnextfmt=default&vgnextoid=264df65ccdd2e810VgnVCM1000001d4a900aRCRD",
+          note: "Municipal context, public opening and interpretation-centre role.",
+        },
+      ],
+    },
   },
   {
     id: "copenhagen-danish-modern",
@@ -563,18 +581,26 @@ export const guideBatch45: PublicExperience[] = [
     participation: "Guided listening and looking around the preserved ship",
     access:
       "Buy ordinary Vasa Museum admission and check the public-tour board at the information desk. Confirm your language and the day's opening hours. No EA tour reservation, ship boarding or partnership is implied.",
-    guideReview: review("public_programme", [
-      {
-        title: "Vasa Museum: public guided tours",
-        url: "https://www.vasamuseet.se/en/visit/guided-tours",
-        note: "Included twenty-five-minute format, languages and party-size boundary. Updated September 2026.",
-      },
-      {
-        title: "Vasa Museum: hours and admission",
-        url: "https://www.vasamuseet.se/en/visit/hours--admission",
-        note: "Updated 8 October 2026. Card payment, accompanied children and no advance-ticket queue guarantee.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-02-15",
+      accessUrl: "https://www.vasamuseet.se/en/visit/guided-tours",
+      sources: [
+        {
+          title: "Vasa Museum: public guided tours",
+          url: "https://www.vasamuseet.se/en/visit/guided-tours",
+          note: "Included twenty-five-minute format, languages and party-size boundary. Updated September 2026.",
+        },
+        {
+          title: "Vasa Museum: hours and admission",
+          url: "https://www.vasamuseet.se/en/visit/hours--admission",
+          note: "Updated 8 October 2026. Card payment, accompanied children and no advance-ticket queue guarantee.",
+        },
+      ],
+    },
   },
   {
     id: "dublin-glasnevin-gardens",
@@ -658,23 +684,32 @@ export const guideBatch45: PublicExperience[] = [
     participation: "Self-paced looking in a cultivated orchid collection",
     access:
       "Use NParks' official National Orchid Garden information and visitor notices. Purchase the required admission through official arrangements, not a website merely using a similar name. No EA ticket, guide, booking or partnership is implied.",
-    guideReview: review("public_admission", [
-      {
-        title: "NParks: National Orchid Garden",
-        url: "https://sbg.nparks.gov.sg/attractions/national-orchid-garden/",
-        note: "Updated September 2026. Separate paid admission, hours, collection and growing environments.",
-      },
-      {
-        title: "Singapore Botanic Gardens: visitor notices",
-        url: "https://sbg.nparks.gov.sg/visit/notices/",
-        note: "Updated October 2026. Notices must be matched to the actual space rather than assuming all grounds share a closure.",
-      },
-      {
-        title: "Singapore Botanic Gardens: general visitor information",
-        url: "https://sbg.nparks.gov.sg/visit/general-info/",
-        note: "Distinguishes free general grounds from the paid orchid garden.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-02-15",
+      accessUrl:
+        "https://sbg.nparks.gov.sg/attractions/national-orchid-garden/",
+      sources: [
+        {
+          title: "NParks: National Orchid Garden",
+          url: "https://sbg.nparks.gov.sg/attractions/national-orchid-garden/",
+          note: "Updated September 2026. Separate paid admission, hours, collection and growing environments.",
+        },
+        {
+          title: "Singapore Botanic Gardens: visitor notices",
+          url: "https://sbg.nparks.gov.sg/visit/notices/",
+          note: "Updated October 2026. Notices must be matched to the actual space rather than assuming all grounds share a closure.",
+        },
+        {
+          title: "Singapore Botanic Gardens: general visitor information",
+          url: "https://sbg.nparks.gov.sg/visit/general-info/",
+          note: "Distinguishes free general grounds from the paid orchid garden.",
+        },
+      ],
+    },
   },
   {
     id: "mexico-city-vasconcelos-reading",

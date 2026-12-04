@@ -685,7 +685,8 @@ const drafts = [
       "AltitudeX gives visitors a controlled introduction to body flight in an enclosed wind tunnel.",
     access:
       "Use the official first-time flyer route and read the latest eligibility and arrival instructions before booking.",
-    duration: "Confirm total visit time with booking",
+    duration:
+      "Allow 90 minutes for the package, including training and gear. The time in the tunnel is shorter.",
     participation: "Instructor-led indoor body flight",
     responsibility:
       "The operator's flight criteria govern eligibility. Read the health, age and weight rules and allow time for briefing and kit fitting.",
@@ -873,7 +874,8 @@ const drafts = [
       "Bota Bota has given an old ferry a new role in Montréal's Old Port.",
     access:
       "Book the water circuit and check access to the boat and gardens. Entry is 18 and over.",
-    duration: "Confirm the chosen admission window",
+    duration:
+      "Choose a two-, four- or six-hour circuit, or a day pass. Check the current entry options for your date.",
     participation: "Reserved water circuit",
     responsibility:
       "Observe the current quiet and phone rules. Ask which areas are included and check access if stairs are difficult.",

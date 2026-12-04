@@ -47,18 +47,27 @@ export const guideBatch14: PublicExperience[] = [
     participation: "A demonstration followed by hands-on paper marbling",
     access:
       "Advance paid reservation through the studio's public workshop page. Confirm language, meeting point and current terms. EA does not handle bookings or receive commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Les Arts Turcs: Turkish Ebru Marbling Workshop",
-        url: "https://www.lesartsturcs.com/product/turkish-ebru-marbling-workshop-in-istanbul/",
-        note: "First-party workshop description, duration, languages, location and reservation route. Availability and teaching quality are not independently assessed.",
-      },
-      {
-        title: "Türkiye Ministry of Culture and Tourism: Ebru",
-        url: "https://yakegm.ktb.gov.tr/TR-345124/ebru-turkish-art-of-marbling.html",
-        note: "Official cultural context on paper marbling, materials and master-apprentice transmission. The heritage recognition concerns the practice, not this provider.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl:
+        "https://www.lesartsturcs.com/product/turkish-ebru-marbling-workshop-in-istanbul/",
+      sources: [
+        {
+          title: "Les Arts Turcs: Turkish Ebru Marbling Workshop",
+          url: "https://www.lesartsturcs.com/product/turkish-ebru-marbling-workshop-in-istanbul/",
+          note: "First-party workshop description, duration, languages, location and reservation route. Availability and teaching quality are not independently assessed.",
+        },
+        {
+          title: "Türkiye Ministry of Culture and Tourism: Ebru",
+          url: "https://yakegm.ktb.gov.tr/TR-345124/ebru-turkish-art-of-marbling.html",
+          note: "Official cultural context on paper marbling, materials and master-apprentice transmission. The heritage recognition concerns the practice, not this provider.",
+        },
+      ],
+    },
   },
   {
     ...common,
@@ -223,18 +232,26 @@ export const guideBatch14: PublicExperience[] = [
       "Audio-guided cellar visit and the tasting included in your chosen ticket",
     access:
       "Public paid admission through Taylor's visitor page. Check the exact ticket and current opening details before crossing to Gaia. EA does not book or receive commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Taylor's: Port cellar visits",
-        url: "https://www.taylor.pt/us/visit-taylors/port-cellars",
-        note: "Producer's visitor page with audio-guide format, ticket options, tasting, opening details and the exact Gaia address.",
-      },
-      {
-        title: "Taylor's: ageing and Port styles",
-        url: "https://www.taylor.pt/us/what-is-port-wine/port-ageing-styles",
-        note: "Producer's explanation of how vessels and maturation shape Port. Used for technical context, not an independent quality ranking.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
+      accessUrl: "https://www.taylor.pt/us/visit-taylors/port-cellars",
+      sources: [
+        {
+          title: "Taylor's: Port cellar visits",
+          url: "https://www.taylor.pt/us/visit-taylors/port-cellars",
+          note: "Producer's visitor page with audio-guide format, ticket options, tasting, opening details and the exact Gaia address.",
+        },
+        {
+          title: "Taylor's: ageing and Port styles",
+          url: "https://www.taylor.pt/us/what-is-port-wine/port-ageing-styles",
+          note: "Producer's explanation of how vessels and maturation shape Port. Used for technical context, not an independent quality ranking.",
+        },
+      ],
+    },
   },
   {
     ...common,
@@ -309,18 +326,27 @@ export const guideBatch14: PublicExperience[] = [
     participation:
       "Independent walking and wildlife observation on open public routes",
     access:
-      "Public reserve access during current opening hours. Consult NParks for entrance, transport, map and closures before leaving. No guided tour or wildlife sighting is included.",
-    guideReview: review("public_admission", [
-      {
-        title: "NParks: Sungei Buloh Wetland Reserve",
-        url: "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve",
-        note: "Official access page with opening hours, maps, visitor entrances, habitat information and specific flood or trail closure notices.",
-      },
-      {
-        title: "NParks: Awake to Sungei Buloh Wetland Reserve",
-        url: "https://www.nparks.gov.sg/publications-resources/articles/awake-to-sungei-buloh-wetland-reserve",
-        note: "Darius Tay's NParks article provides context on mangroves, observation and the September-to-March migratory season. Sightings are not guaranteed.",
-      },
-    ]),
+      "Public reserve access during current opening hours. Consult NParks for entrance, transport, map and closures before leaving. No guided tour or wildlife sighting is included. From 8 December to 28 February, NParks directs visitors around a closed section of the Eagle Point boardwalk. The Dragonfly Pod is also listed as closed through 31 December.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-02-15",
+      accessUrl:
+        "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve",
+      sources: [
+        {
+          title: "NParks: Sungei Buloh Wetland Reserve",
+          url: "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve",
+          note: "NParks lists opening hours, entrances, flood notices and the signed alternative during the Eagle Point boardwalk works.",
+        },
+        {
+          title: "NParks: Awake to Sungei Buloh Wetland Reserve",
+          url: "https://www.nparks.gov.sg/publications-resources/articles/awake-to-sungei-buloh-wetland-reserve",
+          note: "Darius Tay's NParks article provides context on mangroves, observation and the September-to-March migratory season. Sightings are not guaranteed.",
+        },
+      ],
+    },
   },
 ];

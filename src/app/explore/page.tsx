@@ -35,37 +35,16 @@ export default async function Explore({ searchParams }: Props) {
       </PageIntro>
       <CompassBrowser
         initialQuery={query}
-        surpriseItems={items
-          .filter((item) =>
+        surpriseDetails={Object.fromEntries(
+          items.flatMap((item) =>
             canSurprise(
               item,
               guideMediaFor(item.id)?.visualReview?.outcome === "approved",
-            ),
-          )
-          .map(
-            ({
-              id,
-              slug,
-              title,
-              field,
-              countrySlug,
-              regionSlug,
-              place,
-              duration,
-              participation,
-            }) => ({
-              id,
-              slug,
-              title,
-              field,
-              countrySlug,
-              regionSlug,
-              place,
-              duration,
-              participation,
-              localHref: `/places/${countrySlug}/${regionSlug}`,
-            }),
-          )}
+            )
+              ? [[item.id, [item.duration, item.participation] as const]]
+              : [],
+          ),
+        )}
         items={items.map(toCardExperience)}
       />
     </div>

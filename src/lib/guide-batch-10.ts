@@ -39,8 +39,8 @@ export const guideBatch10: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-01-15",
       accessUrl: "https://ozel.com.sg/pages/batik-tulis-workshop",
       sources: [
         {
@@ -57,6 +57,11 @@ export const guideBatch10: PublicExperience[] = [
           title: "National Heritage Board: Batik Emporium",
           url: "https://www.roots.gov.sg/places/places-landing/Places/landmarks/Kampong-Gelam-Citizen-Engagement/Batik-Emporium",
           note: "Official heritage context for batik trade on Arab Street, the area's historic textile role and the melted-wax process of batik tulis. It does not review OZEL or the workshop.",
+        },
+        {
+          title: "The Sultan: OZEL’s batik class",
+          url: "https://www.thesultan.com.sg/batik-beautiful-experience",
+          note: "Independent of the workshop booking page, the hotel confirms the two-hour format and Golden Landmark address. Its discount is a separate guest offer.",
         },
       ],
     },
@@ -97,8 +102,8 @@ export const guideBatch10: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-04",
+      reviewBy: "2027-02-15",
       accessUrl:
         "https://www.nparks.gov.sg/visit/parks/coney-island-park/activities/hiking-nature-walks",
       sources: [
