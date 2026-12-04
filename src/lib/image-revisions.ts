@@ -652,7 +652,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/san-marino-crossbow.jpg": "5e60a7ece6b6",
   "/images/guides/jabal-akhdar-rose-picking.png": "f8a19782270b",
   "/images/guides/fujian-yongding-zhencheng-lou.jpg": "1836779da1b3",
-  "/images/guides/bahrain-pearl-snorkelling.webp": "1e8d4bd53d4d",
+  "/images/guides/bahrain-pearl-snorkelling.webp": "017c89f23d2b",
   "/images/guides/kampong-ayer-water-lanes.jpg": "e210007c867a",
   "/images/guides/okavango-mokoro-elephant.jpg": "4029af03d2df",
   "/images/guides/konigil-mulberry-paper.jpg": "86fe4dbb76d5",
@@ -849,7 +849,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "ca72c198338f";
+export const imageEdition = "d40e5b6c6971";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

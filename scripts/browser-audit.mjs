@@ -377,8 +377,28 @@ try {
       .locator(".prototype-hero-place figcaption > a")
       .first();
     const firstHeroHref = await firstHeroGuide.getAttribute("href");
-    await page.getByRole("button", { name: "Next ways in" }).click();
-    assert.notEqual(await firstHeroGuide.getAttribute("href"), firstHeroHref);
+    const coverImages = "**/_next/image?*";
+    let releaseImages;
+    const imagesHeld = new Promise((resolve) => {
+      releaseImages = resolve;
+    });
+    const holdImage = async (route) => {
+      await imagesHeld;
+      await route.continue();
+    };
+    await page.route(coverImages, holdImage);
+    try {
+      await page.getByRole("button", { name: "Next ways in" }).click();
+      await expect(page.locator(".prototype-hero-mosaic")).toHaveAttribute(
+        "aria-busy",
+        "true",
+      );
+      await expect(firstHeroGuide).toHaveAttribute("href", firstHeroHref);
+    } finally {
+      releaseImages();
+    }
+    await expect(firstHeroGuide).not.toHaveAttribute("href", firstHeroHref);
+    await page.unroute(coverImages, holdImage);
     const homeSearch = page.getByRole("combobox", {
       name: "Search by place or experience",
     });

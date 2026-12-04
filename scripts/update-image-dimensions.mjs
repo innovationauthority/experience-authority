@@ -8,9 +8,11 @@ const directory = new URL("../public/images/guides/", import.meta.url);
 const dimensions = {};
 for (const file of (await readdir(directory)).sort()) {
   if (!/\.(jpg|jpeg|png|webp)$/i.test(file)) continue;
-  const { width, height } = await sharp(
-    new URL(file, directory).pathname,
-  ).metadata();
+  const image = sharp(new URL(file, directory).pathname);
+  const { width, height, hasAlpha } = await image.metadata();
+  if (hasAlpha && !(await image.stats()).isOpaque) {
+    throw new Error(`Guide photograph contains transparent pixels: ${file}`);
+  }
   if (width && height) dimensions["/images/guides/" + file] = [width, height];
 }
 await writeFile(

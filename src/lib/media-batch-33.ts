@@ -65,7 +65,7 @@ export const mediaBatch33: readonly GuideMedia[] = [
         "The wide underwater frame clearly shows two participants, mesh bags and the shallow oyster-bed environment. Surface reflections add visual depth while the activity remains more important than generic blue water.",
     },
     depiction:
-      "Pearl snorkelling published on Bahrain Tourism's current activity page. The individual photographer and pictured operator are not named. It does not establish current sea conditions, a permitted oyster take, a pearl find or an EA visit. Reuse rights have not been independently cleared.",
+      "Pearl snorkelling published on Bahrain Tourism's current activity page. The individual photographer and pictured operator are not named. A transparent column at the right edge was cropped for web display. The photograph does not establish current sea conditions, a permitted oyster take, a pearl find or an EA visit. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "kampong-ayer-public-route",
