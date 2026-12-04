@@ -17,7 +17,7 @@ import { addPassportGuides, type PassportData } from "../src/lib/passport";
 
 test("Complete local chapters offer real contrasting experiences and planning constraints", () => {
   const resolved = resolveCityChapters(publicGuides);
-  assert.equal(resolved.length, 56);
+  assert.equal(resolved.length, 58);
   for (const chapter of resolved) {
     assert.ok(chapter.stops.length >= 2);
     assert.equal(
@@ -214,5 +214,41 @@ test("Miami and Bologna each gain a full day from two new guides and an existing
       2,
     );
     assert.ok(day.stops.some(({ item }) => item.field === "taste"));
+  }
+});
+
+test("Québec City and Fukuoka gain three-stop days with practical access boundaries", () => {
+  const date = "2026-12-04";
+  const current = publicGuides.filter((guide) => canPublishGuide(guide, date));
+  const chapters = resolveCityChapters(current);
+  const quebec = chapters.find((chapter) => chapter.slug === "quebec-city");
+  const fukuoka = chapters.find((chapter) => chapter.slug === "fukuoka");
+  assert.ok(quebec && fukuoka);
+  assert.deepEqual(
+    quebec.stops.map(({ item }) => item.field),
+    ["learn", "move", "restore"],
+  );
+  assert.deepEqual(
+    fukuoka.stops.map(({ item }) => item.field),
+    ["witness", "play", "taste"],
+  );
+  assert.match(quebec.planning, /check the return from Lévis/);
+  assert.match(fukuoka.planning, /separately ticketed indoor alternative/);
+  assert.match(fukuoka.stops[0].item.participation, /only when offered/);
+  assert.match(
+    quebec.stops[2].item.access,
+    /inaccessible to visitors with reduced mobility/,
+  );
+  for (const chapter of [quebec, fukuoka]) {
+    const sameArea = current.filter(
+      (guide) =>
+        guide.countrySlug === chapter.country &&
+        guide.regionSlug === chapter.slug,
+    );
+    assert.equal(sameArea.length, 3);
+    assert.equal(
+      sameArea.filter((guide) => guide.guideReview?.checkedOn === date).length,
+      2,
+    );
   }
 });

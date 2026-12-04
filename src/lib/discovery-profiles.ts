@@ -57,6 +57,57 @@ export type DiscoveryProfile = {
 /** Editorial planning lenses, based on the scope and duration stated in each guide.
  * These are not live session lengths, availability or suitability guarantees. */
 export const discoveryProfiles: Record<string, DiscoveryProfile> = {
+  "quebec-city-read-the-river-in-two-museum-rooms": {
+    modes: ["watch-listen"],
+    time: "short",
+    keywords: [
+      "Quebec City",
+      "Vieux Québec",
+      "Lower Town",
+      "Musée de la civilisation",
+      "Le Québec autrement dit",
+      "Cartier-Roberval",
+      "archaeology",
+    ],
+  },
+  "quebec-city-cross-the-st-lawrence-to-levis": {
+    modes: ["outdoors", "watch-listen"],
+    time: "short",
+    keywords: [
+      "Quebec City",
+      "Lévis",
+      "traversier",
+      "ferry",
+      "Château Frontenac",
+      "Saint Lawrence",
+      "Cap Diamant",
+    ],
+  },
+  "fukuoka-follow-a-silk-thread-on-a-hakata-loom": {
+    modes: ["watch-listen"],
+    time: "short",
+    keywords: [
+      "Hakata",
+      "Hakata-ori",
+      "Reisenmachi",
+      "machiya",
+      "silk",
+      "loom",
+      "weaving demonstration",
+    ],
+  },
+  "fukuoka-eat-ramen-at-an-akasaka-yatai": {
+    modes: ["at-table", "outdoors"],
+    time: "short",
+    keywords: [
+      "Hakata ramen",
+      "yaki ramen",
+      "Akasaka",
+      "Yatai Keiji",
+      "street food",
+      "dinner",
+    ],
+  },
   "miami-vizcaya-stone-barge-from-the-terrace": {
     modes: ["outdoors", "watch-listen"],
     time: "half-day",

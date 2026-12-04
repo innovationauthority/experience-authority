@@ -2405,8 +2405,8 @@ const records: EditionGuide[] = [
       "The cited visitor sources support the public activity and conditions described here. EA’s review is based on public sources. Check the host’s latest notices for your date.",
     access:
       "Use the Japanese Sube-ZO page to check the day’s operating status, then use the official ticket page. The operator lists ages 10 to 64, height of at least 130 cm and weight of at least 35 kg including clothing.",
-    participation: "Public activity with venue-specific conditions.",
-    duration: "Check the visit or programme duration before planning.",
+    participation: "Ticketed single ride with rooftop access and eligibility checks.",
+    duration: "Allow 30 to 60 minutes for entry and waiting. The ride itself is brief.",
     guideReview: {
       scope: "public_programme",
       reviewBy: "2027-01-08",
@@ -2426,6 +2426,21 @@ const records: EditionGuide[] = [
           title: "Fukuoka city visitor directory entry",
           url: "https://gofukuoka.jp/en/spots/detail/194696",
           note: "Provides background, itinerary or practical details for the visit described here.",
+        },
+        {
+          title: "BOSS E・ZO Fukuoka | Daily attraction hours",
+          url: "https://e-zofukuoka.com/schedule/",
+          note: "Daily opening schedule and the rooftop weather suspension notice.",
+        },
+        {
+          title: "Oh Sadaharu Baseball Museum and 89 Park",
+          url: "https://e-zofukuoka.com/obm/",
+          note: "The indoor alternative for the Fukuoka day has separate tickets and opening hours.",
+        },
+        {
+          title: "Fukuoka City Subway | Airport Line map",
+          url: "https://subway.city.fukuoka.lg.jp/eng/route/",
+          note: "The public transport link between the Hakata, Tojinmachi and Akasaka stops.",
         },
       ],
     },

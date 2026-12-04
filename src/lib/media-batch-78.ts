@@ -81,4 +81,60 @@ export const mediaBatch78 = [
     depiction:
       "An archive photograph of the museum’s first room. It illustrates the room and instruments rather than guaranteeing the current display. Resized for web and responsively cropped under CC BY-SA 3.0.",
   }),
+  photograph({
+    guideId: "quebec-city-read-the-river-in-two-museum-rooms",
+    title: "Inside the Musée de la civilisation in Québec City",
+    alt: "Daylight from a long glass wall crosses the museum’s open hall, with wide stairs rising on the left.",
+    photographer: "Jeangagnon",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_la_civilisation_-_2022-11-20_-_01.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    rationale:
+      "The open hall and daylight are immediately legible at different sizes. The description identifies the building and keeps the photo distinct from the exhibition itself.",
+    depiction:
+      "The museum interior in November 2022. Resized for web and responsively cropped under CC BY-SA 4.0.",
+  }),
+  photograph({
+    guideId: "quebec-city-cross-the-st-lawrence-to-levis",
+    title: "Château Frontenac and the Lower Town seen from Lévis",
+    alt: "The illuminated Château Frontenac sits above Québec’s Lower Town across the Saint Lawrence at dusk.",
+    photographer: "Wilfredor",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_lit_up_at_dusk%2C_seen_from_L%C3%A9vis.jpg",
+    licenseName: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    rationale:
+      "The dusk exposure separates the illuminated upper city from the low waterfront and keeps their relationship legible in a narrow crop.",
+    depiction:
+      "The view from the Lévis shore in October 2024. The timing and colour of the sky vary. Resized for web with responsive crops.",
+  }),
+  photograph({
+    guideId: "fukuoka-follow-a-silk-thread-on-a-hakata-loom",
+    title: "Loom inside the Former Miura Residence in Fukuoka",
+    alt: "A wooden handloom stands in the former Hakata weaver’s townhouse beside wide windows and timber posts.",
+    photographer: "Hirho",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Former_Miura_Residence_the_workshop_for_hakata-ori_Reisenmachi_Hakata-ku_Fukuoka_20240119.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    rationale:
+      "The real loom and the townhouse share the frame. The workshop is identifiable without relying on a candid portrait of an artisan.",
+    depiction:
+      "The workshop at the Hakata Machiya Folk Museum in January 2024. Resized for web and responsively cropped under CC BY-SA 4.0.",
+  }),
+  photograph({
+    guideId: "fukuoka-eat-ramen-at-an-akasaka-yatai",
+    title: "Preparing Hakata ramen at Yatai Keiji",
+    alt: "A cook uses red chopsticks to prepare noodles at a stall counter set with bowls, ingredients and green vegetables.",
+    photographer: "Ominae",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Hakata_Ramen_preparation_at_Yatai_Keiji.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    rationale:
+      "The photograph shows the activity at the actual stall, with the cook’s hands and bowls visible even when the sides are cropped.",
+    depiction:
+      "Ramen being prepared at Yatai Keiji in Akasaka in July 2019. The archive image documents the stall and does not establish its current pitch or menu. Resized for web and responsively cropped under CC BY-SA 4.0.",
+  }),
 ];

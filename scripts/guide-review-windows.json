@@ -23,6 +23,30 @@
     "countrySlug": "italy",
     "regionSlug": "bologna"
   },
+  "/experiences/quebec-city-read-the-river-in-two-museum-rooms": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "canada",
+    "regionSlug": "quebec-city"
+  },
+  "/experiences/quebec-city-cross-the-st-lawrence-to-levis": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "canada",
+    "regionSlug": "quebec-city"
+  },
+  "/experiences/fukuoka-follow-a-silk-thread-on-a-hakata-loom": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-08",
+    "countrySlug": "japan",
+    "regionSlug": "fukuoka"
+  },
+  "/experiences/fukuoka-eat-ramen-at-an-akasaka-yatai": {
+    "availableFrom": "2026-12-04",
+    "reviewBy": "2027-01-08",
+    "countrySlug": "japan",
+    "regionSlug": "fukuoka"
+  },
   "/experiences/hondarribia-fishing-port-and-grilled-fish": {
     "availableFrom": "2026-11-20",
     "reviewBy": "2027-01-08",

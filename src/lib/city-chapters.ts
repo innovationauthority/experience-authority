@@ -16,6 +16,66 @@ export type CityChapter = {
 /** Authored local combinations. These are ideas to adapt, not timed or bookable packages. */
 export const cityChapters: readonly CityChapter[] = [
   {
+    slug: "quebec-city",
+    name: "Québec City",
+    country: "canada",
+    regions: ["quebec-city"],
+    title: "From the Lower Town to the other side of the Saint Lawrence",
+    intro:
+      "Start with objects that moved through Québec’s history. Cross the Saint Lawrence and look back at the city from Lévis, then take your time in a warm pool back on the Québec shore.",
+    pace:
+      "Start at the museum when it opens, cross the river after lunch and reserve a late-afternoon bath. Tuesday to Sunday usually gives the best overlap in winter.",
+    planning:
+      "Aim for 10:00 at the Musée de la civilisation on rue Dalhousie. For an early lunch, try the fèves au lard at walk-in Buffet de l’Antiquaire on rue Saint-Paul. Take the ferry from the nearby terminal after lunch and check the return from Lévis before boarding. Allow at least an hour for both sailings and time ashore. Return to Québec with room for a separate ride south to 515 boulevard Champlain. Book the Strøm thermal entry around 15:30 and allow two to three hours. Standard admission is 16 and over. The operator says the thermal circuit is inaccessible to visitors with reduced mobility. On 24 and 31 December the spa closes at 17:00, so choose an earlier slot or a different day. Check holiday closures before setting out.",
+    stops: [
+      {
+        slug: "quebec-city-read-the-river-in-two-museum-rooms",
+        moment: "Morning at the Musée de la civilisation",
+        why: "Compare how objects reached people in two very different periods of Québec’s history.",
+      },
+      {
+        slug: "quebec-city-cross-the-st-lawrence-to-levis",
+        moment: "Across the river after lunch",
+        why: "Use the public ferry to see the waterfront, Lower Town and cliff together.",
+      },
+      {
+        slug: "quebec-strom-riverside-baths",
+        moment: "Late afternoon in the riverside baths",
+        why: "Revisit the water from the Québec shore and leave time for a quiet rest between baths.",
+      },
+    ],
+  },
+  {
+    slug: "fukuoka",
+    name: "Fukuoka",
+    country: "japan",
+    regions: ["fukuoka"],
+    title: "From a Hakata loom to a late bowl of ramen",
+    intro:
+      "Watch a silk thread become cloth in old Hakata. Head towards the baseball dome in the afternoon and finish at the counter of an Akasaka yatai.",
+    pace:
+      "Aim for Thursday through Saturday outside the summer weaving break. The slide and the evening stall both depend on weather.",
+    planning:
+      "Get to the Hakata Machiya Folk Museum around 11:00 for the weaving demonstration. Have lunch around the Kawabata arcade before taking the Airport Line towards Tojinmachi. Allow a 15-minute walk from exit 3 to the ballpark complex and aim for about 14:30 at E・ZO. Check the slide’s operating status and who can ride before buying. The Oh Sadaharu Baseball Museum and 89 Park on the fourth floor offer a separately ticketed indoor alternative. Later, take the Airport Line back to Akasaka. Keiji lists a 19:00 start, so leave a break and check the stall is setting up before you head over. The loom demonstration pauses in July through September and on Wednesdays. Check holiday dates separately.",
+    stops: [
+      {
+        slug: "fukuoka-follow-a-silk-thread-on-a-hakata-loom",
+        moment: "Morning at the Hakata loom",
+        why: "Watch a weaver build a pattern inside a former weaving household.",
+      },
+      {
+        slug: "take-fukuokas-exterior-tube-slide-beside-the-baseball-dome",
+        moment: "Afternoon beside the baseball dome",
+        why: "See how the rooftop ride runs along the outside of its building before taking it.",
+      },
+      {
+        slug: "fukuoka-eat-ramen-at-an-akasaka-yatai",
+        moment: "Ramen after dark in Akasaka",
+        why: "See how a temporary sidewalk kitchen makes and serves one of Fukuoka’s familiar late-night meals.",
+      },
+    ],
+  },
+  {
     slug: "miami",
     name: "Miami",
     country: "united-states",

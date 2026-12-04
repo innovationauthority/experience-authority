@@ -951,7 +951,7 @@ const drafts = [
     duration: "Allow 2–4 hours",
     participation: "Reserved thermal-bathing visit",
     access:
-      "Book Old Quebec specifically and check the date and arrival window. Entry conditions, age rules and inclusions depend on the product. Treatments, food and accommodation packages are separate. Confirm access needs directly, as not every part of the site is step-free. Standard thermal entry is for ages 16 and over. Online purchases of services or gift cards have a 24-hour activation delay.",
+      "Book Old Quebec at 515 boulevard Champlain and check the arrival window and holiday hours. Standard thermal entry is for ages 16 and over. The operator says reception and the restaurant have ramp access and the thermal circuit is inaccessible to visitors with reduced mobility. Treatments and meals are separate. Online purchases of services or gift cards have a 24-hour activation delay.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
@@ -970,6 +970,11 @@ const drafts = [
           title: "Strøm planning and visitor rules",
           url: "https://www.stromspa.com/en/pages/plan-your-visit",
           note: "Preparation, behaviour and bathing information, without adopting medical or therapeutic claims.",
+        },
+        {
+          title: "Strøm Old Quebec opening hours and mobility access",
+          url: "https://www.stromspa.com/en/pages/contact-us",
+          note: "Location-specific hours, holiday schedule and the operator’s published mobility limitations.",
         },
         {
           title: "Strøm terms of service",

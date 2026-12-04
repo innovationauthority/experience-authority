@@ -86,6 +86,18 @@ export function selectHomeEdit(
 
 const dayEdits = [
   {
+    slug: "quebec-city",
+    photoSlug: "quebec-city-cross-the-st-lawrence-to-levis",
+    title: "A day in Québec, both sides of the river.",
+    labels: ["Lower Town museum", "The ferry to Lévis", "Warm riverside baths"],
+  },
+  {
+    slug: "fukuoka",
+    photoSlug: "fukuoka-eat-ramen-at-an-akasaka-yatai",
+    title: "A day in Fukuoka, from silk to a bowl of ramen.",
+    labels: ["A Hakata loom", "A rooftop slide", "Ramen at a yatai"],
+  },
+  {
     slug: "miami",
     photoSlug: "miami-vizcaya-stone-barge-from-the-terrace",
     title: "A day in Miami, from stone to light.",

@@ -36,6 +36,10 @@ export const guideReleases = [
   {
     date: "2026-12-04",
     slugs: [
+      "quebec-city-read-the-river-in-two-museum-rooms",
+      "quebec-city-cross-the-st-lawrence-to-levis",
+      "fukuoka-follow-a-silk-thread-on-a-hakata-loom",
+      "fukuoka-eat-ramen-at-an-akasaka-yatai",
       "miami-vizcaya-stone-barge-from-the-terrace",
       "miami-calle-ocho-cafecito-and-cubano",
       "bologna-mercato-delle-erbe-from-stall-to-lunch",
