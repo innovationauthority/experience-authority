@@ -260,7 +260,10 @@
   line-height: 1.6;
 }
 .daily-guide-action {
-  margin-bottom: 25px;
+  margin-bottom: 20px;
+}
+.guide-review-pause .page-intro-copy > .button {
+  margin-top: 16px;
 }
 .daily-question {
   max-width: 840px;

@@ -219,6 +219,7 @@ export function getExpiredGuideLocation(slug: string) {
     country: guide.country,
     countrySlug: guide.countrySlug,
     regionSlug: guide.regionSlug,
+    field: guide.field,
   };
 }
 export function getTerritories() {

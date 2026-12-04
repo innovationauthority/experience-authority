@@ -27,6 +27,7 @@ import {
   browseInterests,
   matchesInterest,
   connectedExperiences,
+  regionDisplayName,
 } from "@/lib/catalog";
 import { resolveCityChapters, chapterHref } from "@/lib/city-chapters";
 import { chapterStartingPoints } from "@/lib/chapter-starting-points";
@@ -87,9 +88,20 @@ function ExpiredGuide({
   const localGuides = countryGuides.filter(
     (item) => item.regionSlug === location.regionSlug,
   );
-  const alternatives = (
-    localGuides.length > 0 ? localGuides : countryGuides
-  ).slice(0, 3);
+  const alternatives = (localGuides.length > 0 ? localGuides : countryGuides)
+    .sort(
+      (a, b) =>
+        Number(b.field === location.field) - Number(a.field === location.field),
+    )
+    .slice(0, 3);
+  const placeName =
+    localGuides.length > 0
+      ? regionDisplayName(
+          location.countrySlug,
+          location.regionSlug,
+          localGuides[0].place,
+        )
+      : location.country;
   const browseHref =
     countryGuides.length > 0
       ? finderUrl({
@@ -98,7 +110,7 @@ function ExpiredGuide({
         })
       : "/explore";
   return (
-    <div className="wrap page-section">
+    <div className="wrap page-section guide-review-pause">
       <PageIntro
         eyebrow="Catalogue update"
         title="This guide is due for a source check."
@@ -108,9 +120,7 @@ function ExpiredGuide({
           published guides.
         </p>
         <Link className="button button-dark" href={browseHref}>
-          {countryGuides.length > 0
-            ? `Explore ${location.country}`
-            : "Open Compass"}
+          {countryGuides.length > 0 ? `Explore ${placeName}` : "Open Compass"}
         </Link>
       </PageIntro>
       {alternatives.length > 0 && (

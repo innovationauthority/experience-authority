@@ -19,6 +19,11 @@ const spotlightOrder = [
   "climb-without-making-the-mountain-yours",
   "read-nubia-before-the-sail-opens",
 ];
+const reviewSpotlights = new Set([
+  "paddle-below-waterlands-low-bridges",
+  "lift-a-pattern-from-the-water",
+  "watch-a-stage-made-of-water",
+]);
 
 function orderRelease<T extends { slug: string }>(guides: T[]) {
   const rank = new Map(spotlightOrder.map((slug, index) => [slug, index]));
@@ -44,20 +49,30 @@ export default function NewGuides() {
   const recentFrom = new Date(Date.parse(today) - 14 * 86_400_000)
     .toISOString()
     .slice(0, 10);
-  const recentlyChecked = new Map<string, (typeof experiences)[number]>();
+  const recentlyChecked: typeof experiences = [];
+  const countries = new Set<string>();
+  const fields = new Set<string>();
   const reviewed = experiences
     .filter((item) => item.guideReview && isDiscoverable(item))
-    .sort((a, b) =>
-      b.guideReview!.checkedOn.localeCompare(a.guideReview!.checkedOn),
+    .sort(
+      (a, b) =>
+        b.guideReview!.checkedOn.localeCompare(a.guideReview!.checkedOn) ||
+        Number(reviewSpotlights.has(b.slug)) -
+          Number(reviewSpotlights.has(a.slug)),
     );
   for (const item of reviewed) {
     const checkedOn = item.guideReview!.checkedOn;
     if (checkedOn < recentFrom) break;
-    const place = `${item.countrySlug}/${item.regionSlug}`;
-    if (firstVerifiedOn(item) < checkedOn && !recentlyChecked.has(place)) {
-      recentlyChecked.set(place, item);
-    }
-    if (recentlyChecked.size === 3) break;
+    if (
+      firstVerifiedOn(item) >= checkedOn ||
+      countries.has(item.countrySlug) ||
+      fields.has(item.field)
+    )
+      continue;
+    recentlyChecked.push(item);
+    countries.add(item.countrySlug);
+    fields.add(item.field);
+    if (recentlyChecked.length === 3) break;
   }
   return (
     <div className="wrap page-section new-guides-page">
@@ -68,7 +83,7 @@ export default function NewGuides() {
           <Link className="text-link" href="/today">
             Daily discovery ↗
           </Link>
-          {recentlyChecked.size > 0 && (
+          {recentlyChecked.length > 0 && (
             <>
               {" · "}
               <a className="text-link" href="#recently-checked">
@@ -98,7 +113,7 @@ export default function NewGuides() {
       <Link href="/explore" className="text-link">
         Browse all guides ↗
       </Link>
-      {recentlyChecked.size > 0 && (
+      {recentlyChecked.length > 0 && (
         <section
           className="section"
           id="recently-checked"
@@ -111,7 +126,7 @@ export default function NewGuides() {
             Existing guides with fresh checks on access and practical details.
           </p>
           <div className="experience-grid">
-            {[...recentlyChecked.values()].map((item) => (
+            {recentlyChecked.map((item) => (
               <div key={item.id}>
                 <p className="eyebrow">
                   Sources checked{" "}

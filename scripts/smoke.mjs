@@ -561,9 +561,10 @@ if (liveIndexing) {
     "/experiences/read-the-island-one-stone-at-a-time",
     "/experiences/watch-one-bolt-cross-the-republic",
   ])
-    assert.ok(
+    assert.equal(
       sitemap.includes(`${path}</loc>`),
-      `Missing sitemap route: ${path}`,
+      !timeGatedRoutes.has(path),
+      `Incorrect sitemap visibility: ${path}`,
     );
   assert.ok(!/<loc>[^<]*\?/.test(sitemap));
   for (const field of emptyFields)
