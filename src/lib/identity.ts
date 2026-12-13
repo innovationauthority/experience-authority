@@ -5,8 +5,9 @@ export const sasaSpasic = {
   "name": "Sasa Spasic",
   "alternateName": "Saša Spasić",
   "url": "https://sasaspasic.com/",
-  "jobTitle": "Innovation strategist",
-  "description": "Innovation strategist and founder of Innovation Authority, the organisation behind Europe Innovate.",
+  "jobTitle": "Founder",
+  "knowsAbout": ["Innovation research", "Publishing", "Strategy"],
+  "description": "Sasa Spasic founded Innovation Authority, the organisation behind Europe Innovate. His work spans innovation research, publishing and strategy.",
   "worksFor": { "@id": "https://innovationauthority.com/#organization" },
   "sameAs": [
     "https://www.linkedin.com/in/sspasic/"
