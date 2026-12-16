@@ -18,7 +18,7 @@ export const guideBatch12: PublicExperience[] = [
     demo: false,
     ...guideImage("edinburgh-public-ceilidh"),
     kernel:
-      "Choose a currently ticketed public ceilidh in Edinburgh. HotScotch lists forthcoming 2026 dates at Assembly Roxy, Summerhall and Ratho Church Hall, while Ghillie Dhu publishes a separate Burly Ceilidh Club date. Read the event page for the exact band, venue, age conditions and ticket terms. A caller normally explains the next dance, so arriving without a partner or a catalogue of steps need not keep you at the edge of the room.",
+      "Listen for the caller before you listen for the beat. At a public Edinburgh ceilidh the first few instructions tell you where to face and whose hand to take. Watch one set form, then ask where another dancer is needed. A few turns later you may be passing the same stranger again.",
     rootedness:
       "A ceilidh becomes legible through shared timing. Fiddle, accordion or another live line sets the pace, the caller turns a named dance into a sequence the room can follow and each set depends on people adjusting to one another. The useful experience is not a staged lesson in Scottish identity. It is taking part in a public social dance on the terms of that particular night.",
     shift:
@@ -28,25 +28,25 @@ export const guideBatch12: PublicExperience[] = [
     responsibility:
       "Book only through the current event route and check venue, age and accessibility information before buying. Listen to the caller, change pace when a set becomes crowded and make room for people who are learning. Ask before photographing identifiable dancers. A public ticket is permission to attend, not permission to treat the room or its traditions as costume.",
     evidence:
-      "HotScotch currently publishes four ticketed public ceilidhs in and around Edinburgh for November and December 2026. Ghillie Dhu separately lists a public Burly Ceilidh Club date. EA has not attended these events, assessed the callers or verified the experience of a particular night. The photograph was published by HotScotch and depicts an Edinburgh ceilidh, not proof of any future date or an EA visit.",
+      "HotScotch publishes ticketed ceilidhs in and around Edinburgh, including dates into 2027. Ghillie Dhu keeps its own calendar. EA has not attended or assessed a caller. The band’s photograph shows a past ceilidh and cannot establish the line-up for your night.",
     duration:
       "An evening event. Use the chosen ticket page for start, finish and admission details",
     participation:
       "Public social dancing with live music and a caller. Beginners can follow the event's instruction",
     access:
-      "Advance public ticket subject to the organiser's current terms and capacity. EA does not sell tickets or receive commission.",
+      "Choose a public ceilidh on the band’s ticket page or check the Burly Ceilidh Club at Ghillie Dhu. Confirm the venue, door time, age rules and ticket terms for that specific evening. EA does not sell tickets or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-11-20",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-06",
       accessUrl: "https://www.myceilidh.co.uk/hotscotchceilidhtickets",
       sources: [
         {
           title: "HotScotch Ceilidh Band: tickets for public ceilidhs",
           url: "https://www.myceilidh.co.uk/hotscotchceilidhtickets",
-          note: "First-party list of public 2026 ceilidh dates, Edinburgh-area venues and direct ticket routes. Dates and terms can change.",
+          note: "The band lists public dances, venues and ticket links by date. Check whether the hall is in the city or further out.",
         },
         {
           title: "Ghillie Dhu: what's on",

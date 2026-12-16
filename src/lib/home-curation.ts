@@ -1,5 +1,6 @@
 import type { PublicExperience } from "./catalog";
 import type { EditorialPathway } from "./editorial-pathways";
+import { guideMediaFor } from "./media";
 import { recentGuideReleases } from "./releases";
 import { collectionOpening } from "./collection-opening";
 
@@ -10,36 +11,40 @@ import { collectionOpening } from "./collection-opening";
  */
 export const heroGuideRotations = [
   [
-    "follow-the-art-beyond-the-room-in-tokyo",
-    "taste-what-time-does-to-port",
-    "turn-a-drawing-into-a-rug-in-singapore",
-  ],
-  [
-    "let-light-change-the-room-in-miami",
-    "taste-singapore-in-another-form",
-    "lift-a-pattern-from-the-water",
-  ],
-  [
     "mexico-city-grown-on-water",
-    "compare-buildings-on-foot-at-the-vitra-campus",
-    "shape-a-kyoto-season-in-sweet-paste",
+    "step-into-one-of-seouls-former-oil-tanks",
+    "make-a-brussels-chocolate-with-your-own-balance-of-flavours",
   ],
   [
-    "follow-kyotos-river-gorge-by-slow-train",
-    "follow-video-art-into-the-room-in-amsterdam",
-    "take-a-watch-movement-apart-in-geneva",
+    "helsinki-allas-harbour-pool",
+    "open-the-egg-around-bangkoks-pad-thai",
+    "naoshima-watch-a-ferry-port-under-one-roof",
   ],
   [
-    "walk-inside-colour-at-inhotim",
-    "taste-the-roca-brothers-girona",
-    "play-a-familiar-game-with-a-giant-controller-in-uji",
+    "hear-paris-through-the-glass-of-sainte-chapelle",
+    "montevideo-mercado-del-puerto-parrilla",
+    "braid-a-small-kyoto-cord-one-crossing-at-a-time",
+  ],
+  [
+    "trace-the-glass-wall-around-brnos-onyx-living-room",
+    "dublin-guinness-storehouse-grain-to-glass",
+    "find-a-garden-inside-seouls-old-waterworks",
+  ],
+  [
+    "let-the-ferry-redraw-istanbul",
+    "join-viennas-opera-audience-from-a-standing-place",
+    "bologna-mercato-delle-erbe-from-stall-to-lunch",
   ],
 ] as const;
 
-/** Lead photographs reviewed at portrait and landscape crops, 27 October 2026.
+/** Focal points for the lead photographs at portrait and landscape crops.
  * Other documentary images remain in the catalogue, but are not automatic covers.
  */
 export const heroLeadPositions: Record<string, string> = {
+  "helsinki-allas-harbour-pool": "50% 63%",
+  "hear-paris-through-the-glass-of-sainte-chapelle": "52% 50%",
+  "trace-the-glass-wall-around-brnos-onyx-living-room": "53% 50%",
+  "let-the-ferry-redraw-istanbul": "50% 60%",
   "follow-the-art-beyond-the-room-in-tokyo": "50% 50%",
   "let-light-change-the-room-in-miami": "50% 50%",
   "compare-buildings-on-foot-at-the-vitra-campus": "50% 50%",
@@ -115,9 +120,17 @@ export function homeHeroRotationIndex(date: Date | string = new Date()) {
 export function resolveHomeHeroEditions(items: PublicExperience[]) {
   const bySlug = new Map(items.map((item) => [item.slug, item]));
   return heroGuideRotations.flatMap((edition) => {
-    const guides = edition.flatMap((slug) => bySlug.get(slug) ?? []);
+    const guides = edition
+      .flatMap((slug) => bySlug.get(slug) ?? [])
+      .filter(coverEligible);
     return guides.length === 3 ? [guides] : [];
   });
+}
+
+function coverEligible(item: PublicExperience) {
+  return (
+    item.image && guideMediaFor(item.id)?.rightsBasis === "documented_license"
+  );
 }
 
 /** A stable three-hour selection. Missing or expired guides fail over gracefully. */
@@ -127,10 +140,21 @@ export function selectHomeHero(
 ) {
   const edition = heroGuideRotations[homeHeroRotationIndex(date)];
   const bySlug = new Map(items.map((item) => [item.slug, item]));
-  const selected = edition.flatMap((slug) => bySlug.get(slug) ?? []);
+  const selected = edition
+    .flatMap((slug) => bySlug.get(slug) ?? [])
+    .filter(coverEligible);
   for (const item of items) {
     if (selected.length === 3) break;
-    if (item.image && !selected.includes(item)) selected.push(item);
+    if (
+      coverEligible(item) &&
+      !selected.some(
+        (cover) =>
+          cover.image === item.image ||
+          cover.countrySlug === item.countrySlug ||
+          cover.field === item.field,
+      )
+    )
+      selected.push(item);
   }
   return selected;
 }

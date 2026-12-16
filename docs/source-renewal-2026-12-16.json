@@ -1,0 +1,59 @@
+{
+  "checkedOn": "2026-12-16",
+  "scope": "Desk review of the 38 missing guide dependencies and all 100 active audit priorities due through 22 December. Dates use the site’s UTC review clock. No new guides or on-site visits.",
+  "renewals": {
+    "previouslyExpired": 38,
+    "beforeExpiry": 95,
+    "evidence": "Individual guide entries contain sources, dated checks, visitor limits and next review dates. Prior review objects are preserved in guide-review-history.ts. The new dates do not certify photographs or future availability."
+  },
+  "holds": [
+    {
+      "slug": "walk-where-terere-is-everyday-language",
+      "source": "https://visitparaguay.travel/routes/club-de-caminantes",
+      "previousReviewBy": "2026-12-18",
+      "finding": "The route returned 404. Historic SENATUR announcements do not establish the weekday tour or tereré discussion today. Require a live route and a meeting point before restoring the guide or the Asunción chapter."
+    },
+    {
+      "slug": "taste-nice-in-a-hot-piece-of-socca",
+      "source": "https://www.chezpipo.fr/fr/",
+      "previousReviewBy": "2026-12-21",
+      "finding": "The restaurant displays an annual closure with a Tuesday 1 January reopening. That does not match the next January. Verify the town restaurant's service before restoring this lunch and the full Nice day."
+    },
+    {
+      "slug": "meet-the-largest-fish-on-its-terms",
+      "source": "https://www.travel2djibouti.com/tour-package/one-day-whale-shark-and-arta-beach-tour/",
+      "previousReviewBy": "2026-12-18",
+      "finding": "The seasonal offer and general regulations do not establish the named operator's current authorisation and permitted departure. Require current documentation before listing this outing. Replace the unaired 18 December discovery with the Czech Sokol visitor programme."
+    },
+    {
+      "slug": "watch-the-body-tension-the-loom",
+      "source": "https://timorindigenoustours.com/index.php?page=tours",
+      "previousReviewBy": "2026-12-18",
+      "finding": "A cached six-hour Dili route still appears in search. Its original URL returned 404 and the current operator catalogue did not substantiate the Alola Esperansa stop. Obtain an updated published itinerary."
+    }
+  ],
+  "exceptions": [
+    "Prague now links directly to the registration service used by Sokol. The photo retains its original source. The form lists 20 January, 17 February and 17 March without a printed year. Do not promise seats.",
+    "Tórshavn is a family event for children with their parents. The separate beginners photograph is contextual. Seychelles requires confirmation of a specific evening before the end of the published series.",
+    "The park's credit for the Tønder marsh photograph was present in the search index. Direct retrieval timed out. The Wadden Sea Centre independently lists spring departures.",
+    "The published city visit and media links for Busan now identify the same tourism record under the current menu. The credit change does not assert new reuse rights."
+  ],
+  "monitoring": "Run node --import tsx scripts/review-queue.mts with an inclusive end date. It reports dependencies, upcoming gaps and exposure without changing publication status.",
+  "expiringProgrammes": [
+    {
+      "slug": "hear-a-colombian-ensemble-in-a-concert-hall-on-bogotas-northern-edge",
+      "reviewBy": "2026-12-20",
+      "finding": "Last date in the Teatro Mayor ticketed programme."
+    },
+    {
+      "slug": "auckland-holy-trinity-nine-lessons-and-carols",
+      "reviewBy": "2026-12-20",
+      "finding": "The current cathedral calendar confirms the dated 2026 service. The old event URL led to a previous service."
+    },
+    {
+      "slug": "hear-a-pipe-organ-inside-a-tokyo-buddhist-temple",
+      "reviewBy": "2026-12-21",
+      "finding": "The Japanese temple calendar returned 503. Secondary reporting on the December recital did not suffice to update the check or extend availability."
+    }
+  ]
+}

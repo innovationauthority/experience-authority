@@ -1,3 +1,4 @@
+import { guideMediaFor } from "../src/lib/media";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { publicGuides } from "../src/lib/public-guides";
@@ -24,20 +25,20 @@ const items = publicGuides.filter((item) =>
   canPublishGuide(item, "2026-11-01"),
 );
 const plans = items.map(toPlanExperience);
-test("each new cover combines a contemporary experience with distinct photographs", () => {
-  const contemporary = new Set([
-    "follow-the-art-beyond-the-room-in-tokyo",
-    "let-light-change-the-room-in-miami",
-    "compare-buildings-on-foot-at-the-vitra-campus",
-    "follow-video-art-into-the-room-in-amsterdam",
-    "walk-inside-colour-at-inhotim",
-  ]);
+test("cover stories have distinct photographs with documented use", () => {
+  const available = publicGuides.filter((item) =>
+    canPublishGuide(item, "2026-12-17"),
+  );
   const slugs = heroGuideRotations.flat();
   assert.equal(new Set(slugs).size, slugs.length);
-  for (const edition of heroGuideRotations) {
-    assert.ok(edition.some((slug) => contemporary.has(slug)));
-    for (const slug of edition)
-      assert.ok(items.some((item) => item.slug === slug));
+  for (const slug of slugs) {
+    const item = available.find((item) => item.slug === slug);
+    assert.ok(item, slug);
+    assert.equal(
+      guideMediaFor(item.id)?.rightsBasis,
+      "documented_license",
+      slug,
+    );
   }
 });
 test("six cities offer two complete local edits each and missing evidence hides the affected edit", () => {

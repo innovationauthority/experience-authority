@@ -139,6 +139,7 @@ export const discoveryProfiles: Record<string, DiscoveryProfile> = {
     time: "short",
     keywords: [
       "Hakata ramen",
+      "eat ramen",
       "yaki ramen",
       "Akasaka",
       "Yatai Keiji",

@@ -18,36 +18,36 @@ export const guideBatch05: PublicExperience[] = [
     demo: false,
     ...guideImage("barcelona-castells-merce"),
     kernel:
-      "Choose a public performance from the Coordinadora de Colles Castelleres de Catalunya calendar and use the listing for its place and time. Barcelona’s September calendar includes the local Mercè diada at Plaça Sant Jaume, but any particular event can change or be cancelled. Arrive early enough to stand beyond the working space. Let the group’s own rhythm determine how close you go, where you stand and when you photograph.",
+      "Watch the base of a castell before you look up. From outside the working space, notice how people step into position and how long the group spends arranging itself before anyone climbs. Stay to see the tower come down. The last careful descent is part of the performance too.",
     rootedness:
       "UNESCO describes castells as a tradition passed between generations through the colles that build them. The tower is not a backdrop for an individual visitor’s bravery or a metaphor that belongs to anyone who sees it once. Its force comes from coordination, training, care and the people who take responsibility for each level.",
     shift:
       "From chasing a dramatic image to noticing how many people make one visible moment possible.",
     humanReturn:
-      "You may leave with a clearer sense that public spectacle can still be work shared by a community. That is an editorial possibility, not a promised effect or a claim to understanding the practice.",
+      "How much of the tower could you see before the first person left the ground?",
     responsibility:
       "Follow barriers, steward directions and any local event guidance. Do not enter the pinya, block routes or use a drone. Photograph thoughtfully and keep children, performers and other spectators out of a forced frame. If the gathering is busy, choose a quieter viewing position rather than pressing toward the centre. Confirm weather, time, accessibility and any crowd arrangements directly before going.",
     evidence:
-      "The Coordinadora’s public calendar currently lists Barcelona castells performances, including the 2026 Mercè diada, with location and time information. UNESCO provides practice-level context. EA has not attended a performance, assessed crowd conditions, verified a specific team or determined whether a visitor can participate. The photograph is published by Castellers de Barcelona and shows their 2024 competition appearance. It is visual context, not an EA visit or a promise of a current line-up.",
+      "The Coordinadora’s public calendar lists upcoming Barcelona performances with places and times. UNESCO provides practice-level context. EA has not attended a performance, assessed crowd conditions, verified a specific team or determined whether a visitor can participate. The photograph is published by Castellers de Barcelona and shows their 2024 competition appearance. It is visual context, not an EA visit or a promise of a current line-up.",
     duration:
       "Event-specific. Check the current calendar entry for the announced time and local arrangements",
     participation:
       "Public witnessing only. Joining a colla or its working space is not implied",
     access:
-      "Public programme subject to the organiser’s current listing and on-site direction. Use the castells calendar before travel. EA does not sell tickets, arrange access or receive commission.",
+      "Open the Coordinadora’s calendar and look under Properes actuacions for Barcelona. Confirm the square, time and participating groups on the day. Follow the stewards’ directions when you arrive. EA does not sell tickets, arrange access or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
-      accessUrl: "https://castellscat.cat/en/schedule?a=2026&m=09&p=189",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-11",
+      accessUrl: "https://castellscat.cat/public/ca",
       sources: [
         {
           title:
             "Coordinadora de Colles Castelleres de Catalunya: public schedule",
-          url: "https://castellscat.cat/en/schedule?a=2026&m=09&p=189",
-          note: "Current September 2026 calendar listing public Barcelona performances, including times, locations and participating colles. It remains the visitor’s source for changes or cancellation.",
+          url: "https://castellscat.cat/public/ca",
+          note: "The Coordinadora lists upcoming performances by town, time and participating colles. Check the live listing for changes.",
         },
         {
           title: "UNESCO: Human towers",
@@ -88,13 +88,13 @@ export const guideBatch05: PublicExperience[] = [
     participation:
       "Qualified-guide-led walking under current tide, weather and route conditions",
     access:
-      "Public programme through the organiser’s own current agenda and booking route. EA does not book, assess or receive commission.",
+      "Choose a guided wadlopen excursion on the Waddenvereniging calendar. Check the distance, age and fitness requirements, footwear and return arrangements with the leader. A different tide means a different crossing. Never retrace a published route independently. EA does not book, assess or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-22",
       accessUrl: "https://waddenvereniging.nl/ontdekken/agenda/",
       sources: [
         {
@@ -111,6 +111,11 @@ export const guideBatch05: PublicExperience[] = [
           title: "Netherlands Enterprise Agency: mudflat walking permit",
           url: "https://business.gov.nl/regulations/mud-flat-walking-permit/",
           note: "Official government guidance confirming the Dutch permit framework for organised, guided and solo mudflat walking. It does not replace the organiser’s route and safety instructions.",
+        },
+        {
+          title: "Waddenvereniging: Wadlopen",
+          url: "https://waddenvereniging.nl/ontdekken/wadlopen/",
+          note: "The association explains how to choose a guided mudflat walk and what to expect underfoot. Check the dated excursion for requirements.",
         },
       ],
     },
@@ -142,17 +147,17 @@ export const guideBatch05: PublicExperience[] = [
     evidence:
       "Museum Nord’s current page establishes the new SKREI centre, its public admission, four visitor arenas and practical information. Visit Lofoten provides wider destination context for skrei and identifies museums as a way to learn from land. EA has not visited, reviewed the exhibition, assessed accessibility or independently validated the museum’s claims. The photograph is an official view of The Otolith exhibition by Kjell Ove Storvik.",
     duration:
-      "Self-paced within current opening hours. The combined visit spans several separate arenas",
+      "Self-paced. Allow more time only if the other venues are open on your date",
     participation:
       "Independent public museum visit with optional listed activities",
     access:
-      "Public admission through Museum Nord’s current ticket route. EA does not sell tickets or receive commission.",
+      "In December and January plan for The Otolith alone. The Lofoten Museum, aquarium and Espolin Gallery close for those months. Museum Nord also lists closures on 24 to 26 December, 31 December and 1 January. Check your date before travelling to Kabelvåg. EA does not sell tickets or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-04",
       accessUrl: "https://www.museumnord.no/en/our-venues/skrei/",
       sources: [
         {
@@ -199,13 +204,13 @@ export const guideBatch05: PublicExperience[] = [
     participation:
       "Public witnessing from the beach, outside the working route",
     access:
-      "Public programme subject to the current calendar, tide, weather and on-site direction. EA does not arrange private sessions or receive commission.",
+      "Look for a demonstration on NAVIGO’s calendar between April and September. There are no winter dates to plan around. The tide determines the start and the weather can change the plan. Check separately whether shrimp will be cooked on the beach. EA does not arrange private sessions or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-03-02",
       accessUrl: "https://www.navigomuseum.be/en/shrimp-fishers-on-horseback",
       sources: [
         {
@@ -257,13 +262,13 @@ export const guideBatch05: PublicExperience[] = [
     participation:
       "Guide-led observation at a distance, with the flock’s presence never guaranteed",
     access:
-      "Public programme through the Wadden Sea Centre’s current tour calendar. EA does not sell tickets or receive commission.",
+      "Pick a dated Sort Sol outing on the Wadden Sea Centre’s calendar. For the bus trip, use the meeting point and departure time on that listing. Other trips may require a car. The guide can follow reports of the roost, but the flock may never appear. EA does not sell tickets or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-03-01",
       accessUrl:
         "https://www.vadehavscentret.dk/en/tours-and-activities/black-sun/",
       sources: [
@@ -276,6 +281,11 @@ export const guideBatch05: PublicExperience[] = [
           title: "National Park Vadehavet: Black Sun",
           url: "https://eng.nationalparkvadehavet.dk/experience-the-wadden-sea/animal-and-bird-life/black-sun",
           note: "Official national-park context on the birds, marsh habitat, seasons, changing roosts and conduct that reduces disturbance. It is not a tour review.",
+        },
+        {
+          title: "Vadehavscentret: Sort Sol by bus, 27 March 2027",
+          url: "https://www.vadehavscentret.dk/ture-og-aktiviteter/sort-sol/sort-sol-med-bus/view/3309/",
+          note: "A dated example of the bus format with departure and meeting instructions. Check remaining places and use the details on your own ticket.",
         },
       ],
     },
@@ -305,30 +315,25 @@ export const guideBatch05: PublicExperience[] = [
     responsibility:
       "Use the current booking route and check the language, age, mobility and dietary details that matter to you. The operator states that scheduled visits are in Spanish and asks visitors to consult about other languages. Drink only if appropriate for you and never drive after drinking. Follow the guide around working equipment, ask before photographing people and do not treat staff or other visitors as a backdrop for repeated pouring attempts.",
     evidence:
-      "Trabanco’s current visitor page establishes the public Orígenes format, booking requirement, listed schedule, cellar route, short pouring course and tasting. Turismo Asturias lists Trabanco among visitable cider makers. UNESCO supplies practice-level context for Asturian cider culture. EA has not visited, assessed the tour, tasted the cider or verified a particular date. The photograph is published by Trabanco and carries an embedded JFK Imagen Social copyright credit.",
+      "Trabanco’s current visitor page establishes the public Orígenes format, booking requirement, listed schedule, cellar route, short pouring course and tasting. UNESCO supplies practice-level context for Asturian cider culture. EA has not visited, assessed the tour, tasted the cider or verified a particular date. The photograph is published by Trabanco and carries an embedded JFK Imagen Social copyright credit.",
     duration:
       "The operator currently describes Orígenes as about 1 hour 15 minutes. Recheck when booking",
     participation:
       "Guided cellar visit, introductory pouring practice and tasting under the operator’s current terms",
     access:
-      "Public visitor programme with advance booking through Sidra Trabanco. EA does not reserve places or receive commission.",
+      "Reserve the Orígenes visit directly with Trabanco. Look for the 75-minute cellar visit with a short pouring lesson. The longer tunnel visit has its own ticket. Check the language, age terms and transport home before you book. EA does not reserve places or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-24",
       accessUrl: "https://www.sidratrabanco.com/sidra-turismo",
       sources: [
         {
           title: "Sidra Trabanco: cider tourism visits",
           url: "https://www.sidratrabanco.com/sidra-turismo",
           note: "Current operator page for the Orígenes visit, advance booking, listed schedule, language note, route, pouring introduction and tasting. Availability can change.",
-        },
-        {
-          title: "Turismo Asturias: Llagar Sidra Trabanco",
-          url: "https://www.turismoasturias.es/en/descubre/gastronomia/llagares/llagar-sidra-trabanco",
-          note: "Official regional listing that identifies Trabanco as a visitable cider maker and outlines the visitor route. It is not an independent quality review.",
         },
         {
           title: "UNESCO: Asturian cider culture",

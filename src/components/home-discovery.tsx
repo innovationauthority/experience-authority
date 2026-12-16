@@ -259,14 +259,9 @@ export function HomeDiscovery({ items }: { items: DiscoveryItem[] }) {
         className="prototype-hero-interests"
         aria-label="Explore by what you feel like doing"
       >
-        <span>Start with</span>
-        <Link href="/explore?interest=eat-drink">Eat &amp; drink</Link>
-        <Link href="/explore?interest=art-culture">Art &amp; culture</Link>
-        <Link href="/explore?interest=design-innovation">
-          Design &amp; innovation
+        <Link href="/explore">
+          Explore all interests <ArrowRight size={14} aria-hidden="true" />
         </Link>
-        <Link href="#find-experiences">All interests</Link>
-        <Link href="/explore?surprise=1#compass-results">Surprise me →</Link>
       </nav>
     </div>
   );

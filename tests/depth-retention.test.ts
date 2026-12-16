@@ -9,6 +9,7 @@ import {
 } from "../src/lib/city-chapters";
 import {
   dailyDiscoveries,
+  publishedDiscoveries,
   availableDiscoveries,
   currentDiscovery,
 } from "../src/lib/daily-discovery";
@@ -110,7 +111,12 @@ test("daily editions are authored, distinct, date-gated and do not silently loop
     currentDiscovery(publicGuides, "2027-01-01")?.date,
     "2027-01-01",
   );
-  for (const edition of dailyDiscoveries) {
+  // Check eligibility against the actual public schedule, including replacements.
+  assert.deepEqual(
+    publishedDiscoveries.map((d) => d.date),
+    dailyDiscoveries.map((d) => d.date),
+  );
+  for (const edition of publishedDiscoveries) {
     assert.ok(edition.angle.length > 180);
     const guide = publicGuides.find((item) => item.slug === edition.slug);
     assert.ok(guide);

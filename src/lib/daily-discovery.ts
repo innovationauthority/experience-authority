@@ -1132,10 +1132,23 @@ export const dailyDiscoveries: readonly Discovery[] = [
   ...discoveryEdition52,
 ];
 
-/** Future editorial revision. Keep the original schedule as a historical ledger. */
-export const publishedDiscoveries = dailyDiscoveries.map(
-  (entry) =>
-    modernDiscoveries.find((edit) => edit.date === entry.date) ?? entry,
+/** Preserve the original calendar. Only change slots that have not aired. */
+const decemberRevision: Discovery = {
+  date: "2026-12-18",
+  slug: "read-prague-through-a-movement",
+  title: "What is a gymnasium doing in a palace?",
+  angle:
+    "In Prague, the history of the Sokol movement fits inside a building you could mistake for a purely aristocratic address. Start in the courtyard of Tyrš House. On a booked tour, ask how the rooms of a former palace became a place to exercise together.",
+  notice:
+    "Look for a change in scale between a space made for display and one made for movement. Check Sokol’s form for the next tour. Today is the publication date.",
+  question:
+    "Which building in your city has had an equally unexpected second life?",
+};
+
+export const publishedDiscoveries = dailyDiscoveries.map((entry) =>
+  entry.date === decemberRevision.date
+    ? decemberRevision
+    : (modernDiscoveries.find((edit) => edit.date === entry.date) ?? entry),
 );
 
 export function availableDiscoveries(

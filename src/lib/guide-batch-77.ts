@@ -8,7 +8,8 @@ type EditionGuide = Omit<
   guideReview: Pick<
     GuideReview,
     "scope" | "accessUrl" | "reviewBy" | "sources"
-  > & Partial<Pick<GuideReview, "checkedOn">>;
+  > &
+    Partial<Pick<GuideReview, "checkedOn">>;
 };
 const records: EditionGuide[] = [
   {
@@ -74,8 +75,7 @@ const records: EditionGuide[] = [
       "Ask for a Queijada da Vila at the counter and try to lift the shell without breaking the centre. Taste the shell and filling together before ordering another.",
     rootedness:
       "The confection is identified with Vila Franca do Campo in Portugal’s traditional products register. In São Miguel, it makes sense as a town speciality rather than as a generic island dessert.",
-    shift:
-      "Break the shell before trying to describe its flavour.",
+    shift: "Break the shell before trying to describe its flavour.",
     humanReturn:
       "The feel of the pastry gives you a way to recognise this São Miguel speciality again.",
     responsibility:
@@ -163,8 +163,7 @@ const records: EditionGuide[] = [
       "Ask what is coming off the grill and which pistachio baklava is on the counter. Try a small portion of each. Notice how finely the pastry layers break compared with the texture of the ground pistachio.",
     rootedness:
       "Kebabs and pistachio pastries use two different skills that are both visible in Gaziantep’s food businesses. A lunch built around them puts the work of the grill next to that of the pastry bench.",
-    shift:
-      "Give the kitchen and pastry counter equal time.",
+    shift: "Give the kitchen and pastry counter equal time.",
     humanReturn:
       "You can connect the smokiness of a meal with the precision of a pastry made in the same town.",
     responsibility:
@@ -304,8 +303,7 @@ const records: EditionGuide[] = [
       "Choose the tasting that explicitly pairs wine and cheese. Try each on its own before taking them together. Ask which of the cheeses are made by Fairview and whether they are from cow’s or goat’s milk.",
     rootedness:
       "The farm’s tasting combines two traditions of the Cape Winelands, both involving small changes of process that are easiest to understand when put side by side.",
-    shift:
-      "Keep the order of your samples in mind as you compare them.",
+    shift: "Keep the order of your samples in mind as you compare them.",
     humanReturn:
       "Comparing two pairings makes the taste of each wine easier to place.",
     responsibility:
@@ -348,8 +346,7 @@ const records: EditionGuide[] = [
       "Ask which patties have just come out and pick one filling. Take the first bite at a seat by the bakery and compare the colour and flake of the shell with the temperature and seasoning inside.",
     rootedness:
       "The bakery sits on the grounds of Devon House, a historic Kingston estate. The patty counter connects that formal address to an everyday Jamaican food.",
-    shift:
-      "Start with a single patty, while the crust is still warm.",
+    shift: "Start with a single patty, while the crust is still warm.",
     humanReturn:
       "You leave with a reason to remember a Kingston bakery counter in its own right.",
     responsibility:
@@ -481,8 +478,7 @@ const records: EditionGuide[] = [
       "On the guided visit, look along the battery of barrels as they get smaller. Ask what changes as vinegar moves from one vessel to the next, then pay attention to the finish of the sample offered in the museum tasting.",
     rootedness:
       "The museum in Spilamberto explains the local acetaia, where maturation links a series of small barrels. The barrel sequence is central to the identity of traditional Modena balsamic.",
-    shift:
-      "Look along the range of barrel sizes before taking a spoonful.",
+    shift: "Look along the range of barrel sizes before taking a spoonful.",
     humanReturn: "The sequence of barrels becomes a taste you can recognise.",
     responsibility:
       "The museum defines which vinegar is sampled. The bottle in the photo illustrates the protected product and does not establish the tasting selection.",
@@ -529,8 +525,7 @@ const records: EditionGuide[] = [
       "Use the park’s map to pick two works with very different silhouettes. Walk around each from the lawn or pavement, then look back across the street to see what disappears against the buildings.",
     rootedness:
       "The park is part of downtown Des Moines’s Western Gateway, where public lawns and buildings give each sculpture a changing backdrop.",
-    shift:
-      "Return to one work from a different path through the park.",
+    shift: "Return to one work from a different path through the park.",
     humanReturn:
       "Walking between works changes how you see the same park and its street edges.",
     responsibility:
@@ -618,8 +613,7 @@ const records: EditionGuide[] = [
       "Start with the building’s proportions, then choose one work in the current exhibition. Look for the material or location the artist has chosen and see how it reads in the compact room.",
     rootedness:
       "The Art Society of Tasmania uses the historic sandstone building as a gallery. The changing exhibitions connect the building with artists who are working now.",
-    shift:
-      "Use the walk up to the building as part of the gallery visit.",
+    shift: "Use the walk up to the building as part of the gallery visit.",
     humanReturn: "The surroundings give a small gallery visit its own pace.",
     responsibility:
       "Exhibitions rotate. A visit depends on the gallery’s current schedule.",
@@ -662,8 +656,7 @@ const records: EditionGuide[] = [
       "Start with the public forecourt and identify the tank open that day. Inside, follow the curve of the vessel and look for the transition between original infrastructure and the space added for visitors.",
     rootedness:
       "The Mapo site was built as an oil reserve. The converted tanks bring that infrastructure into public view at the scale it was built.",
-    shift:
-      "Start by noticing what was left of the original site.",
+    shift: "Start by noticing what was left of the original site.",
     humanReturn:
       "You can read the transformation in the curve, material and scale of the tanks themselves.",
     responsibility:
@@ -706,8 +699,7 @@ const records: EditionGuide[] = [
       "From the foot of the stairs, look for one line that continues between the metalwork and the rooms. On the way out, think back to where you first noticed the light. Check which parts of the studio are on the path.",
     rootedness:
       "This was Victor Horta’s home and studio. Seeing both functions at one address makes the connection between the architect’s daily surroundings and his design work concrete.",
-    shift:
-      "Look for where the staircase brings light into the rooms below.",
+    shift: "Look for where the staircase brings light into the rooms below.",
     humanReturn:
       "The house shows how daylight can direct a route through a narrow city building.",
     responsibility:
@@ -751,8 +743,7 @@ const records: EditionGuide[] = [
       "Choose one work on display and make the artist’s name the starting point. Follow the label from material to context, then look for a second work that takes a different position in the same room.",
     rootedness:
       "The museum in Ibirapuera Park grew from Emanoel Araujo’s collection. It provides a local institutional setting for distinct Afro-Brazilian artists and histories.",
-    shift:
-      "Read one object alongside a contemporary work before moving on.",
+    shift: "Read one object alongside a contemporary work before moving on.",
     humanReturn:
       "A closer look gives the objects and artists more room than a single historical label.",
     responsibility:
@@ -795,8 +786,7 @@ const records: EditionGuide[] = [
       "In the textile galleries, compare a weave with a surface-decorated textile. When the guide points to a repeat, look at whether its lines seem to follow the threads or sit across their surface.",
     rootedness:
       "Ahmedabad’s textile trade and industry shaped the city. The museum collection gives the material itself the sustained attention that a factory story alone cannot.",
-    shift:
-      "Follow a repeat before you read the description on the label.",
+    shift: "Follow a repeat before you read the description on the label.",
     humanReturn:
       "You gain a practical way to look for how a textile’s pattern was made.",
     responsibility:
@@ -1038,8 +1028,7 @@ const records: EditionGuide[] = [
       "Use the audio route to compare a room designed for shared life with one designed for private routines. Look for what furniture, lighting and surfaces take care of on behalf of the people who lived there.",
     rootedness:
       "Sonneveld House preserves a model of early twentieth-century domestic design in Rotterdam. The furnishings and layout explain what the architectural style meant in use.",
-    shift:
-      "Look for what a new material makes possible in an ordinary room.",
+    shift: "Look for what a new material makes possible in an ordinary room.",
     humanReturn:
       "A room’s proportions reveal how modern design changed ordinary domestic routines.",
     responsibility:
@@ -1261,8 +1250,7 @@ const records: EditionGuide[] = [
       "On a Rivers of Steel tour, look for where raw materials arrived and where molten iron left the process. Use the guide’s route to connect the size of the structures with a specific job on the site.",
     rootedness:
       "The furnaces were part of the industrial landscape of the Monongahela near Pittsburgh. Their surviving outline ties a manufacturing sequence to the river and its working communities.",
-    shift:
-      "Look at what the space asked of one person working a shift.",
+    shift: "Look at what the space asked of one person working a shift.",
     humanReturn: "The route gives industrial scale a human reference point.",
     responsibility:
       "Cross uneven ground only where the tour permits. Furnace operation belongs to the site’s history.",
@@ -1348,8 +1336,7 @@ const records: EditionGuide[] = [
       "Follow the piston to the flywheel from the visitor side of the railing. On a scheduled demonstration, listen for the change in rhythm as the wheel picks up. The same layout is easier to trace when the machine is still.",
     rootedness:
       "The preserved machine house belongs to Chemnitz’s industrial history. Its layout connects a compact account of steam power to the built space required to use it.",
-    shift:
-      "Trace the mechanical line before the wheel starts to turn.",
+    shift: "Trace the mechanical line before the wheel starts to turn.",
     humanReturn:
       "The flywheel puts the scale and rhythm of steam power into a room you can stand inside.",
     responsibility:
@@ -1442,8 +1429,7 @@ const records: EditionGuide[] = [
       "Choose a show tied to a subject you want to understand. When a view changes scale, use a fixed reference in the image to see what becomes legible from the new position.",
     rootedness:
       "The science centre stands in Norrköping’s former industrial landscape. Its dome offers a contemporary reason to visit a district with a long history of working technology.",
-    shift:
-      "Let the size of the dome change what you look for in the image.",
+    shift: "Let the size of the dome change what you look for in the image.",
     humanReturn:
       "A shared view from inside the dome changes what you can grasp about scale and perspective.",
     responsibility:
@@ -1530,8 +1516,7 @@ const records: EditionGuide[] = [
       "Choose a simple outline and make the first cuts with the instructor. Notice where the curve changes the direction of the cutting tool and leaves a groove that catches the light.",
     rootedness:
       "Kamakurabori belongs to Kamakura’s local craft history. The public class is a route into the carving stage that precedes finishing.",
-    shift:
-      "Put the tool down long enough to feel how the grain runs.",
+    shift: "Put the tool down long enough to feel how the grain runs.",
     humanReturn:
       "A small cut helps you see the relationship between grain, hand and pattern.",
     responsibility:
@@ -1577,8 +1562,7 @@ const records: EditionGuide[] = [
       "Start far enough back to read one of the large tapestries as a single scene. Move closer to see how a colour boundary is built in wool. The museum’s project notes explain what the weavers had to translate from the film frame.",
     rootedness:
       "Aubusson has an established weaving tradition and continues to commission tapestries. The Cité brings designs and the work of translating them into cloth into the same public institution.",
-    shift:
-      "Look closely at where two colours meet along the wool.",
+    shift: "Look closely at where two colours meet along the wool.",
     humanReturn:
       "Film and wool each make something visible that the other medium must solve in a different way.",
     responsibility:
@@ -1633,8 +1617,7 @@ const records: EditionGuide[] = [
       "Watch a demonstrator centre the clay and see how little movement is needed to start opening the form. If there is a public try-out, take a turn and start with the same motion.",
     rootedness:
       "Gladstone preserves the workshops and bottle kilns of Stoke-on-Trent’s ceramics industry. The wheel makes it possible to see both the manual skill and the repetition behind factory output.",
-    shift:
-      "See how a steady hand becomes as important as a turning wheel.",
+    shift: "See how a steady hand becomes as important as a turning wheel.",
     humanReturn:
       "Even a short turn at the wheel helps you recognise the skill that goes into a plain everyday pot.",
     responsibility:
@@ -1679,8 +1662,7 @@ const records: EditionGuide[] = [
       "Begin at the reserve visitor centre and look for the changes in vegetation as the route leaves the higher ground. At the Soap House, ask what the team is making that day and look at how the bars are cut or presented when the workshop is open.",
     rootedness:
       "Olive growing and village production both appear on the route from the Ajloun Forest Reserve to Orjan. The Soap House is one place where the material links the two.",
-    shift:
-      "Let the walk put the workshop in the landscape it depends on.",
+    shift: "Let the walk put the workshop in the landscape it depends on.",
     humanReturn:
       "The walk connects olive oil, forest and village work in one visit.",
     responsibility:
@@ -1774,8 +1756,7 @@ const records: EditionGuide[] = [
       "In the Tom Rankin exhibit, listen to a Cape Breton tune, then use the fiddle provided to try a few notes. Listen again for the rhythm that would give a dancer the next step.",
     rootedness:
       "Judique’s centre collects and presents Cape Breton music. Its public interpretation links a playable tune to the practice of music and dance in the region.",
-    shift:
-      "Try the bow before listening again to the rhythm of the tune.",
+    shift: "Try the bow before listening again to the rhythm of the tune.",
     humanReturn:
       "A few notes on the fiddle give you a more concrete way to listen to a dance tune.",
     responsibility:
@@ -1976,8 +1957,7 @@ const records: EditionGuide[] = [
       "In a scheduled Reifendrehen demonstration, find the profile as the ring comes off the lathe. Look at an individual cut section to see which parts of the animal were already inside the ring.",
     rootedness:
       "The open-air museum preserves workshops from the Ore Mountains. Ring turning is a particularly compact way of seeing how the region’s wooden toys were shaped.",
-    shift:
-      "Read the animal’s profile before it separates from the ring.",
+    shift: "Read the animal’s profile before it separates from the ring.",
     humanReturn:
       "After seeing the ring cut open, you can look at a wooden figure and work back to the shape that made it.",
     responsibility:
@@ -2066,8 +2046,7 @@ const records: EditionGuide[] = [
       "In Gallery 7, find a challenge that suits how you want to move. Try it at a comfortable pace. Then see if a change in balance, reach or timing feels different on the second round.",
     rootedness:
       "The museum’s Activation Zone ties its interactive stations to environments and movement. It gives a public visitor a distinct entry into sport in Qatar beyond a list of results.",
-    shift:
-      "Try one small adjustment and give yourself a second turn.",
+    shift: "Try one small adjustment and give yourself a second turn.",
     humanReturn:
       "One change you can feel gives the museum’s account of sport a practical reference point.",
     responsibility:
@@ -2161,8 +2140,7 @@ const records: EditionGuide[] = [
       "Pick a departure that actually calls at Confluence. Watch where the quays change from older frontages to buildings at the reused docks, then walk from the landing to see the change from street level.",
     rootedness:
       "Lyon’s Saône connects older neighbourhoods and the redeveloped Confluence docks. The municipal shuttle makes the two settings part of the same ordinary crossing.",
-    shift:
-      "Follow the city’s working river from one public stop to the next.",
+    shift: "Follow the city’s working river from one public stop to the next.",
     humanReturn:
       "A short shuttle gives you a reason to notice which parts of Lyon still turn toward the river.",
     responsibility:
@@ -2206,8 +2184,7 @@ const records: EditionGuide[] = [
       "Pause at a museum level to see how the bridge’s parts fit together. At the lookout, follow the line of the steel from the pylon toward the centre of the span.",
     rootedness:
       "Sydney’s harbour bridge is recognisable from across the water. The publicly accessible former pylon lookout puts the view and the labour of crossing inside the structure of the bridge itself.",
-    shift:
-      "Look across the span from the place that was built to frame it.",
+    shift: "Look across the span from the place that was built to frame it.",
     humanReturn:
       "A look from the pylon makes the structure of the famous span easier to understand at street level.",
     responsibility:
@@ -2250,8 +2227,7 @@ const records: EditionGuide[] = [
       "Take a guided kayak trip from the working side of the waterfront. From the water, look at the clearance under the bridges and the steps and edges where the city now meets the estuary.",
     rootedness:
       "Bilbao grew along an estuary used for working transport and industry. A public river route makes the spacing of those older and newer waterfronts easier to see.",
-    shift:
-      "Read the height of a quay from just above the water.",
+    shift: "Read the height of a quay from just above the water.",
     humanReturn:
       "The estuary’s bridges and quays make a different sequence from the height of a kayak.",
     responsibility:
@@ -2344,8 +2320,7 @@ const records: EditionGuide[] = [
       "From Sint-Jansvliet, go down to the pedestrian tunnel. Notice the tone of the wooden escalators if they are running. Walk through to Linkeroever and look back across the water to see where you started.",
     rootedness:
       "The Sint-Annatunnel links Antwerp’s older riverfront to Linkeroever. The descent makes the Scheldt’s role in separating and linking the two sides tangible.",
-    shift:
-      "Use the descent to set a different pace for the river crossing.",
+    shift: "Use the descent to set a different pace for the river crossing.",
     humanReturn:
       "A crossing from bank to bank makes the relationship between the old city and Linkeroever easier to see.",
     responsibility:
@@ -2405,8 +2380,10 @@ const records: EditionGuide[] = [
       "The cited visitor sources support the public activity and conditions described here. EA’s review is based on public sources. Check the host’s latest notices for your date.",
     access:
       "Use the Japanese Sube-ZO page to check the day’s operating status, then use the official ticket page. The operator lists ages 10 to 64, height of at least 130 cm and weight of at least 35 kg including clothing.",
-    participation: "Ticketed single ride with rooftop access and eligibility checks.",
-    duration: "Allow 30 to 60 minutes for entry and waiting. The ride itself is brief.",
+    participation:
+      "Ticketed single ride with rooftop access and eligibility checks.",
+    duration:
+      "Allow 30 to 60 minutes for entry and waiting. The ride itself is brief.",
     guideReview: {
       scope: "public_programme",
       reviewBy: "2027-01-08",
@@ -2459,8 +2436,7 @@ const records: EditionGuide[] = [
       "Use one public station that demonstrates waves, light or sound. Change one variable and notice which part of the result responds. Then try the next station to see where the same idea appears in another form.",
     rootedness:
       "Parque Explora stands in Medellín’s northern public science and education precinct. Sala Abierta gives visitors a place to work with their hands inside that public setting.",
-    shift:
-      "Start with what the exhibit lets you try yourself.",
+    shift: "Start with what the exhibit lets you try yourself.",
     humanReturn:
       "A public activity offers a physical route into an idea you might otherwise read as an exhibit label.",
     responsibility:
@@ -2504,8 +2480,7 @@ const records: EditionGuide[] = [
       "Visit an open orchid house and choose two plants with readable labels. Look at how the flowers differ in arrangement, then read where each normally grows rather than guessing from its appearance.",
     rootedness:
       "Quito’s botanical garden puts plants from different Ecuadorian environments close enough to compare. The orchid collection is a focused way into that range.",
-    shift:
-      "Compare how leaves and shade change as you pass between habitats.",
+    shift: "Compare how leaves and shade change as you pass between habitats.",
     humanReturn:
       "Taking one habitat at a time makes Quito’s relationship to varied climates easier to see.",
     responsibility:
@@ -2548,8 +2523,7 @@ const records: EditionGuide[] = [
       "Take the paths around the wetland and identify one place where water enters or leaves a reed bed. Watch from a hide to see which birds use that part of the habitat.",
     rootedness:
       "Intaka Island is a wetland within an urban development in Cape Town. Its paths and hides expose the relation between channels, water management and habitat.",
-    shift:
-      "Stay at one lookout long enough to watch the water change.",
+    shift: "Stay at one lookout long enough to watch the water change.",
     humanReturn:
       "A hide gives you a way to watch small changes in a wetland while the city carries on around it.",
     responsibility:
@@ -2638,8 +2612,7 @@ const records: EditionGuide[] = [
       "Walk to an open view of one of the ponds. Stop long enough to notice which calls keep repeating and whether they come from open water or cover. Use the published park map for the next stop.",
     rootedness:
       "The restored wetland near Sri Jayawardenepura Kotte sits among roads and civic buildings. Walking between the ponds makes that overlap with the city audible.",
-    shift:
-      "Use the silence at the hide to separate different sounds.",
+    shift: "Use the silence at the hide to separate different sounds.",
     humanReturn:
       "The marked boardwalk gives you a chance to notice where water, plants and birds meet in a working city.",
     responsibility:
@@ -2728,8 +2701,7 @@ const records: EditionGuide[] = [
       "Walk the signed boardwalk and pause where it widens. Find one bird by sound or motion before taking the steps to the tower, or stay at the accessible viewing point.",
     rootedness:
       "Lammassaari’s public boardwalk is close to Helsinki’s urban neighbourhoods. It passes through reeds that shield one part of the bay from the next.",
-    shift:
-      "Leave time to stop where the boardwalk begins to cross open water.",
+    shift: "Leave time to stop where the boardwalk begins to cross open water.",
     humanReturn:
       "The boardwalk changes your view of how close water and city can be without leaving Helsinki.",
     responsibility:
@@ -2773,8 +2745,7 @@ const records: EditionGuide[] = [
       "Follow the public conservatory trail to the bridge and notice where plants change with the available light. Look back through the full span of the dome to see how the roof makes that route possible.",
     rootedness:
       "The St Louis dome was designed to hold a conservatory without interior columns. Its shape gives the planting and visitor path their unusual space.",
-    shift:
-      "Try looking down into the canopy from the bridge.",
+    shift: "Try looking down into the canopy from the bridge.",
     humanReturn:
       "From the bridge, the shape of the dome and the layers of planting become easier to see together.",
     responsibility:
@@ -2908,8 +2879,7 @@ const records: EditionGuide[] = [
       "Use the reserve’s signposted bird lookouts to compare the reeds with the open water. Wait for movement at the point where the two meet, then see if a bird crosses from one habitat to the other.",
     rootedness:
       "Lago Lugano is a restored reserve near Villa Soldati. It gives the city a second way to read urban habitat away from the much better-known Costanera Sur.",
-    shift:
-      "Give open water and reeds a few minutes each before moving on.",
+    shift: "Give open water and reeds a few minutes each before moving on.",
     humanReturn:
       "Comparing open water and the reeds gives you a good reason to wait in one place.",
     responsibility:
@@ -2953,8 +2923,7 @@ const records: EditionGuide[] = [
       "Begin in an open historic hall and give yourself time to look up. When you move to a second pool, notice how the light, sound and distance from other bathers changes.",
     rootedness:
       "The historic bathing halls sit in Bad Wildbad’s spa-town centre. The rooms preserve part of the local architecture of bathing as an everyday activity.",
-    shift:
-      "Let the route between rooms set the speed of your visit.",
+    shift: "Let the route between rooms set the speed of your visit.",
     humanReturn:
       "The sequence of spaces shows how a bath can make time feel different.",
     responsibility:
@@ -2997,8 +2966,7 @@ const records: EditionGuide[] = [
       "Start with the spa’s account of where the water comes from. On the public thermal ticket, compare one indoor bath and one outdoor view. Plan any gorge walk as a separate visit.",
     rootedness:
       "Water from the Tamina gorge is part of Bad Ragaz’s bathing history. The current facility gives visitors public access to that geographical connection.",
-    shift:
-      "Pause between the warm water and the open air.",
+    shift: "Pause between the warm water and the open air.",
     humanReturn:
       "Paying attention to warm water and open air gives a quiet visit a shape of its own.",
     responsibility:
@@ -3041,8 +3009,7 @@ const records: EditionGuide[] = [
       "Begin in one of the indoor thermal pools. If your ticket includes the outdoor area, give yourself enough time to notice how it feels to move from the warmth of the pool into the courtyard air.",
     rootedness:
       "Dandár is in Ferencváros, away from several of Budapest’s best-known spa buildings. Its scale is part of the experience of using it as a neighbourhood facility.",
-    shift:
-      "Give the change of air more attention than the number of pools.",
+    shift: "Give the change of air more attention than the number of pools.",
     humanReturn:
       "The neighbourhood scale shows a side of Budapest’s baths between everyday routine and a special outing.",
     responsibility:
@@ -3090,8 +3057,7 @@ const records: EditionGuide[] = [
       "Choose two public bathhouses whose hours overlap. Walk slowly between them and give yourself time to cool down. Let the evening finish when you have had enough rather than trying to collect every visit.",
     rootedness:
       "Kinosaki’s bathhouses are scattered through the town. The public route between them is as connected to the place as the rooms themselves.",
-    shift:
-      "Let the town link the bathing stops at walking pace.",
+    shift: "Let the town link the bathing stops at walking pace.",
     humanReturn:
       "A short walk between baths makes the whole town part of the route.",
     responsibility:
@@ -3185,8 +3151,7 @@ const records: EditionGuide[] = [
       "Choose the municipal basin that suits your swim. When you finish, take a few minutes on the promenade to compare the controlled water of the pool with the open bay.",
     rootedness:
       "The Sea Point Pavilion pools face the ocean along Cape Town’s Atlantic promenade. The immediate contrast between the pool and surf is part of their setting.",
-    shift:
-      "Turn your attention to the water beyond the pool edge.",
+    shift: "Turn your attention to the water beyond the pool edge.",
     humanReturn:
       "The view makes it easy to see where the public pool ends and the Atlantic begins.",
     responsibility:
@@ -3275,8 +3240,7 @@ const records: EditionGuide[] = [
       "Start from the park map and choose a pair of springs along an open path. Compare the pavilions and the way visitors approach each source. If public drinking is allowed at both, compare the water without attaching a treatment claim to it.",
     rootedness:
       "São Lourenço grew around springs and bathing. The park keeps the source buildings in a publicly walkable sequence.",
-    shift:
-      "Select a spring and let its taste guide you to the next one.",
+    shift: "Select a spring and let its taste guide you to the next one.",
     humanReturn:
       "Trying the springs makes a feature of the town’s landscape part of an ordinary day.",
     responsibility:
@@ -3460,8 +3424,7 @@ const records: EditionGuide[] = [
       "Begin with a recording or instrument in the museum collection. Use the reconstructed studio to imagine where the people making it stood. Give the room’s modest size as much attention as the famous names.",
     rootedness:
       "The Stax museum occupies the McLemore Avenue site associated with the Memphis label. The reconstructed studio relates a recorded sound to a working room.",
-    shift:
-      "Read the distance between the players and the mixing room.",
+    shift: "Read the distance between the players and the mixing room.",
     humanReturn: "The room gives a celebrated recording a human scale.",
     responsibility:
       "Studio A is a reconstruction on the site of the former Stax studio. Live concerts use a separate museum programme. Flash photography is restricted.",
@@ -3508,8 +3471,7 @@ const records: EditionGuide[] = [
       "Listen for when Gabriel Manzanares’s alto and Gonzalo Levin’s tenor give a phrase different weight. Then follow the double bass and drums to hear what holds the quintet together when the saxophones move apart.",
     rootedness:
       "Sala Zitarrosa reuses a cinema space in central Montevideo. Its municipal programme gives the room an active role in presenting local music.",
-    shift:
-      "Follow the two saxophones through the same tune.",
+    shift: "Follow the two saxophones through the same tune.",
     humanReturn:
       "Two saxophones give you a way to hear a local ensemble’s decisions inside familiar material.",
     responsibility:
@@ -3613,11 +3575,12 @@ const records: EditionGuide[] = [
     evidence:
       "The cited visitor sources support the public activity and conditions described here. EA’s review is based on public sources. Check the host’s latest notices for your date.",
     access:
-      "Tuboleta lists Navidad Filarmónica on 16, 18, 19 and 20 December 2026 at Teatro Mayor. Check the event date, seating conditions and current availability before you go. The gala on 17 December has its own listing.",
+      "Check Tuboleta for the remaining Navidad Filarmónica performances at Teatro Mayor through 20 December 2026. Choose the exact time before paying. Other events in the hall require a separate ticket.",
     participation:
       "Attend on the public programme date and use the event’s entry terms.",
     duration: "Check the visit or programme duration before planning.",
     guideReview: {
+      checkedOn: "2026-12-16",
       scope: "public_programme",
       reviewBy: "2026-12-20",
       accessUrl: "https://www.tuboleta.com/es/eventos/navidad-filarmonica",
@@ -3654,8 +3617,7 @@ const records: EditionGuide[] = [
       "Before the show, listen to one piece from the 2016 release. In the room, notice what happens to its pauses and phrasing when Sterling can hear the audience.",
     rootedness:
       "Alliance Française Accra has a dated public events programme. Following one named Ghanaian musician gives a visitor a more local reason to attend than a generic night out.",
-    shift:
-      "Hear what the room adds to a track you have only heard recorded.",
+    shift: "Hear what the room adds to a track you have only heard recorded.",
     humanReturn:
       "A familiar recording becomes a way to notice the work a performer does in front of a room.",
     responsibility:
@@ -3700,8 +3662,7 @@ const records: EditionGuide[] = [
       "Listen for the dry click of the Rajasthani kartal and the sustained force of the Kerala chenda. The programme names the players and their instruments. Use it to pick out one voice before listening for what answers it.",
     rootedness:
       "The NCPA at Nariman Point is a regular host for public Indian music programmes. The December Beat Route programme brings percussion traditions from Rajasthan and Kerala to the same stage.",
-    shift:
-      "Give the instruments time to answer one another.",
+    shift: "Give the instruments time to answer one another.",
     humanReturn:
       "You leave with a way to distinguish two instruments by the texture of their rhythm.",
     responsibility:
@@ -3746,8 +3707,7 @@ const records: EditionGuide[] = [
       "At Le Bal Barré, listen for the bourrée rhythm before trying a few steps when the floor has room. Hear what changes when the pipes, strings and voices meet synths.",
     rootedness:
       "La Coopérative de Mai was built at the former site of a Michelin employees’ cooperative. Its smaller room can give a view of musicians working in and around Clermont.",
-    shift:
-      "Follow the steps of the dance before trying them yourself.",
+    shift: "Follow the steps of the dance before trying them yourself.",
     humanReturn:
       "A change in setting makes a regional dance rhythm easier to hear afresh.",
     responsibility:
@@ -3836,8 +3796,7 @@ const records: EditionGuide[] = [
       "Choose a seat where you can hear the words of a reading and the full reach of the choir. Follow the alternation from one voice to many, and take part in congregational singing when invited.",
     rootedness:
       "Holy Trinity Cathedral in Parnell has a regular programme of public choral services. The cathedral’s large nave lets the sound travel farther than it does in a small listening room.",
-    shift:
-      "Listen through the pause between a reading and the next voices.",
+    shift: "Listen through the pause between a reading and the next voices.",
     humanReturn:
       "The alternation of individual voices and choir gives you a way to hear the scale of the nave.",
     responsibility:
@@ -3845,20 +3804,20 @@ const records: EditionGuide[] = [
     evidence:
       "The cited visitor sources support the public activity and conditions described here. EA’s review is based on public sources. Check the host’s latest notices for your date.",
     access:
-      "Holy Trinity Cathedral lists its Festival of Nine Lessons and Carols for 20 December 2026 from 7:30 to 9 pm at 446 Parnell Road. Use the cathedral’s event page to check entry and seating.",
+      "Check the cathedral’s upcoming calendar for the 20 December 2026 service at 19:30 on Parnell Road. Arrive in time to settle before the readings. The previous year’s service is a separate listing.",
     participation:
       "Attend on the public programme date and use the event’s entry terms.",
     duration: "The cathedral lists 90 minutes.",
     guideReview: {
+      checkedOn: "2026-12-16",
       scope: "public_programme",
       reviewBy: "2026-12-20",
-      accessUrl:
-        "https://www.holy-trinity.org.nz/event-details/a-festival-of-nine-lessons-and-carols-2",
+      accessUrl: "https://www.holy-trinity.org.nz/upcoming",
       sources: [
         {
-          title: "Holy Trinity Cathedral Festival of Nine Lessons and Carols",
-          url: "https://www.holy-trinity.org.nz/event-details/a-festival-of-nine-lessons-and-carols-2",
-          note: "Published visitor information for the access described in this guide.",
+          title: "Holy Trinity Cathedral: Upcoming services and concerts",
+          url: "https://www.holy-trinity.org.nz/upcoming",
+          note: "The upcoming calendar lists the Christmas service on 20 December 2026, 19:30 to 21:00, in Parnell.",
         },
         {
           title: "Cathedral choir and public service information",
@@ -3882,8 +3841,7 @@ const records: EditionGuide[] = [
       "Take the baton at the Virtual Conductor station and pick a piece from the menu. Try a steady beat before changing pace. Pay attention to how the recorded orchestra’s response makes your timing audible.",
     rootedness:
       "Vienna’s Haus der Musik has a floor devoted to interactive listening and conducting. The Virtual Conductor makes a recorded local orchestra part of that public activity.",
-    shift:
-      "Hear how much a change of timing can ask of the players.",
+    shift: "Hear how much a change of timing can ask of the players.",
     humanReturn:
       "The orchestra’s response makes it easier to notice what a conductor communicates through timing.",
     responsibility:

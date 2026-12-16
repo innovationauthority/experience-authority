@@ -165,11 +165,11 @@ export const publicGuideMedia: readonly GuideMedia[] = [
     title: "Spa Land Centum City rest room",
     photographer: "Visit Busan. Individual photographer not named",
     sourceUrl:
-      "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000303011001000&uc_seq=1753",
+      "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000302008001000&uc_seq=1753",
     licenseName:
       "Official source image. Reuse rights not independently cleared",
     licenseUrl:
-      "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000303011001000&uc_seq=1753",
+      "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000302008001000&uc_seq=1753",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-12",
     visualReview: {

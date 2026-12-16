@@ -137,10 +137,10 @@ test("all eighteen photographs remain attributable, real and tied to the exact p
 
 test("critical visitor-role, date, venue and access boundaries are not lost in inspiring copy", () => {
   const byId = (id: string) => guideBatch50.find((g) => g.id === id)!;
-  assert.match(
-    byId("montreal-jean-talon-market").responsibility,
-    /19 to 23 October 2026/,
-  );
+  const market = byId("montreal-jean-talon-market");
+  assert.doesNotMatch(market.responsibility, /19 to 23 October 2026/);
+  assert.match(market.responsibility, /winter layout/);
+  assert.match(market.access, /holiday schedule/);
   assert.match(
     byId("naples-avpn-pizza-day").responsibility,
     /age bands start at five/,
@@ -170,9 +170,13 @@ test("critical visitor-role, date, venue and access boundaries are not lost in i
     byId("wellington-kelburn-cable-car").responsibility,
     /flashing light displays/,
   );
-  assert.match(
+  assert.doesNotMatch(
     byId("london-leighton-house").responsibility,
     /14 and 15 November 2026/,
+  );
+  assert.match(
+    byId("london-leighton-house").responsibility,
+    /last entry at 16:30/,
   );
   assert.match(
     byId("rome-museo-delle-mura").responsibility,

@@ -12,23 +12,39 @@ import { ShareButton } from "@/components/share-button";
 import { StructuredData } from "@/components/structured-data";
 import { getExperiences } from "@/lib/data";
 import {
-  getJournalArticle,
   getJournalArticles,
   journalArticleStructuredData,
 } from "@/lib/journal";
+import { getJournalArchive } from "@/lib/journal-archive";
 import { canonicalUrl, pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
-  return getJournalArticles(getExperiences()).map((article) => ({
-    slug: article.slug,
+  const current = getJournalArticles(getExperiences());
+  return [...current, ...getJournalArchive(current)].map(({ slug }) => ({
+    slug,
   }));
 }
 
+function resolveStory(slug: string) {
+  const current = getJournalArticles(getExperiences());
+  const article = current.find((item) => item.slug === slug);
+  if (article) return { article };
+  const note = getJournalArchive(current).find((item) => item.slug === slug);
+  if (!note) notFound();
+  return { note };
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const article = getJournalArticle((await params).slug, getExperiences());
-  if (!article) notFound();
+  const { article, note } = resolveStory((await params).slug);
+  if (note)
+    return pageMetadata(
+      note.title + " | EA Journal archive",
+      "A short editorial note from the archive. Practical details are under review.",
+      "/journal/" + encodeURIComponent(note.slug),
+      true,
+    );
 
   const metadata = pageMetadata(
     `${article.title} | EA Journal`,
@@ -66,8 +82,36 @@ const displayDate = (value: string) =>
   }).format(new Date(value + "T00:00:00Z"));
 
 export default async function JournalArticlePage({ params }: Props) {
-  const article = getJournalArticle((await params).slug, getExperiences());
-  if (!article) notFound();
+  const { article, note } = resolveStory((await params).slug);
+  if (note)
+    return (
+      <article className="wrap journal-archive-note">
+        <Link href="/journal">← Journal</Link>
+        <p className="eyebrow">
+          From the archive /{" "}
+          <time dateTime={note.publishedOn}>
+            {displayDate(note.publishedOn)}
+          </time>
+        </p>
+        <h1>{note.title}</h1>
+        <p>{note.excerpt}</p>
+        <h2>Before you decide</h2>
+        <ul>
+          {note.questions.map((question) => (
+            <li key={question}>{question}</li>
+          ))}
+        </ul>
+        <footer>
+          <p>
+            We’re checking the guides in this story. We’ve kept the reading note
+            here and set the visit details aside until they’re current.
+          </p>
+          <Link className="button button-dark" href="/explore">
+            Explore current guides <ArrowUpRight size={18} aria-hidden="true" />
+          </Link>
+        </footer>
+      </article>
+    );
 
   const url = "https://experienceauthority.com/journal/" + article.slug;
 

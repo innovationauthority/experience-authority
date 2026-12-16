@@ -34,24 +34,24 @@ export const guideBatch13: PublicExperience[] = [
     participation:
       "Self-directed public bathing and heated-room visit within the venue's current rules",
     access:
-      "Public paid admission subject to current hours, age rules and capacity. Check the official venue page before travelling. EA does not sell admission or receive commission.",
+      "Check Spa Land’s hours and admission rules at Shinsegae Centum City. Standard admission covers four hours. Children must have started primary school and need a guardian of the same sex under the venue’s rules. Confirm the age conditions and any charges for extra time at the desk. EA does not sell admission or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-19",
       accessUrl:
-        "https://deptmapp.shinsegae.com/store/entertainment/centum-spaland.do",
+        "https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008",
       sources: [
         {
           title: "Shinsegae Centum City: Spa Land",
-          url: "https://deptmapp.shinsegae.com/store/entertainment/centum-spaland.do",
-          note: "Official venue page with current hours, admission prices, four-hour use limit, age conditions and practical rules. Details can change.",
+          url: "https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008",
+          note: "Shinsegae’s Korean visitor page gives the hours, four-hour admission window, extra charges and rules for children.",
         },
         {
           title: "Visit Busan: Spa Land Centum City",
-          url: "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000303011001000&uc_seq=1753",
+          url: "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000302008001000&uc_seq=1753",
           note: "Official destination listing with location, transport, public access and accessibility information. It is not an independent quality or safety review.",
         },
       ],
@@ -141,13 +141,13 @@ export const guideBatch13: PublicExperience[] = [
     participation:
       "Instructor-led public introduction to pottery, painting and zellige assembly",
     access:
-      "Advance paid booking through Palais de Fès, subject to current availability and non-refundable terms. EA does not book or receive commission.",
+      "Reserve the two-hour pottery painting and zellige session through Palais de Fès. Groups can include up to 15 people. Check the language and date before payment as the published terms make the booking non-refundable. EA does not book or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-15",
       accessUrl: "https://www.palais-de-fes.com/artisan-masterclass",
       sources: [
         {

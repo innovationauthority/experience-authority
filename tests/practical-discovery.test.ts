@@ -70,7 +70,7 @@ test("each cover lead has an explicit reviewed crop and remains an available gui
     assert.ok(
       publicGuides.some(
         (item) =>
-          item.slug === edition[0] && canPublishGuide(item, "2026-11-01"),
+          item.slug === edition[0] && canPublishGuide(item, "2026-12-17"),
       ),
     );
   }

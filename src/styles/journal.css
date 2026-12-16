@@ -580,3 +580,75 @@
     padding-bottom: 72px;
   }
 }
+
+.journal-archive {
+  padding-block: clamp(32px, 5vw, 72px);
+  border-top: 1px solid var(--ea-night);
+}
+.journal-archive > p,
+.journal-archive-note footer p {
+  margin: 12px 0 24px;
+  max-width: 62ch;
+  font-size: 16px;
+}
+.journal-archive ul {
+  list-style: none;
+  padding: 0;
+}
+.journal-archive li {
+  border-block-start: 1px solid rgba(8, 27, 42, 0.22);
+}
+.journal-archive li a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 8px 20px;
+  padding-block: 18px;
+}
+.journal-archive time {
+  font-size: 14px;
+}
+.journal-archive li a:is(:hover, :focus-visible) span,
+.journal-archive-note > a {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+.journal-archive-note {
+  max-width: 760px;
+  padding-block: clamp(36px, 7vw, 96px);
+}
+.journal-archive-note .eyebrow {
+  margin-block: 48px 18px;
+}
+.journal-archive-note h1 {
+  font-size: clamp(34px, 6vw, 72px);
+  text-wrap: balance;
+}
+.journal-archive-note > p:not(.eyebrow) {
+  font-size: clamp(19px, 2vw, 25px);
+  margin-block: 24px 44px;
+}
+.journal-archive-note h2 {
+  font-size: clamp(23px, 3vw, 32px);
+}
+.journal-archive-note ul {
+  list-style: disc;
+  padding-inline-start: 1.2em;
+}
+.journal-archive-note li {
+  margin-block: 14px;
+}
+.journal-archive-note footer {
+  border-block-start: 1px solid var(--ea-night);
+  margin-top: 40px;
+  padding-top: 12px;
+}
+@media (max-width: 640px) {
+  .journal-archive li a {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .journal-archive time {
+    grid-column: 1;
+    grid-row: 2;
+  }
+}

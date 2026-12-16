@@ -1115,7 +1115,7 @@ const drafts = [
     kernel:
       "Choose one set or leave time to return for another. Listen for what changes when the musicians and the audience move to a different part of the venue.",
     access:
-      "Check BLÅ’s dated programme for the upcoming Sunday, timing, age and admission. The early set location can change with weather and venue decisions.",
+      "Look for Frank Znort Quartet on BLÅ’s calendar for your Sunday. Confirm the age rules, start time and entry terms. Check whether both parts of the evening are listed before planning dinner around them.",
     duration: "Allow an hour for one set or longer for both phases.",
     participation:
       "Live-music audience with room to move where the venue permits.",
@@ -1130,8 +1130,8 @@ const drafts = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-20",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-19",
       accessUrl: "https://www.blaaoslo.no/?p=535",
       sources: [
         {

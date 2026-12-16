@@ -90,13 +90,13 @@ export const guideBatch02: PublicExperience[] = [
     participation:
       "Observe lavash making, with an advertised opportunity to try under the bakers’ guidance",
     access:
-      "Arrange the named Tsaghkunk Experience with the restaurant, not just a table. Confirm total time, inclusions and whether you can take part on your chosen date. Plan the journey to and from the village separately. Transport is not established as part of the package.",
+      "Ask the restaurant for the Tsaghkunk Experience at Glkhatun. Confirm whether you can join the lavash making before the meal, how long to allow and what is included. A table booking alone will not secure the baking visit. Arrange transport separately.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-05",
       accessUrl: "https://tsaghkunk.am/glkhatun/",
       sources: [
         {

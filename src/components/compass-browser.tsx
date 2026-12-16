@@ -2,10 +2,21 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { Search, LayoutGrid, List, ArrowRight, X } from "lucide-react";
+import { useSearchParams } from "next/navigation";
+import {
+  Search,
+  LayoutGrid,
+  List,
+  ArrowRight,
+  Plus,
+  Minus,
+  SlidersHorizontal,
+  X,
+} from "lucide-react";
 import {
   areaOptions,
-  browseInterests as interests,
+  browseInterests,
+  fields,
   matchesInterest,
 } from "@/lib/catalog";
 import {
@@ -14,6 +25,7 @@ import {
   readFinderQuery,
   timeFits,
   participationModes,
+  finderLimit,
   type FinderQuery,
 } from "@/lib/experience-finder";
 import { trackEaEvent } from "@/lib/analytics";
@@ -21,42 +33,53 @@ import { SurpriseDiscovery, type SurpriseDetails } from "./surprise-discovery";
 import type { CardExperience } from "@/lib/catalog-projections";
 import { ExperienceCardView } from "./experience-card";
 
-const starterDirections: { label: string; next: FinderQuery }[] = [
-  {
-    label: "Make something with my hands",
-    next: { mode: "hands-on" },
-  },
-  {
-    label: "Eat with a story behind it",
-    next: { interest: "eat-drink" },
-  },
-  {
-    label: "Move through a city differently",
-    next: { interest: "move-water" },
-  },
-  {
-    label: "Give the day more room",
-    next: { mode: "slow-down" },
-  },
-];
+const pageSize = 18;
 
-const resultsPageSize = 18;
-
-export function CompassBrowser({
-  items,
-  initialQuery,
-}: {
-  items: CardExperience[];
-  initialQuery: FinderQuery;
-}) {
-  const [query, setQuery] = useState(initialQuery);
+export function CompassBrowser({ items }: { items: CardExperience[] }) {
+  // Next's router restores these parameters on browser Back and Forward.
+  const parameters = useSearchParams();
+  const query = useMemo(
+    () => readFinderQuery((key) => parameters.get(key)),
+    [parameters],
+  );
+  const {
+    q,
+    place,
+    region,
+    interest,
+    field,
+    mode,
+    time,
+    view,
+    surprise,
+    shown,
+  } = query;
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const [surpriseDetails, setSurpriseDetails] =
     useState<Record<string, SurpriseDetails>>();
   const [surpriseError, setSurpriseError] = useState(false);
   const [surpriseAttempt, setSurpriseAttempt] = useState(0);
-  const surprise = query.surprise === "1";
+  const [pastFilters, setPastFilters] = useState(false);
+  const formRef = useRef<HTMLFormElement>(null);
+  const filterButton = useRef<HTMLButtonElement>(null);
+  const searchInput = useRef<HTMLInputElement>(null);
+  const results = useRef<HTMLDivElement>(null);
+  const pendingFirst = useRef<number | null>(null);
+
   useEffect(() => {
-    if (!surprise || surpriseDetails) return;
+    const form = formRef.current;
+    if (!form) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      setPastFilters(
+        !entry.isIntersecting && entry.boundingClientRect.bottom < 0,
+      );
+    });
+    observer.observe(form);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (surprise !== "1" || surpriseDetails) return;
     const controller = new AbortController();
     fetch("/api/discovery-details", { signal: controller.signal })
       .then((response) => {
@@ -69,357 +92,404 @@ export function CompassBrowser({
       });
     return () => controller.abort();
   }, [surprise, surpriseDetails, surpriseAttempt]);
-  const [hydrated, setHydrated] = useState(false);
-  const [visibleCount, setVisibleCount] = useState(resultsPageSize);
-  const hasMounted = useRef(false);
-  const interestNav = useRef<HTMLElement>(null);
-  useEffect(() => {
-    const nav = interestNav.current;
-    const active = nav?.querySelector<HTMLElement>('[aria-current="page"]');
-    if (!nav || !active) return;
-    const bounds = nav.getBoundingClientRect();
-    const target = active.getBoundingClientRect();
-    if (target.left < bounds.left || target.right > bounds.right) {
-      nav.scrollLeft +=
-        target.left - bounds.left - (nav.clientWidth - target.width) / 2;
-    }
-  }, [query.interest]);
-  useEffect(() => {
-    setHydrated(true);
-  }, []);
-  useEffect(() => {
-    // State already begins with this value. Skipping the first effect prevents a
-    // late hydration pass from overwriting text entered immediately after load.
-    if (!hasMounted.current) {
-      hasMounted.current = true;
-      return;
-    }
-    setQuery(initialQuery);
-  }, [initialQuery]);
-  useEffect(() => {
-    const restore = () => {
-      const params = new URLSearchParams(window.location.search);
-      setQuery(readFinderQuery((key) => params.get(key)));
-    };
-    window.addEventListener("popstate", restore);
-    return () => window.removeEventListener("popstate", restore);
-  }, []);
-  const matches = useMemo(
+
+  const places = useMemo(
     () =>
-      items
-        .map((item, index) => ({ item, index }))
-        .filter(({ item }) => matchesFinder(item, query)),
+      [...new Map(items.map((item) => [item.countrySlug, item.country]))].sort(
+        (a, b) => a[1].localeCompare(b[1]),
+      ),
+    [items],
+  );
+  const areas = useMemo(() => areaOptions(items, place), [items, place]);
+  const interests = useMemo(
+    () =>
+      browseInterests.filter((option) =>
+        items.some((item) => matchesInterest(item, option)),
+      ),
+    [items],
+  );
+  const matches = useMemo(
+    () => items.filter((item) => matchesFinder(item, query)),
     [items, query],
   );
-  const visibleMatches = matches.slice(0, visibleCount);
-  const surpriseMatches = surprise
-    ? matches.flatMap(({ item, index }) => {
-        const details = surpriseDetails?.[item.id];
-        return details ? [{ item, index, details }] : [];
-      })
-    : [];
-  useEffect(() => {
-    setVisibleCount(resultsPageSize);
-  }, [
-    query.q,
-    query.interest,
-    query.place,
-    query.region,
-    query.field,
-    query.mode,
-    query.time,
-  ]);
-  const places = [
-    ...new Map(items.map((item) => [item.countrySlug, item.country])).entries(),
-  ].sort((a, b) => a[1].localeCompare(b[1]));
-  const areas = useMemo(
-    () => areaOptions(items, query.place),
-    [items, query.place],
-  );
-  const returnTo = finderUrl(query) + "#compass-results";
-  const activeInterests = interests.filter((interest) =>
-    items.some((item) => matchesInterest(item, interest)),
-  );
-  const hasFilters = [
-    query.q,
-    query.interest,
-    query.place,
-    query.region,
-    query.field,
-    query.mode,
-    query.time,
-  ].some(Boolean);
-  const advancedFilterCount = [
-    query.place,
-    query.region,
-    query.mode,
-    query.time,
-  ].filter(Boolean).length;
-  function change(next: FinderQuery, replace = false) {
-    setQuery(next);
-    // Keep typed text out of the back stack while preserving deliberate filter changes.
-    if (replace) window.history.replaceState(null, "", finderUrl(next));
-    else window.history.pushState(null, "", finderUrl(next));
+  const limit = finderLimit(shown);
+  const visible = matches.slice(0, limit);
+  const active = [
+    { key: "q", label: q ? `“${q}”` : "" },
+    {
+      key: "interest",
+      label: interest
+        ? (interests.find((option) => option.slug === interest)?.name ??
+          interest)
+        : "",
+    },
+    {
+      key: "place",
+      label: place
+        ? (places.find(([slug]) => slug === place)?.[1] ?? place)
+        : "",
+    },
+    {
+      key: "region",
+      label: region
+        ? (areas.find((option) => option.key === `${place}|${region}`)?.label ??
+          region)
+        : "",
+    },
+    {
+      key: "mode",
+      label: mode
+        ? (participationModes.find((option) => option.value === mode)?.label ??
+          mode)
+        : "",
+    },
+    {
+      key: "time",
+      label: time
+        ? (timeFits.find((option) => option.value === time)?.label ?? time)
+        : "",
+    },
+    {
+      key: "field",
+      label: field
+        ? (fields.find((option) => option.slug === field)?.name ?? field)
+        : "",
+    },
+  ].filter(({ label }) => label);
+  const moreCount = [region, mode, time].filter(Boolean).length;
+
+  function change(patch: FinderQuery, preserveCount = false) {
+    const current = new URLSearchParams(window.location.search);
+    const next = {
+      ...readFinderQuery((key) => current.get(key)),
+      ...(!preserveCount && { shown: "" }),
+      ...patch,
+    };
+    const url = finderUrl(next);
+    if (url !== window.location.pathname + window.location.search) {
+      window.history.pushState(null, "", url);
+    }
   }
+
+  useEffect(() => {
+    if (pendingFirst.current === null || pendingFirst.current >= limit) return;
+    const firstNewLink = document.querySelectorAll<HTMLAnchorElement>(
+      ".compass-results-frame .card-photo-link",
+    )[pendingFirst.current];
+    pendingFirst.current = null;
+    firstNewLink?.focus();
+  }, [limit]);
+
+  useEffect(() => {
+    try {
+      const key = "ea:compass-return";
+      const returnState = JSON.parse(sessionStorage.getItem(key) || "null");
+      if (returnState?.url !== finderUrl(query)) return;
+      const link = Array.from(
+        document.querySelectorAll<HTMLAnchorElement>(
+          ".compass-results-frame .card-photo-link",
+        ),
+      ).find((candidate) => candidate.pathname === returnState?.path);
+      if (!link) return;
+      sessionStorage.removeItem(key);
+      requestAnimationFrame(() => link.focus());
+    } catch {
+      // The URL still restores filters and result count when storage is disabled.
+    }
+  }, [query]);
+
+  // A single, explicitly named relaxation is offered only on a zero-result search.
+  const alternative =
+    !matches.length &&
+    active.find(({ key }) =>
+      items.some((item) =>
+        matchesFinder(item, {
+          ...query,
+          [key]: "",
+          ...(key === "place" && { region: "" }),
+        }),
+      ),
+    );
+
   return (
     <div className="compass-browser">
       <form
+        ref={formRef}
         action="/explore"
         method="get"
-        className="finder-form"
+        className="compass-finder"
         role="search"
         onSubmit={(event) => {
           event.preventDefault();
+          change({ q: searchInput.current?.value.trim() ?? "" });
           trackEaEvent("compass_search");
-          document.getElementById("compass-results")?.focus();
+          results.current?.focus({ preventScroll: true });
         }}
       >
-        <div className="search-bar">
-          <Search size={21} aria-hidden="true" />
-          <label className="sr-only" htmlFor="selection-search">
-            Search experiences
-          </label>
-          <input
-            id="selection-search"
-            name="q"
-            type="search"
-            value={query.q || ""}
-            maxLength={200}
-            placeholder="Search a place, taste or skill"
-            onChange={(event) =>
-              change({ ...query, q: event.target.value }, true)
-            }
-          />
-          <button type="submit" className="button button-dark">
-            Explore <ArrowRight size={18} aria-hidden="true" />
-          </button>
-        </div>
-        <input type="hidden" name="interest" value={query.interest || ""} />
-        <input type="hidden" name="field" value={query.field || ""} />
-        <details
-          className="finder-more"
-          open={advancedFilterCount > 0 || undefined}
-        >
-          <summary>
-            <span>Refine by place, participation or time</span>
-            {advancedFilterCount > 0 && (
-              <span className="finder-filter-count">
-                {advancedFilterCount} active
-              </span>
-            )}
-          </summary>
-          <div className="finder-filters">
-            <label>
-              Country or territory
-              <select
-                name="place"
-                value={query.place || ""}
-                onChange={(event) =>
-                  change({ ...query, place: event.target.value, region: "" })
-                }
-              >
-                <option value="">Anywhere</option>
-                {places.map(([slug, name]) => (
-                  <option key={slug} value={slug}>
-                    {name}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <label>
-              City or area
-              <select
-                name="region"
-                value={
-                  query.place && query.region
-                    ? `${query.place}|${query.region}`
-                    : ""
-                }
-                onChange={(event) => {
-                  const [place = "", region = ""] =
-                    event.target.value.split("|");
-                  change({ ...query, place: place || query.place, region });
-                }}
-              >
-                <option value="">
-                  {query.place ? "Every area here" : "Anywhere"}
-                </option>
-                {areas.map(({ key, label }) => (
-                  <option key={key} value={key}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <label>
-              How do you want to be there?
-              <select
-                name="mode"
-                value={query.mode || ""}
-                onChange={(event) =>
-                  change({ ...query, mode: event.target.value })
-                }
-              >
-                <option value="">Open to anything</option>
-                {participationModes.map((mode) => (
-                  <option key={mode.value} value={mode.value}>
-                    {mode.label}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <label>
-              Room in your day?
-              <select
-                name="time"
-                value={query.time || ""}
-                onChange={(event) =>
-                  change({ ...query, time: event.target.value })
-                }
-              >
-                <option value="">Any rhythm</option>
-                {timeFits.map((fit) => (
-                  <option key={fit.value} value={fit.value}>
-                    {fit.label}
-                  </option>
-                ))}
-              </select>
-            </label>
-            {hasFilters && (
-              <a
-                className="reset-link finder-reset"
-                href="/explore"
-                onClick={(event) => {
-                  event.preventDefault();
-                  change({ view: query.view });
-                }}
-              >
-                <X size={14} /> Clear filters
-              </a>
-            )}
-          </div>
-          <p className="finder-helper">
-            {hydrated
-              ? "Results update as you explore. "
-              : "Search to explore. "}
-            Time is a planning guide. Check the full visit details before
-            booking.
-          </p>
-          {!hasFilters && (
-            <nav
-              className="finder-starting-directions"
-              aria-label="Suggested ways to begin"
+        <div className="compass-query">
+          <label htmlFor="compass-query-input">Search experiences</label>
+          <div className="compass-input">
+            <Search size={18} aria-hidden="true" />
+            <input
+              id="compass-query-input"
+              ref={searchInput}
+              key={q}
+              type="search"
+              name="q"
+              maxLength={200}
+              defaultValue={q}
+              placeholder="Try Kyoto, pottery or jazz"
+            />
+            <button
+              type="submit"
+              className="compass-submit"
+              aria-label="Search"
             >
-              <p className="eyebrow">Or start with the day you want</p>
-              {starterDirections.map((starter) => (
-                <a
-                  key={starter.label}
-                  href={finderUrl(starter.next)}
-                  onClick={(event) => {
-                    event.preventDefault();
-                    change(starter.next);
-                  }}
-                >
-                  {starter.label} <ArrowRight size={15} aria-hidden="true" />
-                </a>
-              ))}
-            </nav>
-          )}
-        </details>
-      </form>
-      <label className="compass-interest-select">
-        <span className="sr-only">Choose an interest</span>
-        <select
-          value={query.interest || ""}
-          onChange={(event) =>
-            change({ ...query, interest: event.target.value, field: "" })
-          }
+              <ArrowRight size={19} aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+        <label>
+          <span>Interest</span>
+          <select
+            name="interest"
+            value={interest}
+            onChange={(event) =>
+              change({ interest: event.target.value, field: "" })
+            }
+          >
+            <option value="">All interests</option>
+            {interests.map((option) => (
+              <option key={option.slug} value={option.slug}>
+                {option.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          <span>Country</span>
+          <select
+            name="place"
+            aria-label="Country or territory"
+            value={place}
+            onChange={(event) =>
+              change({ place: event.target.value, region: "" })
+            }
+          >
+            <option value="">Anywhere</option>
+            {places.map(([slug, name]) => (
+              <option key={slug} value={slug}>
+                {name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <button
+          ref={filterButton}
+          type="button"
+          className="compass-filter-button"
+          aria-expanded={filtersOpen}
+          aria-controls="compass-filters"
+          onClick={() => setFiltersOpen(!filtersOpen)}
         >
-          <option value="">All interests</option>
-          {activeInterests.map((interest) => (
-            <option key={interest.slug} value={interest.slug}>
-              {interest.name}
-            </option>
-          ))}
-        </select>
-      </label>
-      <nav
-        ref={interestNav}
-        className="interest-shortcuts"
-        aria-label="Explore by interest"
-      >
-        <a
-          href={finderUrl({ ...query, interest: "", field: "" })}
-          aria-current={!query.interest ? "page" : undefined}
-          onClick={(event) => {
-            event.preventDefault();
-            change({ ...query, interest: "", field: "" });
+          <span>
+            <strong>More filters{moreCount > 0 && ` (${moreCount})`}</strong>
+            <small>City, participation and time</small>
+          </span>
+          {filtersOpen ? (
+            <Minus size={20} aria-hidden="true" />
+          ) : (
+            <Plus size={20} aria-hidden="true" />
+          )}
+        </button>
+        <div
+          className="compass-extra"
+          id="compass-filters"
+          hidden={!filtersOpen}
+        >
+          <label>
+            <span>City or area</span>
+            <select
+              name="region"
+              value={region ? `${place}|${region}` : ""}
+              onChange={(event) => {
+                const [country, city] = event.target.value.split("|");
+                change({ place: country || place, region: city || "" });
+              }}
+            >
+              <option value="">{place ? "Any area here" : "Anywhere"}</option>
+              {areas.map(({ key, label }) => (
+                <option key={key} value={key}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            <span>Participation</span>
+            <select
+              name="mode"
+              value={mode}
+              onChange={(event) => change({ mode: event.target.value })}
+            >
+              <option value="">Any role</option>
+              {participationModes.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            <span>Time to allow</span>
+            <select
+              name="time"
+              value={time}
+              onChange={(event) => change({ time: event.target.value })}
+            >
+              <option value="">Any length</option>
+              {timeFits.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+        <input type="hidden" name="field" value={field} />
+      </form>
+      {pastFilters && (
+        <button
+          className="compass-filters-jump"
+          type="button"
+          onClick={() => {
+            filterButton.current?.focus({ preventScroll: true });
+            formRef.current?.scrollIntoView({ block: "start" });
           }}
         >
-          All experiences
-        </a>
-        {activeInterests.map((interest) => (
-          <a
-            key={interest.slug}
-            href={finderUrl({ ...query, interest: interest.slug, field: "" })}
-            aria-current={query.interest === interest.slug ? "page" : undefined}
-            onClick={(event) => {
-              event.preventDefault();
-              change({ ...query, interest: interest.slug, field: "" });
+          <SlidersHorizontal size={17} aria-hidden="true" /> Filters
+          {active.length > 0 && ` (${active.length})`}
+        </button>
+      )}
+      {active.length > 0 && (
+        <div className="compass-active" aria-label="Active filters">
+          {active.map(({ key, label }) => (
+            <button
+              key={key}
+              type="button"
+              aria-label={`Remove ${label}`}
+              onClick={() => {
+                change({ [key]: "", ...(key === "place" && { region: "" }) });
+                results.current?.focus({ preventScroll: true });
+              }}
+            >
+              {label}
+              <X size={14} aria-hidden="true" />
+            </button>
+          ))}
+          <button
+            type="button"
+            className="compass-clear"
+            onClick={() => {
+              change({
+                q: "",
+                interest: "",
+                place: "",
+                region: "",
+                mode: "",
+                time: "",
+                field: "",
+              });
+              results.current?.focus({ preventScroll: true });
             }}
           >
-            {interest.name}
-          </a>
-        ))}
-      </nav>
-      <div className="results-line" id="compass-results" tabIndex={-1}>
-        <span aria-live="polite" aria-atomic="true">
-          {matches.length} {matches.length === 1 ? "way" : "ways"} in
-          {query.q && ` for “${query.q}”`}
-        </span>
-        <button
-          className="discovery-toggle"
-          type="button"
-          aria-pressed={surprise}
-          onClick={() => change({ ...query, surprise: surprise ? "" : "1" })}
-        >
-          {surprise ? "Back to all matches" : "Surprise me"}{" "}
-          <ArrowRight size={16} aria-hidden="true" />
-        </button>
-        {!surprise && (
-          <nav className="view-switch" aria-label="Results view">
-            {(["grid", "list"] as const).map((view) => (
-              <a
-                key={view}
-                href={finderUrl({ ...query, view })}
-                aria-label={`${view === "grid" ? "Grid" : "List"} view`}
-                aria-current={
-                  (query.view === "list" ? "list" : "grid") === view
-                    ? "page"
-                    : undefined
-                }
-                onClick={(event) => {
-                  event.preventDefault();
-                  change({ ...query, view });
-                }}
+            Clear filters
+          </button>
+        </div>
+      )}
+      <div
+        className="compass-results-bar"
+        ref={results}
+        id="compass-results"
+        tabIndex={-1}
+      >
+        <div>
+          <h2>Experiences</h2>
+          <p aria-live="polite" aria-atomic="true">
+            {matches.length} {matches.length === 1 ? "guide" : "guides"}
+          </p>
+        </div>
+        <div className="compass-display">
+          <button
+            type="button"
+            className="compass-surprise"
+            aria-pressed={surprise === "1"}
+            onClick={() =>
+              change({ surprise: surprise === "1" ? "" : "1" }, true)
+            }
+          >
+            {surprise === "1" ? "All matches" : "Surprise me"}{" "}
+            <ArrowRight size={15} aria-hidden="true" />
+          </button>
+          {surprise !== "1" && (
+            <div className="compass-views" aria-label="Results view">
+              <button
+                type="button"
+                aria-label="Grid view"
+                aria-pressed={view !== "list"}
+                onClick={() => change({ view: "" }, true)}
               >
-                {view === "grid" ? (
-                  <LayoutGrid size={15} />
-                ) : (
-                  <List size={15} />
-                )}
-                {view === "grid" ? "Grid" : "List"}
-              </a>
-            ))}
-          </nav>
-        )}
+                <LayoutGrid size={18} aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                aria-label="List view"
+                aria-pressed={view === "list"}
+                onClick={() => change({ view: "list" }, true)}
+              >
+                <List size={19} aria-hidden="true" />
+              </button>
+            </div>
+          )}
+        </div>
       </div>
-      {surprise ? (
+      {!matches.length ? (
+        <div className="finder-empty">
+          <h3>No guide matches these filters.</h3>
+          {alternative ? (
+            <button
+              className="button button-dark"
+              type="button"
+              onClick={() => {
+                change({
+                  [alternative.key]: "",
+                  ...(alternative.key === "place" && { region: "" }),
+                });
+                results.current?.focus({ preventScroll: true });
+              }}
+            >
+              Search without {alternative.label}
+              <ArrowRight size={17} aria-hidden="true" />
+            </button>
+          ) : (
+            <p>
+              Try a different search, or{" "}
+              <Link className="text-link" href="/places">
+                start with a destination
+              </Link>
+              .
+            </p>
+          )}
+        </div>
+      ) : surprise === "1" ? (
         surpriseDetails ? (
           <SurpriseDiscovery
-            key={JSON.stringify({ ...query, view: "" })}
-            matches={surpriseMatches}
-            returnTo={returnTo}
+            key={finderUrl({ ...query, shown: "", view: "" })}
+            matches={matches.flatMap((item, index) => {
+              const details = surpriseDetails[item.id];
+              return details ? [{ item, index, details }] : [];
+            })}
+            returnTo={finderUrl(query) + "#compass-results"}
           />
         ) : surpriseError ? (
           <p role="status">
@@ -438,55 +508,67 @@ export function CompassBrowser({
         ) : (
           <p role="status">Finding a discovery…</p>
         )
-      ) : matches.length ? (
-        <div
-          className={`experience-grid ${query.view === "list" ? "list-view" : ""}`}
-        >
-          <h2 className="sr-only">Experiences in this direction</h2>
-          {visibleMatches.map(({ item, index }, position) => (
-            <ExperienceCardView
-              key={item.id}
-              item={item}
-              index={index}
-              eager={position === 0}
-              animatePhoto
-              returnTo={returnTo}
-            />
-          ))}
-        </div>
       ) : (
-        <div className="finder-empty">
-          <p className="eyebrow">A little room to change direction</p>
-          <h2>No guide fits that combination yet.</h2>
-          <p>
-            Keep the curiosity. Loosen one detail, or start with a different way
-            of spending the day.
-          </p>
-          <button
-            className="button button-dark"
-            type="button"
-            onClick={() => change({ view: query.view })}
+        <div
+          className="compass-results-frame"
+          onClick={(event) => {
+            if (
+              event.target instanceof Element &&
+              event.target.closest("a.card-photo-link, .card-content h3 a")
+            ) {
+              const link = event.target.closest<HTMLAnchorElement>("a");
+              if (
+                link &&
+                !event.metaKey &&
+                !event.ctrlKey &&
+                !event.shiftKey &&
+                !event.altKey
+              ) {
+                try {
+                  sessionStorage.setItem(
+                    "ea:compass-return",
+                    JSON.stringify({
+                      path: link.pathname,
+                      url: finderUrl(query),
+                    }),
+                  );
+                } catch {
+                  // Browsing works without storage.
+                }
+              }
+              trackEaEvent("compass_open_guide");
+            }
+          }}
+        >
+          <div
+            className={`experience-grid ${view === "list" ? "list-view" : ""}`}
           >
-            Show all experiences <ArrowRight size={18} />
-          </button>
-          <Link href="/collections">Or follow an editorial thread ↗</Link>
+            {visible.map((item, position) => (
+              <ExperienceCardView
+                key={item.id}
+                item={item}
+                index={position}
+                eager={position === 0}
+                animatePhoto
+                returnTo={finderUrl(query) + "#compass-results"}
+              />
+            ))}
+          </div>
         </div>
       )}
-      {!surprise && visibleMatches.length < matches.length && (
+      {surprise !== "1" && visible.length < matches.length && (
         <div className="compass-load-more">
           <p>
-            Showing {visibleMatches.length} of {matches.length} ways in
+            Showing {visible.length} of {matches.length} guides
           </p>
           <button
-            className="button button-outline"
             type="button"
+            className="button button-outline"
             onClick={() => {
-              setVisibleCount((count) => count + resultsPageSize);
+              pendingFirst.current = visible.length;
+              change({ shown: String(limit + pageSize) }, true);
               trackEaEvent("compass_show_more", {
-                visible_count: Math.min(
-                  visibleCount + resultsPageSize,
-                  matches.length,
-                ),
+                visible_count: Math.min(limit + pageSize, matches.length),
               });
             }}
           >

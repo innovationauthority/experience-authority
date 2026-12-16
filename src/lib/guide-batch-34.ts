@@ -40,30 +40,38 @@ export const guideBatch34: PublicExperience[] = [
     responsibility:
       "Use the museum's current opening information and confirm admission directly. The 2026 Alka has already taken place. Do not plan a live visit until the next official date, ticket route and spectator guidance are published. Stay outside the course and working areas, follow crowd instructions and never approach horses or participants. Ask before photographing identifiable people away from the public event. The photograph shows an Alka horseman in August 2009. It does not establish the next programme, ticket, participant or viewing position.",
     evidence:
-      "The Alka Society currently publishes the museum address and opening pattern and identifies 9 August 2026 as the completed 311th Alka. UNESCO documents the tournament's annual form, rules, local participation and inscription in 2010. Wikimedia Commons records L. Carević's exact 2009 photograph under CC0. These sources support a museum-first public guide and conditional future spectatorship. They do not support visitor participation, backstage access, a future ticket or EA attendance.",
+      "The Alka Society publishes the museum address, opening hours and contact details. UNESCO documents the tournament's annual form, rules, local participation and inscription in 2010. Wikimedia Commons records L. Carević's exact 2009 photograph under CC0. These sources support a museum-first public guide and conditional future spectatorship. They do not support visitor participation, backstage access, a future ticket or EA attendance.",
     duration:
       "Allow two to three hours for the museum and a careful walk through central Sinj. Treat a future live event as a separate day with separate planning",
     participation:
       "Year-round museum admission and public town walk. Live spectatorship only after the next official programme is published. No contest or horse access",
     access:
-      "Use the Alka Society's museum information for the dependable route. Return to its official programme before planning a live edition. Do not rely on the completed 2026 date as future access. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Alka Society: Museum and visitor information",
-        url: "https://alka.hr/en/museum/",
-        note: "Current official page publishing the Alka Museum's address and opening pattern. The page also carries unrelated template content, so only the identified museum fields are used.",
-      },
-      {
-        title: "UNESCO: Sinjska Alka, a knights' tournament in Sinj",
-        url: "https://ich.unesco.org/en/RL/sinjska-alka-a-knights-tournament-in-sinj-00357",
-        note: "Primary heritage record describing the annual contest, three tilts, local eligibility, material care and community role. It does not publish future visitor access.",
-      },
-      {
-        title: "Wikimedia Commons: Alka horseman",
-        url: "https://commons.wikimedia.org/wiki/File:Alka_-_Horseman.jpg",
-        note: "Image record identifying L. Carević's 9 August 2009 photograph and its CC0 public-domain dedication.",
-      },
-    ]),
+      "The Alka Society lists museum hours of 08:00 to 16:00, Monday to Saturday, at Put Petrovca 12. Confirm holiday opening with the museum. A seat at the annual Alka requires a separate event announcement and ticket. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-26",
+      accessUrl: "https://alka.hr/kontakt/",
+      sources: [
+        {
+          title: "Viteško alkarsko društvo Sinj: museum contacts and hours",
+          url: "https://alka.hr/kontakt/",
+          note: "The society lists the museum separately from its own office. Look for Muzej Sinjske alke for the address, opening hours and visitor contact.",
+        },
+        {
+          title: "UNESCO: Sinjska Alka, a knights' tournament in Sinj",
+          url: "https://ich.unesco.org/en/RL/sinjska-alka-a-knights-tournament-in-sinj-00357",
+          note: "Primary heritage record describing the annual contest, three tilts, local eligibility, material care and community role. It does not publish future visitor access.",
+        },
+        {
+          title: "Wikimedia Commons: Alka horseman",
+          url: "https://commons.wikimedia.org/wiki/File:Alka_-_Horseman.jpg",
+          note: "Image record identifying L. Carević's 9 August 2009 photograph and its CC0 public-domain dedication.",
+        },
+      ],
+    },
   },
   {
     id: "semonkong-basotho-pony",
@@ -182,7 +190,7 @@ export const guideBatch34: PublicExperience[] = [
     kernel:
       "Give the museum the first half of the sequence. Its galleries and garden connect Nubian history, material culture, architecture and the international campaign that moved monuments ahead of rising Lake Nasser. Then arrange a short felucca sail from Aswan's public riverfront with a clearly named skipper and agreed route. From the water, read islands, granite and settlement as parts of a river geography rather than a scenic backdrop. A meal, home visit or personal story belongs only to a separate, explicitly offered host relationship.",
     rootedness:
-      "The Nubian Museum was created after the UNESCO-supported salvage campaign and presents the geographical, social and cultural history of Nubia through artefacts, reconstructed environments and a water garden. Egypt's official visitor material places Nubian communities on Elephantine Island and along the Nile, while its tourism guide identifies the felucca as an ordinary way to move through Aswan's river landscape. Pairing the two does not turn a sail into cultural interpretation. It simply prevents the river and the museum from being treated as unrelated attractions.",
+      "The Nubian Museum was created after the UNESCO-supported salvage campaign and presents the geographical, social and cultural history of Nubia through artefacts, reconstructed environments and a water garden. Egypt’s visitor guide describes a felucca ride as one way to see the Aswan riverfront. Pairing the two does not turn a sail into cultural interpretation. It simply prevents the river and the museum from being treated as unrelated attractions.",
     shift:
       "From a beautiful sail on a famous river to a journey shaped by displacement, continuity, island life and the landscape the museum helps you read.",
     humanReturn:
@@ -190,30 +198,38 @@ export const guideBatch34: PublicExperience[] = [
     responsibility:
       "Check the museum's current ticket, opening and photography rules. For the sail, agree the boat, skipper, duration, destination, total price and return point before boarding. Use a life jacket when supplied and do not pressure the skipper to sail in unsuitable wind or darkness. Treat homes, village lanes and meals as separate access that requires a named public offer. Ask before photographing people. The photograph shows feluccas on the Nile at Aswan in May 2007. It does not identify today's skipper, vessel, route, safety equipment or river conditions.",
     evidence:
-      "Egypt's Ministry of Tourism and Antiquities currently publishes the Nubian Museum's daily public opening, ticket information, collections, reconstructed house and river garden. Experience Egypt places Nubian culture in Aswan and recommends the museum, while the official Egypt tourism guide identifies felucca movement in the city. Wikimedia Commons records Vyacheslav Argenberg's exact Aswan photograph under CC BY 4.0. These sources support a self-shaped museum-and-sail day, not a combined ticket, hosted meal, home access or EA attendance.",
+      "Egypt's Ministry of Tourism and Antiquities currently publishes the Nubian Museum's daily public opening, ticket information, collections, reconstructed house and river garden. Experience Egypt describes the museum and sailing by felucca in its guide to Aswan. Wikimedia Commons records Vyacheslav Argenberg's exact Aswan photograph under CC BY 4.0. These sources support a self-shaped museum-and-sail day, not a combined ticket, hosted meal, home access or EA attendance.",
     duration:
       "Allow two to three hours for the museum and garden, then agree a separate short sail that leaves enough daylight and return margin",
     participation:
       "Independent museum admission followed by a separately arranged passenger sail. No combined programme, household hospitality or cultural interpretation is promised",
     access:
-      "Use the ministry page for the museum, then arrange a felucca separately from Aswan's public riverfront or through a trusted local travel contact. Agree every practical term before boarding. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Egypt Ministry of Tourism and Antiquities: Nubia Museum",
-        url: "https://egymonuments.gov.eg/en/museums/nubia-museum/",
-        note: "Current official museum page with public hours, ticket information, collections, visitor rules and the garden's relationship with the Nile and Nubian village form.",
-      },
-      {
-        title: "Experience Egypt: Nubian Culture",
-        url: "https://www.experienceegypt.eg/en/Attraction-Details/209/nubian-culture",
-        note: "Official national visitor context locating Nubian communities in Aswan and recommending the museum. The broad hospitality language is not treated as guaranteed access.",
-      },
-      {
-        title: "Wikimedia Commons: Feluccas on the Nile at Aswan",
-        url: "https://commons.wikimedia.org/wiki/File:Nile_River,_Feluccas,_Aswan,_Egypt.jpg",
-        note: "Image record identifying Vyacheslav Argenberg's May 2007 Aswan photograph and documenting its Creative Commons Attribution 4.0 licence.",
-      },
-    ]),
+      "Check the ministry’s opening times for the Nubian Museum before making arrangements on the riverfront. Agree the felucca’s fare, length, return point and weather alternative separately before boarding. Museum admission covers only the visit on land. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-23",
+      accessUrl: "https://egymonuments.gov.eg/en/museums/nubia-museum/",
+      sources: [
+        {
+          title: "Egypt Ministry of Tourism and Antiquities: Nubia Museum",
+          url: "https://egymonuments.gov.eg/en/museums/nubia-museum/",
+          note: "Current official museum page with public hours, ticket information, collections, visitor rules and the garden's relationship with the Nile and Nubian village form.",
+        },
+        {
+          title: "Experience Egypt: Aswan in the Nile Valley (PDF)",
+          url: "https://www.experienceegypt.eg/files/Egypt%20Map-Eng.pdf#page=2",
+          note: "The official destination guide describes the Nubian Museum and felucca sailing in Aswan. It does not identify a boat operator or a combined ticket.",
+        },
+        {
+          title: "Wikimedia Commons: Feluccas on the Nile at Aswan",
+          url: "https://commons.wikimedia.org/wiki/File:Nile_River,_Feluccas,_Aswan,_Egypt.jpg",
+          note: "Image record identifying Vyacheslav Argenberg's May 2007 Aswan photograph and documenting its Creative Commons Attribution 4.0 licence.",
+        },
+      ],
+    },
   },
   {
     id: "san-marino-crossbow-quarry",

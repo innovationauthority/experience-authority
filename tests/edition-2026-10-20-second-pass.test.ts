@@ -33,8 +33,7 @@ test("second 20 October pass adds eighteen distinct guides with three primary al
   );
   const earlier = publicGuides.filter(
     (g) =>
-      firstVerifiedOn(g) <= "2026-10-20" &&
-      !slugs.some((s) => s === g.slug),
+      firstVerifiedOn(g) <= "2026-10-20" && !slugs.some((s) => s === g.slug),
   );
   assert.equal(earlier.length, 298);
   for (const [area, allocated] of Object.entries(edition20261020SecondPass)) {
@@ -141,10 +140,10 @@ test("new programme boundaries protect dates, visitor roles, access and separate
     canPublishGuide(byId("montreal-lachine-cycle"), "2026-11-16"),
     false,
   );
-  assert.match(
-    byId("amsterdam-attic-church").responsibility,
-    /11:30 on Wednesday 21 October/,
-  );
+  const attic = byId("amsterdam-attic-church");
+  assert.doesNotMatch(attic.responsibility, /21 October 2026/);
+  assert.match(attic.access, /closed on 25 December/);
+  assert.match(attic.responsibility, /not step-free/);
   assert.match(
     byId("cape-town-zeitz-guided").responsibility,
     /12:30, Monday to Friday/,
@@ -157,14 +156,14 @@ test("new programme boundaries protect dates, visitor roles, access and separate
     byId("helsinki-oodi-reading").responsibility,
     /No library card is needed/,
   );
-  assert.match(
-    byId("brooklyn-japanese-garden").responsibility,
-    /24 October 2026/,
+  const brooklyn = byId("brooklyn-japanese-garden");
+  assert.doesNotMatch(
+    brooklyn.access + brooklyn.responsibility,
+    /24 October|Fall Harvest Festival/,
   );
-  assert.match(
-    byId("brooklyn-japanese-garden").responsibility,
-    /closed for construction/,
-  );
+  assert.match(brooklyn.access, /last entry at 15:00/);
+  assert.match(brooklyn.access, /Christmas Day and New Year/);
+  assert.match(brooklyn.responsibility, /closure at 150 Eastern Parkway/);
   assert.equal(byId("brooklyn-japanese-garden").regionSlug, "new-york-city");
   assert.equal(
     canPublishGuide(byId("edinburgh-storytelling-festival"), "2026-11-01"),

@@ -79,7 +79,14 @@ export default async function PlanPage({
       ? {
           slug: selectedChapter.slug,
           name: selectedChapter.name,
-          pace: selectedChapter.pace,
+          dayTitle:
+            selectedChapter.slug === "bologna"
+              ? "One day in Bologna"
+              : undefined,
+          pace:
+            selectedChapter.slug === "bologna"
+              ? "Book the theatre first, leave lunch flexible and aim for the music museum after 14:30 on weekdays. Choose a different day on 24 and 31 December, when the museum closes at 14:00."
+              : selectedChapter.pace,
           choices: selectedChapter.stops.map((stop) => {
             const starter = chapterStartingPoints(selectedChapter).find(
               (choice) => choice.slug === stop.slug,
@@ -129,7 +136,7 @@ export default async function PlanPage({
       <div className="plan-workspace-heading">
         <div>
           <p className="eyebrow">Your EA journey</p>
-          <h1>Make it a plan.</h1>
+          <h1>{proposal?.dayTitle ?? "Plan your journey"}</h1>
         </div>
         <Link className="text-link" href="/passport">
           Your saved experiences ↗

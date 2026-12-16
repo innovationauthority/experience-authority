@@ -48,19 +48,27 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Guided observation and tasting. Production work, private cellars and a meal are not included unless expressly booked",
     access:
-      "Reserve through Casa Giusti's official visit page. Check the confirmed address and current fee. No EA booking, commission or partnership is implied.",
-    guideReview: review("public_programme", [
-      {
-        title: "Giusti: Casa Giusti",
-        url: "https://giusti.com/pages/casa-giusti",
-        note: "Direct visit description, duration, ageing rooms, tasting and photograph source.",
-      },
-      {
-        title: "Visit Modena: Gran Deposito Aceto Balsamico Giusti",
-        url: "https://www.visitmodena.it/it/scopri-modena/eccellenze-gastronomiche/le-acetaie/gran-deposito-aceto-balsamico-giusti",
-        note: "Official local destination listing. Address details differ, so the direct booking confirmation takes precedence.",
-      },
-    ]),
+      "Reserve the guided Casa Giusti visit before leaving Modena. Allow about an hour for the family museum and the ageing rooms and check the language and what the tasting includes. No EA booking, commission or partnership is implied.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-19",
+      accessUrl: "https://giusti.com/pages/casa-giusti",
+      sources: [
+        {
+          title: "Giusti: Casa Giusti",
+          url: "https://giusti.com/pages/casa-giusti",
+          note: "Direct visit description, duration, ageing rooms, tasting and photograph source.",
+        },
+        {
+          title: "Visit Modena: Gran Deposito Aceto Balsamico Giusti",
+          url: "https://www.visitmodena.it/it/scopri-modena/eccellenze-gastronomiche/le-acetaie/gran-deposito-aceto-balsamico-giusti",
+          note: "Official local destination listing. Address details differ, so the direct booking confirmation takes precedence.",
+        },
+      ],
+    },
   },
   {
     id: "tokyo-ninben-dashi-bar",
@@ -93,19 +101,27 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Order and taste at the standing bar. No workshop, table reservation or guided tasting is promised",
     access:
-      "Use the official Nihonbashi listing for COREDO Muromachi 1, first floor. Pay the counter directly. No EA booking or partnership.",
-    guideReview: review("public_hospitality", [
-      {
-        title: "Ninben: Nihonbashi Dashi Bar",
-        url: "https://www.ninben.co.jp/store/dashiba/",
-        note: "Japanese direct source for the counter, current menu approach, location and hours.",
-      },
-      {
-        title: "Ninben: stores",
-        url: "https://www.ninben.jp/store/",
-        note: "English explanation of the broth, katsuobushi counter and exact serving photograph.",
-      },
-    ]),
+      "Find Ninben on the first floor of COREDO Muromachi 1. Its December counter schedule is 11:00 to 18:00 and lunch is listed until 14:00. Check the building’s calendar for the New Year’s Day closure. No EA booking or partnership.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-06",
+      accessUrl: "https://www.ninben.co.jp/store/dashiba/",
+      sources: [
+        {
+          title: "Ninben: Nihonbashi Dashi Bar",
+          url: "https://www.ninben.co.jp/store/dashiba/",
+          note: "Japanese direct source for the counter, current menu approach, location and hours.",
+        },
+        {
+          title: "Ninben: stores",
+          url: "https://www.ninben.jp/store/",
+          note: "English explanation of the broth, katsuobushi counter and exact serving photograph.",
+        },
+      ],
+    },
   },
   {
     id: "brussels-cantillon-brewery",
@@ -138,24 +154,32 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Public brewery visit and included tasting. No brewing lesson or independent access to production equipment",
     access:
-      "Saturday guided visits require advance booking. The current weekday self-guided route operates without reservation for small parties. Use Cantillon's visit page for exact conditions. No EA commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Cantillon: visits",
-        url: "https://www.cantillon.be/visites?lang=en",
-        note: "Direct source for guided and self-guided access, tasting, duration and current closure pattern.",
-      },
-      {
-        title: "Cantillon: public events",
-        url: "https://www.cantillon.be/evenements?lang=en",
-        note: "Separates dated brewing events from ordinary museum visits. Active brewing is not promised here.",
-      },
-      {
-        title: "Brasserie Cantillon",
-        url: "https://www.cantillon.be/?lang=en",
-        note: "Official brewery identity, location and documentary interior photograph.",
-      },
-    ]),
+      "Choose a self-guided brewery visit or reserve a Saturday guided visit. Cantillon requires an advance online reservation for the Saturday guided tour. Check brewery closures and what you can taste on your chosen ticket. No EA commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-25",
+      accessUrl: "https://www.cantillon.be/visites?lang=en",
+      sources: [
+        {
+          title: "Cantillon: visits",
+          url: "https://www.cantillon.be/visites?lang=en",
+          note: "Direct source for guided and self-guided access, tasting, duration and current closure pattern.",
+        },
+        {
+          title: "Cantillon: public events",
+          url: "https://www.cantillon.be/evenements?lang=en",
+          note: "Separates dated brewing events from ordinary museum visits. Active brewing is not promised here.",
+        },
+        {
+          title: "Brasserie Cantillon",
+          url: "https://www.cantillon.be/?lang=en",
+          note: "Official brewery identity, location and documentary interior photograph.",
+        },
+      ],
+    },
   },
   {
     id: "florence-il-papiro-marbling",
@@ -188,19 +212,27 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Guided making of marbled paper. Bookbinding is an additional format, not automatically included",
     access:
-      "Contact the workshop through Il Papiro's official page and obtain a confirmed Florence session. No EA booking, commission or studio partnership.",
-    guideReview: review("public_programme", [
-      {
-        title: "Il Papiro: workshops",
-        url: "https://ilpapirofirenze.it/en/pages/workshop",
-        note: "English direct description of marbling, combined bookbinding, enquiry route and workshop photograph.",
-      },
-      {
-        title: "Il Papiro: laboratorio",
-        url: "https://ilpapirofirenze.it/pages/workshop",
-        note: "Italian programme description used to cross-check the selectable workshop formats. Not an independent review.",
-      },
-    ]),
+      "Ask Il Papiro for a confirmed paper-marbling workshop in Florence. Confirm the address, length, language and whether you can collect your sheet that day. A shop visit does not secure a workshop. No EA booking, commission or studio partnership.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-12",
+      accessUrl: "https://ilpapirofirenze.it/en/pages/workshop",
+      sources: [
+        {
+          title: "Il Papiro: workshops",
+          url: "https://ilpapirofirenze.it/en/pages/workshop",
+          note: "English direct description of marbling, combined bookbinding, enquiry route and workshop photograph.",
+        },
+        {
+          title: "Il Papiro: laboratorio",
+          url: "https://ilpapirofirenze.it/pages/workshop",
+          note: "Italian programme description used to cross-check the selectable workshop formats. Not an independent review.",
+        },
+      ],
+    },
   },
   {
     id: "kyoto-shikata-kintsugi",
@@ -233,19 +265,27 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Supervised repair exercise, not qualification as a restorer. The photograph shows close repair work rather than a promised object or finish",
     access:
-      "Reserve the trial through Shikata's official programme and confirm participant count, language and aftercare. No EA booking or relationship.",
-    guideReview: review("public_programme", [
-      {
-        title: "Shikata Urushi: kintsugi trial",
-        url: "https://kintsugi.shikataurushi.com/trial/",
-        note: "Japanese primary programme with duration, materials, ages, urushi precautions, curing period and exact photograph.",
-      },
-      {
-        title: "Shikata Kizo Urushi: kintsugi studio",
-        url: "https://kintsugi.shikataurushi.com/",
-        note: "Official studio and programme context. Not independent evidence of teaching or finished-object safety.",
-      },
-    ]),
+      "Request Shikata’s two-hour introductory session and confirm the minimum group size and language. Follow the handling and curing instructions for real lacquer. Ask how you will take the unfinished piece home. No EA booking or relationship.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-03",
+      accessUrl: "https://kintsugi.shikataurushi.com/trial/",
+      sources: [
+        {
+          title: "Shikata Urushi: kintsugi trial",
+          url: "https://kintsugi.shikataurushi.com/trial/",
+          note: "Japanese primary programme with duration, materials, ages, urushi precautions, curing period and exact photograph.",
+        },
+        {
+          title: "Shikata Kizo Urushi: kintsugi studio",
+          url: "https://kintsugi.shikataurushi.com/",
+          note: "Official studio and programme context. Not independent evidence of teaching or finished-object safety.",
+        },
+      ],
+    },
   },
   {
     id: "barcelona-handmade-espadrilles",
@@ -278,24 +318,32 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Hands-on finishing and customisation of a pair, with instruction and supplied components",
     access:
-      "Use the official workshop ticket page and explicitly choose Barcelona, date and size. No EA booking, commission or partnership.",
-    guideReview: review("public_programme", [
-      {
-        title: "HANDMADE: workshop experience ticket",
-        url: "https://handmadethebrand.com/products/workshop-experience-ticket",
-        note: "Direct workshop booking destination linked by the programme. Confirm the city and current session there.",
-      },
-      {
-        title: "The Espadrilles Experience: in-person events",
-        url: "https://espadrillesexperience.com/in-person-events/",
-        note: "Official description of public locations, supplied equipment and approximate workshop duration.",
-      },
-      {
-        title: "The Espadrilles Experience: gallery",
-        url: "https://espadrillesexperience.com/gallery/",
-        note: "Source of the finished-pair photograph. The image is material context, not a guaranteed participant result.",
-      },
-    ]),
+      "Start at the organiser’s in-person events page and choose Barcelona. Confirm your venue, size and session length. Sevilla, San Juan and remote kits are separate offers. No EA booking, commission or partnership.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-10",
+      accessUrl: "https://espadrillesexperience.com/",
+      sources: [
+        {
+          title: "The Espadrilles Experience: in-person events",
+          url: "https://espadrillesexperience.com/in-person-events/",
+          note: "The organiser lists Barcelona among its public workshops. Follow the Barcelona listing for the exact venue, time and size options.",
+        },
+        {
+          title: "The Espadrilles Experience: workshop information",
+          url: "https://espadrillesexperience.com/",
+          note: "Context about the format and the difference between the shop, a workshop and a take-home product.",
+        },
+        {
+          title: "The Espadrilles Experience: gallery",
+          url: "https://espadrillesexperience.com/gallery/",
+          note: "Source of the finished-pair photograph. The image is material context, not a guaranteed participant result.",
+        },
+      ],
+    },
   },
   {
     id: "dublin-na-fianna-gaelic-games",
@@ -328,19 +376,27 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Coached introductory play at the intensity agreed with the instructor. No competitive match or club membership",
     access:
-      "Prebook the Dublin session through the official programme and use Na Fianna, Mobhi Road, as confirmed by the operator. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Experience Gaelic Games",
-        url: "https://experiencegaelicgames.com/",
-        note: "Direct programme describing hurling, Gaelic football and handball, with the documentary action photograph.",
-      },
-      {
-        title: "Experience Gaelic Games: FAQ",
-        url: "https://experiencegaelicgames.com/faqs/",
-        note: "Specific Dublin club, beginner format, clothing, facilities and weather-dependent adaptation.",
-      },
-    ]),
+      "Book the visitor session through Experience Gaelic Games. Confirm the venue and transport to Mobhi Road, gear and what you can play on the day. The session does not include match admission. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-05",
+      accessUrl: "https://experiencegaelicgames.com/",
+      sources: [
+        {
+          title: "Experience Gaelic Games",
+          url: "https://experiencegaelicgames.com/",
+          note: "Direct programme describing hurling, Gaelic football and handball, with the documentary action photograph.",
+        },
+        {
+          title: "Experience Gaelic Games: FAQ",
+          url: "https://experiencegaelicgames.com/faqs/",
+          note: "Specific Dublin club, beginner format, clothing, facilities and weather-dependent adaptation.",
+        },
+      ],
+    },
   },
   {
     id: "stockholm-tanto-guided-kayak",
@@ -471,24 +527,33 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Public heritage crossing. Guided interpretation, reservoirs and underground passages are separate visits",
     access:
-      "Check EPAL's Water Museum information for admission at Calçada da Quintinha 6. Confirm tickets and any guided language in advance. No EA booking or combined pass.",
-    guideReview: review("public_admission", [
-      {
-        title: "EPAL: Water Museum contacts and opening hours",
-        url: "https://www.epal.pt/EPAL/en/menu/water-museum/useful-information/contacts-and-opening-hours",
-        note: "Primary operator for the entrance, opening days and contact route. Confirm last admission against conflicting tourism hours.",
-      },
-      {
-        title: "EPAL: Águas Livres Aqueduct",
-        url: "https://www.epal.pt/EPAL/en/menu/water-museum/permanent-collection-and-associated-heritage/%C3%A1guas-livres-aqueduct",
-        note: "Primary heritage account of the gravity-fed system and the bounded public crossing.",
-      },
-      {
-        title: "Visit Lisboa: Water Museum aqueduct",
-        url: "https://www.visitlisboa.com/en/places/water-museum-aguas-livres-aqueduct",
-        note: "Official destination corroboration and actual aqueduct photograph. Its closing time differs from EPAL.",
-      },
-    ]),
+      "Use EPAL’s posted hours for the aqueduct entrance on Calçada da Quintinha. The reservoir at Amoreiras has a different entrance and admission. Check wind and weather notices before setting out for the crossing. No EA booking or combined pass.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-20",
+      accessUrl:
+        "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua/informa%C3%A7%C3%B5es-%C3%BAteis/contactos-hor%C3%A1rios",
+      sources: [
+        {
+          title: "EPAL: Water Museum contacts and opening hours",
+          url: "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua/informa%C3%A7%C3%B5es-%C3%BAteis/contactos-hor%C3%A1rios",
+          note: "Primary operator for the entrance, opening days and contact route. Confirm last admission against conflicting tourism hours.",
+        },
+        {
+          title: "EPAL: Águas Livres Aqueduct",
+          url: "https://www.epal.pt/EPAL/en/menu/water-museum/permanent-collection-and-associated-heritage/%C3%A1guas-livres-aqueduct",
+          note: "Primary heritage account of the gravity-fed system and the bounded public crossing.",
+        },
+        {
+          title: "Visit Lisboa: Water Museum aqueduct",
+          url: "https://www.visitlisboa.com/en/places/water-museum-aguas-livres-aqueduct",
+          note: "Official destination corroboration and actual aqueduct photograph. Its closing time differs from EPAL.",
+        },
+      ],
+    },
   },
   {
     id: "khwattu-san-tracking-tour",
@@ -521,19 +586,27 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Guided observation and questions. Hunting, plant collection and wildlife handling are not part of this guide",
     access:
-      "Reserve the specific tour through !Khwa ttu's official tours page and confirm arrival at Grootwater Farm on the R27. No EA booking or transfer.",
-    guideReview: review("public_programme", [
-      {
-        title: "!Khwa ttu: tours and trails",
-        url: "https://www.khwattu.org/visit-and-explore/tours-and-trails/",
-        note: "Direct named Tracking programme, duration, San guiding, vehicle component and booking route.",
-      },
-      {
-        title: "!Khwa ttu: heritage centre museum",
-        url: "https://www.khwattu.org/heritage-centre-museum/",
-        note: "Institutional and interpretive context for a separate museum visit, not permission to access community knowledge.",
-      },
-    ]),
+      "Reserve the named Tracking programme at !Khwa ttu on the R27. The programme lists 45 minutes. Confirm terrain, heat, arrival and guide availability rather than booking a different tour by mistake. No EA booking or transfer.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-08",
+      accessUrl: "https://www.khwattu.org/visit-and-explore/tours-and-trails/",
+      sources: [
+        {
+          title: "!Khwa ttu: tours and trails",
+          url: "https://www.khwattu.org/visit-and-explore/tours-and-trails/",
+          note: "Direct named Tracking programme, duration, San guiding, vehicle component and booking route.",
+        },
+        {
+          title: "!Khwa ttu: heritage centre museum",
+          url: "https://www.khwattu.org/heritage-centre-museum/",
+          note: "Institutional and interpretive context for a separate museum visit, not permission to access community knowledge.",
+        },
+      ],
+    },
   },
   {
     id: "naples-galleria-borbonica-standard",
@@ -566,19 +639,27 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Guided Standard-route observation. No rafting, crawling, unrestricted exploration or access to every tunnel",
     access:
-      "Reserve the Standard route on the official site and confirm the appropriate entrance, especially for mobility needs. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Galleria Borbonica: percorso Standard",
-        url: "https://www.galleriaborbonica.com/it/percorsi/standard",
-        note: "Italian primary route, duration, public days, entrances, partial accessibility and exact site photograph.",
-      },
-      {
-        title: "Galleria Borbonica",
-        url: "https://www.galleriaborbonica.com/",
-        note: "Official visitor portal distinguishing the Standard route from other separately booked routes.",
-      },
-    ]),
+      "Choose the Standard guided route at Galleria Borbonica and confirm the entrance on your reservation. Allow about an hour. Ask about stairs and the portion that is accessible before you choose a ticket. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-26",
+      accessUrl: "https://www.galleriaborbonica.com/en/tours/standard",
+      sources: [
+        {
+          title: "Galleria Borbonica: percorso Standard",
+          url: "https://www.galleriaborbonica.com/en/tours/standard",
+          note: "Italian primary route, duration, public days, entrances, partial accessibility and exact site photograph.",
+        },
+        {
+          title: "Galleria Borbonica",
+          url: "https://www.galleriaborbonica.com/",
+          note: "Official visitor portal distinguishing the Standard route from other separately booked routes.",
+        },
+      ],
+    },
   },
   {
     id: "helsinki-loyly-public-sauna",
@@ -661,7 +742,7 @@ export const guideBatch40: PublicExperience[] = [
     humanReturn:
       "The part you keep may be the hour in which nothing needed to happen next.",
     responsibility:
-      "The current official FAQ excludes children under fourteen. P1 outdoor thermal pool is announced closed from 21 September to 2 October 2026, and P2 lap pool from 5 to 16 October. Check remaining services, accessibility, swimwear, towel and cap requirements directly. Follow posted limits and seek appropriate advice about health concerns. Respect bathers' privacy. The photograph is not a live pool-availability report.",
+      "The current official FAQ excludes children under fourteen. Check remaining services, accessibility, swimwear, towel and cap requirements directly. Follow posted limits and seek appropriate advice about health concerns. Respect bathers' privacy. The photograph is not a live pool-availability report.",
     evidence:
       "The bath's official FAQ and service pages publish admission rules and operating facilities. These support an ordinary public bathing visit, not an EA assessment of water, hygiene, accessibility or therapeutic benefit. EA has not visited and does not endorse medical claims associated with thermal bathing.",
     duration:
@@ -669,24 +750,32 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Public daytime bathing within current age and health rules. Treatment, massage and evening parties are not included",
     access:
-      "Use szechenyibath.hu, the official bath website, for tickets and current services. Check the admission product before paying. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Széchenyi Bath: FAQ",
-        url: "https://www.szechenyibath.hu/faq",
-        note: "Official current admission and visitor rules, including the under-fourteen exclusion.",
-      },
-      {
-        title: "Széchenyi Bath: available services",
-        url: "https://www.szechenyibath.hu/available-services",
-        note: "Official operating-services reference. Recheck pool availability rather than treating the photograph as a live condition report.",
-      },
-      {
-        title: "Széchenyi Bath",
-        url: "https://www.szechenyibath.hu/",
-        note: "Official operator and exact outdoor-pool photograph source, not a reseller.",
-      },
-    ]),
+      "Read Széchenyi’s current admission and pool notices before you pay. The bath excludes under-14s. Pick the locker or cabin ticket you need and check on the specific pool you hope to use. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-22",
+      accessUrl: "https://www.szechenyibath.hu/faq",
+      sources: [
+        {
+          title: "Széchenyi Bath: FAQ",
+          url: "https://www.szechenyibath.hu/faq",
+          note: "Official current admission and visitor rules, including the under-fourteen exclusion.",
+        },
+        {
+          title: "Széchenyi Bath: available services",
+          url: "https://www.szechenyibath.hu/available-services",
+          note: "Official operating-services reference. Recheck pool availability rather than treating the photograph as a live condition report.",
+        },
+        {
+          title: "Széchenyi Bath",
+          url: "https://www.szechenyibath.hu/",
+          note: "Official operator and exact outdoor-pool photograph source, not a reseller.",
+        },
+      ],
+    },
   },
   {
     id: "san-sebastian-la-perla-circuit",
@@ -719,24 +808,32 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Public seawater-circuit admission. Massage, treatments, restaurant service and beach supervision are separate",
     access:
-      "Reserve the circuit through La Perla's official site and review the FAQ before arrival. No EA booking, medical recommendation or partnership.",
-    guideReview: review("public_admission", [
-      {
-        title: "La Perla: thalassotherapy circuit",
-        url: "https://la-perla.net/en/thalassotherapy/",
-        note: "Direct description of the seawater circuit and public reservation route. Medical claims are not adopted.",
-      },
-      {
-        title: "La Perla: circuit FAQ",
-        url: "https://la-perla.net/en/thalassotherapy/frequently-asked-questions-thalassotherapy/",
-        note: "Ticket duration, changing time, swimming-cap and practical visitor requirements.",
-      },
-      {
-        title: "La Perla: official gallery",
-        url: "https://la-perla.net/en/thalassotherapy-gallery/",
-        note: "Exact high-resolution circuit photograph source. Not evidence of current occupancy or service availability.",
-      },
-    ]),
+      "Choose a two- or three-hour circuit with La Perla in San Sebastián. Read the current health, swimming cap and access rules and confirm which facilities the ticket includes. No EA booking, medical recommendation or partnership.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-04",
+      accessUrl: "https://la-perla.net/en/thalassotherapy/",
+      sources: [
+        {
+          title: "La Perla: thalassotherapy circuit",
+          url: "https://la-perla.net/en/thalassotherapy/",
+          note: "Direct description of the seawater circuit and public reservation route. Medical claims are not adopted.",
+        },
+        {
+          title: "La Perla: circuit FAQ",
+          url: "https://la-perla.net/en/thalassotherapy/frequently-asked-questions-thalassotherapy/",
+          note: "Ticket duration, changing time, swimming-cap and practical visitor requirements.",
+        },
+        {
+          title: "La Perla: official gallery",
+          url: "https://la-perla.net/en/thalassotherapy-gallery/",
+          note: "Exact high-resolution circuit photograph source. Not evidence of current occupancy or service availability.",
+        },
+      ],
+    },
   },
   {
     id: "lisbon-mesa-de-frades-fado",
@@ -769,19 +866,27 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Dinner guest and attentive listener. Performing, requests, recording and access to artists are not included",
     access:
-      "Reserve through Mesa de Frades' official site and read the current dinner terms. No EA booking, commission or venue partnership.",
-    guideReview: review("public_hospitality", [
-      {
-        title: "Mesa de Frades",
-        url: "https://mesadefrades.pt/",
-        note: "Current direct dinner reservation, set structure and tiled-room photograph. No future singer is guaranteed.",
-      },
-      {
-        title: "Visit Lisboa: Mesa de Frades",
-        url: "https://www.visitlisboa.com/pt-pt/locais/mesa-de-frades",
-        note: "Official destination corroboration of the venue and former-chapel setting. Older price data is not adopted.",
-      },
-    ]),
+      "Book dinner through Mesa de Frades and read the fixed-menu terms. Ask when to arrive and expect several short sets over the evening. Allow time to listen without leaving between songs. No EA booking, commission or venue partnership.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-03",
+      accessUrl: "https://mesadefrades.pt/",
+      sources: [
+        {
+          title: "Mesa de Frades",
+          url: "https://mesadefrades.pt/",
+          note: "Current direct dinner reservation, set structure and tiled-room photograph. No future singer is guaranteed.",
+        },
+        {
+          title: "Visit Lisboa: Mesa de Frades",
+          url: "https://www.visitlisboa.com/pt-pt/locais/mesa-de-frades",
+          note: "Official destination corroboration of the venue and former-chapel setting. Older price data is not adopted.",
+        },
+      ],
+    },
   },
   {
     id: "buenos-aires-la-viruta-tango",
@@ -814,19 +919,28 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Beginner instruction followed, if available, by voluntary social dancing or observation. A dance partner is never owed",
     access:
-      "Check the specific Tango AR class and admission directly through its official site. Confirm whether booking is required for your date. No EA booking or partnership.",
-    guideReview: review("public_programme", [
-      {
-        title: "La Viruta Tango AR: tango classes",
-        url: "https://lavirutatangoar.com/en/clases-de-tango-en-buenos-aires/",
-        note: "Direct beginner class description, no-partner requirement and current timetable reference.",
-      },
-      {
-        title: "La Viruta Tango AR",
-        url: "https://lavirutatangoar.com/",
-        note: "Exact venue identity, Palermo address, current programme and documentary dance-floor photograph.",
-      },
-    ]),
+      "Pick a beginner class from La Viruta Tango AR’s current timetable. Check the studio address, language, whether you need a partner and whether the same admission covers the social dancing afterwards. No EA booking or partnership.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-25",
+      accessUrl:
+        "https://lavirutatangoar.com/en/clases-de-tango-en-buenos-aires/",
+      sources: [
+        {
+          title: "La Viruta Tango AR: tango classes",
+          url: "https://lavirutatangoar.com/en/clases-de-tango-en-buenos-aires/",
+          note: "Direct beginner class description, no-partner requirement and current timetable reference.",
+        },
+        {
+          title: "La Viruta Tango AR",
+          url: "https://lavirutatangoar.com/",
+          note: "Exact venue identity, Palermo address, current programme and documentary dance-floor photograph.",
+        },
+      ],
+    },
   },
   {
     id: "madrid-cardamomo-flamenco",
@@ -859,23 +973,31 @@ export const guideBatch40: PublicExperience[] = [
     participation:
       "Seated public audience. No lesson, backstage access, artist meeting or participation on stage",
     access:
-      "Reserve a dated show on Cardamomo's official site and review seat and meal options. No EA booking, commission or venue relationship.",
-    guideReview: review("public_programme", [
-      {
-        title: "Cardamomo: live shows and schedule",
-        url: "https://cardamomo.com/en/flamenco-show-in-madrid/",
-        note: "Primary performance calendar, changing artistic programme and direct ticket route.",
-      },
-      {
-        title: "Madrid Tourism: Cardamomo",
-        url: "https://www.esmadrid.com/en/nightlife/cardamomo",
-        note: "Official city corroboration of the tablao and Barrio de las Letras location, not a guarantee of a particular line-up.",
-      },
-      {
-        title: "Cardamomo",
-        url: "https://cardamomo.com/en/",
-        note: "Official venue source for the documentary stage photograph and current programme.",
-      },
-    ]),
+      "Select a performance on Cardamomo’s calendar. Compare the seat and meal terms for that specific slot before paying, and check the start time on the ticket. No EA booking, commission or venue relationship.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-27",
+      accessUrl: "https://cardamomo.com/en/flamenco-show-in-madrid/",
+      sources: [
+        {
+          title: "Cardamomo: live shows and schedule",
+          url: "https://cardamomo.com/en/flamenco-show-in-madrid/",
+          note: "Primary performance calendar, changing artistic programme and direct ticket route.",
+        },
+        {
+          title: "Madrid Tourism: Cardamomo",
+          url: "https://www.esmadrid.com/en/nightlife/cardamomo",
+          note: "Official city corroboration of the tablao and Barrio de las Letras location, not a guarantee of a particular line-up.",
+        },
+        {
+          title: "Cardamomo",
+          url: "https://cardamomo.com/en/",
+          note: "Official venue source for the documentary stage photograph and current programme.",
+        },
+      ],
+    },
   },
 ];

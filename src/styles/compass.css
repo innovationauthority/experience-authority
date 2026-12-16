@@ -1,0 +1,387 @@
+.compass-page {
+  padding-block: clamp(24px, 3.2vw, 52px) clamp(56px, 8vw, 104px);
+}
+.compass-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+  margin-bottom: clamp(16px, 2vw, 26px);
+}
+.compass-title h1 {
+  font-size: clamp(42px, 5.2vw, 78px);
+  letter-spacing: -0.06em;
+  line-height: 0.96;
+}
+.compass-title p {
+  margin: 0;
+  max-width: 24ch;
+  font-size: clamp(16px, 1.5vw, 21px);
+  line-height: 1.24;
+}
+.compass-finder {
+  position: sticky;
+  top: 0;
+  z-index: 15;
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr) minmax(0, 1fr) minmax(
+      170px,
+      0.82fr
+    );
+  border: 1px solid var(--ea-night);
+  background: #fff;
+}
+.compass-finder:has(:focus-visible) {
+  z-index: 18;
+}
+.compass-finder label,
+.compass-query {
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 8px;
+  min-width: 0;
+  padding: clamp(10px, 1vw, 16px);
+  border-inline-end: 1px solid var(--ea-night);
+}
+.compass-finder label > span,
+.compass-query > label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+.compass-query > label {
+  padding: 0;
+  border: 0;
+}
+.compass-finder select,
+.compass-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 10px;
+  font: inherit;
+  font-size: max(16px, var(--ea-type-body));
+  border: 1px solid #aeb8bf;
+  border-radius: 0;
+  color: var(--ea-ink);
+  background: #fff;
+}
+.compass-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 0;
+}
+.compass-input input {
+  flex: 1;
+  width: 0;
+  border: 0;
+  background: transparent;
+  padding: 8px 0;
+  color: inherit;
+}
+.compass-input:focus-within,
+.compass-finder select:focus-visible {
+  outline: 2px solid var(--ea-night);
+  outline-offset: 2px;
+}
+.compass-input input:focus-visible {
+  outline: none;
+}
+.compass-submit {
+  align-self: stretch;
+  min-width: 44px;
+  display: grid;
+  place-items: center;
+  background: var(--ea-night);
+  color: white;
+  border: 0;
+}
+.compass-filter-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  background: var(--ea-night);
+  color: #fff;
+  border: 0;
+  padding: 12px clamp(12px, 1.5vw, 22px);
+}
+.compass-filter-button small {
+  display: block;
+  font-size: 12px;
+  color: #d5dde2;
+}
+.compass-filter-button svg {
+  color: #ff7651;
+  flex-shrink: 0;
+}
+.compass-extra {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--ea-night);
+}
+.compass-extra[hidden] {
+  display: none;
+}
+.compass-extra label:last-child {
+  border-inline-end: 0;
+}
+.compass-active {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+.compass-active button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #aeb8bf;
+  background: #fff;
+  padding: 6px 10px;
+  color: var(--ea-night);
+  min-height: 36px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.compass-active svg {
+  flex-shrink: 0;
+}
+.compass-active .compass-clear {
+  border-color: transparent;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.compass-results-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0 14px;
+  scroll-margin-top: 110px;
+}
+.compass-results-bar > div:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+}
+.compass-results-bar h2 {
+  font-size: clamp(22px, 2.45vw, 33px);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+}
+.compass-results-bar p {
+  margin: 0;
+  color: var(--ea-stone);
+  font-size: 14px;
+}
+.compass-display,
+.compass-views {
+  display: flex;
+  align-items: center;
+}
+.compass-display {
+  gap: clamp(6px, 1.5vw, 20px);
+}
+.compass-views {
+  border: 1px solid var(--ea-night);
+}
+.compass-display button {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 0;
+  color: var(--ea-night);
+  background: transparent;
+}
+.compass-views button {
+  min-width: 42px;
+}
+.compass-views [aria-pressed="true"] {
+  background: var(--ea-night);
+  color: #fff;
+}
+.compass-surprise {
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.compass-results-frame {
+  background: var(--ea-night);
+  padding: clamp(10px, 1.4vw, 22px);
+}
+.compass-results-frame .experience-grid {
+  gap: clamp(12px, 1.4vw, 22px);
+  margin: 0;
+}
+.compass-filters-jump {
+  display: none;
+}
+.experience-card {
+  background: #fff;
+  border: 1px solid #d5dadd;
+  min-width: 0;
+}
+.experience-card .card-image {
+  aspect-ratio: 3 / 2;
+}
+.experience-card .card-image .image-source-badge {
+  right: 0;
+  bottom: 0;
+  max-width: min(94%, 330px);
+  background: var(--ea-night);
+  font-size: 11px;
+  white-space: normal;
+}
+.experience-card .card-image .image-source-badge > span:first-child {
+  white-space: normal;
+  overflow: visible;
+}
+.experience-card .card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: stretch;
+  padding: clamp(14px, 1.6vw, 24px);
+}
+.experience-card .card-meta {
+  font-size: 11px;
+  line-height: 1.32;
+}
+.experience-card .card-content p {
+  margin-bottom: 16px;
+}
+.experience-card .card-content h3 {
+  font-size: clamp(23px, 2vw, 30px);
+}
+.experience-card .card-content .card-planning {
+  margin-top: auto;
+  border-color: #d5dadd;
+}
+.experience-card .card-content .card-planning:has(> :only-child) {
+  grid-template-columns: 1fr;
+}
+.compass-results-frame .experience-card a,
+.compass-results-frame .experience-card button {
+  scroll-margin-block: 190px 70px;
+}
+
+@media (max-width: 1023px) {
+  .compass-finder {
+    position: relative;
+  }
+  .compass-filters-jump {
+    position: fixed;
+    right: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 16;
+    min-height: 44px;
+    padding: 0 14px;
+    background: var(--ea-paper);
+    color: var(--ea-night);
+    border: 1px solid var(--ea-night);
+    box-shadow: 0 2px 12px #081b2a22;
+  }
+}
+@media (max-width: 700px) {
+  .compass-title p {
+    display: none;
+  }
+  .compass-finder {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .compass-finder .compass-query {
+    grid-column: 1 / -1;
+    border-right: 0;
+    border-bottom: 1px solid var(--ea-night);
+  }
+  .compass-finder > label:nth-child(3) {
+    border-right: 0;
+  }
+  .compass-filter-button {
+    grid-column: 1 / -1;
+    min-height: 44px;
+  }
+  .compass-filter-button span {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 9px;
+  }
+  .compass-filter-button small {
+    font-size: 11px;
+  }
+  .compass-extra {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .compass-extra label:first-child {
+    grid-column: 1 / -1;
+    border-right: 0;
+    border-bottom: 1px solid var(--ea-night);
+  }
+  .compass-results-bar {
+    scroll-margin-top: 10px;
+  }
+  .compass-results-frame {
+    padding: 0;
+    background: transparent;
+  }
+  .compass-results-frame .experience-grid {
+    gap: 20px;
+  }
+  .compass-results-frame .list-view .card-image {
+    aspect-ratio: 1;
+  }
+  .compass-results-frame .list-view .card-image .image-source-badge {
+    font-size: 10px;
+  }
+}
+.compass-title h1,
+.compass-results-bar h2 {
+  font-weight: 700;
+}
+@media (max-width: 700px) {
+  .compass-page {
+    padding-top: 21px;
+  }
+  .compass-results-bar {
+    margin-top: 17px;
+  }
+}
+
+.trip-ready-day > summary {
+  display: none;
+}
+.trip-ready-day .trip-proposal {
+  margin-top: 0;
+}
+.trip-ready-day .trip-proposal-heading {
+  padding-top: 0;
+}
+.trip-ready-day .trip-proposal-heading p {
+  max-width: 62ch;
+}
+.trip-ready-day .trip-proposal-actions:not(:last-child) {
+  position: static;
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+
+/* The save control changes from disabled to enabled after local storage loads.
+   Keep the text and background contrast stable through that change. */
+.experience-actions .button-dark {
+  transition-property: transform;
+}

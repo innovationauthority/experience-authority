@@ -34,13 +34,13 @@ export const guideBatch09: PublicExperience[] = [
     participation:
       "Instructor-led public beginner session with bare hand, pala and chistera",
     access:
-      "Public paid initiation through the online booking route linked by Destination Biarritz, subject to current availability and terms. EA does not book or receive commission.",
+      "Follow Destination Biarritz to the club’s public pelota initiation. Look for a 90-minute session and check the court, teaching language, clothing and equipment with the club before paying. EA does not book or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-25",
       accessUrl:
         "https://www.destination-biarritz.fr/en/activite/biarritz-athletic-club-pelote-basque/",
       sources: [

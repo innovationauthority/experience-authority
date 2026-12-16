@@ -46,19 +46,27 @@ export const guideBatch38: PublicExperience[] = [
     participation:
       "Host-directed cooking with the tasks and cultural explanation chosen by the family. No private household access or recipe ownership is implied",
     access:
-      "Use Palmento Grove's current programme and booking route to confirm the class directly. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Palmento Grove: cultural and culinary programmes",
-        url: "https://www.palmentogrove.com/",
-        note: "Current family-run Hopkins programme page naming the team and a hands-on Garifuna cooking class.",
-      },
-      {
-        title: "Travel Belize: a Garifuna cultural experience",
-        url: "https://www.travelbelize.org/blog/garifuna-cultural-experience/",
-        note: "Official destination context for the hudut sequence in Hopkins and the exact photograph source.",
-      },
-    ]),
+      "Reserve the Kalipuna Island farm-to-table cooking class before leaving Hopkins. Palmento Grove accepts advance bookings only. Ask which stages of hudut you can help with, what is in the broth and where to meet for the crossing. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-26",
+      accessUrl: "https://www.palmentogrove.com/",
+      sources: [
+        {
+          title: "Palmento Grove: cultural and culinary programmes",
+          url: "https://www.palmentogrove.com/",
+          note: "Current family-run Hopkins programme page naming the team and a hands-on Garifuna cooking class.",
+        },
+        {
+          title: "Travel Belize: a Garifuna cultural experience",
+          url: "https://www.travelbelize.org/blog/garifuna-cultural-experience/",
+          note: "Official destination context for the hudut sequence in Hopkins and the exact photograph source.",
+        },
+      ],
+    },
   },
   {
     id: "gisakura-public-tea-tour",
@@ -91,19 +99,27 @@ export const guideBatch38: PublicExperience[] = [
     participation:
       "Guided observation with a picking introduction only if the current host offers it. No production role or cooperative membership is implied",
     access:
-      "Use Visit Rwanda's tea page and its current booking guidance to arrange the visit through an authorised route. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Visit Rwanda: tea",
-        url: "https://visitrwanda.com/interests/tea/",
-        note: "Official current access guidance for Gisakura tours, tastings and operator-arranged visits. It is also the photograph source.",
-      },
-      {
-        title: "Visit Rwanda: destination guide",
-        url: "https://visitrwanda.com/wp-content/uploads/2024/07/Rwanda-destination-Guide.pdf",
-        note: "Official guide describing the Gisakura field experience and introductory tea picking. Exact delivery still requires confirmation.",
-      },
-    ]),
+      "Ask Visit Rwanda or a licensed operator for a Gisakura visit. Confirm whether the route includes the tea bushes, a tasting or a factory visit. Ask what visitors may do among the plants and agree on a meeting point before leaving for Nyungwe. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-24",
+      accessUrl: "https://visitrwanda.com/interests/tea/",
+      sources: [
+        {
+          title: "Visit Rwanda: tea",
+          url: "https://visitrwanda.com/interests/tea/",
+          note: "Official current access guidance for Gisakura tours, tastings and operator-arranged visits. It is also the photograph source.",
+        },
+        {
+          title: "Visit Rwanda: destination guide",
+          url: "https://visitrwanda.com/wp-content/uploads/2024/07/Rwanda-destination-Guide.pdf",
+          note: "Official guide describing the Gisakura field experience and introductory tea picking. Exact delivery still requires confirmation.",
+        },
+      ],
+    },
   },
   {
     id: "isle-of-palms-sweetgrass-class",
@@ -136,19 +152,29 @@ export const guideBatch38: PublicExperience[] = [
     participation:
       "Instructor-led introductory basket making with supplied materials. No mastery, design ownership or harvest access is implied",
     access:
-      "Use the live Explore Charleston listing and the linked venue route to reserve the current class directly. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Explore Charleston: Sweetgrass Basket Making Class",
-        url: "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
-        note: "Current official destination listing with dates, venue, duration, price, age guidance and contact. It is also the exact photograph source.",
-      },
-      {
-        title: "National Park Service: Gullah Geechee heritage",
-        url: "https://www.nps.gov/subjects/africanamericanheritage/gullah-geechee.htm",
-        note: "Public heritage context for Gullah Geechee history. It is not a booking or endorsement source.",
-      },
-    ]),
+      "Check the Explore Charleston calendar and reserve a place at the Sweetgrass Inn. The listing runs through 28 January 2027, with Thursday sessions at 10:00 for ages eight and up. Confirm your particular Thursday before setting out. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-12",
+      accessUrl:
+        "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
+      sources: [
+        {
+          title: "Explore Charleston: Sweetgrass Basket Making Class",
+          url: "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
+          note: "Current official destination listing with dates, venue, duration, price, age guidance and contact. It is also the exact photograph source.",
+        },
+        {
+          title:
+            "National Park Service: Discover the Gullah Geechee Cultural Heritage Corridor",
+          url: "https://www.nps.gov/thingstodo/gullah-geechee-cultural-heritage-corridor.htm",
+          note: "The National Park Service describes sweetgrass basketry and its history in the Lowcountry. It does not assess the class.",
+        },
+      ],
+    },
   },
   {
     id: "kyrgyzstan-public-yurt-installation",
@@ -181,19 +207,28 @@ export const guideBatch38: PublicExperience[] = [
     participation:
       "Host-assigned installation tasks suited to the group. No construction competence, household role or private family access is implied",
     access:
-      "Use Visit Kyrgyzstan's current activity page to confirm location and reserve through the organiser. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Visit Kyrgyzstan: yurt installation and nomadic life",
-        url: "https://visitkyrgyzstan.kg/tour/yurt-installation-nomadic-life/",
-        note: "Current Rural Tourism Alliance activity page supporting visitor participation with local-family explanation. It is also the exact photograph source.",
-      },
-      {
-        title: "Visit Kyrgyzstan: partner guesthouses",
-        url: "https://visitkyrgyzstan.kg/partners/",
-        note: "Current partner context identifying family-run rural hosts and yurt-building demonstrations. Exact booking conditions still require confirmation.",
-      },
-    ]),
+      "Ask Visit Kyrgyzstan to name the host family, village and meeting point before you travel. Confirm that you can help put up the yurt on your date and whether you need to book a stay. Allow time for the return journey. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-08",
+      accessUrl:
+        "https://visitkyrgyzstan.kg/tour/yurt-installation-nomadic-life/",
+      sources: [
+        {
+          title: "Visit Kyrgyzstan: yurt installation and nomadic life",
+          url: "https://visitkyrgyzstan.kg/tour/yurt-installation-nomadic-life/",
+          note: "Current Rural Tourism Alliance activity page supporting visitor participation with local-family explanation. It is also the exact photograph source.",
+        },
+        {
+          title: "Visit Kyrgyzstan: partner guesthouses",
+          url: "https://visitkyrgyzstan.kg/partners/",
+          note: "Current partner context identifying family-run rural hosts and yurt-building demonstrations. Exact booking conditions still require confirmation.",
+        },
+      ],
+    },
   },
   {
     id: "dili-alola-tais-observation",
@@ -227,23 +262,31 @@ export const guideBatch38: PublicExperience[] = [
       "Observation and conversation as directed by the weavers. Hands-on weaving, motif use and private workspace access are not promised",
     access:
       "Use the current Timor Indigenous Tours itinerary to confirm the Alola Esperansa stop directly. No EA booking or commission.",
-    guideReview: review("public_observation", [
-      {
-        title: "Timor Indigenous Tours: Dili orientation tour",
-        url: "https://timorindigenoustours.com/6hr-dili-orientation-tours/",
-        note: "Current local operator itinerary naming observation at the Alola Esperansa women’s weaving workshop.",
-      },
-      {
-        title: "Timor-Leste Tourism: arts and crafts",
-        url: "https://timorleste.tl/experiences/arts-crafts",
-        note: "Official context for tais, workshop participation and community-specific pattern boundaries.",
-      },
-      {
-        title: "The Kindcraft: tais weaving in East Timor",
-        url: "https://thekindcraft.com/tais-weaving-in-east-timor/",
-        note: "Context and exact photograph source for a weaver in Lautem. It does not depict the Dili programme.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-19",
+      reviewBy: "2026-12-15",
+      accessUrl: "https://timorindigenoustours.com/6hr-dili-orientation-tours/",
+      sources: [
+        {
+          title: "Timor Indigenous Tours: Dili orientation tour",
+          url: "https://timorindigenoustours.com/6hr-dili-orientation-tours/",
+          note: "Current local operator itinerary naming observation at the Alola Esperansa women’s weaving workshop.",
+        },
+        {
+          title: "Timor-Leste Tourism: arts and crafts",
+          url: "https://timorleste.tl/experiences/arts-crafts",
+          note: "Official context for tais, workshop participation and community-specific pattern boundaries.",
+        },
+        {
+          title: "The Kindcraft: tais weaving in East Timor",
+          url: "https://thekindcraft.com/tais-weaving-in-east-timor/",
+          note: "Context and exact photograph source for a weaver in Lautem. It does not depict the Dili programme.",
+        },
+      ],
+    },
   },
   {
     id: "prague-tyrs-house-sokol-tour",
@@ -260,7 +303,7 @@ export const guideBatch38: PublicExperience[] = [
     demo: false,
     ...guideImage("prague-tyrs-house-sokol-tour"),
     kernel:
-      "Reserve the monthly guided tour published by the Czech Sokol organisation. Begin in the courtyard and let the building connect Michna Palace, gymnasiums, the swimming pool and the movement's changing public role. This is a way to understand Sokol through its living headquarters, not an invitation to enter a training session or perform civic belonging.",
+      "Start in the courtyard of Tyrš House. On the guided visit, look for the point where a palace starts to feel like a place to train. Ask how Sokol fitted collective movement into the rooms and grounds of the former Michna Palace, and which parts of the building still serve that purpose.",
     rootedness:
       "Sokol joined physical education to civic life and survived prohibition, state appropriation and restitution. Tyrš House carries those layers in one Prague complex. A guided tour can introduce both history and current use. It cannot represent every local unit, replace testimony from members or turn a mass movement into a picturesque sports club.",
     shift:
@@ -270,25 +313,39 @@ export const guideBatch38: PublicExperience[] = [
     responsibility:
       "Reserve the specific monthly date and confirm language, route, cash payment, accessibility and which spaces are included. Ordinary tour admission does not include a class, pool use or member access. Follow photography rules. The photograph shows a 2026 guided group in the courtyard, not a guaranteed route or an EA visit.",
     evidence:
-      "Czech Sokol currently publishes public guided tours on the third Wednesday of each month in 2026, with a reservation route, price and accessibility note. Prague City Tourism provides independent place and architectural context. These sources support a public guided visit. They do not support the original proposal to join a local gymnastics session or prove EA attendance.",
+      "Czech Sokol’s registration form lists the guided visit, meeting point, payment and access conditions. Its earlier announcement is the source of the courtyard photograph. Prague City Tourism describes the building’s history. EA has not taken the tour or confirmed places on any date.",
     duration:
       "Sixty minutes on the published monthly schedule. Arrive at the courtyard meeting point with a confirmed reservation",
     participation:
       "Guided architectural and movement-history tour. No gymnastics, pool use, club membership or training observation is included",
     access:
-      "Use the Czech Sokol 2026 tour page and its reservation route. Group visits require separate direct confirmation. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Czech Sokol: Tyrš House tours in 2026",
-        url: "https://www.sokol.eu/aktualita/komentovane-prohlidky-tyrsova-domu-pokracuji-i-v-roce-2026",
-        note: "Current holder page with the recurring schedule, duration, price, meeting point and accessibility boundary. It is also the exact photograph source.",
-      },
-      {
-        title: "Prague City Tourism: Tyrš House",
-        url: "https://prague.eu/en/objevujte/tyrsuv-dum-tyrs-house-michna-palace/",
-        note: "Official city context for the complex, its architectural layers and Sokol history. It is not the reservation source.",
-      },
-    ]),
+      "Choose a date on Sokol’s registration form. The one-hour tour starts at 15:00 on the third Wednesday of the month. Meet by the statue of Miroslav Tyrš in the Újezd courtyard and bring cash. Confirm the tour language before booking. The route has steps. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-18",
+      accessUrl:
+        "https://events.hedurio.com/%C4%8COS/vip_registrace/new?event_id=1355",
+      sources: [
+        {
+          title: "Česká obec sokolská: Tyrš House tour registration",
+          url: "https://events.hedurio.com/%C4%8COS/vip_registrace/new?event_id=1355",
+          note: "Sokol’s linked form shows the available dates, the 15:00 start, courtyard meeting point, cash fee and lack of step-free access. An available slot can fill.",
+        },
+        {
+          title: "Czech Sokol: Tyrš House tours in 2026",
+          url: "https://www.sokol.eu/aktualita/komentovane-prohlidky-tyrsova-domu-pokracuji-i-v-roce-2026",
+          note: "Sokol’s 2026 announcement documents the public tour and courtyard photograph. Use its registration service for the next available visits.",
+        },
+        {
+          title: "Prague City Tourism: Tyrš House",
+          url: "https://prague.eu/en/objevujte/tyrsuv-dum-tyrs-house-michna-palace/",
+          note: "Official city context for the complex, its architectural layers and Sokol history. It is not the reservation source.",
+        },
+      ],
+    },
   },
   {
     id: "detva-podpolianske-fujara-museum",
@@ -321,19 +378,27 @@ export const guideBatch38: PublicExperience[] = [
     participation:
       "Self-paced museum visit with any handling or sound element limited to what the exhibition explicitly provides",
     access:
-      "Use the current Slovakia Travel listing to confirm hours and contact the museum where an appointment is required. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Slovakia Travel: Podpolianske Museum Detva",
-        url: "https://slovakia.travel/en/podpolianske-museum-detva",
-        note: "Current official visitor listing for the permanent instrument exhibition, hours and access. It is also the exact photograph source.",
-      },
-      {
-        title: "UNESCO: fujara and its music",
-        url: "https://ich.unesco.org/en/RL/fujara-and-its-music-00099",
-        note: "Practice-level context for the instrument, music and transmission. It is not a visitor-access source.",
-      },
-    ]),
+      "From October through June the museum lists weekday opening from 08:00 to 16:00. Saturdays require at least five people and an appointment two days ahead. Check the separate summer hours and any holiday changes. Plan to see the instruments even if no one is playing. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-16",
+      accessUrl: "https://slovakia.travel/en/podpolianske-museum-detva",
+      sources: [
+        {
+          title: "Slovakia Travel: Podpolianske Museum Detva",
+          url: "https://slovakia.travel/en/podpolianske-museum-detva",
+          note: "Current official visitor listing for the permanent instrument exhibition, hours and access. It is also the exact photograph source.",
+        },
+        {
+          title: "UNESCO: fujara and its music",
+          url: "https://ich.unesco.org/en/RL/fujara-and-its-music-00099",
+          note: "Practice-level context for the instrument, music and transmission. It is not a visitor-access source.",
+        },
+      ],
+    },
   },
   {
     id: "asuncion-club-walkers-terere",
@@ -367,18 +432,26 @@ export const guideBatch38: PublicExperience[] = [
       "Public guided walk with observation and conversation. No drink service, private invitation or medicinal guidance is promised",
     access:
       "Use the current Visit Paraguay Club de Caminantes page and listed contact to confirm departure. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Visit Paraguay: Club de Caminantes",
-        url: "https://visitparaguay.travel/routes/club-de-caminantes",
-        note: "Current SENATUR route with weekday departure, meeting point, contact and tereré context.",
-      },
-      {
-        title: "UNESCO: practices and knowledge of tereré",
-        url: "https://ich.unesco.org/en/RL/practices-and-traditional-knowledge-of-terere-in-the-culture-of-poha-nana-guarani-ancestral-drink-in-paraguay-01603",
-        note: "Cultural context for tereré, poha ñana and transmission. It does not create visitor access to a private sharing circle.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-19",
+      reviewBy: "2026-12-15",
+      accessUrl: "https://visitparaguay.travel/routes/club-de-caminantes",
+      sources: [
+        {
+          title: "Visit Paraguay: Club de Caminantes",
+          url: "https://visitparaguay.travel/routes/club-de-caminantes",
+          note: "Current SENATUR route with weekday departure, meeting point, contact and tereré context.",
+        },
+        {
+          title: "UNESCO: practices and knowledge of tereré",
+          url: "https://ich.unesco.org/en/RL/practices-and-traditional-knowledge-of-terere-in-the-culture-of-poha-nana-guarani-ancestral-drink-in-paraguay-01603",
+          note: "Cultural context for tereré, poha ñana and transmission. It does not create visitor access to a private sharing circle.",
+        },
+      ],
+    },
   },
   {
     id: "arta-regulated-whale-shark-tour",
@@ -412,23 +485,32 @@ export const guideBatch38: PublicExperience[] = [
       "Boat-based observation and supervised snorkelling only when conditions and guides allow. No contact, pursuit, feeding or sighting guarantee",
     access:
       "Verify the operator's current whale-shark authorisation before paying and use only the official seasonal access calendar. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Massigo Travel: one-day whale shark and Arta Beach tour",
-        url: "https://www.travel2djibouti.com/tour-package/one-day-whale-shark-and-arta-beach-tour/",
-        note: "Current public programme page with seasonal dates, duration, location and price bands. Operator authorisation must still be verified.",
-      },
-      {
-        title: "Djibouti Official Journal: whale-shark tourism decree",
-        url: "https://www.journalofficiel.dj/texte-juridique/decret-n-2023-362-pr-mct-portant-sur-la-protection-et-lattraction-touristique-des-requins-baleines-a-djibouti/",
-        note: "Primary legal source for season, authorised operators, access limits, boat conduct and enforcement.",
-      },
-      {
-        title: "Ecology and Evolution: Djibouti whale-shark movements",
-        url: "https://ecologyandevolutionblog.wordpress.com/2021/03/26/unravelling-the-mysterious-whereabouts-of-djiboutis-whale-sharks/",
-        note: "Research context and exact Hussan Al Qalaf photograph source. It is not a tour endorsement.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-09-19",
+      reviewBy: "2026-12-15",
+      accessUrl:
+        "https://www.travel2djibouti.com/tour-package/one-day-whale-shark-and-arta-beach-tour/",
+      sources: [
+        {
+          title: "Massigo Travel: one-day whale shark and Arta Beach tour",
+          url: "https://www.travel2djibouti.com/tour-package/one-day-whale-shark-and-arta-beach-tour/",
+          note: "Current public programme page with seasonal dates, duration, location and price bands. Operator authorisation must still be verified.",
+        },
+        {
+          title: "Djibouti Official Journal: whale-shark tourism decree",
+          url: "https://www.journalofficiel.dj/texte-juridique/decret-n-2023-362-pr-mct-portant-sur-la-protection-et-lattraction-touristique-des-requins-baleines-a-djibouti/",
+          note: "Primary legal source for season, authorised operators, access limits, boat conduct and enforcement.",
+        },
+        {
+          title: "Ecology and Evolution: Djibouti whale-shark movements",
+          url: "https://ecologyandevolutionblog.wordpress.com/2021/03/26/unravelling-the-mysterious-whereabouts-of-djiboutis-whale-sharks/",
+          note: "Research context and exact Hussan Al Qalaf photograph source. It is not a tour endorsement.",
+        },
+      ],
+    },
   },
   {
     id: "curacao-tambu-shon-cola-museum",
@@ -455,24 +537,37 @@ export const guideBatch38: PublicExperience[] = [
     responsibility:
       "Confirm current opening hours, tour language, admission, demonstration schedule and photography rules directly. Do not assume that instruments may be handled or that a performance will occur. Keep any later music event separate from this museum guide. The photograph shows the actual museum display published by Curaçao Tourism, not a live session or an EA visit.",
     evidence:
-      "Curaçao Tourism currently lists Museo di Tambú Shon Cola among the island's public museums and publishes an image of its instrument display. Its tambú editorial explains the form's history and social role. These sources support museum admission and contextual learning only. They do not support the original practitioner-led session, guarantee a demonstration or prove EA attendance.",
+      "Shon Cola describes a guided museum visit. Curaçao Tourism lists the museum and publishes the photograph of its instruments. Its account of the island’s musical heritage gives context for tambú. These sources do not establish a performance, an invitation into a gathering or an EA visit.",
     duration:
       "Confirm opening hours directly and allow enough time for a guided explanation if one is available",
     participation:
       "Museum visit with any demonstration or instrument handling limited to what staff explicitly offer on the day",
     access:
-      "Use Curaçao Tourism's museum listing and current contact details to confirm admission. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Curaçao Tourism: Museo di Tambú Shon Cola",
-        url: "https://www.curacao.com/en/activity/museo-di-tambu-shon-cola",
-        note: "Official public museum listing and exact photograph source. Live programming must be confirmed separately.",
-      },
-      {
-        title: "Curaçao Tourism: tambú, the heartbeat of Curaçao",
-        url: "https://www.curacao.com/en/article/tambu-the-heartbeat-of-curacao",
-        note: "Official cultural context for tambú as music, dance and social history. It is not proof of a current session.",
-      },
-    ]),
+      "Contact Museo di Tambú Shon Cola to confirm a guided visit, language and opening time. Ask how the museum introduces the instruments and which parts of the display you can try. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-19",
+      accessUrl: "https://museoditambushoncola.org/",
+      sources: [
+        {
+          title: "Museo di Tambú Shon Cola",
+          url: "https://museoditambushoncola.org/",
+          note: "The museum explains the guided format and the stories behind the instruments. Confirm the time and language directly.",
+        },
+        {
+          title: "Curaçao Tourism: Museo di Tambú Shon Cola",
+          url: "https://www.curacao.com/en/activity/museo-di-tambu-shon-cola",
+          note: "Official public museum listing and exact photograph source. Live programming must be confirmed separately.",
+        },
+        {
+          title: "Curaçao Tourism: Musical Heritage",
+          url: "https://www.curacao.com/en/article/musical-heritage",
+          note: "Official cultural context for tambú as music, dance and social history. It is not proof of a current session.",
+        },
+      ],
+    },
   },
 ];

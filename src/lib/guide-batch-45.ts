@@ -98,24 +98,32 @@ export const guideBatch45: PublicExperience[] = [
     duration: "Allow a short food stop, with extra time for a queue",
     participation: "Order and eat as an ordinary customer",
     access:
-      "Use the operator's location list for 27 and 29 Lebuh Keng Kwee in George Town. It currently lists daily opening from 09:00 to 18:30. Check nearer your visit and pay the current counter price. No EA meal, reservation or partnership is implied.",
-    guideReview: review("public_hospitality", [
-      {
-        title: "Penang Chendul: original location",
-        url: "https://chendul.my/locate-us/",
-        note: "Current operator address and hours. Other branches are separately listed.",
-      },
-      {
-        title: "Penang Chendul: food",
-        url: "https://chendul.my/our-food/",
-        note: "The original chendul is listed. Marketing and customer testimonials are not used as quality evidence.",
-      },
-      {
-        title: "JKKN: cendol cultural entry",
-        url: "https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/867",
-        note: "Government cultural context and regional ingredients. Its history references the operator's own account.",
-      },
-    ]),
+      "Find the counters at 27 and 29 Lebuh Keng Kwee in George Town. The operator lists daily hours of 09:00 to 18:30. Check the location list before heading over and allow time for the queue. No EA meal, reservation or partnership is implied.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-17",
+      accessUrl: "https://chendul.my/locate-us/",
+      sources: [
+        {
+          title: "Penang Chendul: original location",
+          url: "https://chendul.my/locate-us/",
+          note: "Current operator address and hours. Other branches are separately listed.",
+        },
+        {
+          title: "Penang Chendul: food",
+          url: "https://chendul.my/our-food/",
+          note: "The original chendul is listed. Marketing and customer testimonials are not used as quality evidence.",
+        },
+        {
+          title: "JKKN: cendol cultural entry",
+          url: "https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/867",
+          note: "Government cultural context and regional ingredients. Its history references the operator's own account.",
+        },
+      ],
+    },
   },
   {
     id: "jerez-tio-pepe",
@@ -146,19 +154,27 @@ export const guideBatch45: PublicExperience[] = [
     participation:
       "Guided cellar interpretation and an optional adult wine tasting",
     access:
-      "Reserve the basic Tío Pepe Experience through the operator at Manuel María González 12, Jerez. Verify the ticket inclusions before paying. No EA reservation, transfer or partnership is implied.",
-    guideReview: review("public_programme", [
-      {
-        title: "Tío Pepe: basic experience",
-        url: "https://www.tiopepe.com/en/experiences/tio-pepe-experience",
-        note: "Current ninety-minute format, two-wine tasting and date-dependent language choices.",
-      },
-      {
-        title: "Sherry regulatory council: Bodegas Tío Pepe",
-        url: "https://www.sherry.wine/sherry-wine/bodegas/bodegas-tio-pepe",
-        note: "Local bodega context and address. It is not an independent tasting review.",
-      },
-    ]),
+      "Choose the basic Tío Pepe Experience at Manuel María González 12 in Jerez. The listed visit lasts about 90 minutes and includes two wines. Check the language, age terms and tasting details for the departure you book. No EA reservation, transfer or partnership is implied.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-18",
+      accessUrl: "https://www.tiopepe.com/en/experiences/tio-pepe-experience",
+      sources: [
+        {
+          title: "Tío Pepe: basic experience",
+          url: "https://www.tiopepe.com/en/experiences/tio-pepe-experience",
+          note: "Current ninety-minute format, two-wine tasting and date-dependent language choices.",
+        },
+        {
+          title: "Sherry regulatory council: Bodegas Tío Pepe",
+          url: "https://www.sherry.wine/sherry-wine/bodegas/bodegas-tio-pepe",
+          note: "Local bodega context and address. It is not an independent tasting review.",
+        },
+      ],
+    },
   },
   {
     id: "takaoka-nousaku",
@@ -189,24 +205,32 @@ export const guideBatch45: PublicExperience[] = [
     participation:
       "Staff-led mould preparation and the workshop's permitted casting and finishing steps",
     access:
-      "Reserve with Nousaku before travelling to 8-1 Office Park, Takaoka. Confirm the object, language and arrival time. Pay the current workshop charge separately from any other visit. No EA booking or partnership is implied.",
-    guideReview: review("public_programme", [
-      {
-        title: "Nousaku: sand-casting workshops",
-        url: "https://www.nousaku.co.jp/en/factory/workshop/",
-        note: "Ninety-minute format, objects, time slots, guardian condition and safety instructions.",
-      },
-      {
-        title: "Nousaku: visitor factory",
-        url: "https://www.nousaku.co.jp/en/factory/",
-        note: "Advance reservations and the distinction between factory tours and workshops.",
-      },
-      {
-        title: "Nousaku: company history",
-        url: "https://www.nousaku.co.jp/en/about/",
-        note: "The producer's account of its Takaoka metalworking history, not independent craft certification.",
-      },
-    ]),
+      "Reserve the 90-minute sand-casting workshop at Nousaku in Takaoka. Confirm which object you can make, the teaching language and the arrival time. Children under 13 need an accompanying adult. No EA booking or partnership is implied.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-12",
+      accessUrl: "https://www.nousaku.co.jp/en/factory/workshop/",
+      sources: [
+        {
+          title: "Nousaku: sand-casting workshops",
+          url: "https://www.nousaku.co.jp/en/factory/workshop/",
+          note: "Ninety-minute format, objects, time slots, guardian condition and safety instructions.",
+        },
+        {
+          title: "Nousaku: visitor factory",
+          url: "https://www.nousaku.co.jp/en/factory/",
+          note: "Advance reservations and the distinction between factory tours and workshops.",
+        },
+        {
+          title: "Nousaku: company history",
+          url: "https://www.nousaku.co.jp/en/about/",
+          note: "The producer's account of its Takaoka metalworking history, not independent craft certification.",
+        },
+      ],
+    },
   },
   {
     id: "hoi-an-thanh-truc-lantern",
@@ -321,7 +345,7 @@ export const guideBatch45: PublicExperience[] = [
     humanReturn:
       "The remembered scale belongs to a movement you chose, not a viewing platform.",
     responsibility:
-      "Follow signed routes, pedestrian priority and fenced nature-protection areas. Do not cycle into protected meadow or assume every surface suits your bicycle or ability. Wind, rain and heat matter on exposed ground. Bring suitable equipment and use your own judgement about safe riding. The operator lists 07:00 to 18:00 in November and 07:30 to 17:00 in December. Check the current notice before setting out. Rental is separate and its operator's hours must be checked. Public admission does not include instruction or bicycle support.",
+      "Follow signed routes, pedestrian priority and fenced nature-protection areas. Do not cycle into protected meadow or assume every surface suits your bicycle or ability. Wind, rain and heat matter on exposed ground. Bring suitable equipment and use your own judgement about safe riding. Use the posted hours for the current month and turn back in daylight. Rental is separate and its operator's hours must be checked. Public admission does not include instruction or bicycle support.",
     evidence:
       "The park's official visit and sports pages confirm free access, paved cycling areas, seasonal hours and slower users' priority. EA has not inspected the route or rental equipment. The licensed photograph shows an ordinary park setting, not a coached ride or a promise of the same conditions.",
     duration:
@@ -329,13 +353,13 @@ export const guideBatch45: PublicExperience[] = [
     participation:
       "Independent cycling within the public park's permitted areas",
     access:
-      "Use the park's official entrance information. Bring your own bicycle or separately confirm a public rental. Check the current closing time before entering. No EA tour, rental, equipment or partnership is implied.",
+      "Pick an entrance and a return gate on the park map. Tempelhofer Feld is free to enter and closes early in winter. Check the day’s closing time before cycling onto the runway. Bring a bike or check rental hours separately. No EA tour, rental, equipment or partnership is implied.",
     guideReview: {
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-05",
-      reviewBy: "2026-12-03",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-29",
       accessUrl:
         "https://www.tempelhoferfeld.de/en/service-infos/plan-your-visit/",
       sources: [

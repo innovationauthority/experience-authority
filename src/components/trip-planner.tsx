@@ -30,6 +30,7 @@ export type JourneyProposal = {
   name: string;
   pace: string;
   destinationHref?: string;
+  dayTitle?: string;
   choices: { id: string; role: string; note: string }[];
 };
 export function TripPlanner({
@@ -85,10 +86,12 @@ export function TripPlanner({
   }, [needsCatalogue, catalogue, attempt]);
   const [includeNotes, setIncludeNotes] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [choosingStops, setChoosingStops] = useState(false);
   const [choices, setChoices] = useState<Record<string, string>>({});
   const [proposalMessage, setProposalMessage] = useState("");
   useEffect(() => {
     setChoices({});
+    setChoosingStops(false);
     setProposalMessage("");
   }, [proposal?.slug]);
   useEffect(() => {
@@ -151,6 +154,30 @@ export function TripPlanner({
           : "smooth",
       });
     });
+  }
+  function addProposedStops(
+    entries: Pick<Trip["entries"][number], "id" | "day">[],
+  ) {
+    const next = mergeTripStops(
+      trip,
+      entries,
+      items.map((item) => item.id),
+    );
+    const added = next.entries.length - trip.entries.length;
+    if (added) {
+      setActiveDay(next.entries[trip.entries.length].day);
+      update(next);
+      trackEaEvent("journey_add_stops", { stop_count: added });
+      requestAnimationFrame(() =>
+        document.getElementById("your-plan-stops")?.focus(),
+      );
+    }
+    setChoices({});
+    setProposalMessage(
+      added
+        ? `${added} ${added === 1 ? "stop" : "stops"} added to your plan.`
+        : "No new stops added. Your plan can hold up to 100 stops.",
+    );
   }
   function download() {
     const href = URL.createObjectURL(
@@ -224,25 +251,6 @@ export function TripPlanner({
             Start with an experience ↗
           </Link>
         </div>
-        <ol className="journey-steps" aria-label="How to build your journey">
-          <li>
-            <span>01</span>
-            <h3>Find your place</h3>
-            <p>Explore the city or area you have in mind.</p>
-          </li>
-          <li>
-            <span>02</span>
-            <h3>Choose your experiences</h3>
-            <p>
-              Use a local starting point or bring an idea directly from a guide.
-            </p>
-          </li>
-          <li>
-            <span>03</span>
-            <h3>Shape your days</h3>
-            <p>Choose the days, add your notes and share a draft.</p>
-          </li>
-        </ol>
         <p className="small-note">
           Private in this browser, with no account needed. This is a planning
           space, not a booking service. Check availability and book directly
@@ -255,25 +263,20 @@ export function TripPlanner({
     trip.entries.filter(({ id }) => items.some((item) => item.id === id)),
   );
   const directFromDestination = Boolean(proposal?.destinationHref);
-  const showTripIntro = hasDraft || !directFromDestination;
+  const showTripIntro = !proposal || hasDraft;
   const ProposalHeading = showTripIntro ? "h3" : "h2";
   const ChoiceHeading = showTripIntro ? "h4" : "h3";
   return (
     <section
       className="trip-planner"
-      aria-labelledby={showTripIntro ? "trip-title" : "trip-proposal-title"}
+      aria-labelledby={showTripIntro ? "trip-title" : undefined}
     >
       {showTripIntro && (
         <div className={`trip-intro${hasDraft ? " trip-intro-compact" : ""}`}>
-          <p className="eyebrow">From curiosity to a plan</p>
           <h2 id="trip-title">
-            {hasDraft
-              ? "Your days, your pace."
-              : proposal
-                ? `Your version of ${proposal.name}.`
-                : "Start with something you saved."}
+            {hasDraft ? "Your plan" : "Start with a saved experience"}
           </h2>
-          <p>Choose an anchor, add a contrast and leave time between them.</p>
+
           <p className="small-note">
             Saved on this device. Check availability and book directly with each
             host.
@@ -281,7 +284,10 @@ export function TripPlanner({
         </div>
       )}
       {proposal && (
-        <details className="trip-proposal-fold" open={!hasDraft}>
+        <details
+          className={`trip-proposal-fold${proposal.dayTitle && !hasDraft ? " trip-ready-day" : ""}`}
+          open={!hasDraft}
+        >
           <summary>
             {proposal.destinationHref
               ? `Start in ${proposal.name}`
@@ -289,88 +295,81 @@ export function TripPlanner({
           </summary>
           <form
             className="trip-proposal"
-            aria-labelledby="trip-proposal-title"
+            aria-label={`Plan stops in ${proposal.name}`}
             onSubmit={(event) => {
               event.preventDefault();
-              const eligible = proposal.choices.filter((choice) =>
-                Object.hasOwn(choices, choice.id),
-              );
-              const next = mergeTripStops(
-                trip,
-                eligible.map((choice) => ({
-                  id: choice.id,
-                  day: Number(choices[choice.id]),
-                })),
-                items.map((item) => item.id),
-              );
-              const added = next.entries.length - trip.entries.length;
-              if (added) {
-                setActiveDay(
-                  next.entries.find(
-                    (entry) => !trip.entries.some((old) => old.id === entry.id),
-                  )?.day || activeDay,
-                );
-                update(next);
-                requestAnimationFrame(() => {
-                  const stops = document.getElementById("your-plan-stops");
-                  stops?.focus({ preventScroll: true });
-                  document
-                    .getElementById("trip-proposal-result")
-                    ?.scrollIntoView({ block: "center" });
-                });
-              }
-              setChoices({});
-              setProposalMessage(
-                added
-                  ? `${added} ${added === 1 ? "experience added" : "experiences added"} to your plan.`
-                  : "No new stops added. Choose an experience and its day, or check whether your plan has reached 100 stops.",
+              addProposedStops(
+                proposal.choices
+                  .filter((choice) => Object.hasOwn(choices, choice.id))
+                  .map((choice) => ({
+                    id: choice.id,
+                    day: Number(choices[choice.id]),
+                  })),
               );
             }}
           >
             <div className="trip-proposal-heading">
-              <p className="eyebrow">A starting point / {proposal.name}</p>
-              <ProposalHeading id="trip-proposal-title">
-                {directFromDestination
-                  ? "Add guides to your plan."
-                  : "Choose what belongs in your stay."}
-              </ProposalHeading>
+              {!proposal.dayTitle && (
+                <ProposalHeading id="trip-proposal-title">
+                  Choose stops in {proposal.name}
+                </ProposalHeading>
+              )}
               <p>{proposal.pace}</p>
-              <p className="small-note">
-                {directFromDestination
-                  ? "Saved in this browser. Check dates and access with each venue."
-                  : "Choose only what fits. Alternative outings can have separate days. Check each venue and arrange travel independently."}
-              </p>
+              {!proposal.dayTitle && (
+                <p className="small-note">
+                  {directFromDestination
+                    ? "Saved in this browser. Check dates and access with each venue."
+                    : "Choose only what fits. Alternative outings can have separate days. Check each venue and arrange travel independently."}
+                </p>
+              )}
               {proposal.destinationHref && (
                 <Link className="text-link" href={proposal.destinationHref}>
                   See all guides in {proposal.name} ↗
                 </Link>
               )}
             </div>
-            {!proposal.destinationHref &&
-              Object.keys(choices).length === 0 &&
-              proposal.choices.some(
-                ({ id }) => !trip.entries.some((entry) => entry.id === id),
-              ) && (
+            {proposal.dayTitle && !choosingStops && (
+              <div className="trip-proposal-actions">
+                {proposal.choices.every(
+                  (choice) =>
+                    !trip.entries.some((entry) => entry.id === choice.id),
+                ) && (
+                  <button
+                    className="button button-dark"
+                    type="button"
+                    onClick={() =>
+                      addProposedStops(
+                        proposal.choices.map(({ id }) => ({
+                          id,
+                          day: activeDay,
+                        })),
+                      )
+                    }
+                  >
+                    Add all {proposal.choices.length} stops to day {activeDay}
+                  </button>
+                )}
                 <button
-                  className="button button-dark"
+                  className="button button-outline"
                   type="button"
+                  aria-expanded={false}
+                  aria-controls="trip-proposal-choices"
                   onClick={() => {
-                    setChoices(
-                      Object.fromEntries(
-                        proposal.choices
-                          .filter(
-                            ({ id }) =>
-                              !trip.entries.some((entry) => entry.id === id),
-                          )
-                          .map(({ id }) => [id, String(activeDay)]),
-                      ),
+                    setChoosingStops(true);
+                    requestAnimationFrame(() =>
+                      document
+                        .querySelector<HTMLElement>(
+                          "#trip-proposal-choices input:not(:disabled)",
+                        )
+                        ?.focus(),
                     );
                   }}
                 >
-                  Select all stops for day {activeDay}
+                  Choose stops
                 </button>
-              )}
-            <div className="trip-proposal-choices">
+              </div>
+            )}
+            <div className="trip-proposal-choices" id="trip-proposal-choices">
               {proposal.choices.map((choice) => {
                 const item = items.find((entry) => entry.id === choice.id);
                 if (!item) return null;
@@ -404,26 +403,30 @@ export function TripPlanner({
                       </ChoiceHeading>
                       <p>{choice.note}</p>
                       <p className="small-note">{item.duration}</p>
-                      <label className="trip-choice-select">
-                        <input
-                          type="checkbox"
-                          aria-label={`Choose ${item.title}`}
-                          checked={selected || alreadyAdded}
-                          disabled={alreadyAdded}
-                          onChange={(event) =>
-                            setChoices((previous) => {
-                              const next = { ...previous };
-                              if (event.target.checked)
-                                next[item.id] = String(Math.min(60, activeDay));
-                              else delete next[item.id];
-                              return next;
-                            })
-                          }
-                        />
-                        {alreadyAdded
-                          ? "Already in your plan"
-                          : `Choose this experience`}
-                      </label>
+                      {(!proposal.dayTitle || choosingStops) && (
+                        <label className="trip-choice-select">
+                          <input
+                            type="checkbox"
+                            aria-label={`Choose ${item.title}`}
+                            checked={selected || alreadyAdded}
+                            disabled={alreadyAdded}
+                            onChange={(event) =>
+                              setChoices((previous) => {
+                                const next = { ...previous };
+                                if (event.target.checked)
+                                  next[item.id] = String(
+                                    Math.min(60, activeDay),
+                                  );
+                                else delete next[item.id];
+                                return next;
+                              })
+                            }
+                          />
+                          {alreadyAdded
+                            ? "Already in your plan"
+                            : `Choose this experience`}
+                        </label>
+                      )}
                       {selected && !alreadyAdded && (
                         <label className="trip-choice-day">
                           Choose a day

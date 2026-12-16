@@ -66,9 +66,13 @@ test("new guides preserve maintenance, dietary, material, seasonal and cultural 
     byId("helsinki-loyly-public-sauna").responsibility,
     /Swimwear is required.*Under-eighteens need a guardian/,
   );
-  assert.match(
+  assert.doesNotMatch(
     byId("budapest-szechenyi-daytime-bathing").responsibility,
     /21 September to 2 October/,
+  );
+  assert.match(
+    byId("budapest-szechenyi-daytime-bathing").access,
+    /current admission and pool notices/,
   );
   assert.match(
     byId("budapest-szechenyi-daytime-bathing").responsibility,

@@ -150,9 +150,9 @@ export const cityChapters: readonly CityChapter[] = [
     title: "A wooden theatre, a market lunch and the tools behind a violin",
     intro:
       "Book a morning in the Archiginnasio’s wooden theatre. Browse the Erbe stalls before lunch, then follow a string from the instrument case to a violin maker’s tools at Palazzo Sanguinetti.",
-    pace: "Choose Tuesday through Saturday for the best overlap. Walk between stops in the historic centre and plan for the music museum after 14:30 on weekdays.",
+    pace: "Choose Tuesday through Saturday for the best overlap. Walk between stops in the historic centre. The music museum usually reopens at 14:30 on weekdays. Avoid 24 and 31 December for this route, when it closes at 14:00.",
     planning:
-      "Book the anatomical theatre around 10:30 and allow about an hour. Walk from Piazza Galvani via the central streets to Via Ugo Bassi for lunch around noon. Leave time to browse the stalls and eat. Return east through the centre to Strada Maggiore, aiming for about 15:00 at the music museum. Allow at least an hour inside. The theatre requires advance online reservation, the market’s retail stalls have separate hours and both museums can change their holiday schedules.",
+      "Book the anatomical theatre around 10:30 and allow about an hour. Walk from Piazza Galvani via the central streets to Via Ugo Bassi for lunch around noon. Leave time to browse the stalls and eat. Return east through the centre to Strada Maggiore, aiming for about 15:00 at the music museum. Allow at least an hour inside. Reserve the theatre online in advance. Check stall hours and both museums’ holiday schedules. On 24 and 31 December the afternoon stop would be too late.",
     stops: [
       {
         slug: "read-a-bologna-lecture-room-carved-in-wood",
@@ -678,7 +678,7 @@ export const cityChapters: readonly CityChapter[] = [
       "Jean-Talon Market and a manageable Lachine Canal ride offer contrasting parts of Montréal. Shopping brings the day down to ingredients and conversations. Cycling makes the city's distance, water and former industrial edges physical. They are separate outings to adapt, not an invented market-to-canal route.",
     pace: "A flexible market meal and, on another suitable part of the stay, a weather-appropriate canal ride.",
     planning:
-      "Jean-Talon is in Little Italy, not beside the proposed Lachine Canal cycling segment. Plan travel between areas separately. Buy only the food you can safely carry and store, and do not assume every ingredient is from Québec or that samples are included. The canal needs a suitable bicycle, lawful cycling surfaces, current Parks Canada notices and an exit or turnaround suited to the rider. October market-wall work, colder conditions and winter surface changes affect the two outings differently. No picnic delivery, bicycle hire, transfer, continuous itinerary or combined booking is supplied.",
+      "Jean-Talon is in Little Italy, not beside the proposed Lachine Canal cycling segment. Plan travel between areas separately. Buy only the food you can safely carry and store, and do not assume every ingredient is from Québec or that samples are included. The canal needs a suitable bicycle, lawful cycling surfaces, current Parks Canada notices and an exit or turnaround suited to the rider. The market runs year-round. The canal path has no regular winter maintenance, so leave the ride for another visit if conditions are poor. No picnic delivery, bicycle hire, transfer, continuous itinerary or combined booking is supplied.",
     stops: [
       {
         slug: "build-a-montreal-lunch-at-jean-talon-market",
@@ -1501,7 +1501,7 @@ export const cityChapters: readonly CityChapter[] = [
       "A human tower and a mosaic ask very different things of their parts. Witness castells from the public audience, then try arranging a small ceramic surface yourself. Barcelona becomes both something people build together and something you can learn to look at more closely.",
     pace: "A workshop on a booked day. Castells only when the public calendar allows.",
     planning:
-      "The castells guide follows the publicly announced La Mercè programme, not a daily attraction or an invitation to join a tower. Confirm the event's date, square and crowd arrangements first. Mosaiccos is a separate studio booking and may require later collection. The espadrille workshop is another independent reservation, with its Barcelona address and sizes confirmed directly. Sant Pau is a separately ticketed self-guided visit. None includes Park Güell admission. Choose one workshop rather than filling every interval.",
+      "Check the castells calendar for Barcelona first. La Mercè is one occasion among several. Choose a listed performance, confirm the time and square and watch from outside the formation. On a day without a performance, start at Sant Pau. Mosaiccos is a separate studio booking and may require later collection. The espadrille workshop is another independent reservation, with its Barcelona address and sizes confirmed directly. Sant Pau is a separately ticketed self-guided visit. None includes Park Güell admission. Choose one workshop rather than filling every interval.",
     stops: [
       {
         slug: "the-weight-of-the-tower",

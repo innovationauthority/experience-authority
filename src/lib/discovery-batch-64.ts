@@ -176,6 +176,7 @@ export const discoveryBatch64: Record<string, DiscoveryProfile> = {
     keywords: [
       "Galata, Istanbul",
       "Listen to Istanbul through a small jazz room",
+      "hear live jazz",
     ],
   },
 };

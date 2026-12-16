@@ -46,24 +46,33 @@ export const guideBatch31: PublicExperience[] = [
     participation:
       "Public cultural programme with hosted observation and lunch. Food preparation or oven work is not promised",
     access:
-      "Check the Samoa Cultural Village listing or contact Samoa Tourism before setting out. The listed adult price is SAT 20, with separate child rates. Pay under the venue's current terms. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Samoa Tourism Authority: Samoa Cultural Village",
-        url: "https://www.samoa.travel/plan-book/activities/samoa-cultural-village",
-        note: "Current official listing with location, public hours, prices and umu preparation among the Cultural Village demonstrations.",
-      },
-      {
-        title: "Samoa Tourism Authority: Samoa food guide",
-        url: "https://www.samoa.travel/experience/foodies/",
-        note: "Official food context explaining umu stages and stating that the Cultural Village programme serves umu-cooked lunch.",
-      },
-      {
-        title: "Samoa Tourism Authority: Apia",
-        url: "https://www.samoa.travel/discover/the-islands-of-samoa/upolu-island/apia/",
-        note: "Official capital guide locating the Cultural Village on Beach Road and independently describing the meal from its stone oven.",
-      },
-    ]),
+      "Confirm the Cultural Village programme with Samoa Tourism before going to Apia’s waterfront. Its listing gives Tuesday to Friday, 10:30 to 13:30, at SAT 20 per adult. Check the child rate and ask about lunch ingredients ahead of time. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-21",
+      accessUrl:
+        "https://www.samoa.travel/plan-book/activities/samoa-cultural-village",
+      sources: [
+        {
+          title: "Samoa Tourism Authority: Samoa Cultural Village",
+          url: "https://www.samoa.travel/plan-book/activities/samoa-cultural-village",
+          note: "Current official listing with location, public hours, prices and umu preparation among the Cultural Village demonstrations.",
+        },
+        {
+          title: "Samoa Tourism Authority: Samoa food guide",
+          url: "https://www.samoa.travel/experience/foodies/",
+          note: "Official food context explaining umu stages and stating that the Cultural Village programme serves umu-cooked lunch.",
+        },
+        {
+          title: "Samoa Tourism Authority: Apia",
+          url: "https://www.samoa.travel/discover/the-islands-of-samoa/upolu-island/apia/",
+          note: "Official capital guide locating the Cultural Village on Beach Road and independently describing the meal from its stone oven.",
+        },
+      ],
+    },
   },
   {
     id: "moorea-we-do-vaa",

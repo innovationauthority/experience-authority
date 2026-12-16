@@ -46,19 +46,27 @@ export const guideBatch47: PublicExperience[] = [
     participation:
       "Communal cooking with instruction, followed by eating together",
     access:
-      "Reserve the Classic Cooking Class through the school's official link and confirm your date, language and Athinas 36 meeting point. No EA reservation, private-home invitation or market purchase is implied.",
-    guideReview: review("public_programme", [
-      {
-        title: "The Greek Kitchen: Classic Cooking Class",
-        url: "https://www.greekkitchenathens.com/cooking-in-athens",
-        note: "Current menu, four-hour scope, prepared phyllo, dietary notice and reservation link.",
-      },
-      {
-        title: "The Greek Kitchen: practical FAQ",
-        url: "https://www.greekkitchenathens.com/faq",
-        note: "Communal participation, arrival and clothing advice. The school's claims are not independent quality validation.",
-      },
-    ]),
+      "Reserve the Classic Cooking Class and confirm the meeting point at Athinas 36. It lists around four hours including the market and meal. Ask about ingredient substitutions at least a day ahead. No EA reservation, private-home invitation or market purchase is implied.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-04",
+      accessUrl: "https://www.greekkitchenathens.com/cooking-in-athens",
+      sources: [
+        {
+          title: "The Greek Kitchen: Classic Cooking Class",
+          url: "https://www.greekkitchenathens.com/cooking-in-athens",
+          note: "Current menu, four-hour scope, prepared phyllo, dietary notice and reservation link.",
+        },
+        {
+          title: "The Greek Kitchen: practical FAQ",
+          url: "https://www.greekkitchenathens.com/faq",
+          note: "Communal participation, arrival and clothing advice. The school's claims are not independent quality validation.",
+        },
+      ],
+    },
   },
   {
     id: "taipei-cookinn-dumplings",
@@ -89,24 +97,33 @@ export const guideBatch47: PublicExperience[] = [
     participation:
       "Instructed dumpling preparation and cooking, followed by lunch",
     access:
-      "Use the school's official reservation link for Xiao Long Bao & Beef Noodles. Confirm the actual branch, date, minimum numbers and language before travel. The separate market class is not included.",
-    guideReview: review("public_programme", [
-      {
-        title: "CookInn: Xiao Long Bao & Beef Noodles",
-        url: "https://cookinn.tw/signature-taiwanese-dumplings-and-noodles-2/",
-        note: "Current three-hour menu, teaching languages, participant limits and dietary variants.",
-      },
-      {
-        title: "CookInn: locations",
-        url: "https://cookinn.tw/location-and-transport-2/",
-        note: "Distinct Zhongshan and Ximen addresses. The booking confirmation decides the venue.",
-      },
-      {
-        title: "Taipei City: Cooking with CookInn Taiwan",
-        url: "https://www.travel.taipei/en/pictorial/article/58270",
-        note: "Official 2024 contextual report, accessible through ordinary web search. Direct retrieval returned 403. Not used for current availability.",
-      },
-    ]),
+      "Reserve Xiao Long Bao & Beef Noodles and check the actual branch and kitchen address in CookInn’s confirmation. The three-hour class needs four participants to run and takes up to twelve. Confirm language and any dietary needs in advance. The market class is separate.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-03",
+      accessUrl:
+        "https://cookinn.tw/signature-taiwanese-dumplings-and-noodles-2/",
+      sources: [
+        {
+          title: "CookInn: Xiao Long Bao & Beef Noodles",
+          url: "https://cookinn.tw/signature-taiwanese-dumplings-and-noodles-2/",
+          note: "Current three-hour menu, teaching languages, participant limits and dietary variants.",
+        },
+        {
+          title: "CookInn: locations",
+          url: "https://cookinn.tw/location-and-transport-2/",
+          note: "Distinct Zhongshan and Ximen addresses. The booking confirmation decides the venue.",
+        },
+        {
+          title: "Taipei City: Cooking with CookInn Taiwan",
+          url: "https://www.travel.taipei/en/pictorial/article/58270",
+          note: "Official 2024 contextual report, accessible through ordinary web search. Direct retrieval returned 403. Not used for current availability.",
+        },
+      ],
+    },
   },
   {
     id: "palermo-streaty-markets",
@@ -137,19 +154,28 @@ export const guideBatch47: PublicExperience[] = [
     participation:
       "Guided neighbourhood walking and tasting, not cooking or market work",
     access:
-      "Reserve the morning street-food and market tour on the official page. Read the actual date's meeting instructions and cancellation terms. A different evening or seated-food product is not interchangeable.",
-    guideReview: review("public_programme", [
-      {
-        title: "Streaty: Palermo morning market tour",
-        url: "https://www.streaty.com/street-food-tours/palermo-morning-tour/",
-        note: "Three-hour English route, changing food selection, mobility and dietary constraints.",
-      },
-      {
-        title: "Streaty: Palermo programme overview",
-        url: "https://www.streaty.com/city/street-food-tours-in-palermo/",
-        note: "Distinguishes morning, evening and other products. Provider claims are not independent cultural validation.",
-      },
-    ]),
+      "Choose Streaty’s morning Palermo market tour and confirm its meeting point. Allow about three hours mostly on foot. Confirm dietary needs before paying, including whether the tasting works for your group.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-04",
+      accessUrl:
+        "https://www.streaty.com/street-food-tours/palermo-morning-tour/",
+      sources: [
+        {
+          title: "Streaty: Palermo morning market tour",
+          url: "https://www.streaty.com/street-food-tours/palermo-morning-tour/",
+          note: "Three-hour English route, changing food selection, mobility and dietary constraints.",
+        },
+        {
+          title: "Streaty: Palermo programme overview",
+          url: "https://www.streaty.com/city/street-food-tours-in-palermo/",
+          note: "Distinguishes morning, evening and other products. Provider claims are not independent cultural validation.",
+        },
+      ],
+    },
   },
   {
     id: "kyoto-kanshundo-wagashi",
@@ -180,19 +206,27 @@ export const guideBatch47: PublicExperience[] = [
     participation:
       "Guided shaping of supplied confectionery materials, followed by tea and tasting",
     access:
-      "Use Kanshundo's official class request form and select the Higashiyama venue. A request needs confirmation. The Sagano branch and separately advertised English course are different arrangements.",
-    guideReview: review("public_programme", [
-      {
-        title: "Kanshundo: Kyoto wagashi experience",
-        url: "https://www.kanshundo.co.jp/class/",
-        note: "Current Japanese general course, seventy-five-minute estimate, age, language-material and stair limitations.",
-      },
-      {
-        title: "Kanshundo: official class request form",
-        url: "https://www.kanshundo.co.jp/wagashiform/",
-        note: "Venue selection and requested dates. Not submitted and no booking made.",
-      },
-    ]),
+      "Request the Higashiyama class at Kanshundo and wait for confirmation. A solo visitor needs a session with other participants. Arrive ten minutes early. There is no class on 1 January and the east shop lists a reduced timetable for 2 and 3 January.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-04",
+      accessUrl: "https://www.kanshundo.co.jp/class/",
+      sources: [
+        {
+          title: "Kanshundo: Kyoto wagashi experience",
+          url: "https://www.kanshundo.co.jp/class/",
+          note: "Current Japanese general course, seventy-five-minute estimate, age, language-material and stair limitations.",
+        },
+        {
+          title: "Kanshundo: official class request form",
+          url: "https://www.kanshundo.co.jp/wagashiform/",
+          note: "Venue selection and requested dates. Not submitted and no booking made.",
+        },
+      ],
+    },
   },
   {
     id: "seoul-donglim-knots",
@@ -270,19 +304,28 @@ export const guideBatch47: PublicExperience[] = [
     participation:
       "Supervised shaping and finishing, with some processes demonstrated by the instructor",
     access:
-      "Book Make Your Own Claddagh Ring, not the plain-band, charm, wedding-ring or Galway pop-up class. Use the confirmation's precise Dublin venue and arrive on time. No EA reservation or endorsement is implied.",
-    guideReview: review("public_programme", [
-      {
-        title: "Silver Works: Make Your Own Claddagh Ring",
-        url: "https://silverworks.ie/workshop/make-your-own-claddagh-ring-workshop/",
-        note: "Specific two-hour beginner class, supplied strip, supervised role, minimum age and stair restrictions.",
-      },
-      {
-        title: "Silver Works: workshop overview",
-        url: "https://silverworks.ie/workshops/",
-        note: "Separate class formats and confirmation of the actual venue, not independent quality assessment.",
-      },
-    ]),
+      "Choose Make Your Own Claddagh Ring at Silver Works in Dublin. Reserve two hours. The minimum age is ten and under-16s need an adult taking the class on a separate ticket. Check the studio address on your booking.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-17",
+      accessUrl:
+        "https://silverworks.ie/workshop/make-your-own-claddagh-ring-workshop/",
+      sources: [
+        {
+          title: "Silver Works: Make Your Own Claddagh Ring",
+          url: "https://silverworks.ie/workshop/make-your-own-claddagh-ring-workshop/",
+          note: "Specific two-hour beginner class, supplied strip, supervised role, minimum age and stair restrictions.",
+        },
+        {
+          title: "Silver Works: workshop overview",
+          url: "https://silverworks.ie/workshops/",
+          note: "Separate class formats and confirmation of the actual venue, not independent quality assessment.",
+        },
+      ],
+    },
   },
   {
     id: "copenhagen-goboat-classic",
@@ -463,19 +506,27 @@ export const guideBatch47: PublicExperience[] = [
     participation:
       "A guided architectural visit, not a concert or singing session",
     access:
-      "Book Guided Tour through the Palau's own site and select the appropriate language and time. Stage access depends on the venue. No performance ticket, rehearsal access or EA reservation is included.",
-    guideReview: review("public_programme", [
-      {
-        title: "Palau de la Música Catalana: guided tour",
-        url: "https://www.palaumusica.cat/en/guided-tour_1649781/",
-        note: "Current visit, conditional stage access, language slots and fifty versus fifty-five-minute summaries.",
-      },
-      {
-        title: "Palau: official visit tickets",
-        url: "https://tickets.palaumusica.cat/es",
-        note: "Distinct guided, audio-guided and independent tickets. No purchase made.",
-      },
-    ]),
+      "Choose Guided Tour from the Palau’s own visit menu and select your language. Check the named entrance, time and length for that ticket. An audio guide or concert ticket is a separate choice. No performance ticket, rehearsal access or EA reservation is included.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-08",
+      accessUrl: "https://www.palaumusica.cat/en/guided-tour_1649781/",
+      sources: [
+        {
+          title: "Palau de la Música Catalana: guided tour",
+          url: "https://www.palaumusica.cat/en/guided-tour_1649781/",
+          note: "Current visit, conditional stage access, language slots and fifty versus fifty-five-minute summaries.",
+        },
+        {
+          title: "Palau de la Música Catalana: Practical information",
+          url: "https://www.palaumusica.cat/en/practical-information_1642451/",
+          note: "Visitor access, admission distinction and planning information alongside the named guided visit.",
+        },
+      ],
+    },
   },
   {
     id: "vienna-globe-museum",
@@ -506,19 +557,27 @@ export const guideBatch47: PublicExperience[] = [
     participation:
       "Independent museum looking and comparison, without handling collection objects",
     access:
-      "Use the Austrian National Library's Globe Museum page for current tickets and Palais Mollard entry. Check which museums your ticket covers. No State Hall admission or EA booking is implied.",
-    guideReview: review("public_admission", [
-      {
-        title: "Austrian National Library: Globe Museum opening hours",
-        url: "https://www.onb.ac.at/en/opening-hours/globe-museum",
-        note: "Current museum-specific opening days, holiday notes and barrier-free access information.",
-      },
-      {
-        title: "Austrian National Library: Globe Museum",
-        url: "https://www.onb.ac.at/en/museums/globe-museum",
-        note: "Collection and historical-instrument context. Not an independent review of today's display.",
-      },
-    ]),
+      "Visit the Globe Museum inside Palais Mollard. Check the National Library’s holiday schedule, which can differ from regular hours. Select the Globe Museum ticket if you only have time for that collection. No State Hall admission or EA booking is implied.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-07",
+      accessUrl: "https://www.onb.ac.at/en/opening-hours/globe-museum",
+      sources: [
+        {
+          title: "Austrian National Library: Globe Museum opening hours",
+          url: "https://www.onb.ac.at/en/opening-hours/globe-museum",
+          note: "Current museum-specific opening days, holiday notes and barrier-free access information.",
+        },
+        {
+          title: "Austrian National Library: Globe Museum",
+          url: "https://www.onb.ac.at/en/museums/globe-museum",
+          note: "Collection and historical-instrument context. Not an independent review of today's display.",
+        },
+      ],
+    },
   },
   {
     id: "helsinki-aalto-house",
@@ -590,31 +649,40 @@ export const guideBatch47: PublicExperience[] = [
     humanReturn:
       "One labelled tree may give the next street's canopy a little more meaning.",
     responsibility:
-      "Ordinary admission is free and Mondays are closed. The current spring and summer schedule runs Tuesday to Friday from 08:00 and weekends from 09:30, with last entry at 18:30 and closing at 19:00. Seasonal hours, designated holidays and severe-weather closures take precedence. Keep to public paths, do not pick plants or enter working spaces, and follow current food, animal and photography rules. Greenhouse entry and guided activities are not automatically included in an independent garden walk.",
+      "Mondays are closed. The city and tourism pages give different closing times. Use the garden’s own last entry notice and allow extra time before dusk. Holiday hours and severe-weather closures take precedence. Keep to public paths, do not pick plants or enter working spaces, and follow current food, animal and photography rules. Greenhouse entry and guided activities are not automatically included in an independent garden walk.",
     evidence:
       "The current city garden page gives seasonal opening and weather closures. City tourism identifies the Palermo garden and public botanical purpose. EA has not walked the current paths or verified that a greenhouse, bench or particular collection is accessible on your date.",
     duration: "Allow 45 to 90 minutes for a short loop and pauses",
     participation:
       "An independent public garden visit, not plant collecting or access to research areas",
     access:
-      "Check the city garden's current notice and use the Palermo entrance identified on its map. Confirm mobility needs and any separately programmed visit directly. Do not confuse it with Parque Carlos Thays in Recoleta.",
-    guideReview: review("public_admission", [
-      {
-        title: "Buenos Aires City: Jardín Botánico",
-        url: "https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ambiente/jardin-botanico",
-        note: "Current seasonal hours, free admission, last entry and weather closures. Despite the archive-style URL, the page contains 2026 notices.",
-      },
-      {
-        title: "Buenos Aires tourism: Botanical Garden",
-        url: "https://turismo.buenosaires.gob.ar/en/atractivo/botanical-garden",
-        note: "Palermo setting and ordinary public visit, not the different Recoleta park.",
-      },
-      {
-        title: "Argentina: Carlos Thays Botanical Garden heritage",
-        url: "https://www.argentina.gob.ar/jardin-botanico-carlos-thays",
-        note: "Landscape context and the named Luis Picarelli photograph. Not current greenhouse admission information.",
-      },
-    ]),
+      "Look for Jardín Botánico Carlos Thays in Palermo. Admission is free. Check the city’s notice for weather closures before you leave. The park in Recoleta with a similar name is a different place.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-19",
+      accessUrl:
+        "https://buenosaires.gob.ar/vicejefatura/ambiente/jardin-botanico",
+      sources: [
+        {
+          title: "Buenos Aires City: Jardín Botánico",
+          url: "https://buenosaires.gob.ar/vicejefatura/ambiente/jardin-botanico",
+          note: "City garden visitor information, seasonal hours and conditions for entry. Check the garden notice first if hours differ across listings.",
+        },
+        {
+          title: "Buenos Aires tourism: Botanical Garden",
+          url: "https://turismo.buenosaires.gob.ar/en/atractivo/botanical-garden",
+          note: "Palermo setting and ordinary public visit, not the different Recoleta park.",
+        },
+        {
+          title: "Argentina: Carlos Thays Botanical Garden heritage",
+          url: "https://www.argentina.gob.ar/jardin-botanico-carlos-thays",
+          note: "Landscape context and the named Luis Picarelli photograph. Not current greenhouse admission information.",
+        },
+      ],
+    },
   },
   {
     id: "hong-kong-nan-lian-pause",
@@ -645,19 +713,27 @@ export const guideBatch47: PublicExperience[] = [
     participation:
       "A quiet public garden walk, not a ceremony or guided wellness treatment",
     access:
-      "Use the garden entrance at 60 Fung Tak Road, Diamond Hill, and current on-site instructions. Tea, food and any adjacent religious visit have separate conditions. No EA booking or hosted access is implied.",
-    guideReview: review("public_admission", [
-      {
-        title: "LCSD: Nan Lian Garden",
-        url: "https://www.lcsd.gov.hk/en/parks/nlg/",
-        note: "Current official public opening hours, Diamond Hill address and facilities.",
-      },
-      {
-        title: "Hong Kong Tourism Board: Nan Lian Garden and Chi Lin Nunnery",
-        url: "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-chi-lin-nunnery-and-nan-lian-garden.html",
-        note: "Official contextual description read through ordinary web search. Direct retrieval returned 403. Not evidence of a private hosted visit.",
-      },
-    ]),
+      "Use the city’s visitor page for Nan Lian Garden and approach from Fung Tak Road in Diamond Hill. Check garden and weather notices before setting out. The adjacent nunnery has separate opening and visiting rules. No EA booking or hosted access is implied.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-09",
+      accessUrl: "https://www.lcsd.gov.hk/en/parks/nlg/index.html",
+      sources: [
+        {
+          title: "LCSD: Nan Lian Garden",
+          url: "https://www.lcsd.gov.hk/en/parks/nlg/index.html",
+          note: "Current official public opening hours, Diamond Hill address and facilities.",
+        },
+        {
+          title: "Hong Kong Tourism Board: Nan Lian Garden and Chi Lin Nunnery",
+          url: "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-chi-lin-nunnery-and-nan-lian-garden.html",
+          note: "Official contextual description read through ordinary web search. Direct retrieval returned 403. Not evidence of a private hosted visit.",
+        },
+      ],
+    },
   },
   {
     id: "granada-hammam-water",
@@ -784,7 +860,7 @@ export const guideBatch47: PublicExperience[] = [
     humanReturn:
       "An unfamiliar hand signal may remain more vivid than a set list.",
     responsibility:
-      "Admission is for adults eighteen and over. Check door and performance times on the selected ticket. The November calendar lists Monday dates through 30 November. Expect amplified sound and a standing crowd. Ask the venue about access needs and check whether the performance uses the patio or Sala de las Columnas.",
+      "Admission is for adults eighteen and over. Check door and performance times on the selected ticket. Expect amplified sound and a standing crowd. Ask the venue about access needs and check whether the performance uses the patio or Sala de las Columnas.",
     evidence:
       "The ensemble's current calendar confirms a forthcoming Monday performance. Its event page and Konex ticket listing identify the venue, adult admission and weather arrangements. EA has not attended, booked a place or independently assessed sound levels or crowd conditions.",
     duration:
@@ -792,24 +868,24 @@ export const guideBatch47: PublicExperience[] = [
     participation:
       "Listening and optional audience dancing at a public percussion performance",
     access:
-      "Follow the ensemble's official link to Tickets Konex for Lunes Bomba at Sarmiento 3131. A tour date in another city or a different Konex event is not the same product. No EA booking or reserved personal interaction is implied.",
+      "Choose a Lunes Bomba at Ciudad Cultural Konex in Buenos Aires. Follow the ensemble’s link to Tickets Konex and check the venue address, Sarmiento 3131, before paying. Other dates on the band’s calendar take place elsewhere. No EA booking or reserved personal interaction is implied.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-11-30",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-05",
       accessUrl: "https://www.labombadetiempo.com/",
       sources: [
         {
           title: "La Bomba de Tiempo: current dates",
           url: "https://www.labombadetiempo.com/",
-          note: "Ensemble calendar lists November Lunes Bomba events at Ciudad Cultural Konex.",
+          note: "The ensemble lists the Buenos Aires Monday performances alongside other tour dates. Look for Ciudad Cultural Konex.",
         },
         {
           title: "La Bomba de Tiempo: Lunes Bomba",
           url: "https://www.labombadetiempo.com/lunes-bomba/",
-          note: "Standing format, seasonal room arrangements and the venue address.",
+          note: "Authorised ticket route for the selected performance. Check the date, admission terms and door time.",
         },
         {
           title: "Tickets Konex: La Bomba de Tiempo",

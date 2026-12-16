@@ -1908,7 +1908,7 @@
     "regionSlug": "havana"
   },
   "/experiences/hear-a-colombian-ensemble-in-a-concert-hall-on-bogotas-northern-edge": {
-    "availableFrom": "2026-11-20",
+    "availableFrom": "2026-12-16",
     "reviewBy": "2026-12-20",
     "countrySlug": "colombia",
     "regionSlug": "bogota"
@@ -1938,7 +1938,7 @@
     "regionSlug": "leipzig"
   },
   "/experiences/auckland-holy-trinity-nine-lessons-and-carols": {
-    "availableFrom": "2026-11-20",
+    "availableFrom": "2026-12-16",
     "reviewBy": "2026-12-20",
     "countrySlug": "new-zealand",
     "regionSlug": "auckland"
@@ -1974,8 +1974,8 @@
     "regionSlug": "oslo"
   },
   "/experiences/saint-nazaire-airbus-atlantic-fuselage": {
-    "availableFrom": "2026-11-20",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-25",
     "countrySlug": "france",
     "regionSlug": "saint-nazaire"
   },
@@ -2190,8 +2190,8 @@
     "regionSlug": "dublin"
   },
   "/experiences/montreal-aura-notre-dame-light-and-organ": {
-    "availableFrom": "2026-11-04",
-    "reviewBy": "2026-12-19",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-11",
     "countrySlug": "canada",
     "regionSlug": "montreal"
   },
@@ -2454,8 +2454,8 @@
     "regionSlug": "ho-chi-minh-city"
   },
   "/experiences/oslo-bla-frank-znort-sunday": {
-    "availableFrom": "2026-11-04",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-19",
     "countrySlug": "norway",
     "regionSlug": "oslo"
   },
@@ -3600,62 +3600,62 @@
     "regionSlug": "vienna"
   },
   "/experiences/compare-brussels-and-liege-one-waffle-at-a-time": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-14",
     "countrySlug": "belgium",
     "regionSlug": "brussels"
   },
   "/experiences/give-buenos-aires-an-afternoon-at-las-violetas": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-02",
     "countrySlug": "argentina",
     "regionSlug": "buenos-aires"
   },
   "/experiences/let-nang-loeng-choose-a-bangkok-lunch": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-06",
     "countrySlug": "thailand",
     "regionSlug": "bangkok"
   },
   "/experiences/paint-a-lisbon-tile-and-collect-it-after-firing": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-09",
     "countrySlug": "portugal",
     "regionSlug": "lisbon"
   },
   "/experiences/make-a-brussels-chocolate-with-your-own-balance-of-flavours": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-15",
     "countrySlug": "belgium",
     "regionSlug": "brussels"
   },
   "/experiences/paint-the-inside-of-a-tokyo-wind-chime": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-13",
     "countrySlug": "japan",
     "regionSlug": "tokyo"
   },
   "/experiences/let-bangkok-unfold-between-the-river-piers": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-19",
     "countrySlug": "thailand",
     "regionSlug": "bangkok"
   },
   "/experiences/read-lake-lucerne-from-a-working-passenger-boat": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-27",
     "countrySlug": "switzerland",
     "regionSlug": "lucerne"
   },
   "/experiences/follow-kyotos-river-gorge-by-slow-train": {
-    "availableFrom": "2026-11-22",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-08",
     "countrySlug": "japan",
     "regionSlug": "kyoto"
   },
   "/experiences/find-the-silk-behind-valencias-streets": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-11",
     "countrySlug": "spain",
     "regionSlug": "valencia"
   },
@@ -3678,8 +3678,8 @@
     "regionSlug": "tokyo"
   },
   "/experiences/meet-the-capes-plants-on-a-gentler-city-walk": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-16",
     "countrySlug": "south-africa",
     "regionSlug": "cape-town"
   },
@@ -4356,8 +4356,8 @@
     "regionSlug": "oslo"
   },
   "/experiences/build-a-montreal-lunch-at-jean-talon-market": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-08",
     "countrySlug": "canada",
     "regionSlug": "montreal"
   },
@@ -4374,8 +4374,8 @@
     "regionSlug": "lisbon"
   },
   "/experiences/turn-loose-glass-beads-into-a-ponikla-ornament": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-07",
     "countrySlug": "czechia",
     "regionSlug": "ponikla"
   },
@@ -4386,32 +4386,32 @@
     "regionSlug": "prague"
   },
   "/experiences/draw-kyoto-in-wax-before-the-indigo-arrives": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-02",
     "countrySlug": "japan",
     "regionSlug": "kyoto"
   },
   "/experiences/let-paris-rise-around-a-canal-boat": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-20",
     "countrySlug": "france",
     "regionSlug": "paris"
   },
   "/experiences/read-melbourne-from-a-city-circle-tram": {
-    "availableFrom": "2026-11-22",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-29",
     "countrySlug": "australia",
     "regionSlug": "melbourne"
   },
   "/experiences/rise-above-wellington-in-a-working-cable-car": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-07",
     "countrySlug": "new-zealand",
     "regionSlug": "wellington"
   },
   "/experiences/find-a-victorian-painters-world-behind-a-london-door": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-28",
     "countrySlug": "united-kingdom",
     "regionSlug": "london"
   },
@@ -4422,14 +4422,14 @@
     "regionSlug": "rome"
   },
   "/experiences/meet-berlin-in-a-cabinet-of-ordinary-things": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-07",
     "countrySlug": "germany",
     "regionSlug": "berlin"
   },
   "/experiences/find-a-manhattan-pause-between-medieval-columns": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-14",
     "countrySlug": "united-states",
     "regionSlug": "new-york-city"
   },
@@ -4440,8 +4440,8 @@
     "regionSlug": "lisbon"
   },
   "/experiences/give-copenhagen-an-hour-beneath-the-winter-garden-dome": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-07",
     "countrySlug": "denmark",
     "regionSlug": "copenhagen"
   },
@@ -4464,26 +4464,26 @@
     "regionSlug": "amsterdam"
   },
   "/experiences/find-hanois-coffee-beneath-the-egg-cream": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-03",
     "countrySlug": "vietnam",
     "regionSlug": "hanoi"
   },
   "/experiences/taste-nice-in-a-hot-piece-of-socca": {
     "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "reviewBy": "2026-12-15",
     "countrySlug": "france",
     "regionSlug": "nice"
   },
   "/experiences/give-a-viennese-coffeehouse-an-unhurried-hour": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-22",
     "countrySlug": "austria",
     "regionSlug": "vienna"
   },
   "/experiences/give-harris-tweed-a-bag-shaped-afternoon": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-08",
     "countrySlug": "united-kingdom",
     "regionSlug": "edinburgh"
   },
@@ -4500,44 +4500,44 @@
     "regionSlug": "taipei"
   },
   "/experiences/let-the-star-ferry-put-hong-kong-in-motion": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-05",
     "countrySlug": "hong-kong",
     "regionSlug": "central"
   },
   "/experiences/cross-to-wards-island-and-let-toronto-recede": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-14",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-26",
     "countrySlug": "canada",
     "regionSlug": "toronto"
   },
   "/experiences/walk-from-bondi-to-tamarama-with-time-to-look": {
-    "availableFrom": "2026-11-22",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-12",
     "countrySlug": "australia",
     "regionSlug": "sydney"
   },
   "/experiences/meet-portos-trees-at-canopy-height": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-30",
     "countrySlug": "portugal",
     "regionSlug": "porto"
   },
   "/experiences/step-off-madrids-timetable-at-chamberi": {
-    "availableFrom": "2026-11-22",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-11",
     "countrySlug": "spain",
     "regionSlug": "madrid"
   },
   "/experiences/hear-the-instruments-inside-pariss-music-museum": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-11",
     "countrySlug": "france",
     "regionSlug": "paris"
   },
   "/experiences/step-below-neukoellns-streets-into-koernerpark": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-08",
     "countrySlug": "germany",
     "regionSlug": "berlin"
   },
@@ -4548,8 +4548,8 @@
     "regionSlug": "kyoto"
   },
   "/experiences/bring-a-book-to-florences-oblate-courtyard": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-12-21",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-11",
     "countrySlug": "italy",
     "regionSlug": "florence"
   },
@@ -4584,14 +4584,14 @@
     "regionSlug": "istanbul"
   },
   "/experiences/cook-a-new-orleans-meal-from-the-first-chop": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-04",
     "countrySlug": "united-states",
     "regionSlug": "new-orleans"
   },
   "/experiences/give-a-venetian-mask-a-face-of-your-own": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-15",
     "countrySlug": "italy",
     "regionSlug": "venice"
   },
@@ -4602,8 +4602,8 @@
     "regionSlug": "tokyo"
   },
   "/experiences/watch-oaxacas-blue-appear-in-the-air": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-18",
     "countrySlug": "mexico",
     "regionSlug": "oaxaca-city"
   },
@@ -4614,50 +4614,50 @@
     "regionSlug": "budapest"
   },
   "/experiences/ride-san-francisco-at-the-grip-operators-pace": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-25",
     "countrySlug": "united-states",
     "regionSlug": "san-francisco"
   },
   "/experiences/read-montreal-between-the-canal-locks": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-11-15",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-18",
     "countrySlug": "canada",
     "regionSlug": "montreal"
   },
   "/experiences/find-a-church-inside-an-amsterdam-house": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-02",
     "countrySlug": "netherlands",
     "regionSlug": "amsterdam"
   },
   "/experiences/follow-a-museum-guide-beyond-cape-towns-silo-atrium": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-26",
     "countrySlug": "south-africa",
     "regionSlug": "cape-town"
   },
   "/experiences/read-mexico-citys-volcanic-stone-at-anahuacalli": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-29",
     "countrySlug": "mexico",
     "regionSlug": "mexico-city"
   },
   "/experiences/read-a-little-of-helsinki-from-oodis-top-floor": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-22",
     "countrySlug": "finland",
     "regionSlug": "helsinki"
   },
   "/experiences/give-trastevere-a-garden-paced-afternoon": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-13",
     "countrySlug": "italy",
     "regionSlug": "rome"
   },
   "/experiences/let-brooklyn-slow-around-a-garden-pond": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-05",
     "countrySlug": "united-states",
     "regionSlug": "new-york-city"
   },
@@ -4680,26 +4680,26 @@
     "regionSlug": "melbourne"
   },
   "/experiences/cook-athens-from-market-to-table": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-04",
     "countrySlug": "greece",
     "regionSlug": "athens"
   },
   "/experiences/fold-taipeis-soup-inside-a-dumpling": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-03",
     "countrySlug": "taiwan",
     "regionSlug": "taipei"
   },
   "/experiences/taste-palermo-between-the-market-counters": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-04",
     "countrySlug": "italy",
     "regionSlug": "palermo"
   },
   "/experiences/shape-a-kyoto-season-in-sweet-paste": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-04",
     "countrySlug": "japan",
     "regionSlug": "kyoto"
   },
@@ -4710,8 +4710,8 @@
     "regionSlug": "seoul"
   },
   "/experiences/make-the-irish-ring-you-can-read": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-17",
     "countrySlug": "ireland",
     "regionSlug": "dublin"
   },
@@ -4734,14 +4734,14 @@
     "regionSlug": "singapore"
   },
   "/experiences/find-barcelonas-daylight-inside-a-concert-hall": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-08",
     "countrySlug": "spain",
     "regionSlug": "barcelona"
   },
   "/experiences/turn-the-world-around-in-vienna": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-07",
     "countrySlug": "austria",
     "regionSlug": "vienna"
   },
@@ -4752,14 +4752,14 @@
     "regionSlug": "helsinki"
   },
   "/experiences/follow-shade-through-buenos-aires": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-19",
     "countrySlug": "argentina",
     "regionSlug": "buenos-aires"
   },
   "/experiences/pause-where-kowloons-towers-meet-a-garden": {
-    "availableFrom": "2026-10-20",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-09",
     "countrySlug": "hong-kong",
     "regionSlug": "kowloon"
   },
@@ -4776,8 +4776,8 @@
     "regionSlug": "rio-de-janeiro"
   },
   "/experiences/follow-the-hands-conducting-buenos-aires": {
-    "availableFrom": "2026-11-04",
-    "reviewBy": "2026-11-30",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-05",
     "countrySlug": "argentina",
     "regionSlug": "buenos-aires"
   },
@@ -4902,20 +4902,20 @@
     "regionSlug": "lisbon"
   },
   "/experiences/let-the-ice-change-a-penang-spoonful": {
-    "availableFrom": "2026-10-14",
-    "reviewBy": "2026-12-10",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-17",
     "countrySlug": "malaysia",
     "regionSlug": "george-town"
   },
   "/experiences/read-the-cellar-before-tasting-jerez": {
-    "availableFrom": "2026-10-14",
-    "reviewBy": "2026-12-10",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-18",
     "countrySlug": "spain",
     "regionSlug": "jerez-de-la-frontera"
   },
   "/experiences/give-sand-the-shape-of-a-tin-bowl": {
-    "availableFrom": "2026-10-14",
-    "reviewBy": "2026-12-10",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-12",
     "countrySlug": "japan",
     "regionSlug": "takaoka"
   },
@@ -4932,8 +4932,8 @@
     "regionSlug": "chiang-mai"
   },
   "/experiences/cycle-the-runway-that-became-a-berlin-park": {
-    "availableFrom": "2026-11-05",
-    "reviewBy": "2026-12-03",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-29",
     "countrySlug": "germany",
     "regionSlug": "berlin"
   },
@@ -5052,8 +5052,8 @@
     "regionSlug": "chicago"
   },
   "/experiences/follow-amsterdams-winter-ice-loop": {
-    "availableFrom": "2026-11-04",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-21",
     "countrySlug": "netherlands",
     "regionSlug": "amsterdam"
   },
@@ -5094,14 +5094,14 @@
     "regionSlug": "vancouver"
   },
   "/experiences/leave-room-for-dublins-next-tune": {
-    "availableFrom": "2026-10-07",
-    "reviewBy": "2026-11-15",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-03",
     "countrySlug": "ireland",
     "regionSlug": "dublin"
   },
   "/experiences/let-a-bywater-backyard-set-the-evening": {
-    "availableFrom": "2026-11-05",
-    "reviewBy": "2026-11-24",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-13",
     "countrySlug": "united-states",
     "regionSlug": "new-orleans"
   },
@@ -5112,8 +5112,8 @@
     "regionSlug": "paris"
   },
   "/experiences/taste-the-age-of-a-parmigiano-wheel": {
-    "availableFrom": "2026-09-27",
-    "reviewBy": "2026-12-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-09",
     "countrySlug": "italy",
     "regionSlug": "parma"
   },
@@ -5262,8 +5262,8 @@
     "regionSlug": "watergang"
   },
   "/experiences/join-vancouvers-edges-by-bicycle": {
-    "availableFrom": "2026-11-04",
-    "reviewBy": "2026-11-25",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-09",
     "countrySlug": "canada",
     "regionSlug": "vancouver"
   },
@@ -5346,8 +5346,8 @@
     "regionSlug": "mexico-city"
   },
   "/experiences/shape-a-cup-without-a-wheel": {
-    "availableFrom": "2026-11-04",
-    "reviewBy": "2026-12-19",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-20",
     "countrySlug": "portugal",
     "regionSlug": "lisbon"
   },
@@ -5418,8 +5418,8 @@
     "regionSlug": "rotorua"
   },
   "/experiences/watch-a-story-travel-through-a-gesture": {
-    "availableFrom": "2026-11-04",
-    "reviewBy": "2026-12-03",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-12",
     "countrySlug": "thailand",
     "regionSlug": "bangkok"
   },
@@ -5436,44 +5436,44 @@
     "regionSlug": "seoul"
   },
   "/experiences/taste-balsamico-before-it-meets-the-plate": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-19",
     "countrySlug": "italy",
     "regionSlug": "modena"
   },
   "/experiences/meet-tokyo-in-a-cup-of-dashi": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-06",
     "countrySlug": "japan",
     "regionSlug": "tokyo"
   },
   "/experiences/follow-lambic-from-the-brewery-to-the-glass": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-25",
     "countrySlug": "belgium",
     "regionSlug": "brussels"
   },
   "/experiences/draw-a-sheet-on-floating-colour": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-12",
     "countrySlug": "italy",
     "regionSlug": "florence"
   },
   "/experiences/repair-a-bowl-without-hiding-the-join": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-03",
     "countrySlug": "japan",
     "regionSlug": "kyoto"
   },
   "/experiences/stitch-the-pair-you-take-home": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-10",
     "countrySlug": "spain",
     "regionSlug": "barcelona"
   },
   "/experiences/try-the-games-before-you-watch-the-match": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-05",
     "countrySlug": "ireland",
     "regionSlug": "dublin"
   },
@@ -5490,20 +5490,20 @@
     "regionSlug": "ljubljana"
   },
   "/experiences/cross-lisbon-on-the-route-of-its-water": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-20",
     "countrySlug": "portugal",
     "regionSlug": "lisbon"
   },
   "/experiences/read-the-veld-with-a-san-guide": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-08",
     "countrySlug": "south-africa",
     "regionSlug": "west-coast"
   },
   "/experiences/read-naples-below-the-street": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-26",
     "countrySlug": "italy",
     "regionSlug": "naples"
   },
@@ -5514,182 +5514,182 @@
     "regionSlug": "helsinki"
   },
   "/experiences/let-budapest-slow-to-the-pool": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-22",
     "countrySlug": "hungary",
     "regionSlug": "budapest"
   },
   "/experiences/meet-la-concha-through-warm-seawater": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-04",
     "countrySlug": "spain",
     "regionSlug": "san-sebastian"
   },
   "/experiences/let-the-fado-room-fall-quiet": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-03",
     "countrySlug": "portugal",
     "regionSlug": "lisbon"
   },
   "/experiences/learn-the-step-before-joining-the-floor": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-25",
     "countrySlug": "argentina",
     "regionSlug": "buenos-aires"
   },
   "/experiences/listen-for-the-conversation-inside-flamenco": {
-    "availableFrom": "2026-09-23",
-    "reviewBy": "2026-12-22",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-27",
     "countrySlug": "spain",
     "regionSlug": "madrid"
   },
   "/experiences/stay-where-the-town-knows-your-host": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-23",
     "countrySlug": "nepal",
     "regionSlug": "kavrepalanchok"
   },
   "/experiences/follow-the-colour-back-to-the-wool": {
-    "availableFrom": "2026-09-20",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-10",
     "countrySlug": "peru",
     "regionSlug": "sacred-valley"
   },
   "/experiences/meet-the-island-through-the-uga": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-01",
     "countrySlug": "niue",
     "regionSlug": "north-niue"
   },
   "/experiences/let-the-room-introduce-mindelo": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-12",
     "countrySlug": "cabo-verde",
     "regionSlug": "sao-vicente"
   },
   "/experiences/stay-until-the-desert-loses-its-colour": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-21",
     "countrySlug": "jordan",
     "regionSlug": "wadi-rum"
   },
   "/experiences/build-hudut-from-the-coconut-outward": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-26",
     "countrySlug": "belize",
     "regionSlug": "stann-creek"
   },
   "/experiences/pick-the-leaf-before-the-cup": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-24",
     "countrySlug": "rwanda",
     "regionSlug": "nyungwe"
   },
   "/experiences/coil-the-lowcountry-one-stitch-at-a-time": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-12",
     "countrySlug": "united-states",
     "regionSlug": "south-carolina-lowcountry"
   },
   "/experiences/raise-a-room-from-a-circle": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-08",
     "countrySlug": "kyrgyzstan",
     "regionSlug": "naryn"
   },
   "/experiences/watch-the-body-tension-the-loom": {
     "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "reviewBy": "2026-12-15",
     "countrySlug": "timor-leste",
     "regionSlug": "dili"
   },
   "/experiences/read-prague-through-a-movement": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-18",
     "countrySlug": "czechia",
     "regionSlug": "prague"
   },
   "/experiences/hear-the-flute-before-anyone-plays": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-16",
     "countrySlug": "slovakia",
     "regionSlug": "podpolanie"
   },
   "/experiences/walk-where-terere-is-everyday-language": {
     "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "reviewBy": "2026-12-15",
     "countrySlug": "paraguay",
     "regionSlug": "asuncion"
   },
   "/experiences/meet-the-largest-fish-on-its-terms": {
     "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "reviewBy": "2026-12-15",
     "countrySlug": "djibouti",
     "regionSlug": "gulf-of-tadjoura"
   },
   "/experiences/let-the-drum-recover-its-history": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-19",
     "countrySlug": "curacao",
     "regionSlug": "west-curacao"
   },
   "/experiences/let-the-clay-keep-the-fingerprints": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-11",
     "countrySlug": "tunisia",
     "regionSlug": "bizerte"
   },
   "/experiences/meet-the-cloth-before-it-becomes-a-gift": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-25",
     "countrySlug": "tonga",
     "regionSlug": "tongatapu"
   },
   "/experiences/enter-sevdah-through-the-room-that-remembers-it": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-12",
     "countrySlug": "bosnia-and-herzegovina",
     "regionSlug": "sarajevo"
   },
   "/experiences/watch-silver-become-a-line": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-22",
     "countrySlug": "kosovo",
     "regionSlug": "prizren"
   },
   "/experiences/let-the-ballad-move-the-circle": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-14",
     "countrySlug": "faroe-islands",
     "regionSlug": "torshavn"
   },
   "/experiences/hear-the-drum-after-sunset": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2026-12-23",
     "countrySlug": "seychelles",
     "regionSlug": "mahe"
   },
   "/experiences/hear-the-wooden-racket-crack": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-18",
     "countrySlug": "barbados",
     "regionSlug": "island-wide"
   },
   "/experiences/follow-cardboard-toward-bay-street": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-07",
     "countrySlug": "the-bahamas",
     "regionSlug": "new-providence"
   },
   "/experiences/move-the-stone-that-holds-the-water": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-20",
     "countrySlug": "united-states",
     "regionSlug": "oahu"
   },
   "/experiences/choose-the-harvest-before-the-cellar": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-18",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-03-03",
     "countrySlug": "moldova",
     "regionSlug": "stefan-voda"
   },
@@ -5736,8 +5736,8 @@
     "regionSlug": "haida-gwaii"
   },
   "/experiences/let-the-band-open-the-dance-floor": {
-    "availableFrom": "2026-09-15",
-    "reviewBy": "2026-12-14",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-08",
     "countrySlug": "united-states",
     "regionSlug": "lafayette-louisiana"
   },
@@ -5784,8 +5784,8 @@
     "regionSlug": "perast"
   },
   "/experiences/read-the-ring-before-the-horse-runs": {
-    "availableFrom": "2026-09-15",
-    "reviewBy": "2026-12-14",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-26",
     "countrySlug": "croatia",
     "regionSlug": "sinj"
   },
@@ -5802,8 +5802,8 @@
     "regionSlug": "tortuguero"
   },
   "/experiences/read-nubia-before-the-sail-opens": {
-    "availableFrom": "2026-09-15",
-    "reviewBy": "2026-12-14",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-23",
     "countrySlug": "egypt",
     "regionSlug": "aswan"
   },
@@ -5844,20 +5844,20 @@
     "regionSlug": "okavango-delta"
   },
   "/experiences/follow-a-sheet-back-to-the-mulberry-branch": {
-    "availableFrom": "2026-09-19",
-    "reviewBy": "2026-12-14",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-03-05",
     "countrySlug": "uzbekistan",
     "regionSlug": "samarkand"
   },
   "/experiences/follow-kente-one-strip-at-a-time": {
-    "availableFrom": "2026-09-15",
-    "reviewBy": "2026-12-14",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-16",
     "countrySlug": "ghana",
     "regionSlug": "ashanti-region"
   },
   "/experiences/see-lunch-built-from-fire-stone-and-leaves": {
-    "availableFrom": "2026-09-15",
-    "reviewBy": "2026-12-14",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-21",
     "countrySlug": "samoa",
     "regionSlug": "apia"
   },
@@ -5868,8 +5868,8 @@
     "regionSlug": "moorea"
   },
   "/experiences/let-the-city-take-its-evening-walk": {
-    "availableFrom": "2026-09-14",
-    "reviewBy": "2026-12-13",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-03-03",
     "countrySlug": "albania",
     "regionSlug": "tirana"
   },
@@ -5892,8 +5892,8 @@
     "regionSlug": "ambalavao"
   },
   "/experiences/taste-the-distance-from-pod-to-bar": {
-    "availableFrom": "2026-09-14",
-    "reviewBy": "2026-12-13",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-10",
     "countrySlug": "sao-tome-and-principe",
     "regionSlug": "sao-tome"
   },
@@ -5988,8 +5988,8 @@
     "regionSlug": "troodos-foothills"
   },
   "/experiences/read-a-smoke-sauna-before-the-heat": {
-    "availableFrom": "2026-09-13",
-    "reviewBy": "2026-12-12",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-19",
     "countrySlug": "estonia",
     "regionSlug": "vorumaa"
   },
@@ -6150,14 +6150,14 @@
     "regionSlug": "mexico-city"
   },
   "/experiences/begin-with-rice-not-the-bottle": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-01",
     "countrySlug": "south-korea",
     "regionSlug": "seoul"
   },
   "/experiences/let-the-dog-read-the-forest": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-08",
     "countrySlug": "croatia",
     "regionSlug": "istria"
   },
@@ -6180,8 +6180,8 @@
     "regionSlug": "singapore"
   },
   "/experiences/spend-an-hour-between-the-hot-rooms": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-19",
     "countrySlug": "south-korea",
     "regionSlug": "busan"
   },
@@ -6192,8 +6192,8 @@
     "regionSlug": "kuopio"
   },
   "/experiences/cut-the-first-piece-of-a-pattern": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-15",
     "countrySlug": "morocco",
     "regionSlug": "fez"
   },
@@ -6216,8 +6216,8 @@
     "regionSlug": "mexico-city"
   },
   "/experiences/let-the-caller-start-the-dance": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-11-20",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-06",
     "countrySlug": "united-kingdom",
     "regionSlug": "edinburgh"
   },
@@ -6288,14 +6288,14 @@
     "regionSlug": "porto"
   },
   "/experiences/spend-the-night-in-a-temple-town": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-04",
     "countrySlug": "japan",
     "regionSlug": "koyasan"
   },
   "/experiences/play-the-wall-in-biarritz": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-25",
     "countrySlug": "france",
     "regionSlug": "biarritz"
   },
@@ -6330,8 +6330,8 @@
     "regionSlug": "loiza"
   },
   "/experiences/kimchi-before-the-jar": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-14",
     "countrySlug": "south-korea",
     "regionSlug": "seoul"
   },
@@ -6342,44 +6342,44 @@
     "regionSlug": "swakopmund"
   },
   "/experiences/when-the-sap-starts-to-run": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-02",
     "countrySlug": "canada",
     "regionSlug": "outaouais"
   },
   "/experiences/the-weight-of-the-tower": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-11",
     "countrySlug": "spain",
     "regionSlug": "barcelona"
   },
   "/experiences/walk-where-the-sea-was": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-22",
     "countrySlug": "netherlands",
     "regionSlug": "wadden-sea"
   },
   "/experiences/the-fish-behind-the-islands": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-04",
     "countrySlug": "norway",
     "regionSlug": "lofoten"
   },
   "/experiences/the-tide-brings-the-horses": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-03-02",
     "countrySlug": "belgium",
     "regionSlug": "oostduinkerke"
   },
   "/experiences/when-the-sky-moves-as-one": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-03-01",
     "countrySlug": "denmark",
     "regionSlug": "ribe-marshes"
   },
   "/experiences/the-pour-before-the-glass": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-24",
     "countrySlug": "spain",
     "regionSlug": "asturias"
   },
@@ -6420,8 +6420,8 @@
     "regionSlug": "kyoto"
   },
   "/experiences/bread-from-the-tonir": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-05",
     "countrySlug": "armenia",
     "regionSlug": "gegharkunik"
   },
@@ -6444,8 +6444,8 @@
     "regionSlug": "venice"
   },
   "/experiences/colour-before-cloth": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-02-11",
     "countrySlug": "laos",
     "regionSlug": "luang-prabang"
   },
@@ -6456,8 +6456,8 @@
     "regionSlug": "reykjavik"
   },
   "/experiences/the-vineyard-at-the-table": {
-    "availableFrom": "2026-09-12",
-    "reviewBy": "2026-12-11",
+    "availableFrom": "2026-12-16",
+    "reviewBy": "2027-01-22",
     "countrySlug": "austria",
     "regionSlug": "vienna"
   },

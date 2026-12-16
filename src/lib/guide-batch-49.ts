@@ -43,21 +43,29 @@ export const guideBatch49: PublicExperience[] = [
     duration: "Allow 30 to 45 minutes, plus any wait",
     participation: "Order and taste at a working café",
     access:
-      "Use Café Giảng's official menu and confirm the 39 Nguyễn Hữu Huân branch. An online packaged product, another branch or a generic egg-coffee tour is not this café stop. EA does not reserve a table.",
+      "Use the 39 Nguyễn Hữu Huân location in Hanoi’s Old Quarter. Check Café Giảng’s branch hours, which differ by day. Ask about egg and dairy before you order, and leave time for a queue. EA does not reserve a table.",
     ...common,
     ...guideImage("hanoi-giang-egg-coffee"),
-    guideReview: review("public_hospitality", [
-      {
-        title: "Café Giảng: current menu and Hanoi branches",
-        url: "https://cafegiang.vn/",
-        note: "Egg-coffee offer, original-address branch and branch-specific daily hours.",
-      },
-      {
-        title: "Vietnam Tourism: a perfect weekend in Hanoi",
-        url: "https://vietnam.travel/node/193",
-        note: "National tourism context for Hanoi's egg-coffee experience, not a food-safety assessment.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-03",
+      accessUrl: "https://cafegiang.vn/",
+      sources: [
+        {
+          title: "Café Giảng: current menu and Hanoi branches",
+          url: "https://cafegiang.vn/",
+          note: "Egg-coffee offer, original-address branch and branch-specific daily hours.",
+        },
+        {
+          title: "Vietnam Tourism: a perfect weekend in Hanoi",
+          url: "https://vietnam.travel/node/193",
+          note: "National tourism context for Hanoi's egg-coffee experience, not a food-safety assessment.",
+        },
+      ],
+    },
   },
   {
     id: "nice-socca-chez-pipo",
@@ -88,18 +96,26 @@ export const guideBatch49: PublicExperience[] = [
       "Check Chez Pipo's official hours for 13 rue Bavastro before going. Ordinary walk-in service and separately arranged groups have different conditions. No table, tasting menu or EA booking is included.",
     ...common,
     ...guideImage("nice-socca-chez-pipo"),
-    guideReview: review("public_hospitality", [
-      {
-        title: "Chez Pipo: restaurant and current hours",
-        url: "https://www.chezpipo.fr/fr/",
-        note: "Town-restaurant address, walk-in service and Wednesday-to-Sunday hours.",
-      },
-      {
-        title: "Chez Pipo: the history of socca",
-        url: "https://www.chezpipo.fr/en/histoire-de-la-socca",
-        note: "The operator's account of the chickpea preparation, distinct from an independent origin verdict.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-10-21",
+      reviewBy: "2026-12-15",
+      accessUrl: "https://www.chezpipo.fr/fr/",
+      sources: [
+        {
+          title: "Chez Pipo: restaurant and current hours",
+          url: "https://www.chezpipo.fr/fr/",
+          note: "Town-restaurant address, walk-in service and Wednesday-to-Sunday hours.",
+        },
+        {
+          title: "Chez Pipo: the history of socca",
+          url: "https://www.chezpipo.fr/en/histoire-de-la-socca",
+          note: "The operator's account of the chickpea preparation, distinct from an independent origin verdict.",
+        },
+      ],
+    },
   },
   {
     id: "vienna-sperl-coffeehouse",
@@ -127,26 +143,34 @@ export const guideBatch49: PublicExperience[] = [
     duration: "Allow about an hour within current service",
     participation: "Seated coffeehouse visit and quiet observation",
     access:
-      "Check Café Sperl's official menu and contact page for Gumpendorfer Straße 11. A café visit is not a booked historical tour, guaranteed concert or reserved film-location table.",
+      "Find Café Sperl at Gumpendorfer Straße 11 and check the café’s holiday hours. Allow time for table service and ask which cakes are available when you arrive.",
     ...common,
     ...guideImage("vienna-sperl-coffeehouse"),
-    guideReview: review("public_hospitality", [
-      {
-        title: "Café Sperl: the café and menu",
-        url: "https://www.cafesperl.at/en",
-        note: "The working coffeehouse and its own history, not an independent quality ranking.",
-      },
-      {
-        title: "Café Sperl: current contact and hours",
-        url: "https://www.cafesperl.at/kontakt",
-        note: "Weekly hours and the July-August Sunday closure.",
-      },
-      {
-        title: "Vienna Tourism: Café Sperl as a film location",
-        url: "https://www.wien.info/en/caf%C3%A9-sperl-film-location-920732",
-        note: "City-tourism corroboration of the venue and screen context, not a promise of a particular table.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-22",
+      accessUrl: "https://www.cafesperl.at/en",
+      sources: [
+        {
+          title: "Café Sperl: the café and menu",
+          url: "https://www.cafesperl.at/en",
+          note: "The working coffeehouse and its own history, not an independent quality ranking.",
+        },
+        {
+          title: "Café Sperl: current contact and hours",
+          url: "https://www.cafesperl.at/kontakt",
+          note: "Weekly hours and the July-August Sunday closure.",
+        },
+        {
+          title: "Vienna Tourism: Café Sperl as a film location",
+          url: "https://www.wien.info/en/caf%C3%A9-sperl-film-location-920732",
+          note: "City-tourism corroboration of the venue and screen context, not a promise of a particular table.",
+        },
+      ],
+    },
   },
   {
     id: "edinburgh-islander-tweed-bag",
@@ -174,26 +198,34 @@ export const guideBatch49: PublicExperience[] = [
     duration: "About 60 minutes for the booked session",
     participation: "Supervised assembly from prepared bag components",
     access:
-      "Choose Edinburgh, then the actual workshop, date, bag and participant places through Islander's official calendar. Confirm the venue on the completed reservation. No island weaving visit or EA booking is implied.",
+      "Reserve the correct Edinburgh location and allow an hour. Islander lists a minimum age of twelve. Choose your bag and check which prepared components you will assemble before you pay. No island weaving visit or EA booking is implied.",
     ...common,
     ...guideImage("edinburgh-islander-tweed-bag"),
-    guideReview: review("public_programme", [
-      {
-        title: "Islander: workshop experience",
-        url: "https://islanderuk.com/pages/islander-workshop-experience",
-        note: "Current multi-city booking, approximately sixty minutes, minimum age twelve and stock-dependent choices.",
-      },
-      {
-        title: "Islander: workshop introduction",
-        url: "https://islanderuk.com/pages/workshop-introduction",
-        note: "Prepared components and the distinction between standard materials and upgrades.",
-      },
-      {
-        title: "Forever Edinburgh: Islander Bag Workshop Experience",
-        url: "https://edinburgh.org/point-of-interest/islander-bag-workshop-experience/",
-        note: "City-tourism corroboration, not a guarantee that an older listed address is your selected venue.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-08",
+      accessUrl: "https://islanderuk.com/pages/islander-workshop-experience",
+      sources: [
+        {
+          title: "Islander: workshop experience",
+          url: "https://islanderuk.com/pages/islander-workshop-experience",
+          note: "Current multi-city booking, approximately sixty minutes, minimum age twelve and stock-dependent choices.",
+        },
+        {
+          title: "Islander: workshop introduction",
+          url: "https://islanderuk.com/pages/workshop-introduction",
+          note: "Prepared components and the distinction between standard materials and upgrades.",
+        },
+        {
+          title: "Forever Edinburgh: Islander Bag Workshop Experience",
+          url: "https://edinburgh.org/point-of-interest/islander-bag-workshop-experience/",
+          note: "City-tourism corroboration, not a guarantee that an older listed address is your selected venue.",
+        },
+      ],
+    },
   },
   {
     id: "berlin-frau-tonis-scent",
@@ -327,21 +359,29 @@ export const guideBatch49: PublicExperience[] = [
     duration: "A short crossing, plus pier access and waiting",
     participation: "Ordinary scheduled ferry passenger",
     access:
-      "Use the official Central to Tsim Sha Tsui service information, not the separate harbour-tour calendar. Confirm the departure pier and return or onward route. No guided commentary or EA ticket is included.",
+      "Use the timetable for Central to Tsim Sha Tsui and follow the pier signs for the ordinary ferry. Harbour tours and the Wan Chai route use separate schedules. Recheck service when weather changes. No guided commentary or EA ticket is included.",
     ...common,
     ...guideImage("hong-kong-star-ferry-crossing"),
-    guideReview: review("public_admission", [
-      {
-        title: "Star Ferry: current services",
-        url: "https://www.starferry.com.hk/en/service",
-        note: "Central to Tsim Sha Tsui schedule, deck and fare distinctions and weather-dependent service.",
-      },
-      {
-        title: "Hong Kong Transport Department: ferry services",
-        url: "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index_t.html",
-        note: "Transport-authority corroboration of the franchised ferry route, distinct from sightseeing tours.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-05",
+      accessUrl: "https://www.starferry.com.hk/en/service",
+      sources: [
+        {
+          title: "Star Ferry: current services",
+          url: "https://www.starferry.com.hk/en/service",
+          note: "Central to Tsim Sha Tsui schedule, deck and fare distinctions and weather-dependent service.",
+        },
+        {
+          title: "Hong Kong Transport Department: ferry services",
+          url: "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index_t.html",
+          note: "Transport-authority corroboration of the franchised ferry route, distinct from sightseeing tours.",
+        },
+      ],
+    },
   },
   {
     id: "toronto-wards-island-walk",
@@ -370,12 +410,18 @@ export const guideBatch49: PublicExperience[] = [
     participation:
       "Municipal ferry passenger and independent public-path walker",
     access:
-      "Use the City of Toronto's Jack Layton Ferry Terminal information and the current Ward's Island timetable. Check the last suitable return before walking away from the pier. Water taxis and private tours have separate terms.",
+      "Check the City of Toronto’s winter timetable in both directions. From mid-October until mid-April the municipal ferry serves Ward’s Island. Choose a return sailing before you leave the pier and recheck service notices if the weather changes.",
     ...common,
     ...guideImage("toronto-wards-island-walk"),
-    guideReview: review(
-      "public_admission",
-      [
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-26",
+      accessUrl:
+        "https://www.toronto.ca/explore-enjoy/toronto-island-ferries/ferry-routes-schedules/",
+      sources: [
         {
           title: "City of Toronto: ferry routes and current schedules",
           url: "https://www.toronto.ca/explore-enjoy/toronto-island-ferries/ferry-routes-schedules/",
@@ -387,8 +433,7 @@ export const guideBatch49: PublicExperience[] = [
           note: "Public paths, indicative walking distances, seasonal facilities and Bike Share restrictions.",
         },
       ],
-      "2026-12-14",
-    ),
+    },
   },
   {
     id: "sydney-bondi-tamarama-walk",
@@ -416,15 +461,15 @@ export const guideBatch49: PublicExperience[] = [
     duration: "Allow about 1 hour each way with pauses, depending on pace",
     participation: "Independent walking on the open signed coastal path",
     access:
-      "Check Waverley Council's current notices and the South Bondi approach before setting out. Use public paths only and stop at Tamarama. No guided walk, swim, pool ticket or onward coastal access is implied.",
+      "Check Waverley Council’s notices before setting off between South Bondi and Tamarama. Use the open coastal path, allow time to turn back and choose a different outing if weather or access is poor.",
     ...common,
     ...guideImage("sydney-bondi-tamarama-walk"),
     guideReview: {
       basis: "public_sources",
       scope: "public_observation",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-22",
-      reviewBy: "2026-12-22",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-12",
       accessUrl:
         "https://www.waverley.nsw.gov.au/recreation/parks_and_reserves/hunter_park",
       sources: [
@@ -473,26 +518,35 @@ export const guideBatch49: PublicExperience[] = [
     participation:
       "Independent observation from a designated elevated park route",
     access:
-      "Check Serralves' official park information and the Bilhete Só Parque / Treetop Walk product. Confirm what your dated ticket admits. Guided interpretation, museum entry and evening illumination are separate questions.",
+      "Choose the park and Treetop Walk product on Serralves’ site. Museum admission is a separate choice. Check weather and access before setting out for the elevated walkway.",
     ...common,
     ...guideImage("porto-serralves-treetop"),
-    guideReview: review("public_admission", [
-      {
-        title: "Serralves: Treetop Walk",
-        url: "https://www.serralves.pt/institucional-serralves/parque_treetop-walk/",
-        note: "Elevated public route, design authorship and separate guided educational formats.",
-      },
-      {
-        title: "Serralves: visiting the park",
-        url: "https://www.serralves.pt/institucional-serralves/parque_visitar-o-parque/",
-        note: "Managed eighteen-hectare park and different independent visit circuits.",
-      },
-      {
-        title: "Serralves official ticketing: park and Treetop Walk",
-        url: "https://serralves.byblueticket.pt/Eventos/11210",
-        note: "Current ordinary park-admission product. Separate from Serralves em Luz and all-institution tickets.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-30",
+      accessUrl:
+        "https://www.serralves.pt/institucional-serralves/parque_treetop-walk/",
+      sources: [
+        {
+          title: "Serralves: Treetop Walk",
+          url: "https://www.serralves.pt/institucional-serralves/parque_treetop-walk/",
+          note: "Elevated public route, design authorship and separate guided educational formats.",
+        },
+        {
+          title: "Serralves: visiting the park",
+          url: "https://www.serralves.pt/institucional-serralves/parque_visitar-o-parque/",
+          note: "Managed eighteen-hectare park and different independent visit circuits.",
+        },
+        {
+          title: "Serralves official ticketing: park and Treetop Walk",
+          url: "https://serralves.byblueticket.pt/Eventos/11210",
+          note: "Current ordinary park-admission product. Separate from Serralves em Luz and all-institution tickets.",
+        },
+      ],
+    },
   },
   {
     id: "madrid-chamberi-metro-museum",
@@ -520,15 +574,15 @@ export const guideBatch49: PublicExperience[] = [
     duration: "About 30 to 40 minutes for the reserved guided visit",
     participation: "Guided museum visitor in the former station",
     access:
-      "Reserve Estación de Chamberí through Museos Metro Madrid for Plaza de Chamberí. Do not substitute another metro museum or assume an ordinary transport ticket provides museum entry. No EA reservation is implied.",
+      "Reserve the guided visit to Estación de Chamberí at Plaza de Chamberí. It is free with a booking. Metro Madrid releases each month’s places in batches. Use the date and arrival instructions on your reservation. No EA reservation is implied.",
     ...common,
     ...guideImage("madrid-chamberi-metro-museum"),
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-22",
-      reviewBy: "2026-12-22",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-11",
       accessUrl: "https://museosmetromadrid.es/estacion-de-chamberi_0/",
       sources: [
         {
@@ -570,21 +624,30 @@ export const guideBatch49: PublicExperience[] = [
     duration: "Allow around 90 minutes, at your own pace",
     participation: "Museum looking and guided recorded listening",
     access:
-      "Select Collection permanente at the Musée de la musique, 221 avenue Jean-Jaurès. Check the actual admission and accessibility information. The nearby Philharmonie des enfants and temporary exhibitions are different products. No EA booking.",
+      "Choose the Musée de la musique permanent collection at 221 avenue Jean-Jaurès. Check dated admission and whether a demonstration is listed. Concert and temporary exhibition admission is separate. No EA booking.",
     ...common,
     ...guideImage("paris-music-museum-listening"),
-    guideReview: review("public_admission", [
-      {
-        title: "Philharmonie de Paris: permanent collection 2026-27",
-        url: "https://philharmoniedeparis.fr/fr/activite/exposition/29954-collection-permanente",
-        note: "Current collection, free visioguide languages, opening pattern and separate activities.",
-      },
-      {
-        title: "Philharmonie de Paris: Musée de la musique",
-        url: "https://philharmoniedeparis.fr/fr/musee-de-la-musique",
-        note: "Institutional context and the distinction between collection, exhibitions and concerts.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-11",
+      accessUrl:
+        "https://philharmoniedeparis.fr/fr/activite/exposition/29954-collection-permanente",
+      sources: [
+        {
+          title: "Philharmonie de Paris: permanent collection 2026-27",
+          url: "https://philharmoniedeparis.fr/fr/activite/exposition/29954-collection-permanente",
+          note: "Current collection, free visioguide languages, opening pattern and separate activities.",
+        },
+        {
+          title: "Philharmonie de Paris: Musée de la musique",
+          url: "https://philharmoniedeparis.fr/fr/musee-de-la-musique",
+          note: "Institutional context and the distinction between collection, exhibitions and concerts.",
+        },
+      ],
+    },
   },
   {
     id: "berlin-koernerpark-pause",
@@ -611,21 +674,35 @@ export const guideBatch49: PublicExperience[] = [
     duration: "Allow 30 to 60 minutes at your own pace",
     participation: "Independent public-garden walking and sitting",
     access:
-      "Check the district's Körnerpark information and the entrance that suits your needs. Ordinary park use is distinct from gallery events, café service or any privately organised activity. No reserved seat is implied.",
+      "Enter Körnerpark from the public street and use the ramps or stairs signed at your entrance. The garden occupies a former gravel pit. If you also want to visit the gallery, check its own exhibition dates and opening hours.",
     ...common,
     ...guideImage("berlin-koernerpark-pause"),
-    guideReview: review("public_admission", [
-      {
-        title: "Berlin Neukölln district: Körnerpark",
-        url: "https://www.berlin.de/ba-neukoelln/ueber-den-bezirk/sehenswertes/artikel.105139.php",
-        note: "Former quarry, sunken garden history and public setting.",
-      },
-      {
-        title: "Berlin Neukölln tourism: green spaces",
-        url: "https://www.berlin.de/tourismus-neukoelln/entdecken/artikel.1153452.php",
-        note: "District context for public parks, separate from café and gallery programmes.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-08",
+      accessUrl:
+        "https://www.berlin.de/ba-neukoelln/ueber-den-bezirk/sehenswertes/artikel.105139.php",
+      sources: [
+        {
+          title: "Berlin Neukölln district: Körnerpark",
+          url: "https://www.berlin.de/ba-neukoelln/ueber-den-bezirk/sehenswertes/artikel.105139.php",
+          note: "Former quarry, sunken garden history and public setting.",
+        },
+        {
+          title: "Berlin Neukölln tourism: green spaces",
+          url: "https://www.berlin.de/tourismus-neukoelln/entdecken/artikel.1153452.php",
+          note: "District context for public parks, separate from café and gallery programmes.",
+        },
+        {
+          title: "Bezirk Neukölln: Galerie im Körnerpark",
+          url: "https://www.berlin.de/kunst-und-kultur-neukoelln/kulturorte/galerie-im-koernerpark/",
+          note: "Current gallery exhibitions and access. An exhibition does not determine when you can use the park.",
+        },
+      ],
+    },
   },
   {
     id: "kyoto-funaoka-sento",
@@ -709,31 +786,39 @@ export const guideBatch49: PublicExperience[] = [
     participation:
       "Quiet public-library and courtyard use with your own reading",
     access:
-      "Check Biblioteca delle Oblate's current municipal page before going. No booking is needed for ordinary entry, but events, borrowing, collection services and café seating are separate. No particular seat or view is guaranteed.",
+      "Enter the Biblioteca delle Oblate through its public entrance on Via dell’Oriuolo. Ordinary entry is free. Check holiday hours and which reading or borrowing services are available after 19:00 before planning a longer stay.",
     ...common,
     ...guideImage("florence-oblate-library-pause"),
-    guideReview: review("public_admission", [
-      {
-        title: "Florence municipal libraries: Biblioteca delle Oblate",
-        url: "https://cultura.comune.fi.it/biblioteca-delle-oblate",
-        note: "Current hours, holiday closures and the limited after-19:00 opening of selected spaces.",
-      },
-      {
-        title: "City of Florence: public library access",
-        url: "https://www.comune.firenze.it/servizi/cultura-e-tempo-libero/biblioteche-comunali-fiorentine-accesso",
-        note: "Free ordinary entry for everyone, without an application or entry documentation.",
-      },
-      {
-        title: "City of Florence: consultation and on-site reading services",
-        url: "https://www.comune.firenze.it/servizi/cultura-e-tempo-libero/biblioteche-comunali-fiorentine-consultazione-e-lettura-sede",
-        note: "Separate registration conditions for library-document consultation and related services.",
-      },
-      {
-        title: "Florence: the Oblate library's history",
-        url: "https://cultura.comune.fi.it/pagina/le-biblioteche-comunali-fiorentine/biblioteca-delle-oblate",
-        note: "History of the complex and its modern municipal-library role.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-11",
+      accessUrl: "https://cultura.comune.fi.it/biblioteca-delle-oblate",
+      sources: [
+        {
+          title: "Florence municipal libraries: Biblioteca delle Oblate",
+          url: "https://cultura.comune.fi.it/biblioteca-delle-oblate",
+          note: "Current hours, holiday closures and the limited after-19:00 opening of selected spaces.",
+        },
+        {
+          title: "City of Florence: public library access",
+          url: "https://www.comune.firenze.it/servizi/cultura-e-tempo-libero/biblioteche-comunali-fiorentine-accesso",
+          note: "Free ordinary entry for everyone, without an application or entry documentation.",
+        },
+        {
+          title: "City of Florence: consultation and on-site reading services",
+          url: "https://www.comune.firenze.it/servizi/cultura-e-tempo-libero/biblioteche-comunali-fiorentine-consultazione-e-lettura-sede",
+          note: "Separate registration conditions for library-document consultation and related services.",
+        },
+        {
+          title: "Florence: the Oblate library's history",
+          url: "https://cultura.comune.fi.it/pagina/le-biblioteche-comunali-fiorentine/biblioteca-delle-oblate",
+          note: "History of the complex and its modern municipal-library role.",
+        },
+      ],
+    },
   },
   {
     id: "new-york-village-vanguard-set",

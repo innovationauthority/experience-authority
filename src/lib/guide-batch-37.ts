@@ -46,19 +46,27 @@ export const guideBatch37: PublicExperience[] = [
     participation:
       "Host-directed first piece using the venue's materials and boundaries. No mastery, production access or design ownership is implied",
     access:
-      "Reserve the pottery workshop directly with Eco-Rand Sidi Mechreg. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Eco-Rand Sidi Mechreg: pottery workshop",
-        url: "https://ecorandsidimechreg.com/activites/atelier-de-poterie/",
-        note: "Current venue page describing the local-women-led workshop, clay preparation, hand shaping and motifs. It is also the exact photograph source.",
-      },
-      {
-        title: "UNESCO: pottery skills of the women of Sejnane",
-        url: "https://ich.unesco.org/en/RL/pottery-skills-of-the-women-of-sejnane-01406",
-        note: "Heritage context for the materials, techniques and transmission. It is not a visitor-access source.",
-      },
-    ]),
+      "Reserve the Sejnane pottery workshop with Eco-Rand Sidi Mechreg. Confirm the meeting point, language and time needed for the clay to dry. Ask what happens to the piece after you leave. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-11",
+      accessUrl: "https://ecorandsidimechreg.com/activites/atelier-de-poterie/",
+      sources: [
+        {
+          title: "Eco-Rand Sidi Mechreg: pottery workshop",
+          url: "https://ecorandsidimechreg.com/activites/atelier-de-poterie/",
+          note: "Current venue page describing the local-women-led workshop, clay preparation, hand shaping and motifs. It is also the exact photograph source.",
+        },
+        {
+          title: "UNESCO: pottery skills of the women of Sejnane",
+          url: "https://ich.unesco.org/en/RL/pottery-skills-of-the-women-of-sejnane-01406",
+          note: "Heritage context for the materials, techniques and transmission. It is not a visitor-access source.",
+        },
+      ],
+    },
   },
   {
     id: "nukualofa-ancient-tonga-ngatu",
@@ -91,19 +99,28 @@ export const guideBatch37: PublicExperience[] = [
     participation:
       "Host-defined introductory making step. No complete cloth, private circle, ceremonial role or unrestricted motif use is promised",
     access:
-      "Use Tonga Tourism's current handicrafts page to identify and confirm the Ancient Tonga class directly. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Tonga Tourism: authentic handicrafts",
-        url: "https://www.tongatourism.travel/discover/people-and-culture/authentic-handicrafts",
-        note: "Official visitor page identifying dedicated ngatu and weaving classes through Ancient Tonga. It is also the photograph source.",
-      },
-      {
-        title: "Tonga Tourism: tapa making and weaving",
-        url: "https://www.tongatourism.travel/discover/people-and-culture/tapa-making-and-weaving",
-        note: "Official context for material preparation, decoration and cultural use. It does not guarantee class content.",
-      },
-    ]),
+      "Ask Ancient Tonga in Fangaloto for a dedicated ngatu class. Confirm the length, materials and which step you may try. A general cultural tour can show barkcloth making without including a class. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-25",
+      accessUrl:
+        "https://www.tongatourism.travel/discover/people-and-culture/authentic-handicrafts",
+      sources: [
+        {
+          title: "Tonga Tourism: authentic handicrafts",
+          url: "https://www.tongatourism.travel/discover/people-and-culture/authentic-handicrafts",
+          note: "Official visitor page identifying dedicated ngatu and weaving classes through Ancient Tonga. It is also the photograph source.",
+        },
+        {
+          title: "Tonga Tourism: tapa making and weaving",
+          url: "https://www.tongatourism.travel/discover/people-and-culture/tapa-making-and-weaving",
+          note: "Official context for material preparation, decoration and cultural use. It does not guarantee class content.",
+        },
+      ],
+    },
   },
   {
     id: "sarajevo-sevdah-art-house",
@@ -136,19 +153,33 @@ export const guideBatch37: PublicExperience[] = [
     participation:
       "Self-paced museum visit using the exhibition's recordings, objects and biographies. No live performance or artist access is included",
     access:
-      "Use the current Sevdah Art House listing and confirm holiday hours before travelling. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "Sarajevo Navigator: Sevdah Art House",
-        url: "https://www.sarajevonavigator.ba/en/text/119",
-        note: "Current visitor listing for the permanent exhibition and opening hours, updated in June 2026.",
-      },
-      {
-        title: "Sarajevo Navigator: Velike Daire",
-        url: "https://www.sarajevonavigator.ba/en/place/1269",
-        note: "Place context for the courtyard complex housing the museum. It is the exact photograph source.",
-      },
-    ]),
+      "Find the Sevdah Art House in the Velike Daire courtyard at Halači 5. Sarajevo Navigator lists 10:00 to 18:00 except Mondays. Check holiday hours with the museum. Look up live music separately. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-12",
+      accessUrl:
+        "https://www.sarajevonavigator.ba/en/stories/sevdah-in-sarajevo-119",
+      sources: [
+        {
+          title: "Sarajevo Navigator: Sevdah Art House",
+          url: "https://www.sarajevonavigator.ba/en/stories/sevdah-in-sarajevo-119",
+          note: "Current visitor listing for the permanent exhibition and opening hours, updated in June 2026.",
+        },
+        {
+          title: "Sarajevo Navigator: Velike Daire",
+          url: "https://www.sarajevonavigator.ba/en/place/1269",
+          note: "Place context for the courtyard complex housing the museum. It is the exact photograph source.",
+        },
+        {
+          title: "Visit Sarajevo: Art kuća sevdaha",
+          url: "https://www.visitsarajevo.ba/bs/listings/muzej-art-kuca-sevdaha/",
+          note: "The Sarajevo tourism board identifies the museum in Baščaršija and provides visitor contacts. The listing is separate from any concert programme.",
+        },
+      ],
+    },
   },
   {
     id: "prizren-filigree-workshop",
@@ -181,26 +212,34 @@ export const guideBatch37: PublicExperience[] = [
     participation:
       "Careful observation at a working bench. No making step, tool use, private instruction or production access is promised",
     access:
-      "Check the current Filigree Workshop information through Autostrada Biennale before arrival. No EA booking or commission.",
-    guideReview: review("public_observation", [
-      {
-        title: "Autostrada Biennale: Filigree Workshop",
-        url: "https://autostradabiennale.org/venues/filigree-workshop/",
-        note: "Current venue page supporting visitor observation of production and everyday workshop life. It is also the exact photograph source.",
-      },
-      {
-        title: "Filigrani Prizren: filigree beyond craft",
-        url: "https://filigrani-pz.com/en/filigree-beyond-craft",
-        note: "Local training and continuity context. It is not proof of a tourist class or ordinary access to every workspace.",
-      },
-    ]),
+      "Check the Filigree Workshop’s public opening with Autostrada Biennale. Ask whether production is under way before making a special trip to Prizren. The separate training programme is for learners enrolled in it. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-22",
+      accessUrl: "https://autostradabiennale.org/venues/filigree-workshop/",
+      sources: [
+        {
+          title: "Autostrada Biennale: Filigree Workshop",
+          url: "https://autostradabiennale.org/venues/filigree-workshop/",
+          note: "Current venue page supporting visitor observation of production and everyday workshop life. It is also the exact photograph source.",
+        },
+        {
+          title: "Filigrani Prizren: filigree beyond craft",
+          url: "https://filigrani-pz.com/en/filigree-beyond-craft",
+          note: "Local training and continuity context. It is not proof of a tourist class or ordinary access to every workspace.",
+        },
+      ],
+    },
   },
   {
     id: "torshavn-public-chain-dance",
     slug: "let-the-ballad-move-the-circle",
     title: "Let the ballad move the circle",
     summary:
-      "Use one current public Faroese chain-dance listing to enter the ballad with humility, timing and both feet on the floor.",
+      "Listen for a ballad that children and parents can follow with their feet at a winter chain dance in Tórshavn.",
     field: "gather",
     place: "Tórshavn",
     country: "Faroe Islands",
@@ -210,7 +249,7 @@ export const guideBatch37: PublicExperience[] = [
     demo: false,
     ...guideImage("torshavn-public-chain-dance"),
     kernel:
-      "Begin with a chain-dance event that remains visible on Visit Faroe Islands' current calendar. The listing reviewed for this guide is at the Nordic House on 9 October 2026. Confirm it again before travel. Listen for the lead singer and refrain, watch how joined hands carry the step, then enter only when the host makes participation clear.",
+      "Let the first verse pass before trying the step. At the Nordic House’s family session, children learn Faroese ballads in a circle. With your child, watch how joined hands carry a change of direction and listen for the moment the whole group answers the lead singer. Join only as the hosts invite you.",
     rootedness:
       "The Faroese chain dance joins movement to long sung ballads in Faroese. The words, lead and collective response matter as much as the step. A beginner-friendly public event can offer an opening, but translation cannot replace the language and a visitor should not perform certainty they do not have.",
     shift:
@@ -218,27 +257,37 @@ export const guideBatch37: PublicExperience[] = [
     humanReturn:
       "The refrain may remain after the footwork because belonging to the rhythm begins with listening.",
     responsibility:
-      "Confirm the exact event, date, venue, ticket, language and newcomer guidance on the current calendar. Do not assume recurrence after 9 October 2026. Join only when invited, keep the circle's pace and ask before filming. The photograph comes from an earlier official beginner event, not the October listing or an EA visit.",
+      "Do not assume recurrence on another Friday. Confirm the family format and language with the host. Respect children’s privacy and leave your camera away. The photograph shows a different beginner event.",
     evidence:
-      "Visit Faroe Islands currently lists a public Faroese chain dance at the Nordic House on 9 October 2026. An earlier official beginner-event page supplies the exact contextual photograph and shows that newcomer-oriented formats have existed. These sources support the dated public listing only. They do not guarantee recurrence, admission, language support or EA attendance.",
+      "Visit Faroe Islands identifies 15 January 2027 as a session for children and their parents. Its earlier beginner listing supplies the contextual photograph. EA has not attended or confirmed space for an individual family.",
     duration:
       "Calendar-led. Confirm the published start, finish and arrival guidance for the specific event",
     participation:
-      "Public cultural programme with participation only as directed by the host. No private association access or performance role is implied",
+      "A family session for children with their parents. The host sets participation and language arrangements.",
     access:
-      "Use the live Visit Faroe Islands event calendar and confirm the Nordic House listing before travel. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Visit Faroe Islands: current events",
-        url: "https://visitfaroeislands.com/en/whatson/events",
-        note: "Current official calendar carrying the 9 October 2026 Nordic House chain-dance listing when checked. Future recurrence is not assumed.",
-      },
-      {
-        title: "Visit Faroe Islands: chain dance for beginners",
-        url: "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance-for-beginners",
-        note: "Earlier official event context and exact photograph source. Its old Tuesday schedule is not presented as current access.",
-      },
-    ]),
+      "The Nordic House in Tórshavn lists a family chain dance on 15 January 2027. Check the listing for the time, admission and guidance for visiting families. Adults coming without children should look for an event explicitly open to them. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-14",
+      accessUrl:
+        "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance18",
+      sources: [
+        {
+          title:
+            "Visit Faroe Islands: Faroese chain dance for children and their parents",
+          url: "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance18",
+          note: "The 15 January listing identifies the audience, venue and winter ballad format. Verify details before travelling.",
+        },
+        {
+          title: "Visit Faroe Islands: chain dance for beginners",
+          url: "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance-for-beginners",
+          note: "Earlier official event context and exact photograph source. Its old Tuesday schedule is not presented as current access.",
+        },
+      ],
+    },
   },
   {
     id: "mahe-cap-lazare-moutya",
@@ -271,24 +320,38 @@ export const guideBatch37: PublicExperience[] = [
     participation:
       "Public performance and demonstration. Any audience participation remains entirely host-led",
     access:
-      "Use the official Seychelles listing to confirm and book the current Moutya Night directly. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Tourism Seychelles: Moutya Night at Cap Lazare",
-        url: "https://seychelles.com/listingdetails/68babb9cde95197abe60a4e4",
-        note: "Official current listing with the date range, venue and programme outline.",
-      },
-      {
-        title: "UNESCO: Moutya",
-        url: "https://ich.unesco.org/en/RL/moutya-01690",
-        note: "Cultural and historical context. It does not validate the commercial event.",
-      },
-      {
-        title: "Petit Futé: Cap Lazare",
-        url: "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
-        note: "Exact photograph source for the performance image. Reuse rights are not independently cleared.",
-      },
-    ]),
+      "Tourism Seychelles lists the series through 24 December 2026. The operator describes alternate Thursdays. Ask for the exact date, transport home and what dinner includes before paying. The end of the listing alone does not establish a show that night. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2026-12-23",
+      accessUrl:
+        "https://seychelles.com/listingdetails/68babb9cde95197abe60a4e4",
+      sources: [
+        {
+          title: "Tourism Seychelles: Moutya Night at Cap Lazare",
+          url: "https://seychelles.com/listingdetails/68babb9cde95197abe60a4e4",
+          note: "Official current listing with the date range, venue and programme outline.",
+        },
+        {
+          title: "Creole Travel Services: Moutya Night at Cap Lazare",
+          url: "https://www.creoletravelservices.com/activity/moutya-night-experience-at-cap-lazare-nature-reserve/",
+          note: "The organiser describes the evening, transport arrangements and alternate Thursday format. Ask for a dated confirmation.",
+        },
+        {
+          title: "UNESCO: Moutya",
+          url: "https://ich.unesco.org/en/RL/moutya-01690",
+          note: "Cultural and historical context. It does not validate the commercial event.",
+        },
+        {
+          title: "Petit Futé: Cap Lazare",
+          url: "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
+          note: "Exact photograph source for the performance image. Reuse rights are not independently cleared.",
+        },
+      ],
+    },
   },
   {
     id: "barbados-public-road-tennis",
@@ -321,19 +384,27 @@ export const guideBatch37: PublicExperience[] = [
     participation:
       "Public observation and self-directed play only where a court is available and local use permits it. No lesson is promised",
     access:
-      "Start with Visit Barbados, then confirm a current public event or suitable court locally. No EA booking or commission.",
-    guideReview: review("public_observation", [
-      {
-        title: "Visit Barbados: the Bajan game of road tennis",
-        url: "https://www.visitbarbados.org/the-bajan-game-of-road-tennis",
-        note: "Official destination context for the game, rules, equipment and possible public encounters. It is also the exact photograph source.",
-      },
-      {
-        title: "Commonwealth Sport: Barbados' homegrown sport",
-        url: "https://www.commonwealthsport.com/news/road-tennis-barbados-homegrown-sport",
-        note: "Sporting-body context on the game's Barbadian development and equipment. It does not provide a visitor lesson or current court access.",
-      },
-    ]),
+      "Use Visit Barbados to recognise a road tennis court. Look for an announced public match or ask locally where people are playing. Watch from the side and wait for an invitation before joining a game. There is no scheduled lesson here. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-18",
+      accessUrl: "https://www.visitbarbados.org/the-bajan-game-of-road-tennis",
+      sources: [
+        {
+          title: "Visit Barbados: the Bajan game of road tennis",
+          url: "https://www.visitbarbados.org/the-bajan-game-of-road-tennis",
+          note: "Official destination context for the game, rules, equipment and possible public encounters. It is also the exact photograph source.",
+        },
+        {
+          title: "Commonwealth Sport: Road tennis and the shape of sport",
+          url: "https://www.commonwealthsport.com/news/4506223/road-tennis-and-the-shape-of-sport",
+          note: "Sporting-body context on the game's Barbadian development and equipment. It does not provide a visitor lesson or current court access.",
+        },
+      ],
+    },
   },
   {
     id: "nassau-educulture-junkanoo",
@@ -366,24 +437,33 @@ export const guideBatch37: PublicExperience[] = [
     participation:
       "Museum interpretation with interactive elements as currently offered. No active shack access, parade role or unrestricted design use is included",
     access:
-      "Use the official Bahamas listing and confirm the museum tour directly with Educulture. No EA booking or commission.",
-    guideReview: review("public_admission", [
-      {
-        title: "The Bahamas: Educulture Bahamas",
-        url: "https://www.bahamas.com/plan-your-trip/things-to-do/educulture-bahamas-ltd",
-        note: "Official current visitor listing for the museum, displays, interactive elements, hours and weekend appointment boundary.",
-      },
-      {
-        title: "Educulture Bahamas: services",
-        url: "https://educulturebahamas.com/services/",
-        note: "Provider page for museum tours, presentations and workshops. Exact content still requires direct confirmation.",
-      },
-      {
-        title: "Educulture Bahamas",
-        url: "https://educulturebahamas.com/",
-        note: "Exact source for the Junkanoo performance photograph used as cultural context rather than a museum-interior claim.",
-      },
-    ]),
+      "Confirm a museum tour with Educulture before heading over, especially around the Junkanoo parades. Weekend visits need an appointment. Ask whether a demonstration is planned for your visit. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-07",
+      accessUrl:
+        "https://www.bahamas.com/plan-your-trip/things-to-do/educulture-bahamas-ltd",
+      sources: [
+        {
+          title: "The Bahamas: Educulture Bahamas",
+          url: "https://www.bahamas.com/plan-your-trip/things-to-do/educulture-bahamas-ltd",
+          note: "Official current visitor listing for the museum, displays, interactive elements, hours and weekend appointment boundary.",
+        },
+        {
+          title: "Educulture Bahamas: services",
+          url: "https://educulturebahamas.com/services/",
+          note: "Provider page for museum tours, presentations and workshops. Exact content still requires direct confirmation.",
+        },
+        {
+          title: "Educulture Bahamas",
+          url: "https://educulturebahamas.com/",
+          note: "Exact source for the Junkanoo performance photograph used as cultural context rather than a museum-interior claim.",
+        },
+      ],
+    },
   },
   {
     id: "heeia-fishpond-community-workday",
@@ -416,24 +496,32 @@ export const guideBatch37: PublicExperience[] = [
     participation:
       "Organisation-directed restoration work for registered participants aged 12 and over. Tasks vary and can be strenuous",
     access:
-      "Register through Paepae o Heʻeia when a public workday place is available. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Paepae o Heʻeia: volunteer workdays",
-        url: "https://paepaeoheeia.org/volunteer/",
-        note: "Current organisation page with schedule pattern, registration, age boundary, timing, task examples and preparation. It is also the exact photograph source.",
-      },
-      {
-        title: "Paepae o Heʻeia: the fishpond",
-        url: "https://paepaeoheeia.org/the-fishpond/",
-        note: "Organisation-led context on Heʻeia, its wall, water system and restoration.",
-      },
-      {
-        title: "Paepae o Heʻeia: about",
-        url: "https://paepaeoheeia.org/about-us/",
-        note: "The Native Hawaiian organisation's own mission and stewardship context.",
-      },
-    ]),
+      "Register with Paepae o Heʻeia and wait for email confirmation. Most months have workdays on the second and fourth Saturdays, 08:30 to noon. The work is suited to ages 12 and up. Check the organiser’s clothing and footwear list before setting out. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-20",
+      accessUrl: "https://paepaeoheeia.org/volunteer/",
+      sources: [
+        {
+          title: "Paepae o Heʻeia: volunteer workdays",
+          url: "https://paepaeoheeia.org/volunteer/",
+          note: "Current organisation page with schedule pattern, registration, age boundary, timing, task examples and preparation. It is also the exact photograph source.",
+        },
+        {
+          title: "Paepae o Heʻeia: the fishpond",
+          url: "https://paepaeoheeia.org/the-fishpond/",
+          note: "Organisation-led context on Heʻeia, its wall, water system and restoration.",
+        },
+        {
+          title: "Paepae o Heʻeia: about",
+          url: "https://paepaeoheeia.org/about-us/",
+          note: "The Native Hawaiian organisation's own mission and stewardship context.",
+        },
+      ],
+    },
   },
   {
     id: "moldova-seasonal-grape-harvest",
@@ -460,24 +548,32 @@ export const guideBatch37: PublicExperience[] = [
     responsibility:
       "Contact the winery before booking travel and confirm that the harvest activity is operating on your exact date, plus price, language, footwear, transport, food and alcohol-free options. Harvest timing changes with weather and fruit. Never enter production or vineyard areas without instruction. The image shows a separate harvest event at Hill and Valley near Chișinău, not Et Cetera, a future programme or an EA visit.",
     evidence:
-      "Moldova Travel's current wine guide states that October visitors at Et Cetera can participate in grape picking and foot crushing, and warns that winery visits require advance reservation. Its separate 2025 overview documents a public harvest event at Hill and Valley and supplies the contextual photograph. These sources support seasonal investigation and direct confirmation. They do not guarantee 2026 inventory, a meal, a fixed date, independent quality assessment or EA attendance.",
+      "Moldova Travel describes October grape picking and foot crushing as possibilities at Et Cetera. Its separate 2025 overview documents a public harvest event at Hill and Valley and supplies the contextual photograph. These sources support seasonal investigation and direct confirmation. They do not guarantee places at the next harvest, a meal, a fixed date, independent quality assessment or EA attendance.",
     duration:
       "Seasonal and host-defined. Confirm the date and full duration directly before arranging transport",
     participation:
       "Winery-directed picking and pressing only when explicitly confirmed for the current harvest. No production work or village meal is assumed",
     access:
-      "Start with Moldova Travel's winery guide, then reserve and reconfirm the exact seasonal programme directly. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Moldova Travel: wine of Moldova",
-        url: "https://moldova.travel/en/wine-of-moldova/",
-        note: "Official tourism guide identifying Et Cetera's October picking and foot-crushing possibility and the need to reserve winery visits.",
-      },
-      {
-        title: "Moldova Travel: why visit Moldova in 2025",
-        url: "https://moldova.travel/en/why-visit-moldova-in-2024/",
-        note: "Official article documenting a harvest event at Hill and Valley. It is the exact photograph source, not proof of Et Cetera's current programme.",
-      },
-    ]),
+      "Ask Et Cetera in Crocmaz when the family expects to pick grapes and whether visitors can take part that year. Confirm a date and the precise task before arranging travel. A cellar reservation by itself covers no vineyard work. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-03-03",
+      accessUrl: "https://moldova.travel/en/experiences/126-et-cetera",
+      sources: [
+        {
+          title: "Moldova Travel: Et Cetera in Crocmaz",
+          url: "https://moldova.travel/en/experiences/126-et-cetera",
+          note: "The national tourism profile describes October picking and crushing with the family. It gives no confirmation of a specific harvest date.",
+        },
+        {
+          title: "Moldova Travel: why visit Moldova in 2025",
+          url: "https://moldova.travel/en/why-visit-moldova-in-2024/",
+          note: "Official article documenting a harvest event at Hill and Valley. It is the exact photograph source, not proof of Et Cetera's current programme.",
+        },
+      ],
+    },
   },
 ];

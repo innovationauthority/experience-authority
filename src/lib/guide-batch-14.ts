@@ -151,19 +151,28 @@ export const guideBatch14: PublicExperience[] = [
     participation:
       "Hands-on introductory brewing class, with tasting arrangements to confirm",
     access:
-      "Advance public booking through The Sool Company. Check the current class location, age terms, inclusions and take-home arrangements. EA does not book or receive commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "The Sool Company: public Seoul experiences",
-        url: "https://thesoolcompany.com/",
-        note: "Current public offer lists a 2.5-hour hands-on makgeolli brewing class and links to its reservation route.",
-      },
-      {
-        title: "KOREA magazine: Korean alcohol, April 2025",
-        url: "https://www.korean-culture.org/eng/webzine/202504/sub02.html",
-        note: "Ministry-published interview with Julia Mellor and a dated account of a Sool Company class. Used for context and process, not as current availability evidence.",
-      },
-    ]),
+      "Reserve the makgeolli brewing class in Hyehwa-dong. Allow two and a half hours and ask about age limits, tastings and what you can take away. The rice will still need time to ferment after class. EA does not book or receive commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-01",
+      accessUrl:
+        "https://thesoolcompany.com/sool-experiences/makgeolli-brewing-class/",
+      sources: [
+        {
+          title: "The Sool Company: Makgeolli brewing class in Seoul",
+          url: "https://thesoolcompany.com/sool-experiences/makgeolli-brewing-class/",
+          note: "Current public offer lists a 2.5-hour hands-on makgeolli brewing class and links to its reservation route.",
+        },
+        {
+          title: "KOREA magazine: Korean alcohol, April 2025",
+          url: "https://www.korean-culture.org/eng/webzine/202504/sub02.html",
+          note: "Ministry-published interview with Julia Mellor and a dated account of a Sool Company class. Used for context and process, not as current availability evidence.",
+        },
+      ],
+    },
   },
   {
     ...common,
@@ -195,19 +204,27 @@ export const guideBatch14: PublicExperience[] = [
     participation:
       "Guided forest outing with truffle dogs, followed by the booked tasting",
     access:
-      "Advance paid booking via Karlić Tartufi. Confirm the current route and tasting with the host. EA does not arrange access, sell the tour or receive commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Karlić Tartufi: truffle hunting experience",
-        url: "https://karlictartufi.hr/en/lov-na-tartufe/",
-        note: "First-party public tour, tasting, year-round offering and booking route. The exact date, duration, route and inclusions require confirmation.",
-      },
-      {
-        title: "Karlić Tartufi: family and truffle work",
-        url: "https://karlictartufi.hr/en/o-nama/",
-        note: "The family's own account of its work near Buzet and photographs of handlers and dogs. Historical and welfare claims are not independently verified.",
-      },
-    ]),
+      "Reserve with Karlić Tartufi and ask which forest route and tasting the family is offering on your date. Plan for about two hours and confirm footwear, dietary needs and the meeting point before leaving. EA does not arrange access, sell the tour or receive commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-08",
+      accessUrl: "https://karlictartufi.hr/en/lov-na-tartufe/",
+      sources: [
+        {
+          title: "Karlić Tartufi: truffle hunting experience",
+          url: "https://karlictartufi.hr/en/lov-na-tartufe/",
+          note: "First-party public tour, tasting, year-round offering and booking route. The exact date, duration, route and inclusions require confirmation.",
+        },
+        {
+          title: "Karlić Tartufi: family and truffle work",
+          url: "https://karlictartufi.hr/en/o-nama/",
+          note: "The family's own account of its work near Buzet and photographs of handlers and dogs. Historical and welfare claims are not independently verified.",
+        },
+      ],
+    },
   },
   {
     ...common,
@@ -233,7 +250,7 @@ export const guideBatch14: PublicExperience[] = [
     responsibility:
       "Confirm current admission, age and accessibility arrangements before booking. Check what the tasting includes and whether an alternative is available if you do not drink. Follow cellar rules, ask before photographing people and keep sampling within your own limits. Do not drive after drinking. The address is in Gaia, not Porto's city centre.",
     evidence:
-      "Taylor's publishes the audio-guide format, current visitor details and a Vila Nova de Gaia address. Its separate ageing guide supports the comparison between vessels and styles. Both are producer sources. EA has not visited, tasted the current selection or independently assessed the premises. The official cellar image is context, not a guarantee of your route or unrestricted access to working storage areas.",
+      "Taylor's publishes the audio-guide format, current visitor details and a Vila Nova de Gaia address. Its separate ageing guide supports the comparison between vessels and styles. The Instituto dos Vinhos do Douro e do Porto provides independent reference material for categories and ageing. EA has not visited, tasted the current selection or independently assessed the premises. The official cellar image is context, not a guarantee of your route or unrestricted access to working storage areas.",
     duration:
       "Self-paced within opening hours. Leave additional time for the tasting",
     participation:
@@ -257,6 +274,11 @@ export const guideBatch14: PublicExperience[] = [
           title: "Taylor's: ageing and Port styles",
           url: "https://www.taylor.pt/us/what-is-port-wine/port-ageing-styles",
           note: "Producer's explanation of how vessels and maturation shape Port. Used for technical context, not an independent quality ranking.",
+        },
+        {
+          title: "Instituto dos Vinhos do Douro e do Porto: Special Categories",
+          url: "https://www.ivdp.pt/en/wines/port-wines/special-categories",
+          note: "Reference for how age, vintage and time in wood distinguish categories of Port. It does not review Taylor’s tasting.",
         },
       ],
     },

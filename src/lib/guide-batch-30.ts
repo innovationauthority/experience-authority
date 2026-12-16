@@ -46,24 +46,33 @@ export const guideBatch30: PublicExperience[] = [
     participation:
       "Self-guided use of public streets and paths. No tour, resident interaction or photography permission is implied",
     access:
-      "Use Tirana Municipality's mobility guide for the documented Embassy Row route, or choose the public lakeside path at Grand Park. Check weather, lighting and local access on the day. No booking, fee or EA commission.",
-    guideReview: review("public_observation", [
-      {
-        title: "Tirana Municipality: Strolling Tirana mobility guide",
-        url: "https://tirana.al/uploads/files/Strolling-Tirana-A-sustainable-Mobility-Guide-for-Tirana-2021-08.pdf",
-        note: "Municipal guide documenting pedestrian Embassy Row and its evening use as a xhiro promenade, with a mapped public route through the city.",
-      },
-      {
-        title: "Albanian National Tourism Agency: Tirana",
-        url: "https://akt.gov.al/en/cities/tirane/",
-        note: "Current national tourism overview of the capital and its public centre, Blloku and Grand Park context. It does not establish a fixed xhiro route.",
-      },
-      {
-        title: "MDR: Albania's evening xhiro",
-        url: "https://www.mdr.de/nachrichten/welt/osteuropa/land-leute/albanien-xhiro-spaziergang-tradition-120.html",
-        note: "Locally reported account of contemporary xhiro in Tirana, including the lakeside path and the credited Ilir Tsouko photograph used by this guide.",
-      },
-    ]),
+      "Start on pedestrian Embassy Row in the evening, or choose the lakeside path in the Grand Park. There is no ticket or fixed starting time for a xhiro. Follow the open public paths and leave the pace to the people walking with you. No booking, fee or EA commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-03-03",
+      accessUrl:
+        "https://tirana.al/uploads/files/Strolling-Tirana-A-sustainable-Mobility-Guide-for-Tirana-2021-08.pdf",
+      sources: [
+        {
+          title: "Tirana Municipality: Strolling Tirana mobility guide",
+          url: "https://tirana.al/uploads/files/Strolling-Tirana-A-sustainable-Mobility-Guide-for-Tirana-2021-08.pdf",
+          note: "Municipal guide documenting pedestrian Embassy Row and its evening use as a xhiro promenade, with a mapped public route through the city.",
+        },
+        {
+          title: "Albanian National Tourism Agency: Tirana",
+          url: "https://akt.gov.al/en/cities/tirane/",
+          note: "Current national tourism overview of the capital and its public centre, Blloku and Grand Park context. It does not establish a fixed xhiro route.",
+        },
+        {
+          title: "MDR: Albania's evening xhiro",
+          url: "https://www.mdr.de/nachrichten/welt/osteuropa/land-leute/albanien-xhiro-spaziergang-tradition-120.html",
+          note: "Locally reported account of contemporary xhiro in Tirana, including the lakeside path and the credited Ilir Tsouko photograph used by this guide.",
+        },
+      ],
+    },
   },
   {
     id: "echternach-hopping-procession",

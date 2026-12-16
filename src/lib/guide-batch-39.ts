@@ -46,19 +46,27 @@ export const guideBatch39: PublicExperience[] = [
     participation:
       "Household hospitality with meals and only the activities explicitly confirmed by the network and host. Friendship, ceremony and access beyond the booked stay are not implied",
     access:
-      "Use the current Panauti Community Homestay page to request the stay and confirm the assigned household. No EA booking or commission. No host relationship is implied.",
-    guideReview: review("public_hospitality", [
-      {
-        title: "Community Homestay Network: Panauti",
-        url: "https://communityhomestay.com/homestays/panauti",
-        note: "Current direct programme page describing the women-led network, host assignment, accommodation, meals, activities and guest requirements. It is also the exact photograph source.",
-      },
-      {
-        title: "Community Homestay Network: how community homestays work",
-        url: "https://communityhomestay.com/",
-        note: "Operator context for the network model and direct booking route. It is not independent verification of every Panauti household.",
-      },
-    ]),
+      "Reserve a Panauti stay through the Community Homestay Network. Ask the household when to arrive, which meals are included and whether you can cook together. Confirm transport and any optional activity separately. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-23",
+      accessUrl: "https://communityhomestay.com/homestays/panauti",
+      sources: [
+        {
+          title: "Community Homestay Network: Panauti",
+          url: "https://communityhomestay.com/homestays/panauti",
+          note: "Current direct programme page describing the women-led network, host assignment, accommodation, meals, activities and guest requirements. It is also the exact photograph source.",
+        },
+        {
+          title: "Community Homestay Network: how community homestays work",
+          url: "https://communityhomestay.com/",
+          note: "Operator context for the network model and direct booking route. It is not independent verification of every Panauti household.",
+        },
+      ],
+    },
   },
   {
     id: "chinchero-cttc-weaving-demonstration",
@@ -91,20 +99,29 @@ export const guideBatch39: PublicExperience[] = [
     participation:
       "Observation, questions and direct purchase when available. Loom use, dyeing, motif reproduction and private workshop access are not promised",
     access:
-      "Use CTTC's current activity page and directions to reach the Chinchero association. Confirm group arrangements directly. No EA booking or commission.",
-    guideReview: review("public_observation", [
-      {
-        title:
-          "Center for Traditional Textiles of Cusco: weaving demonstration",
-        url: "https://www.textilescusco.org/special-activity-detail/weaving-demostration/3",
-        note: "Current direct page with the association, process, daily hours and directions.",
-      },
-      {
-        title: "Peru Travel: discover Chinchero",
-        url: "https://www.peru.travel/stories/discover-chinchero-the-most-picturesque-town-in-the-sacred-valley",
-        note: "Official destination context for Chinchero and its textile culture. It is not the booking or access authority for the CTTC demonstration.",
-      },
-    ]),
+      "Follow the textile centre’s directions to the Chinchero association. It lists demonstrations from 09:00 to 16:00 daily. Ask when to arrive to see the wool spun and dyed. Arrange large groups with the centre in advance. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-10",
+      accessUrl:
+        "https://www.textilescusco.org/special-activity-detail/weaving-demostration/3",
+      sources: [
+        {
+          title:
+            "Center for Traditional Textiles of Cusco: weaving demonstration",
+          url: "https://www.textilescusco.org/special-activity-detail/weaving-demostration/3",
+          note: "Current direct page with the association, process, daily hours and directions.",
+        },
+        {
+          title: "Peru Travel: discover Chinchero",
+          url: "https://www.peru.travel/stories/discover-chinchero-the-most-picturesque-town-in-the-sacred-valley",
+          note: "Official destination context for Chinchero and its textile culture. It is not the booking or access authority for the CTTC demonstration.",
+        },
+      ],
+    },
   },
   {
     id: "niue-a5-plantation-uga-tour",
@@ -137,19 +154,27 @@ export const guideBatch39: PublicExperience[] = [
     participation:
       "Guide-led plantation and forest visit with observation and only the contact explicitly directed on the day. Hunting rights or independent wildlife access are not implied",
     access:
-      "Use Niue Tourism's current A5 listing to confirm and book directly with the operator. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Niue Tourism: A5 Plantation and Uga Tour",
-        url: "https://www.niueisland.com/all-tours/a5-tours",
-        note: "Current official listing with duration, departures, contact route, plantation context and uga habitat visit.",
-      },
-      {
-        title: "Niue Tourism: why Niue is a gem for unique holidays",
-        url: "https://www.niueisland.com/discover-niue/blog/post/discover-why-niue-is-a-gem-for-unique-holidays-in-the-south-pacific",
-        note: "Official island context and exact photograph source for Tony with uga. It does not depict every A5 departure or establish conservation performance.",
-      },
-    ]),
+      "Use Niue Tourism’s A5 listing to contact the operator. Allow about two hours from Mutalau village and confirm directions, footwear and conditions before travelling. Ask to observe uga without handling them. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-01",
+      accessUrl: "https://www.niueisland.com/all-tours/a5-tours",
+      sources: [
+        {
+          title: "Niue Tourism: A5 Plantation and Uga Tour",
+          url: "https://www.niueisland.com/all-tours/a5-tours",
+          note: "Current official listing with duration, departures, contact route, plantation context and uga habitat visit.",
+        },
+        {
+          title: "Niue Tourism: why Niue is a gem for unique holidays",
+          url: "https://www.niueisland.com/discover-niue/blog/post/discover-why-niue-is-a-gem-for-unique-holidays-in-the-south-pacific",
+          note: "Official island context and exact photograph source for Tony with uga. It does not depict every A5 departure or establish conservation performance.",
+        },
+      ],
+    },
   },
   {
     id: "mindelo-le-metalo-live-music",
@@ -182,19 +207,27 @@ export const guideBatch39: PublicExperience[] = [
     participation:
       "Public audience and restaurant guest. Performer access, requests, recording rights and participation are not implied",
     access:
-      "Check Le Metalo's live programme and reserve directly if required. No EA booking or commission. No venue partnership is implied.",
-    guideReview: review("public_hospitality", [
-      {
-        title: "Le Metalo Mindelo",
-        url: "https://lemetalo.cv/",
-        note: "Current direct venue site with location, opening pattern, live-music positioning and the exact performance photograph.",
-      },
-      {
-        title: "Cabo Verde Tourism: Onda Morna Restaurante",
-        url: "https://www.turismo.cv/pt_PT/tms/restauration/onda-morna-restaurante-919?default_island=1",
-        note: "Official tourism-registry context for Mindelo's public music-and-hospitality landscape. It is not evidence for Le Metalo's nightly programme.",
-      },
-    ]),
+      "Le Metalo opens from 17:30 Tuesday to Sunday. That is the door time. Ask who is playing, when the first set starts and whether you need a dinner reservation or a seat for the music. No EA booking or commission. No venue partnership is implied.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-12",
+      accessUrl: "https://lemetalo.cv/",
+      sources: [
+        {
+          title: "Le Metalo Mindelo",
+          url: "https://lemetalo.cv/",
+          note: "Current direct venue site with location, opening pattern, live-music positioning and the exact performance photograph.",
+        },
+        {
+          title: "Cabo Verde Tourism: Onda Morna Restaurante",
+          url: "https://www.turismo.cv/pt_PT/tms/restauration/onda-morna-restaurante-919?default_island=1",
+          note: "Official tourism-registry context for Mindelo's public music-and-hospitality landscape. It is not evidence for Le Metalo's nightly programme.",
+        },
+      ],
+    },
   },
   {
     id: "wadi-rum-real-bedouin-camp",
@@ -227,18 +260,26 @@ export const guideBatch39: PublicExperience[] = [
     participation:
       "Hosted overnight stay and shared meals within the operator's published camp. Private ceremony, unrestricted desert access and cultural performance are not promised",
     access:
-      "Use the operator's current overnight page to confirm and reserve the stay and transfer directly. No EA booking or commission.",
-    guideReview: review("public_hospitality", [
-      {
-        title: "Real Bedouin Experience Tours and Camp: overnight stay",
-        url: "https://www.wadirum-jordan.com/overnight-stay.html",
-        note: "Current direct camp page with accommodation, transfers, dinner, breakfast, tea, price structure and the exact night photograph.",
-      },
-      {
-        title: "Jordan Tourism Board: Wadi Rum",
-        url: "https://international.visitjordan.com/wheretogo/wadi-rum?experienceId=10&tabId=99",
-        note: "Official destination context for the protected landscape and visitor planning. It is not an independent review of the named camp.",
-      },
-    ]),
+      "Choose the overnight stay at the camp and agree when to meet in Wadi Rum village. The listed stay includes transport between village and camp, dinner and breakfast. Arrange your own journey to the village and confirm the return time before booking onward travel. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-21",
+      accessUrl: "https://www.wadirum-jordan.com/overnight-stay.html",
+      sources: [
+        {
+          title: "Real Bedouin Experience Tours and Camp: overnight stay",
+          url: "https://www.wadirum-jordan.com/overnight-stay.html",
+          note: "Current direct camp page with accommodation, transfers, dinner, breakfast, tea, price structure and the exact night photograph.",
+        },
+        {
+          title: "Jordan Tourism Board: Wadi Rum",
+          url: "https://international.visitjordan.com/wheretogo/wadi-rum?experienceId=10&tabId=99",
+          note: "Official destination context for the protected landscape and visitor planning. It is not an independent review of the named camp.",
+        },
+      ],
+    },
   },
 ];

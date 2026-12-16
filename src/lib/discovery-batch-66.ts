@@ -70,7 +70,13 @@ export const discoveryBatch66: Record<string, DiscoveryProfile> = {
   "kyoto-biovortex-athletics-forest": {
     modes: ["watch-listen"],
     time: "half-day",
-    keywords: ["Kyoto, Minami", "Japan"],
+    keywords: [
+      "Kyoto, Minami",
+      "Japan",
+      "digital art",
+      "interactive artwork",
+      "play",
+    ],
   },
   "venice-olivetti-scarpa": {
     modes: ["watch-listen"],

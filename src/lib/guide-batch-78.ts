@@ -212,7 +212,7 @@ const records: LocalGuide[] = [
     participation:
       "Self-guided museum visit focused on instruments and how they were made.",
     access:
-      "Visit Palazzo Sanguinetti at Strada Maggiore 34. Bologna Welcome lists a lunch closure until 14:30 Tuesday to Friday, with continuous hours at weekends. It lists a Monday closure and separate holiday hours. Check the current admission details and the workshop display on the day.",
+      "Visit Palazzo Sanguinetti at Strada Maggiore 34. Bologna Welcome lists a lunch closure until 14:30 Tuesday to Friday, with continuous hours at weekends. The museum closes on Mondays. On 24 and 31 December the listed hours are 10:00 to 14:00. Check the current admission details and the workshop display on the day.",
     guideReview: {
       scope: "public_admission",
       accessUrl: musica,

@@ -160,7 +160,7 @@ const drafts = [
     kernel:
       "Choose one detail in the aisles to remember when you sit down. Listen for when the organ becomes distinct from the rest of the soundtrack.",
     access:
-      "Choose a dated AURA ticket. Allow time for the illuminated stations before the seated show. Daytime sightseeing needs its own admission or a combination ticket.",
+      "Choose an evening AURA ticket at Notre-Dame. Arrive in time for the 15 to 20 minutes in the aisles before the seated show. For a daytime visit as well, choose a combination ticket or make a separate booking.",
     duration:
       "About 40 to 45 minutes for the two interior phases. The seated show is 25 minutes.",
     participation:
@@ -172,13 +172,13 @@ const drafts = [
     humanReturn:
       "A reason to look up and listen the next time you enter a large room.",
     evidence:
-      "The linked sources describe the visitor format and access. EA has researched the experience from public information and has not assessed it on site.",
+      "The basilica sets out the two phases of the evening and its admission rules. Moment Factory describes how the projection and sound were designed for the building. EA has not attended the performance.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-19",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-11",
       accessUrl:
         "https://www.basiliquenotredame.ca/en/events/the-aura-experience",
       sources: [

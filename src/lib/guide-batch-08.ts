@@ -197,13 +197,13 @@ export const guideBatch08: PublicExperience[] = [
     participation:
       "Independent overnight guest within the published conditions of one temple lodging",
     access:
-      "Public instant-booking listings with live plan availability. This guide excludes the separate request service. EA does not book or receive commission.",
+      "Use the Koyasan Shukubo Association’s instant booking list. Choose a temple with a room on your date and read the meal, arrival and cancellation terms for that plan. The separate request form does not confirm a room. EA does not book or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_hospitality",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-04",
       accessUrl:
         "https://koyasan-shukubo.net/en/static/shukubo_instantly_reservation",
       sources: [

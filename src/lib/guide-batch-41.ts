@@ -182,19 +182,19 @@ export const guideBatch41: PublicExperience[] = [
     responsibility:
       "This English-language class is for ages fourteen and over. Glazing and firing follow the lesson, with collection normally three to four weeks later. Confirm any shipping arrangement and extra cost before paying. The dedicated course page retains older dates, so use the current What's On calendar. Ask about mobility and hand-use needs.",
     evidence:
-      "The studio describes a two-and-a-half-hour handbuilding class and lists upcoming sessions, including 5, 12 and 19 December in English. EA has not attended or assessed the teaching.",
+      "The studio describes a two-and-a-half-hour handbuilding class in the public booking calendar, with language listed per session. EA has not attended or assessed the teaching.",
     duration:
       "Two and a half hours in the studio, followed by three to four weeks for finishing and firing",
     participation:
       "Shape and decorate clay with instruction. Not a wheel lesson or a same-day finished souvenir",
     access:
-      "Reserve a Handbuilding Workshop through the current calendar at Rua Jau 23a, Alcântara. Check collection or shipping before fixing travel dates. No EA partnership.",
+      "Ask for the two-and-a-half-hour handbuilding session at Pura Cerâmica in Alcântara. Confirm the class language and age requirements. Glazing and firing happen afterwards, so ask how to receive your piece if leaving Lisbon. No EA partnership.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-19",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-20",
       accessUrl: "https://www.puraceramica.pt/en/whats-on.html",
       sources: [
         {
@@ -781,13 +781,13 @@ export const guideBatch41: PublicExperience[] = [
     participation:
       "Seated listening and watching. No dance class, backstage visit or participation in a ceremony",
     access:
-      "Check the Grand Palace’s Khon page for closures and the current weekday schedule. Visitors can use eligible palace admission or buy a show-only ticket at Sala Chalermkrung. Confirm the chosen slot before travelling.",
+      "Choose a weekday performance on the Grand Palace’s Khon page and read the closure notices for that date. Check whether your palace ticket covers the show or buy a separate ticket at Sala Chalermkrung. Allow time to reach the theatre before the 25-minute performance.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-03",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-12",
       accessUrl: "https://www.royalgrandpalace.th/en/attraction/khon",
       sources: [
         {

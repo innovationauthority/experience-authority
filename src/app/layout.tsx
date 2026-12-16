@@ -16,6 +16,7 @@ import "@/styles/connected-discovery.css";
 import "@/styles/practical-discovery.css";
 import "@/styles/experience-upgrade.css";
 import "@/styles/home-polish.css";
+import "@/styles/compass.css";
 import { Header, Footer } from "@/components/chrome";
 import { PassportProvider } from "@/components/passport-provider";
 import { demoMode, getExperiences } from "@/lib/data";

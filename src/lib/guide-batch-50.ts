@@ -38,27 +38,36 @@ export const guideBatch50: PublicExperience[] = [
     humanReturn:
       "Take one new ingredient name into the next shop, kitchen or conversation.",
     responsibility:
-      "The operator currently lists Monday to Saturday 08:00 to 18:00 and Sunday 08:00 to 17:00. Individual merchants can differ. A current notice announces winter-wall installation on 19 to 23 October 2026, so expect work and changes in circulation during that period. The market remains a year-round place, with a different winter arrangement. Check origins, ingredients and allergies at each stall. Do not assume samples, seating, a fixed menu, English service or an entirely local supply chain. Keep shopping aisles clear and ask before photographing people.",
+      "The operator currently lists Monday to Saturday 08:00 to 18:00 and Sunday 08:00 to 17:00. Individual merchants can differ. The winter layout changes how you move between stalls, so check the map on arrival. Check origins, ingredients and allergies at each stall. Do not assume samples, seating, a fixed menu, English service or an entirely local supply chain. Keep shopping aisles clear and ask before photographing people.",
     evidence:
-      "The market operator confirms the year-round site, history, merchant mix, hours and October installation notice. Its separate hours page explains merchant variations. EA has not shopped here, tasted products or assessed a particular stall's sourcing or preparation.",
+      "The market operator confirms the year-round site, history, merchant mix and opening hours. Its separate hours page explains merchant variations. EA has not shopped here, tasted products or assessed a particular stall's sourcing or preparation.",
     duration: "Allow 60 to 90 minutes within merchant hours",
     participation: "Independent browsing, buying and eating",
     access:
-      "Use the operator's Jean-Talon page for 7070 Henri-Julien Avenue, the market map and current notices. No tour booking is necessary for ordinary shopping. Purchases and any separately advertised workshop have their own conditions.",
+      "Start with the Jean-Talon market map for 7070 Henri-Julien Avenue. Check the holiday schedule, then the stall you want to visit. Ordinary shopping requires no ticket. Pay each merchant separately.",
     ...common,
     ...guideImage("montreal-jean-talon-market"),
-    guideReview: review("public_hospitality", [
-      {
-        title: "Marchés publics de Montréal: Jean-Talon Market",
-        url: "https://www.marchespublics-mtl.com/en/markets/jean-talon-market",
-        note: "Market identity, merchant mix, hours and 19–23 October 2026 winter-wall installation notice.",
-      },
-      {
-        title: "Marchés publics de Montréal: opening hours",
-        url: "https://www.marchespublics-mtl.com/en/news/montreals-public-markets-opening-hours",
-        note: "Operator-wide hours and the need to check individual merchants.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-08",
+      accessUrl:
+        "https://www.marchespublics-mtl.com/en/markets/jean-talon-market",
+      sources: [
+        {
+          title: "Marchés publics de Montréal: Jean-Talon Market",
+          url: "https://www.marchespublics-mtl.com/en/markets/jean-talon-market",
+          note: "Year-round market location, vendors, opening hours and special notices for the holiday season.",
+        },
+        {
+          title: "Marchés publics de Montréal: opening hours",
+          url: "https://www.marchespublics-mtl.com/en/news/montreals-public-markets-opening-hours",
+          note: "Operator-wide hours and the need to check individual merchants.",
+        },
+      ],
+    },
   },
   {
     id: "naples-avpn-pizza-day",
@@ -189,21 +198,29 @@ export const guideBatch50: PublicExperience[] = [
     participation:
       "Optional guided observation followed by supervised bead assembly",
     access:
-      "Use Rautis's official tour calendar for the production visit and check creative-workshop conditions at Poniklá 153. The company address at number 151 and the café at number 147 are not the visitor workshop. No glassblowing lesson or transfer from Prague is included.",
+      "Request the 40-minute Rautis visit at Poniklá 153 before travelling. Check if the creative workshop is available after the production tour. The operator lists holiday closures on 24 and 25 December and 1 January.",
     ...common,
     ...guideImage("ponikla-rautis-bead-ornament"),
-    guideReview: review("public_programme", [
-      {
-        title: "Rautis: production tours and creative workshop",
-        url: "https://www.rautis.cz/tours/?lang=en",
-        note: "Forty-minute Czech tours, translated texts, public bead-assembly workshop, separate charges, closures and visitor address.",
-      },
-      {
-        title: "Crystal Valley: Rautis in Poniklá",
-        url: "https://crystalvalley.cz/en/videt/rautis",
-        note: "Regional corroboration of the bead-making context and public creative workshop.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-07",
+      accessUrl: "https://www.rautis.cz/tours/?lang=en",
+      sources: [
+        {
+          title: "Rautis: production tours and creative workshop",
+          url: "https://www.rautis.cz/tours/?lang=en",
+          note: "Forty-minute Czech tours, translated texts, public bead-assembly workshop, separate charges, closures and visitor address.",
+        },
+        {
+          title: "Crystal Valley: Rautis in Poniklá",
+          url: "https://crystalvalley.cz/en/videt/rautis",
+          note: "Regional corroboration of the bead-making context and public creative workshop.",
+        },
+      ],
+    },
   },
   {
     id: "prague-truhlar-marionette",
@@ -281,26 +298,34 @@ export const guideBatch50: PublicExperience[] = [
     participation:
       "Supervised wax drawing with a guided dyeing and finishing sequence",
     access:
-      "Reserve the selected experience through Yamamoto's official system for 73 Umazuka-cho, Nishikyogoku. Wait for confirmation and check the day. Online shop purchases and a reserved studio session are not the same thing.",
+      "Reserve the Yamamoto Roketsu class at 73 Umazuka-cho. Allow 90 to 120 minutes and choose the cloth format when booking. Check the Wednesday closure and ask about carrying your finished piece.",
     ...common,
     ...guideImage("kyoto-yamamoto-roketsu"),
-    guideReview: review("public_programme", [
-      {
-        title: "Roketsu Dyeing Studio Yamamoto: experience course",
-        url: "https://www.roketsu.com/en/home-en/",
-        note: "Wax-resist process, selectable items, ninety-to-120-minute format and inconsistent daily-hours graphic versus Wednesday-closed footer.",
-      },
-      {
-        title: "Yamamoto: reservations",
-        url: "https://www.roketsu.com/en/reservation1/",
-        note: "Confirmation process, availability guidance and Wednesday closure.",
-      },
-      {
-        title: "Kyoto Tourism Navi: Yamamoto dyeing studio",
-        url: "https://ja.kyoto.travel/tourism/single01.php?category_id=3&tourism_id=1890",
-        note: "Municipal-tourism corroboration of the actual Kyoto studio, not an assessment of teaching.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-02",
+      accessUrl: "https://www.roketsu.com/en/home-en/",
+      sources: [
+        {
+          title: "Roketsu Dyeing Studio Yamamoto: experience course",
+          url: "https://www.roketsu.com/en/home-en/",
+          note: "Wax-resist process, selectable items, ninety-to-120-minute format and inconsistent daily-hours graphic versus Wednesday-closed footer.",
+        },
+        {
+          title: "Yamamoto: reservations",
+          url: "https://www.roketsu.com/en/reservation1/",
+          note: "Confirmation process, availability guidance and Wednesday closure.",
+        },
+        {
+          title: "Kyoto Tourism Navi: Yamamoto dyeing studio",
+          url: "https://ja.kyoto.travel/tourism/single01.php?category_id=3&tourism_id=1890",
+          note: "Municipal-tourism corroboration of the actual Kyoto studio, not an assessment of teaching.",
+        },
+      ],
+    },
   },
   {
     id: "paris-canauxrama-saint-martin",
@@ -328,21 +353,30 @@ export const guideBatch50: PublicExperience[] = [
     duration: "About 2 hours 30 minutes, plus boarding and onward travel",
     participation: "Seated passenger travel with live commentary",
     access:
-      "Choose a dated Vieux Paris Canal Saint-Martin departure through Canauxrama's official calendar. Check direction and boarding details on the ticket. No return transport, meal or EA reservation is included. No EA booking is included.",
+      "Choose the two-and-a-half-hour canal route on Canauxrama’s calendar. Verify the starting and finishing pier and plan your return by land. Check for winter timetable changes. No EA booking is included.",
     ...common,
     ...guideImage("paris-canauxrama-saint-martin"),
-    guideReview: review("public_programme", [
-      {
-        title: "Canauxrama: Vieux Paris Canal Saint-Martin cruise",
-        url: "https://www.canauxrama.com/fr/croisieres/croisiere-canal-saint-martin-vieux-paris.html",
-        note: "Specific two-and-a-half-hour one-way route, dated booking and direction-dependent boarding points.",
-      },
-      {
-        title: "Canauxrama: Canal Saint-Martin",
-        url: "https://www.canauxrama.com/fr/canal-saint-martin.htm",
-        note: "Operator context for the canal, locks and covered Bastille section, not a municipal engineering audit.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-20",
+      accessUrl:
+        "https://www.canauxrama.com/fr/croisieres/croisiere-canal-saint-martin-vieux-paris.html",
+      sources: [
+        {
+          title: "Canauxrama: Vieux Paris Canal Saint-Martin cruise",
+          url: "https://www.canauxrama.com/fr/croisieres/croisiere-canal-saint-martin-vieux-paris.html",
+          note: "Specific two-and-a-half-hour one-way route, dated booking and direction-dependent boarding points.",
+        },
+        {
+          title: "Canauxrama: Canal Saint-Martin",
+          url: "https://www.canauxrama.com/fr/canal-saint-martin.htm",
+          note: "Operator context for the canal, locks and covered Bastille section, not a municipal engineering audit.",
+        },
+      ],
+    },
   },
   {
     id: "melbourne-city-circle-tram",
@@ -372,15 +406,15 @@ export const guideBatch50: PublicExperience[] = [
     participation:
       "Independent public-transport ride and optional street-level stops",
     access:
-      "Use Transport Victoria's Route 35 listing and service alerts, then the correct signed stop. Ordinary travel is free on this service. Do not treat that as a citywide fare exemption or a guarantee of seat availability.",
+      "Find the Route 35 City Circle stop and check Transport Victoria’s current timetable and alerts. The heritage tram runs clockwise and is free. A walk back from a stop may be easier than repeating the circuit if the service changes.",
     ...common,
     ...guideImage("melbourne-city-circle-tram"),
     guideReview: {
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-22",
-      reviewBy: "2026-12-22",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-29",
       accessUrl: "https://transport.vic.gov.au/route/timetable/15834",
       sources: [
         {
@@ -427,26 +461,34 @@ export const guideBatch50: PublicExperience[] = [
       "Three to five minutes each way, plus 20 to 30 minutes at Kelburn",
     participation: "Independent funicular journey and optional viewpoint pause",
     access:
-      "Use the official Wellington Cable Car ticket and timetable pages. The city terminal is at the end of Cable Car Lane, 280 Lambton Quay. Choose single or return travel intentionally. Nearby attractions and walks are not automatically included.",
+      "Use the ticket office off Lambton Quay and check the Christmas Day closure and holiday timetable. Cars normally depart every ten minutes. Allow time to walk from the Kelburn terminus.",
     ...common,
     ...guideImage("wellington-kelburn-cable-car"),
-    guideReview: review("public_admission", [
-      {
-        title: "Wellington Cable Car: timetable and fares",
-        url: "https://www.wellingtoncablecar.co.nz/timetable-fares",
-        note: "Current operating hours, ticket types and departure pattern.",
-      },
-      {
-        title: "Wellington Cable Car: accessibility",
-        url: "https://www.wellingtoncablecar.co.nz/accessibility",
-        note: "Terminal and intermediate-station distinctions, mobility equipment and boarding information.",
-      },
-      {
-        title: "Wellington Cable Car: official visitor information",
-        url: "https://www.wellingtoncablecar.co.nz/",
-        note: "Three-to-five-minute journey, 1902 history, city address and separate nearby attractions.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-07",
+      accessUrl: "https://www.wellingtoncablecar.co.nz/timetable-fares",
+      sources: [
+        {
+          title: "Wellington Cable Car: timetable and fares",
+          url: "https://www.wellingtoncablecar.co.nz/timetable-fares",
+          note: "Current operating hours, ticket types and departure pattern.",
+        },
+        {
+          title: "Wellington Cable Car: accessibility",
+          url: "https://www.wellingtoncablecar.co.nz/accessibility",
+          note: "Terminal and intermediate-station distinctions, mobility equipment and boarding information.",
+        },
+        {
+          title: "Wellington Cable Car: official visitor information",
+          url: "https://www.wellingtoncablecar.co.nz/",
+          note: "Three-to-five-minute journey, 1902 history, city address and separate nearby attractions.",
+        },
+      ],
+    },
   },
   {
     id: "london-leighton-house",
@@ -468,32 +510,40 @@ export const guideBatch50: PublicExperience[] = [
     humanReturn:
       "Look again at the room you live in and ask which things are there to work, display or remember.",
     responsibility:
-      "Current opening is Monday and Wednesday to Sunday, 10:00 to 17:30, with last entry at 16:30. Tuesday is closed. A current notice also closes Leighton House on 14 and 15 November 2026, reopening on 16 November. Historic interiors need admission even though parts of the new wing and garden are free. The operator reports step-free access to all floors, unlike neighbouring Sambourne House. Check individual access requirements and temporary displays. The garden closes at 17:00. Do not assume a concert, guided tour or admission to both houses is included.",
+      "Current opening is Monday and Wednesday to Sunday, 10:00 to 17:30, with last entry at 16:30. Tuesday is closed. Historic interiors need admission even though parts of the new wing and garden are free. The operator reports step-free access to all floors, unlike neighbouring Sambourne House. Check individual access requirements and temporary displays. The garden closes at 17:00. Do not assume a concert, guided tour or admission to both houses is included.",
     evidence:
-      "The borough museum's current visitor page confirms hours, access and the November closure. Its Leighton House page establishes the former home and studio and links the museum's interpretation of the Arab Hall. EA has not visited, assessed the collection's provenance or confirmed a particular room's availability.",
+      "The borough museum's current visitor page confirms hours, access and closures. Its Leighton House page establishes the former home and studio and links the museum's interpretation of the Arab Hall. EA has not visited, assessed the collection's provenance or confirmed a particular room's availability.",
     duration: "Allow 60 to 90 minutes for the historic house",
     participation: "Self-guided museum visit with close looking",
     access:
-      "Use RBKC Museums' official Leighton House ticket route and current visitor notices. Choose admission to the historic house intentionally. Free public areas, Sambourne House and separately ticketed events have different boundaries. No EA booking is included.",
+      "Choose Leighton House on the borough’s ticket site. The museum normally closes Tuesday. Check last admission and any special closures before setting out for Holland Park Road. No EA booking is included.",
     ...common,
     ...guideImage("london-leighton-house"),
-    guideReview: review("public_admission", [
-      {
-        title: "RBKC Museums: plan your visit",
-        url: "https://www.rbkc.gov.uk/museums/plan-your-visit",
-        note: "Leighton House hours, last entry, paid/free boundaries, step-free access and 14–15 November 2026 closure.",
-      },
-      {
-        title: "RBKC Museums: Leighton House",
-        url: "https://www.rbkc.gov.uk/museums/leighton-house",
-        note: "The artist's former home and studio, with links to the house history and Arab Hall interpretation.",
-      },
-      {
-        title: "RBKC Museums: free-to-visit areas",
-        url: "https://www.rbkc.gov.uk/museums/free-visit-areas-leighton-house",
-        note: "Distinguishes the free new-wing and garden areas from admission to the historic interiors.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-28",
+      accessUrl: "https://www.rbkc.gov.uk/museums/plan-your-visit",
+      sources: [
+        {
+          title: "RBKC Museums: plan your visit",
+          url: "https://www.rbkc.gov.uk/museums/plan-your-visit",
+          note: "Leighton House hours, last entry, paid/free boundaries, step-free access and 14–15 November 2026 closure.",
+        },
+        {
+          title: "RBKC Museums: Leighton House",
+          url: "https://www.rbkc.gov.uk/museums/leighton-house",
+          note: "The artist's former home and studio, with links to the house history and Arab Hall interpretation.",
+        },
+        {
+          title: "RBKC Museums: free-to-visit areas",
+          url: "https://www.rbkc.gov.uk/museums/free-visit-areas-leighton-house",
+          note: "Distinguishes the free new-wing and garden areas from admission to the historic interiors.",
+        },
+      ],
+    },
   },
   {
     id: "rome-museo-delle-mura",
@@ -578,26 +628,34 @@ export const guideBatch50: PublicExperience[] = [
     participation:
       "Independent close looking and comparison in the permanent exhibition",
     access:
-      "Use the museum's official opening-hours and ticket page for Leipziger Straße 54. Ordinary exhibition admission is distinct from an archive appointment, guided booking or a visit to the former location.",
+      "Find the Museum der Dinge at Leipziger Straße 54. The museum usually opens Thursday to Monday from noon to 19:00. Its holiday calendar closes the doors on 24, 25 and 31 December and 1 January. Check your date before travelling.",
     ...common,
     ...guideImage("berlin-museum-der-dinge"),
-    guideReview: review("public_admission", [
-      {
-        title: "Museum der Dinge: opening hours and tickets",
-        url: "https://museumderdinge.org/visit/opening-hours-tickets/",
-        note: "Current Berlin-Mitte address, Thursday-to-Monday hours and paid public admission.",
-      },
-      {
-        title: "Museum der Dinge: The Open Storage",
-        url: "https://museumderdinge.org/programme/exhibitions/permanent-exhibition/",
-        note: "Updated permanent exhibition at the new venue and everyday-object comparison.",
-      },
-      {
-        title: "Museum der Dinge: accessibility",
-        url: "https://museumderdinge.org/visit/accessibility/",
-        note: "Entrance threshold, ground-floor route, display heights and languages.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-07",
+      accessUrl: "https://museumderdinge.org/visit/opening-hours-tickets/",
+      sources: [
+        {
+          title: "Museum der Dinge: opening hours and tickets",
+          url: "https://museumderdinge.org/visit/opening-hours-tickets/",
+          note: "Current Berlin-Mitte address, Thursday-to-Monday hours and paid public admission.",
+        },
+        {
+          title: "Museum der Dinge: The Open Storage",
+          url: "https://museumderdinge.org/programme/exhibitions/permanent-exhibition/",
+          note: "Updated permanent exhibition at the new venue and everyday-object comparison.",
+        },
+        {
+          title: "Museum der Dinge: accessibility",
+          url: "https://museumderdinge.org/visit/accessibility/",
+          note: "Entrance threshold, ground-floor route, display heights and languages.",
+        },
+      ],
+    },
   },
   {
     id: "new-york-met-cloisters-pause",
@@ -625,26 +683,34 @@ export const guideBatch50: PublicExperience[] = [
     duration: "Allow about 2 hours on site, plus Upper Manhattan travel",
     participation: "Museum visit with an unhurried cloister and garden pause",
     access:
-      "Use The Met's own Cloisters visitor and accessibility information for 99 Margaret Corbin Drive. Choose this location rather than Fifth Avenue when planning the journey. Same-day museum admission does not include transfers, and garden access follows the museum's current conditions. No EA booking is included.",
+      "Check The Met Cloisters’ winter hours at 99 Margaret Corbin Drive and plan the trip through Fort Tryon Park. The museum closes on Wednesday, Christmas Day and New Year’s Day. Check step-free access with the museum before paying. No EA booking is included.",
     ...common,
     ...guideImage("new-york-met-cloisters-pause"),
-    guideReview: review("public_admission", [
-      {
-        title: "The Met: plan a visit to The Cloisters",
-        url: "https://www.metmuseum.org/plan-your-visit/met-cloisters",
-        note: "Official admission, closures, directions and step-free shuttle information. Automated request rate-limited, official indexed page checked.",
-      },
-      {
-        title: "The Met: Cuxa Cloister collection record",
-        url: "https://www.metmuseum.org/art/collection/search/470314",
-        note: "Origins of the medieval architectural elements and distinction from the modern New York reconstruction.",
-      },
-      {
-        title: "The Met: accessibility at The Cloisters",
-        url: "https://www.metmuseum.org/visit-guides/accessibility-at-the-met-cloisters",
-        note: "Site-specific step-free shuttle, stairs, restricted access and available assistance.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-14",
+      accessUrl: "https://www.metmuseum.org/plan-your-visit/met-cloisters",
+      sources: [
+        {
+          title: "The Met: plan a visit to The Cloisters",
+          url: "https://www.metmuseum.org/plan-your-visit/met-cloisters",
+          note: "Official admission, closures, directions and step-free shuttle information. Automated request rate-limited, official indexed page checked.",
+        },
+        {
+          title: "The Met: Cuxa Cloister collection record",
+          url: "https://www.metmuseum.org/art/collection/search/470314",
+          note: "Origins of the medieval architectural elements and distinction from the modern New York reconstruction.",
+        },
+        {
+          title: "The Met: accessibility at The Cloisters",
+          url: "https://www.metmuseum.org/visit-guides/accessibility-at-the-met-cloisters",
+          note: "Site-specific step-free shuttle, stairs, restricted access and available assistance.",
+        },
+      ],
+    },
   },
   {
     id: "lisbon-estufa-fria-pause",
@@ -721,26 +787,34 @@ export const guideBatch50: PublicExperience[] = [
     duration: "Allow 60 to 90 minutes for a pause and selected galleries",
     participation: "Museum admission with an independent Winter Garden pause",
     access:
-      "Use the Glyptotek's official ticket route and dated opening information for Dantes Plads 7. The Winter Garden forms part of the museum visit. A separately advertised event or café booking is not included.",
+      "Check the Glyptotek calendar for December and New Year hours at Dantes Plads 7. Start in the Winter Garden, then select a few rooms. Check whether the date has a different ticket or reduced opening.",
     ...common,
     ...guideImage("copenhagen-glyptotek-winter-garden"),
-    guideReview: review("public_admission", [
-      {
-        title: "Glyptotek: opening hours",
-        url: "https://glyptoteket.com/visit/opening-hours",
-        note: "Regular hours, exceptions and 2026 last-Wednesday free admission, including crowding warning.",
-      },
-      {
-        title: "Glyptotek: architecture",
-        url: "https://glyptoteket.com/explore/architecture",
-        note: "The Winter Garden and the museum's 1906 expansion.",
-      },
-      {
-        title: "Glyptotek: accessibility",
-        url: "https://glyptoteket.com/visit/accessibility",
-        note: "Listed-building constraints, lifts and guidance for individual access needs.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-07",
+      accessUrl: "https://glyptoteket.com/visit/opening-hours",
+      sources: [
+        {
+          title: "Glyptotek: opening hours",
+          url: "https://glyptoteket.com/visit/opening-hours",
+          note: "Regular hours, exceptions and 2026 last-Wednesday free admission, including crowding warning.",
+        },
+        {
+          title: "Glyptotek: architecture",
+          url: "https://glyptoteket.com/explore/architecture",
+          note: "The Winter Garden and the museum's 1906 expansion.",
+        },
+        {
+          title: "Glyptotek: accessibility",
+          url: "https://glyptoteket.com/visit/accessibility",
+          note: "Listed-building constraints, lifts and guidance for individual access needs.",
+        },
+      ],
+    },
   },
   {
     id: "ghent-sunday-carillon",

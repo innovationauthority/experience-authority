@@ -368,11 +368,15 @@ const publicGuideDrafts: PublicExperience[] = [
     duration: "Half day. Advertised as a three-hour session",
     participation: "Teacher-led making",
     access:
-      "Publicly offered paid class. Arrange and confirm a place through Ock Pop Tok. Check the current class description and terms. EA does not make reservations.",
-    guideReview: review(
-      "public_programme",
-      "https://www.ockpoptok.com/classes/natural-dyeing/",
-      [
+      "Choose the half-day natural dye class at Ock Pop Tok. The centre lists 09:00 to noon and 13:00 to 16:00. Wait for its email confirming your place before planning the rest of the day. EA does not make reservations.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-11",
+      accessUrl: "https://www.ockpoptok.com/classes/natural-dyeing/",
+      sources: [
         {
           title: "Ock Pop Tok: natural dyeing",
           url: "https://www.ockpoptok.com/classes/natural-dyeing/",
@@ -384,7 +388,7 @@ const publicGuideDrafts: PublicExperience[] = [
           note: "Public teaching programme and the provider’s description of its teachers and textile focus.",
         },
       ],
-    ),
+    },
   },
   {
     ...common,
@@ -460,19 +464,27 @@ const publicGuideDrafts: PublicExperience[] = [
     duration: "A self-paced meal during service",
     participation: "Public dining. No hosted EA session",
     access:
-      "Ordinary paid hospitality, subject to capacity and the venue’s reservation terms. Follow the official site for the current menu and service information. There is no EA commercial relationship.",
-    guideReview: review("public_hospitality", "https://www.pfarrplatz.at/en/", [
-      {
-        title: "Mayer am Pfarrplatz: public offer",
-        url: "https://www.pfarrplatz.at/en/",
-        note: "Venue location, public dining, current menu and reservation route.",
-      },
-      {
-        title: "Mayer am Pfarrplatz: the Heurige",
-        url: "https://www.pfarrplatz.at/en/the-heurige/",
-        note: "The venue’s own account of its wine-tavern history and food/music offer. Promotional claims are not treated as EA findings.",
-      },
-    ]),
+      "Check the service times and seasonal buffet at Mayer am Pfarrplatz before reserving a table. If you are coming for Heuriger music, ask when the musicians will be playing. A dinner reservation alone tells you little about that evening’s programme. There is no EA commercial relationship.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-22",
+      accessUrl: "https://www.pfarrplatz.at/en/",
+      sources: [
+        {
+          title: "Mayer am Pfarrplatz: public offer",
+          url: "https://www.pfarrplatz.at/en/",
+          note: "Venue location, public dining, current menu and reservation route.",
+        },
+        {
+          title: "Mayer am Pfarrplatz: the Heurige",
+          url: "https://www.pfarrplatz.at/en/the-heurige/",
+          note: "The venue’s own account of its wine-tavern history and food/music offer. Promotional claims are not treated as EA findings.",
+        },
+      ],
+    },
   },
   {
     ...common,

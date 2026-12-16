@@ -168,7 +168,7 @@ export default async function Place({ params }: Props) {
             {featuredDay
               ? featuredDay.intro.split(/(?<=[.!?])\s+/)[0]
               : localEdits.length
-                ? `Choose your version of ${placeName}: ${localEdits.length} editorial starting points, with ${items.length} experiences to explore by interest. Pick an anchor, find a contrast and make the days your own.`
+                ? `Explore ${placeName} through ${items.length === 1 ? "one experience" : items.length + " experiences"}. ${localEdits.length === 1 ? "Start with our suggested route or choose your own stops." : "Choose from " + localEdits.length + " suggested routes or pick your own stops."}`
                 : openingChapter
                   ? openingChapter.intro.split(/(?<=[.!?])\s+/)[0]
                   : planForArea && openingItem

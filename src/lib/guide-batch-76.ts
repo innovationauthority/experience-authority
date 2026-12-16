@@ -8,7 +8,7 @@ type GuideDraft = Omit<
   "id" | "status" | "demo" | "image" | "imageAlt" | "guideReview"
 > & {
   guideReview: Pick<GuideReview, "scope" | "sources"> &
-    Partial<Pick<GuideReview, "reviewBy">>;
+    Partial<Pick<GuideReview, "reviewBy" | "checkedOn">>;
 };
 
 function guide({ guideReview, ...draft }: GuideDraft): PublicExperience {
@@ -217,14 +217,15 @@ export const guideBatch76 = [
     responsibility:
       "The visit is in French and requires closed-toe shoes. The operator excludes children under seven and visitors with limited mobility. The route depends on factory operations.",
     evidence:
-      "Saint-Nazaire Tourism, Airbus Atlantic documents the public experience and access. EA reviewed the published information on 20 November 2026. Daily conditions and individual access have yet to be checked on site.",
+      "Saint-Nazaire Tourism gives the booking deadline, identity checks and visitor restrictions in the French and English listings. EA has not taken the tour. The guide and factory determine the route on the day.",
     duration: "Two hours on the published guided tour.",
     participation: "Public factory tour by advance reservation.",
     access:
-      "Book via Saint-Nazaire’s tourism office at least 72 hours ahead. Bring a valid original ID card or passport for each participant. Meet near the ticket office at the submarine base and check the listed dates before making travel plans.",
+      "Book the French-language Airbus Atlantic tour with Saint-Nazaire Tourism at least 72 hours ahead. Enter each visitor’s details exactly as on their ID. Bring the original valid ID card or passport to the meeting point near the submarine base ticket office.",
     guideReview: {
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-25",
       scope: "public_programme",
-      reviewBy: "2026-12-18",
       sources: [
         {
           title: "Saint-Nazaire Tourism, Airbus Atlantic",

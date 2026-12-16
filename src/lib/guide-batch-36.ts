@@ -381,24 +381,33 @@ export const guideBatch36: PublicExperience[] = [
     participation:
       "Public live music and optional social dancing. A lesson, dance partner, reserved place and particular repertoire are not included unless separately listed",
     access:
-      "Choose a named Bal du Dimanche on Vermilionville's live calendar and recheck it on the day. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Vermilionville: events calendar",
-        url: "https://bayouvermiliondistrict.org/events/map/",
-        note: "Current first-party calendar listing named Bal du Dimanche dates, performers, times and the possibility of pre-emption.",
-      },
-      {
-        title: "Lafayette Travel: a two-stepping good time",
-        url: "https://www.lafayettetravel.com/plan/trip-ideas-itineraries/two-stepping-good-time/",
-        note: "Official destination guidance on local dance venues and beginner two-step context. It does not guarantee instruction at Vermilionville.",
-      },
-      {
-        title: "Lafayette Travel: Vermilionville",
-        url: "https://www.lafayettetravel.com/listing/vermilionville-living-history-museum-%26-folklife-park/1393/",
-        note: "Official venue listing and exact source for the dance photograph. Individual people, date and photographer are not named.",
-      },
-    ]),
+      "Find a named Sunday band on Vermilionville’s Bal du Dimanche calendar. Most listings run from 13:00 to 16:00. Check that the dance is still on before heading over, as other events can take its place. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-08",
+      accessUrl:
+        "https://bayouvermiliondistrict.org/events/tag/bal-du-dimanche/map/",
+      sources: [
+        {
+          title: "Vermilionville: Bal du Dimanche calendar",
+          url: "https://bayouvermiliondistrict.org/events/tag/bal-du-dimanche/map/",
+          note: "Current first-party calendar listing named Bal du Dimanche dates, performers, times and the possibility of pre-emption.",
+        },
+        {
+          title: "Lafayette Travel: a two-stepping good time",
+          url: "https://www.lafayettetravel.com/plan/trip-ideas-itineraries/two-stepping-good-time/",
+          note: "Official destination guidance on local dance venues and beginner two-step context. It does not guarantee instruction at Vermilionville.",
+        },
+        {
+          title: "Lafayette Travel: Vermilionville",
+          url: "https://www.lafayettetravel.com/listing/vermilionville-living-history-museum-%26-folklife-park/1393/",
+          note: "Official venue listing and exact source for the dance photograph. Individual people, date and photographer are not named.",
+        },
+      ],
+    },
   },
   {
     id: "rio-sambadrome-technical-rehearsal",

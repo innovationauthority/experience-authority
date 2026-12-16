@@ -1,10 +1,8 @@
-import Link from "next/link";
-import { PageIntro } from "@/components/editorial";
+import { Suspense } from "react";
 import { CompassBrowser } from "@/components/compass-browser";
 import { getExperiences } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo";
 import { orderExperienceDirectory } from "@/lib/home-curation";
-import { readFinderQuery } from "@/lib/experience-finder";
 import { toCardExperience } from "@/lib/catalog-projections";
 
 type Props = {
@@ -18,23 +16,17 @@ export async function generateMetadata({ searchParams }: Props) {
     Object.keys(await searchParams).length > 0,
   );
 }
-export default async function Explore({ searchParams }: Props) {
-  const raw = await searchParams;
-  const query = readFinderQuery((key) => raw[key]);
+export default function Explore() {
   const items = orderExperienceDirectory(getExperiences());
   return (
-    <div className="wrap page-section compass-page">
-      <PageIntro eyebrow="Find your way in" title="Compass.">
-        <p>Find experiences by place, interest or time.</p>
-        <p className="compass-context">
-          Practical details and sources in every guide.{" "}
-          <Link href="/method">How we work ↗</Link>
-        </p>
-      </PageIntro>
-      <CompassBrowser
-        initialQuery={query}
-        items={items.map(toCardExperience)}
-      />
+    <div className="wrap compass-page">
+      <header className="compass-title">
+        <h1>Compass.</h1>
+        <p>Find an experience by place, interest or time.</p>
+      </header>
+      <Suspense fallback={<p role="status">Loading experiences…</p>}>
+        <CompassBrowser items={items.map(toCardExperience)} />
+      </Suspense>
     </div>
   );
 }

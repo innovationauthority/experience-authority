@@ -28,18 +28,18 @@ export const guideBatch06: PublicExperience[] = [
     responsibility:
       "Book only through the museum's current public route and disclose allergies or dietary needs exactly as requested. Follow the instructor's food-safety and handling directions. Ask before photographing teachers or other participants. Do not present the class as mastery of kimjang or assume that one institutional version represents every household, region or recipe.",
     evidence:
-      "Museum Kimchikan is the official programme source. VisitKorea documents the museum setting, English visitor support and its kimchi-making format, but warns that programme details can change. UNESCO provides practice-level context for kimjang and does not validate this class. EA has not attended, assessed teaching quality or verified an individual date. The photograph is a Museum Kimchikan visitor class published by VisitKorea, not an EA visit.",
+      "Museum Kimchikan is the official programme source. VisitKorea documents the museum setting, kimchi-making programme and advance reservation guidance. UNESCO provides practice-level context for kimjang and does not validate this class. EA has not attended, assessed teaching quality or verified an individual date. The photograph is a Museum Kimchikan visitor class published by VisitKorea, not an EA visit.",
     duration:
       "Programme-specific. Confirm the current class length and museum admission directly",
     participation: "Instructor-led visitor class with museum interpretation",
     access:
-      "Public programme subject to the museum's current schedule, minimum numbers and reservation terms. EA does not book or receive commission.",
+      "Check Museum Kimchikan’s programme before buying admission. VisitKorea advises reserving the class at least three days ahead. Confirm the minimum group size, teaching language and class time with the museum. EA does not book or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-14",
       accessUrl: "https://www.kimchikan.com/en",
       sources: [
         {
@@ -49,8 +49,8 @@ export const guideBatch06: PublicExperience[] = [
         },
         {
           title: "VisitKorea: Museum Kimchikan visitor programme",
-          url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=189628",
-          note: "National tourism context for the museum, its interpretation floors and documented kimchi-making programme. The page says its practical details may have changed.",
+          url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=66201",
+          note: "VisitKorea lists the museum’s visitor facilities and the advance reservation requirement for kimchi making. Individual sessions depend on the museum calendar.",
         },
         {
           title: "UNESCO: Kimjang, making and sharing kimchi",
@@ -85,7 +85,7 @@ export const guideBatch06: PublicExperience[] = [
     responsibility:
       "Follow the guide's route, vehicle and handling decisions without exception. Never chase, touch or feed an animal yourself. Do not step across untouched dunes for a photograph or disclose sensitive wildlife locations. Confirm heat, clothing, mobility, pickup, payment and cancellation details directly. Animals are wild and any sighting can be brief or absent.",
     evidence:
-      "The operator describes the morning route, terrain, pickup area and practical terms. A separate local booking directory lists the same named operator for the 2026–27 season. The operator’s published rate table expired in October, so confirm the current amount directly. EA checked these public sources. The photograph records a Namaqua chameleon in the Namib.",
+      "The operator describes the morning route, terrain, pickup area and practical terms. The national tourism directory lists the Swakopmund operator. Confirm the price directly as the rate table covers an earlier season. EA checked these public sources. The photograph records a Namaqua chameleon in the Namib.",
     duration:
       "A morning. The current page lists 08:00 to between 12:00 and 13:00",
     participation:
@@ -106,14 +106,9 @@ export const guideBatch06: PublicExperience[] = [
           note: "First-party route, duration, pickup, group size, languages and booking contact. Ask the operator for an up-to-date fare.",
         },
         {
-          title: "Info-Namibia: Living Desert Adventures",
-          url: "https://www.info-namibia.com/activities-and-places-of-interest/swakopmund/living-desert-adventures",
-          note: "The local directory lists Chris Nel’s named tour through October 2027. Its quoted price is an indication only.",
-        },
-        {
-          title: "Namibia Tourism Board: Explore Namibia visitor guide",
-          url: "https://visitnamibia.com.na/wp-content/uploads/2023/02/explore-namibia.pdf",
-          note: "Official national destination context for Swakopmund and public activities in the Namib landscape. It does not review this operator or guarantee access.",
+          title: "Namibia Tourism Board: Namib Living Desert Adventures",
+          url: "https://visitnamibia.com.na/directory/living_desert_adventures/",
+          note: "Tourism directory entry for the Swakopmund operator. Use the operator’s own page to confirm departure, price and booking terms.",
         },
       ],
     },
@@ -149,13 +144,13 @@ export const guideBatch06: PublicExperience[] = [
     participation:
       "Public seasonal hospitality, with activities varying by venue",
     access:
-      "Public seasonal offer through the venues listed by the regional tourism authority. Confirm the next dates directly. EA does not reserve a table or receive commission.",
+      "The regional guide describes the previous spring’s sugar shacks. Use it to compare menus, then ask a venue for its next season’s dates and booking terms. Wait for confirmation before planning the journey. EA does not reserve a table or receive commission.",
     guideReview: {
       basis: "public_sources",
       scope: "public_hospitality",
       requiresSpecialPermission: false,
-      checkedOn: "2026-09-12",
-      reviewBy: "2026-12-11",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-02",
       accessUrl: "https://tourismeoutaouais.com/en/blog/sugar-shack-maple",
       sources: [
         {

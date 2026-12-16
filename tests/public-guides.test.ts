@@ -639,7 +639,7 @@ test("guide route cannot confer selected publication approval", () => {
     false,
   );
 });
-test("guides support search and places; indexing still requires an explicit launch", () => {
+test("guides support search and places; indexing still requires an explicit launch", (t) => {
   assert.equal(
     filterExperiences(publicGuides, {
       q: "Row Venice",
@@ -667,6 +667,8 @@ test("guides support search and places; indexing still requires an explicit laun
       urls.includes(`${SITE_ORIGIN}/experiences/${p.slug}`),
       isDiscoverable(p),
     );
+  // The original Kumano check is a historical fixture. Keep live eligibility above.
+  t.mock.timers.enable({ apis: ["Date"], now: new Date(today + "T12:00:00Z") });
   const guideEntry = sitemapEntries(publicGuides, launch).find(
     (entry) => entry.url === `${SITE_ORIGIN}/experiences/${sample.slug}`,
   );

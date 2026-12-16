@@ -133,26 +133,35 @@ export const guideBatch48: PublicExperience[] = [
     duration: "3 hours, with check-in 15 minutes earlier",
     participation: "Supervised cooking at shared cooktops, followed by eating",
     access:
-      "Book Hands-on Classes through the school's official calendar at 524 St. Louis Street. Choose the actual date's menu. No demonstration ticket, private event or EA booking is included.",
+      "Choose Hands-on Classes for 524 St. Louis Street and read the menu for that date. Participants must be 18 or over. Allow three hours plus a 15-minute early arrival. A demonstration ticket puts you in the audience. No EA booking is included.",
     ...common,
     ...guideImage("new-orleans-hands-on-cooking"),
-    guideReview: review("public_programme", [
-      {
-        title: "New Orleans School of Cooking: Hands-on Classes",
-        url: "https://neworleansschoolofcooking.com/classes/hands-on-classes/",
-        note: "Current three-hour adult class, shared cooktops, changing menus and official booking.",
-      },
-      {
-        title: "New Orleans School of Cooking: FAQ",
-        url: "https://neworleansschoolofcooking.com/faq/",
-        note: "Arrival, dietary notice, clothing and the distinction from city-pass demonstration entry.",
-      },
-      {
-        title: "New Orleans & Company: the school",
-        url: "https://www.neworleans.com/listing/the-new-orleans-school-of-cooking/3309/",
-        note: "City tourism corroborates the institution and location, not an independent review of a particular class.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-04",
+      accessUrl:
+        "https://neworleansschoolofcooking.com/classes/hands-on-classes/",
+      sources: [
+        {
+          title: "New Orleans School of Cooking: Hands-on Classes",
+          url: "https://neworleansschoolofcooking.com/classes/hands-on-classes/",
+          note: "Current three-hour adult class, shared cooktops, changing menus and official booking.",
+        },
+        {
+          title: "New Orleans School of Cooking: FAQ",
+          url: "https://neworleansschoolofcooking.com/faq/",
+          note: "Arrival, dietary notice, clothing and the distinction from city-pass demonstration entry.",
+        },
+        {
+          title: "New Orleans & Company: the school",
+          url: "https://www.neworleans.com/listing/the-new-orleans-school-of-cooking/3309/",
+          note: "City tourism corroborates the institution and location, not an independent review of a particular class.",
+        },
+      ],
+    },
   },
   {
     id: "venice-camacana-mask-decoration",
@@ -180,21 +189,30 @@ export const guideBatch48: PublicExperience[] = [
     duration: "1 hour for the ABC decoration class",
     participation: "Decorating one prepared papier-mâché mask with instruction",
     access:
-      "Use Ca' Macana's ABC course calendar and confirm the selected session and venue. No Carnival event, costume, private historical access or EA reservation is implied.",
+      "Reserve the one-hour ABC decoration course at Ca’ Macana. Read the charge and address on its confirmation. Colours and ornaments go onto a prepared mask rather than a mould you make yourself. No Carnival event, costume, private historical access or EA reservation is implied.",
     ...common,
     ...guideImage("venice-camacana-mask-decoration"),
-    guideReview: review("public_programme", [
-      {
-        title: "Ca' Macana: ABC decoration course",
-        url: "https://www.camacana.com/en-UK/venice-with-kids-abc-course.php",
-        note: "Specific one-hour prepared-mask class, age, active participants, observers, cash payment and language caveat.",
-      },
-      {
-        title: "Ca' Macana: course comparison",
-        url: "https://www.camacana.com/en-UK/find-your-course.php",
-        note: "Separates decoration, private family course and construction formats.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-15",
+      accessUrl:
+        "https://www.camacana.com/en-UK/venice-with-kids-abc-course.php",
+      sources: [
+        {
+          title: "Ca' Macana: ABC decoration course",
+          url: "https://www.camacana.com/en-UK/venice-with-kids-abc-course.php",
+          note: "Specific one-hour prepared-mask class, age, active participants, observers, cash payment and language caveat.",
+        },
+        {
+          title: "Ca' Macana: course comparison",
+          url: "https://www.camacana.com/en-UK/find-your-course.php",
+          note: "Separates decoration, private family course and construction formats.",
+        },
+      ],
+    },
   },
   {
     id: "tokyo-shunkaen-bonsai-class",
@@ -268,21 +286,29 @@ export const guideBatch48: PublicExperience[] = [
     duration: "2 hours, advertised from 10:00 to 12:00",
     participation: "Guided indigo dyeing of a small cotton item",
     access:
-      "Use Book Experience on Teñido a Mano's workshop page and obtain confirmation for the Oaxaca City session. A request is not a booking. No village transfer, weaving lesson or EA reservation is included.",
+      "Choose the indigo workshop on Teñido a Mano’s site and wait for confirmation of the Oaxaca City location, length, materials and what you can take home. Confirm language and any group minimum. No village transfer, weaving lesson or EA reservation is included.",
     ...common,
     ...guideImage("oaxaca-tenido-mano-indigo"),
-    guideReview: review("public_programme", [
-      {
-        title: "Teñido a Mano: workshops and short experiences",
-        url: "https://tenidoamano.com/workshops/",
-        note: "Specific two-hour city activity, minimum participants and age, distinct from longer courses and Teotitlán visits.",
-      },
-      {
-        title: "Teñido a Mano: the studio and teachers",
-        url: "https://tenidoamano.com/about-2/",
-        note: "Named teaching and textile backgrounds. Provider biography, not independent quality validation.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-18",
+      accessUrl: "https://tenidoamano.com/workshops/",
+      sources: [
+        {
+          title: "Teñido a Mano: workshops and short experiences",
+          url: "https://tenidoamano.com/workshops/",
+          note: "Specific two-hour city activity, minimum participants and age, distinct from longer courses and Teotitlán visits.",
+        },
+        {
+          title: "Teñido a Mano: the studio and teachers",
+          url: "https://tenidoamano.com/about-2/",
+          note: "Named teaching and textile backgrounds. Provider biography, not independent quality validation.",
+        },
+      ],
+    },
   },
   {
     id: "budapest-childrens-railway",
@@ -368,26 +394,34 @@ export const guideBatch48: PublicExperience[] = [
     participation:
       "Public passenger travel, not operating the car or a private sightseeing tour",
     access:
-      "Use SFMTA's official line information, fare options and current alerts. Choose the actual boarding point and direction. The cable car museum, F-line streetcars and any guided tour require separate planning.",
+      "Choose a line on SFMTA’s cable car map and check service alerts before queuing. A single ride covers one journey in one direction. Check whether your boarding point requires advance payment and plan the trip back separately.",
     ...common,
     ...guideImage("san-francisco-cable-car"),
-    guideReview: review("public_programme", [
-      {
-        title: "SFMTA: cable cars",
-        url: "https://www.sfmta.com/getting-around/muni/cable-cars",
-        note: "Current lines, passenger instructions, accessibility and service-alert links.",
-      },
-      {
-        title: "SFMTA: cable car single ride",
-        url: "https://www.sfmta.com/fares/cable-car-single-ride",
-        note: "One-way fare, prepayment rules and the absence of a transfer entitlement.",
-      },
-      {
-        title: "SFMTA: cable car history",
-        url: "https://www.sfmta.com/getting-around/muni/cable-cars/cable-car-history",
-        note: "Institutional explanation of the cable and grip mechanism.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-25",
+      accessUrl: "https://www.sfmta.com/getting-around/muni/cable-cars",
+      sources: [
+        {
+          title: "SFMTA: cable cars",
+          url: "https://www.sfmta.com/getting-around/muni/cable-cars",
+          note: "Current lines, passenger instructions, accessibility and service-alert links.",
+        },
+        {
+          title: "SFMTA: cable car single ride",
+          url: "https://www.sfmta.com/fares/cable-car-single-ride",
+          note: "One-way fare, prepayment rules and the absence of a transfer entitlement.",
+        },
+        {
+          title: "SFMTA: cable car history",
+          url: "https://www.sfmta.com/getting-around/muni/cable-cars/cable-car-history",
+          note: "Institutional explanation of the cable and grip mechanism.",
+        },
+      ],
+    },
   },
   {
     id: "montreal-lachine-cycle",
@@ -415,15 +449,21 @@ export const guideBatch48: PublicExperience[] = [
     duration: "Choose a short out-and-back to suit conditions and ability",
     participation: "Self-directed cycling on the designated shared corridor",
     access:
-      "Read Parks Canada's current works and safety notices, then choose a manageable section and a return point. Bike rental, equipment and any guided activity are separate. This guide is not a clearance to cycle after the maintained season.",
+      "Choose a stretch you can retrace. The regular maintenance season ends on 15 November. Check Parks Canada’s works map for the Des Seigneurs bridge diversion and follow signs on the ground. If the surface or the return route looks doubtful, save the ride for another day.",
     ...common,
     ...guideImage("montreal-lachine-cycle"),
-    guideReview: review(
-      "public_programme",
-      [
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-18",
+      accessUrl:
+        "https://parcs.canada.ca/lhn-nhs/qc/canallachine/activ/sentiers-trails",
+      sources: [
         {
           title: "Parks Canada: Lachine Canal trails",
-          url: "https://www.parcs.canada.ca/lhn-nhs/qc/canallachine/activ/sentiers-trails",
+          url: "https://parcs.canada.ca/lhn-nhs/qc/canallachine/activ/sentiers-trails",
           note: "Path length, cycling use and 15 April to 15 November maintenance.",
         },
         {
@@ -437,8 +477,7 @@ export const guideBatch48: PublicExperience[] = [
           note: "Official preparation and safe use of the canal corridor.",
         },
       ],
-      "2026-11-15",
-    ),
+    },
   },
   {
     id: "amsterdam-attic-church",
@@ -460,39 +499,47 @@ export const guideBatch48: PublicExperience[] = [
     humanReturn:
       "Look again at the depth and height behind an ordinary façade when you return outside.",
     responsibility:
-      "Book a museum visit, not a religious service. The museum closes from 11:30 on Wednesday 21 October 2026, so do not plan a normal afternoon visit that day. Check later dates against the current hours page. The historic route has many narrow stairs and is not step-free. A lift in the entrance building does not solve access to the attic. The advertised CoVisit alternative is temporarily unavailable for maintenance. Large bags and backpacks are restricted. Do not touch collection objects or use flash, and respect any worship or visitor notices.",
+      "Book a museum visit, not a religious service. The historic route has many narrow stairs and is not step-free. A lift in the entrance building does not solve access to the attic. The advertised CoVisit alternative is temporarily unavailable for maintenance. Large bags and backpacks are restricted. Do not touch collection objects or use flash, and respect any worship or visitor notices.",
     evidence:
-      "The museum's current visit, monument, hours and accessibility pages establish the building, route and dated closure. EA has not visited or assessed the stairs. The licensed interior photograph records an earlier arrangement and light, not permission to photograph freely or a guarantee of empty galleries.",
+      "The museum's current visit, monument, hours and accessibility pages establish the building, route and holiday closures. EA has not visited or assessed the stairs. The licensed interior photograph records an earlier arrangement and light, not permission to photograph freely or a guarantee of empty galleries.",
     duration:
       "Allow about an hour as a planning estimate, with time for stairs",
     participation:
       "Independent museum viewing with the museum's interpretation",
     access:
-      "Reserve through the official museum page and check the selected date's hours. Ask the museum about any access needs before buying. This is not a private canal-house invitation, a rooftop visit or a ticket to a service.",
+      "Use the museum’s visitor entrance on Oudezijds Voorburgwal and allow about an hour. Reserve ahead and check the date on the museum calendar. The building is closed on 25 December. The ticket covers a museum visit only.",
     ...common,
     ...guideImage("amsterdam-attic-church"),
-    guideReview: review("public_admission", [
-      {
-        title: "Our Lord in the Attic: museum visit",
-        url: "https://opsolder.nl/en/museum-visit/",
-        note: "Public museum admission and visitor route.",
-      },
-      {
-        title: "Our Lord in the Attic: the monument",
-        url: "https://opsolder.nl/en/the-monument/",
-        note: "Historic house and attic-church context.",
-      },
-      {
-        title: "Our Lord in the Attic: current opening hours",
-        url: "https://opsolder.nl/en/opening-hours/",
-        note: "Includes the early closure on 21 October 2026.",
-      },
-      {
-        title: "Our Lord in the Attic: accessibility",
-        url: "https://opsolder.nl/en/accessibility/",
-        note: "Narrow stairs, entrance-building lift and temporarily unavailable CoVisit.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-02",
+      accessUrl: "https://opsolder.nl/en/museum-visit/",
+      sources: [
+        {
+          title: "Our Lord in the Attic: museum visit",
+          url: "https://opsolder.nl/en/museum-visit/",
+          note: "Public museum admission and visitor route.",
+        },
+        {
+          title: "Our Lord in the Attic: the monument",
+          url: "https://opsolder.nl/en/the-monument/",
+          note: "Historic house and attic-church context.",
+        },
+        {
+          title: "Our Lord in the Attic: current opening hours",
+          url: "https://opsolder.nl/en/opening-hours/",
+          note: "Regular opening times and the museum’s own holiday exceptions, including Christmas Day.",
+        },
+        {
+          title: "Our Lord in the Attic: accessibility",
+          url: "https://opsolder.nl/en/accessibility/",
+          note: "Narrow stairs, entrance-building lift and temporarily unavailable CoVisit.",
+        },
+      ],
+    },
   },
   {
     id: "cape-town-zeitz-guided",
@@ -521,21 +568,29 @@ export const guideBatch48: PublicExperience[] = [
     participation:
       "Museum viewing and a public guided introduction, subject to capacity",
     access:
-      "Check the official visit page, buy the appropriate museum admission and ask about the public tour on arrival. Private tours, architecture-specific programmes and accommodation in the silo complex are separate.",
+      "Buy admission to Zeitz MOCAA and ask the front desk for a place on the weekday 12:30 tour. The museum lists a free one-hour tour with admission, booked on arrival. Allow time to see one gallery afterwards.",
     ...common,
     ...guideImage("cape-town-zeitz-guided"),
-    guideReview: review("public_programme", [
-      {
-        title: "Zeitz MOCAA: plan your visit",
-        url: "https://zeitzmocaa.museum/plan-your-visit/",
-        note: "Current Monday to Friday 12:30 public tour, arrival booking and admission conditions.",
-      },
-      {
-        title: "Zeitz MOCAA: museum and exhibitions",
-        url: "https://zeitzmocaa.museum/",
-        note: "Institutional remit and changing exhibition context. Older schedules are not used as current availability.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-26",
+      accessUrl: "https://zeitzmocaa.museum/plan-your-visit/",
+      sources: [
+        {
+          title: "Zeitz MOCAA: plan your visit",
+          url: "https://zeitzmocaa.museum/plan-your-visit/",
+          note: "Current Monday to Friday 12:30 public tour, arrival booking and admission conditions.",
+        },
+        {
+          title: "Zeitz MOCAA: museum and exhibitions",
+          url: "https://zeitzmocaa.museum/",
+          note: "Institutional remit and changing exhibition context. Older schedules are not used as current availability.",
+        },
+      ],
+    },
   },
   {
     id: "mexico-city-anahuacalli",
@@ -563,26 +618,34 @@ export const guideBatch48: PublicExperience[] = [
     participation:
       "Independent museum viewing, not handling objects or joining an archaeological excavation",
     access:
-      "Use the museum's official visitor page and the actual Museo 150 address in San Pablo Tepetlapa. Book an authorised museum tour separately if wanted. A Casa Azul ticket or third-party guide does not automatically include this visit.",
+      "Use the museum entrance at Museo 150 in San Pablo Tepetlapa. Check dated tickets and holiday opening with Anahuacalli. Decide on a visit length before adding another booking across town.",
     ...common,
     ...guideImage("mexico-city-anahuacalli"),
-    guideReview: review("public_admission", [
-      {
-        title: "Anahuacalli: plan your visit",
-        url: "https://museoanahuacalli.org.mx/acerca/planea-tu-visita/",
-        note: "Current hours, admission, photo permit and guide restrictions.",
-      },
-      {
-        title: "Anahuacalli: history",
-        url: "https://museoanahuacalli.org.mx/acerca/historia/",
-        note: "Rivera's collection and the modern museum project.",
-      },
-      {
-        title: "Mexico's Cultural Information System: Anahuacalli",
-        url: "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=442",
-        note: "Official institutional corroboration only. Older hours and prices are not used as current instructions.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-29",
+      accessUrl: "https://museoanahuacalli.org.mx/acerca/planea-tu-visita/",
+      sources: [
+        {
+          title: "Anahuacalli: plan your visit",
+          url: "https://museoanahuacalli.org.mx/acerca/planea-tu-visita/",
+          note: "Current hours, admission, photo permit and guide restrictions.",
+        },
+        {
+          title: "Anahuacalli: history",
+          url: "https://museoanahuacalli.org.mx/acerca/historia/",
+          note: "Rivera's collection and the modern museum project.",
+        },
+        {
+          title: "Mexico's Cultural Information System: Anahuacalli",
+          url: "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=442",
+          note: "Official institutional corroboration only. Older hours and prices are not used as current instructions.",
+        },
+      ],
+    },
   },
   {
     id: "helsinki-oodi-reading",
@@ -611,21 +674,29 @@ export const guideBatch48: PublicExperience[] = [
     participation:
       "Independent public-library browsing and reading, without borrowing",
     access:
-      "Enter Helsinki Central Library Oodi at Töölönlahdenkatu 4 during current public hours. No paid tour or library card is required for this on-site reading visit. Reserve equipment or arrange borrowing separately if eligible.",
+      "Go to Oodi at Töölönlahdenkatu 4 and check current hours. No library card is needed for an ordinary visit or reading in the building. Studio and workshop reservations have separate rules.",
     ...common,
     ...guideImage("helsinki-oodi-reading"),
-    guideReview: review("public_observation", [
-      {
-        title: "Oodi: services for tourists",
-        url: "https://oodihelsinki.fi/en/oodis-services-for-tourists/",
-        note: "Free public access, third-floor reading and the distinction between browsing and bookable services.",
-      },
-      {
-        title: "Oodi: contact and visiting information",
-        url: "https://oodihelsinki.fi/en/contact-information/",
-        note: "Current address, hours and contact routes for access questions.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-22",
+      accessUrl: "https://oodihelsinki.fi/en/oodis-services-for-tourists/",
+      sources: [
+        {
+          title: "Oodi: services for tourists",
+          url: "https://oodihelsinki.fi/en/oodis-services-for-tourists/",
+          note: "Free public access, third-floor reading and the distinction between browsing and bookable services.",
+        },
+        {
+          title: "Oodi: contact and visiting information",
+          url: "https://oodihelsinki.fi/en/contact-information/",
+          note: "Current address, hours and contact routes for access questions.",
+        },
+      ],
+    },
   },
   {
     id: "rome-botanical-pause",
@@ -654,21 +725,29 @@ export const guideBatch48: PublicExperience[] = [
     participation:
       "Independent garden walking and pausing, not a scheduled guided tour",
     access:
-      "Check the official garden page and buy the appropriate ordinary visit ticket. Confirm the main entrance, last entry and route access. A standard visit does not automatically include a special exhibition, guided group or butterfly-house admission. No EA booking is implied.",
+      "Use the entrance at Largo Cristina di Svezia 23A in Trastevere. Buy a garden ticket online or at the entrance. Check for weather notices before you walk over. Guided activities and exhibitions can have their own terms. No EA booking is implied.",
     ...common,
     ...guideImage("rome-botanical-pause"),
-    guideReview: review("public_admission", [
-      {
-        title: "Sapienza: Orto Botanico di Roma",
-        url: "https://ortobotanico.web.uniroma1.it/index.php/it",
-        note: "Current visitor entrance, hours, payment guidance and dated notices.",
-      },
-      {
-        title: "Sapienza botanical garden: FAQ",
-        url: "https://ortobotanico.web.uniroma1.it/index.php/it/faq-0",
-        note: "Tickets, entrances, organised tours and practical visitor conditions.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-13",
+      accessUrl: "https://ortobotanico.web.uniroma1.it/index.php/it",
+      sources: [
+        {
+          title: "Sapienza: Orto Botanico di Roma",
+          url: "https://ortobotanico.web.uniroma1.it/index.php/it",
+          note: "Current visitor entrance, hours, payment guidance and dated notices.",
+        },
+        {
+          title: "Sapienza botanical garden: FAQ",
+          url: "https://ortobotanico.web.uniroma1.it/index.php/it/faq-0",
+          note: "Tickets, entrances, organised tours and practical visitor conditions.",
+        },
+      ],
+    },
   },
   {
     id: "brooklyn-japanese-garden",
@@ -689,33 +768,41 @@ export const guideBatch48: PublicExperience[] = [
     humanReturn:
       "Try carrying that slower attention into an ordinary neighbourhood park rather than expecting every garden to resemble this one.",
     responsibility:
-      "Reserve the correct dated garden admission. On 24 October 2026, the Fall Harvest Festival requires its special ticket and ordinary admission is not valid. The garden closes Mondays and has shorter November hours, so confirm last entry. The Native Flora Garden is currently closed for construction. The FAQ also lists the 150 Eastern Parkway entrance as closed, so use the current visitor map. Children under fourteen require adult supervision. Stay on paths, do not feed wildlife or pick plants, and follow the Japanese Garden's restrictions on tripods and easels. Portrait or commercial photography requires prior arrangement.",
+      "The garden’s FAQ flags a closure at 150 Eastern Parkway. Follow the latest entrance notices and allow time to walk from another gate. Ordinary admission does not cover private shoots or entry to closed collections. Children under fourteen require adult supervision. Stay on paths, do not feed wildlife or pick plants, and follow the Japanese Garden's restrictions on tripods and easels. Portrait or commercial photography requires prior arrangement.",
     evidence:
       "BBG's garden page, current hours and visitor FAQ establish the landscape, seasonal access and special-ticket exception. EA has not visited or checked the present planting. The photograph depicts the actual garden in a different season, not current blossom, an empty path or a promised ceremony.",
     duration: "Allow a slow short loop within a longer garden visit",
     participation:
       "Independent walking and observation on permitted garden paths",
     access:
-      "Use BBG's current dated-ticket page and entrance map. Choose an ordinary admission date unless you intend to attend the separately ticketed 24 October event. A ticket does not authorise a photo shoot, shrine access or entry to closed collections. No EA admission booking is implied.",
+      "Use the dated ticket page and check the entrance map before you leave. In December the garden lists Tuesday to Sunday from 10:00 to 15:30, with last entry at 15:00. It closes on Christmas Day and New Year’s Day. Evening events use separate tickets. No EA booking is implied.",
     ...common,
     ...guideImage("brooklyn-japanese-garden"),
-    guideReview: review("public_admission", [
-      {
-        title: "BBG: Japanese Hill-and-Pond Garden",
-        url: "https://www.bbg.org/collections/gardens/japanese_garden",
-        note: "Institutional description of the actual landscape and its design.",
-      },
-      {
-        title: "BBG: current hours and admission",
-        url: "https://www.bbg.org/visit/hours",
-        note: "Seasonal opening and the 24 October special-event ticket condition.",
-      },
-      {
-        title: "BBG: visitor FAQ",
-        url: "https://www.bbg.org/visit/faq",
-        note: "Entrance closure, supervision, garden conduct and photography restrictions.",
-      },
-    ]),
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_admission",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-05",
+      accessUrl: "https://www.bbg.org/collections/gardens/japanese_garden",
+      sources: [
+        {
+          title: "BBG: Japanese Hill-and-Pond Garden",
+          url: "https://www.bbg.org/collections/gardens/japanese_garden",
+          note: "Institutional description of the actual landscape and its design.",
+        },
+        {
+          title: "BBG: current hours and admission",
+          url: "https://www.bbg.org/visit/hours",
+          note: "Daytime admission, last entry, winter hours, holiday closures and separate evening ticket information.",
+        },
+        {
+          title: "BBG: visitor FAQ",
+          url: "https://www.bbg.org/visit/faq",
+          note: "Entrance closure, supervision, garden conduct and photography restrictions.",
+        },
+      ],
+    },
   },
   {
     id: "edinburgh-storytelling-festival",

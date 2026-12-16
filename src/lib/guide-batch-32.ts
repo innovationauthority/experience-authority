@@ -46,24 +46,33 @@ export const guideBatch32: PublicExperience[] = [
     participation:
       "Public factory excursion focused on observing the process. Making your own paper is not promised",
     access:
-      "Use the current Uzbekistan Travel listing as the starting point and confirm the mill's visitor arrangements before setting out. Do not rely on historical prices or informal workshop claims. No EA booking or commission.",
-    guideReview: review("public_observation", [
-      {
-        title: "Uzbekistan Travel: Konigil village and Meros paper mill",
-        url: "https://uzbekistan.travel/en/o/konigil-village-and-meros-paper-mill/",
-        note: "Current national tourism guide describing the mill, its location near Samarkand, manual natural-material process, factory excursions and visitor-facing demonstration.",
-      },
-      {
-        title: "Government directorate: Konigil Meros paper mill",
-        url: "https://www.dkm.gov.uz/en-US/bumaznaa-fabrika-konigil-meros-samarkand",
-        note: "Government project page with a 2025 gallery stating that the mill operates, production remains manual and visitors can observe the process during continuing site preparation.",
-      },
-      {
-        title: "Wikimedia Commons: Mulberry bark preparation at Meros",
-        url: "https://commons.wikimedia.org/wiki/File:084_Mol%C3%AD_paperer_Meros_(Konigil,_Samarcanda),_pelant_les_escorces_de_morera.jpg",
-        note: "Image record identifying Enric's 2018 photograph at the Meros paper mill and documenting its Creative Commons Attribution-ShareAlike 4.0 licence.",
-      },
-    ]),
+      "Contact the Meros paper mill in Konigil before leaving Samarkand. Confirm visitor hours, language and the stages working that day. Allow for the journey of about 13 km each way and arrange your return independently. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_observation",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-03-05",
+      accessUrl:
+        "https://uzbekistan.travel/en/o/konigil-village-and-meros-paper-mill/",
+      sources: [
+        {
+          title: "Uzbekistan Travel: Konigil village and Meros paper mill",
+          url: "https://uzbekistan.travel/en/o/konigil-village-and-meros-paper-mill/",
+          note: "Current national tourism guide describing the mill, its location near Samarkand, manual natural-material process, factory excursions and visitor-facing demonstration.",
+        },
+        {
+          title: "Government directorate: Konigil Meros paper mill",
+          url: "https://www.dkm.gov.uz/en-US/bumaznaa-fabrika-konigil-meros-samarkand",
+          note: "Government project page with a 2025 gallery stating that the mill operates, production remains manual and visitors can observe the process during continuing site preparation.",
+        },
+        {
+          title: "Wikimedia Commons: Mulberry bark preparation at Meros",
+          url: "https://commons.wikimedia.org/wiki/File:084_Mol%C3%AD_paperer_Meros_(Konigil,_Samarcanda),_pelant_les_escorces_de_morera.jpg",
+          note: "Image record identifying Enric's 2018 photograph at the Meros paper mill and documenting its Creative Commons Attribution-ShareAlike 4.0 licence.",
+        },
+      ],
+    },
   },
   {
     id: "bonwire-kente-centre",
@@ -82,7 +91,7 @@ export const guideBatch32: PublicExperience[] = [
     kernel:
       "Start at Bonwire's visitor centre and arrange the published weaving tour rather than approaching an individual workspace uninvited. Ask the guide to slow the process down from thread preparation and warping to the movement of hands and feet at the narrow loom. Visit Ghana says the community workshop lets guests learn and try thread spinning, warping and weaving, then meet master weavers and see different stages of production. Treat any attempt as a guided introduction whose material, tool and duration belong to the host.",
     rootedness:
-      "Visit Ghana identifies Bonwire as a major Asante weaving centre and connects kente patterns with names, proverbs, historical events and status. Museum records add a useful material correction to the finished spectacle. The Metropolitan Museum of Art explains that a monumental cloth is assembled from separately woven narrow bands and that colour, sequence and design depend on considerable preparation and skill. One visitor turn cannot transfer that knowledge, but it can reveal the structure hidden inside a familiar image of kente.",
+      "In Bonwire, a strip of cloth can carry a name or a proverb. Ask the weaver to point out a change of colour or pattern, then follow that strip to the seam where it meets the next. The finished cloth depends on decisions made long before the strips come together.",
     shift:
       "From reading kente as a field of colour to seeing separate strips, tension, repeated decisions and named patterns held together by specialised work.",
     humanReturn:
@@ -90,29 +99,37 @@ export const guideBatch32: PublicExperience[] = [
     responsibility:
       "Arrange the tour through the visitor centre and confirm hours, fee, duration, group size and what guests may actually try. Do not enter a working space, touch a loom or interrupt a weaver without the guide's direction. Ask before photographing identifiable people and accept a refusal without negotiation. Do not reduce kente to bright colour or copy a named pattern without learning its context. Buy only when price, maker and material are clear to you. The photograph documents weaving in Bonwire in 2019, not the current tour or a promised instructor.",
     evidence:
-      "Visit Ghana's current Bonwire page publishes a visitor-centre starting point, daily hours, a contact number and a weaving tour that includes the community workshop, master weavers and a first try at spinning, warping and weaving. The Metropolitan Museum of Art independently describes Asante kente as narrow loom-woven bands joined edge to edge and explains its prestige, materials and design discipline. Wikimedia Commons identifies the photograph as Sadads' 2019 image of weaving in Bonwire under CC BY-SA 4.0. These sources support a guided public introduction, not mastery, guaranteed access to every workspace or EA attendance.",
+      "Visit Ghana's current Bonwire page publishes a visitor-centre starting point, daily hours, a contact number and a weaving tour that includes the community workshop, master weavers and a first try at spinning, warping and weaving. UNESCO describes how strips of kente are woven, joined and given meaning in Ghana. Wikimedia Commons identifies the photograph as Sadads' 2019 image of weaving in Bonwire under CC BY-SA 4.0. These sources support a guided public introduction, not mastery, guaranteed access to every workspace or EA attendance.",
     duration:
       "Allow about two hours for arrival, orientation and an unhurried weaving tour. Confirm the actual format with the visitor centre",
     participation:
       "Guided community workshop visit with a published first try at selected weaving stages. The host defines the task and tools",
     access:
-      "Begin with the Bonwire visitor centre details on Visit Ghana and arrange the tour before entering any workspace. Confirm the current fee and participation format directly. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Visit Ghana: Bonwire Kente",
-        url: "https://visitghana.com/bonwire-kente/",
-        note: "Current national tourism listing with visitor-centre access, daily hours, contact details and a guided workshop route including an introductory try at spinning, warping and weaving.",
-      },
-      {
-        title: "The Metropolitan Museum of Art: Royal man's kente",
-        url: "https://www.metmuseum.org/art/collection/search/894795",
-        note: "Museum object research explaining Asante kente's narrow-band loom construction, joined strips, material history, prestige and the skill required to make a complete cloth.",
-      },
-      {
-        title: "Wikimedia Commons: Bonwire man weaving",
-        url: "https://commons.wikimedia.org/wiki/File:Bonwire_man_weaving.jpg",
-        note: "Image record identifying Sadads' 2019 photograph of traditional weaving in Bonwire and documenting its Creative Commons Attribution-ShareAlike 4.0 licence.",
-      },
-    ]),
+      "Start at the Bonwire visitor centre. Ask which weaving stages the master weavers can demonstrate that day, what you may try and what the fee covers. Wait for an invitation before approaching a working loom. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-16",
+      accessUrl: "https://visitghana.com/bonwire-kente/",
+      sources: [
+        {
+          title: "Visit Ghana: Bonwire Kente",
+          url: "https://visitghana.com/bonwire-kente/",
+          note: "Current national tourism listing with visitor-centre access, daily hours, contact details and a guided workshop route including an introductory try at spinning, warping and weaving.",
+        },
+        {
+          title: "UNESCO: Craftsmanship of traditional woven textile Kente",
+          url: "https://ich.unesco.org/en/RL/craftsmanship-of-traditional-woven-textile-kente-02130",
+          note: "Ghanaian weaving knowledge, the construction of the cloth and the meanings of patterns. Access to the workshop is described by Visit Ghana.",
+        },
+        {
+          title: "Wikimedia Commons: Bonwire man weaving",
+          url: "https://commons.wikimedia.org/wiki/File:Bonwire_man_weaving.jpg",
+          note: "Image record identifying Sadads' 2019 photograph of traditional weaving in Bonwire and documenting its Creative Commons Attribution-ShareAlike 4.0 licence.",
+        },
+      ],
+    },
   },
 ];

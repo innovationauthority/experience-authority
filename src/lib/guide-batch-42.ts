@@ -364,13 +364,13 @@ export const guideBatch42: PublicExperience[] = [
     participation:
       "A guided group bicycle ride, not simply bike rental. Food purchases are separate",
     access:
-      "Reserve a current Grand Tour departure with Cycle City. Arrive twenty minutes early at 648 Hornby Street for fitting and the safety briefing. Check the calendar and cancellation policy.",
+      "Reserve a Grand Tour departure with Cycle City and allow five hours for the 20 km route. Be at 648 Hornby Street twenty minutes early for the bike fitting and briefing. Confirm the route and weather policy when you book.",
     guideReview: {
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-11-25",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-09",
       accessUrl: "https://cyclevancouver.com/bike-tours/the-grand-tour/",
       sources: [
         {

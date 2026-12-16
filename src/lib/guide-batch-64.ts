@@ -270,7 +270,7 @@ const drafts = [
       "Tivoli brings gardens, rides and entertainment together in central Copenhagen. Walking the grounds is an experience in its own right.",
     shift: "Notice how the layout changes the pace of the visit.",
     humanReturn:
-      "A route worth remembering for the details you notice between stops.",
+      "Watch one point on a ride before dusk and another after the lights come on. Where does your eye go first?",
     responsibility:
       "Check the opening season and ride restrictions. Buy a ride ticket separately if needed.",
     evidence:
@@ -510,7 +510,8 @@ const drafts = [
       "Reserve ahead and discuss dietary restrictions with the restaurant before paying.",
     duration: "About three hours",
     participation: "Reserved tasting menu",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Pick one familiar ingredient. What does the kitchen do to it that you would never do at home?",
     humanReturn: "Taste a seasonal menu shaped by the Soča Valley.",
     evidence:
       "The linked public sources describe the format and access. EA has not visited or verified the experience on site.",
@@ -556,7 +557,8 @@ const drafts = [
       "Confirm your group size and the museum meeting point before booking.",
     duration: "About two hours",
     participation: "Guided visit and tasting",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Let the chocolate melt before taking another bite. Notice which flavour stays with you longest.",
     humanReturn:
       "Pair a visit to an artist’s former home with an Ecuadorian chocolate tasting.",
     evidence:
@@ -603,7 +605,8 @@ const drafts = [
       "Confirm the museum visit before travelling and allow time for the remote approach.",
     duration: "Confirm session length directly",
     participation: "Reserved museum visit",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Give your eyes enough time to adjust. Notice when a wall stops looking like a wall.",
     humanReturn:
       "Spend time with light installations at the James Turrell Museum in Colomé.",
     evidence:
@@ -656,7 +659,8 @@ const drafts = [
       "Check current admission and any notices about sound, light and access.",
     duration: "Allow time to explore the rooms",
     participation: "Independent exhibition visit",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Stay as one landscape changes. Listen for the sound that tells you where to look next.",
     humanReturn:
       "Walk through projected landscapes in the Jeju branch of ARTE Museum.",
     evidence:
@@ -703,7 +707,8 @@ const drafts = [
       "Check whether the permanent installation is operating before your visit.",
     duration: "Allow time for the museum galleries",
     participation: "Independent museum visit",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Stand still for one full change of scene. Notice how moving water changes the space around you.",
     humanReturn:
       "See how Panamarama surrounds visitors with images of Panama’s landscapes.",
     evidence:
@@ -754,7 +759,8 @@ const drafts = [
       "Reserve the hands-on workshop separately from the museum visit and confirm the language.",
     duration: "Confirm workshop duration when booking",
     participation: "Hands-on paper workshop",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Watch what happens when you lift the mould. The angle changes how the water leaves the sheet.",
     humanReturn:
       "Make a sheet of paper at Fabriano’s paper and watermark museum.",
     evidence:
@@ -811,7 +817,8 @@ const drafts = [
       "Confirm the programme, total cost and shipping arrangements with the workshop.",
     duration: "About four hours",
     participation: "Booked artisan workshop",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Compare the line on paper with the space it has to occupy on a hand.",
     humanReturn:
       "Take a jewellery idea from a drawing to a wax form at the Kapal workshop.",
     evidence:
@@ -858,7 +865,8 @@ const drafts = [
       "Book a participant place. Ask about access arrangements if needed and wear something you can risk staining.",
     duration: "Allow about two hours including preparation",
     participation: "Reserved ink-mixing session",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Let one swatch dry before adding more ink. Ask how the same colour looks on a different paper.",
     humanReturn: "Mix a colour for writing at Kakimori’s Inkstand.",
     evidence:
       "The linked public sources describe the format and access. EA has not visited or verified the experience on site.",
@@ -903,7 +911,8 @@ const drafts = [
       "Select the Melbourne beginner session and confirm age, swimming and equipment requirements.",
     duration: "About 90 minutes",
     participation: "Guided beginner surf lesson",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Notice how waiting a beat changes the moment you put weight on the board.",
     humanReturn:
       "Practise catching a first wave at a surf lagoon in Melbourne.",
     evidence:
@@ -948,7 +957,8 @@ const drafts = [
     responsibility: "Check opening conditions and stay on designated paths.",
     duration: "At your own pace",
     participation: "Independent wetland walk",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Pause between two ponds. Look for what changes where the path rises out of wet ground.",
     humanReturn:
       "Follow the paths and ponds of Kigali’s Nyandungu wetland park.",
     evidence:
@@ -999,7 +1009,8 @@ const drafts = [
       "Check the Collingwood calendar, age and swimwear rules. Ask about accessible facilities before booking.",
     duration: "Two hours including changing",
     participation: "Booked bathhouse session",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "Leave time between one room and the next. Notice what the pause adds to the bathing session.",
     humanReturn: "Take an unhurried bathhouse session in Collingwood.",
     evidence:
       "The linked public sources describe the format and access. EA has not visited or verified the experience on site.",
@@ -1045,7 +1056,7 @@ const drafts = [
       "Read the age and admission rules for your chosen performance and follow the club’s recording policy.",
     duration: "Check the performance listing",
     participation: "Ticketed live jazz",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift: "Listen for what the drummer does when the soloist falls quiet.",
     humanReturn:
       "Choose a Main Club performance and spend the evening listening in Soho.",
     evidence:
@@ -1091,7 +1102,7 @@ const drafts = [
       "Check the listing for the precise format and length of the session.",
     duration: "Varies by programme",
     participation: "Booked group listening session",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift: "Follow one instrument across the gap between two tracks.",
     humanReturn:
       "Give an album your attention in a room designed for listening.",
     evidence:
@@ -1142,7 +1153,8 @@ const drafts = [
       "Confirm the current booking method, show date and arrival time directly with the club.",
     duration: "Evening. Doors at 20:30, music from 21:30. Check your date.",
     participation: "Reserved live jazz",
-    shift: "Pay attention to the detail you would otherwise pass by.",
+    shift:
+      "From your table in Galata, listen for a phrase that travels from one player to another.",
     humanReturn: "Hear a live jazz set from a shared table in Galata.",
     evidence:
       "The linked public sources describe the format and access. EA has not visited or verified the experience on site.",

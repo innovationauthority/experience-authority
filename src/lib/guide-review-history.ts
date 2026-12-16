@@ -1484,7 +1484,27 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
           note: "Separate one-way tickets, JR Pass exclusion, open car and station/wheelchair constraints.",
         },
       ],
-    }
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-22",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://www.sagano-kanko.co.jp/en/train-info/",
+      "sources": [
+        {
+          "title": "Sagano Scenic Railway: train information",
+          "url": "https://www.sagano-kanko.co.jp/en/train-info/",
+          "note": "Route, running times and date-specific operations."
+        },
+        {
+          "title": "Sagano Scenic Railway: FAQ",
+          "url": "https://www.sagano-kanko.co.jp/en/faq/",
+          "note": "Separate one-way tickets, JR Pass exclusion, open car and station/wheelchair constraints."
+        }
+      ]
+    },
   ],
   "climb-a-buenos-aires-building-written-like-a-poem": [
     {
@@ -1600,7 +1620,32 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
           note: "Official visitor guidance explicitly states that the City Circle tram is not wheelchair accessible.",
         },
       ],
-    }
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-22",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://transport.vic.gov.au/route/timetable/15834",
+      "sources": [
+        {
+          "title": "Transport Victoria: 35 City Circle timetable",
+          "url": "https://transport.vic.gov.au/route/timetable/15834",
+          "note": "Current official Route 35 identity, timetable and service checking. Direct automated request blocked."
+        },
+        {
+          "title": "Visit Melbourne: getting around",
+          "url": "https://www.visitmelbourne.com/Regions/Melbourne/practical-information/Getting-around.aspx",
+          "note": "Official Victoria tourism description of the free clockwise W-Class service and commentary. Publicly indexed source checked."
+        },
+        {
+          "title": "Visit Victoria: public transport",
+          "url": "https://www.visitvictoria.com/practical-information/getting-here-and-around/public-transport",
+          "note": "Official visitor guidance explicitly states that the City Circle tram is not wheelchair accessible."
+        }
+      ]
+    },
   ],
   "look-out-from-inside-romes-city-wall": [
     {
@@ -1747,7 +1792,32 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
           note: "Continuing rockfall-related closures on the longer walk. The suggested outing is deliberately limited to Tamarama.",
         },
       ],
-    }
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_observation",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-22",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://www.waverley.nsw.gov.au/recreation/parks_and_reserves/hunter_park",
+      "sources": [
+        {
+          "title": "Waverley Council: Hunter Park",
+          "url": "https://www.waverley.nsw.gov.au/recreation/parks_and_reserves/hunter_park",
+          "note": "Official South Bondi location and public coastal-path approach, separate from pool admission."
+        },
+        {
+          "title": "Waverley Council: North Bronte cliff remediation",
+          "url": "https://haveyoursay.waverley.nsw.gov.au/nth-bronte-cliff-remediation",
+          "note": "Continuing rockfall-related closures on the longer walk. The suggested outing is deliberately limited to Tamarama."
+        },
+        {
+          "title": "Waverley Council: Tamarama Park",
+          "url": "https://www.waverley.nsw.gov.au/recreation/parks_and_reserves/tamarama_park",
+          "note": "Coastal walk destination and facilities above Tamarama Beach. On-site barriers and current notices take precedence."
+        }
+      ]
+    },
   ],
   "step-off-madrids-timetable-at-chamberi": [
     {
@@ -1769,7 +1839,27 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
           note: "Official reservation route and distinction from the network's other visitable museums.",
         },
       ],
-    }
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-22",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://museosmetromadrid.es/estacion-de-chamberi_0/",
+      "sources": [
+        {
+          "title": "Museos Metro Madrid: Estación de Chamberí",
+          "url": "https://museosmetromadrid.es/estacion-de-chamberi_0/",
+          "note": "History, free reserved guided visit, approximate duration, opening pattern and reduced-mobility statement."
+        },
+        {
+          "title": "Museos Metro Madrid: public heritage spaces",
+          "url": "https://museosmetromadrid.es/",
+          "note": "Official reservation route and distinction from the network's other visitable museums."
+        }
+      ]
+    },
   ],
   "give-kyoto-an-ordinary-bathhouse-evening": [
     {
@@ -1827,6 +1917,26 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
       "requiresSpecialPermission": false,
       "checkedOn": "2026-10-07",
       "reviewBy": "2026-11-10",
+      "accessUrl": "https://www.bacchanalwine.com/music",
+      "sources": [
+        {
+          "title": "Bacchanal: music programme",
+          "url": "https://www.bacchanalwine.com/music",
+          "note": "Venue's changing music calendar. Confirm the current set before travelling."
+        },
+        {
+          "title": "Bacchanal: visitor FAQ",
+          "url": "https://www.bacchanalwine.com/faq",
+          "note": "Strict 21-plus entry, accepted ID, first-come seating, weather alternatives and non-alcoholic options."
+        }
+      ]
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-05",
+      "reviewBy": "2026-11-24",
       "accessUrl": "https://www.bacchanalwine.com/music",
       "sources": [
         {
@@ -1925,6 +2035,26 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
       "requiresSpecialPermission": false,
       "checkedOn": "2026-10-14",
       "reviewBy": "2026-11-10",
+      "accessUrl": "https://www.tempelhoferfeld.de/en/service-infos/plan-your-visit/",
+      "sources": [
+        {
+          "title": "Tempelhofer Feld: plan your visit",
+          "url": "https://www.tempelhoferfeld.de/en/service-infos/plan-your-visit/",
+          "note": "Public entrances, free admission, seasonal hours and protected areas."
+        },
+        {
+          "title": "Tempelhofer Feld: sports",
+          "url": "https://www.tempelhoferfeld.de/en/discoveries-experiences/sports/",
+          "note": "Paved cycling space, slower users' priority and a separately operated rental."
+        }
+      ]
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-05",
+      "reviewBy": "2026-12-03",
       "accessUrl": "https://www.tempelhoferfeld.de/en/service-infos/plan-your-visit/",
       "sources": [
         {
@@ -2288,7 +2418,32 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
           "note": "Official event conditions and age restrictions read. Embedded error and anti-abuse messages do not establish a completed booking or remaining seats."
         }
       ]
-    }
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-04",
+      "reviewBy": "2026-11-30",
+      "accessUrl": "https://www.labombadetiempo.com/",
+      "sources": [
+        {
+          "title": "La Bomba de Tiempo: current dates",
+          "url": "https://www.labombadetiempo.com/",
+          "note": "Ensemble calendar lists November Lunes Bomba events at Ciudad Cultural Konex."
+        },
+        {
+          "title": "La Bomba de Tiempo: Lunes Bomba",
+          "url": "https://www.labombadetiempo.com/lunes-bomba/",
+          "note": "Standing format, seasonal room arrangements and the venue address."
+        },
+        {
+          "title": "Tickets Konex: La Bomba de Tiempo",
+          "url": "https://entradas.cckonex.org/event/la-bomba-de-tiempo-2026",
+          "note": "Authorised ticket source for the 2026 Konex performances."
+        }
+      ]
+    },
   ],
   "read-athens-through-a-building-and-its-park": [
     {
@@ -2445,7 +2600,32 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
           "note": "Rental provider and practical distinctions between public skating and lessons."
         }
       ]
-    }
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-04",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.jaapeden.nl/praktische-informatie/openingstijden/",
+      "sources": [
+        {
+          "title": "Jaap Eden: season and public opening times",
+          "url": "https://www.jaapeden.nl/praktische-informatie/openingstijden/",
+          "note": "Public timetable lists outdoor sessions and the winter programme."
+        },
+        {
+          "title": "Jaap Eden: rink rules",
+          "url": "https://www.jaapeden.nl/praktische-informatie/huisregels/",
+          "note": "Rink rules explain mandatory gloves, skating direction and use of protective equipment."
+        },
+        {
+          "title": "Jaap Eden: frequently asked questions",
+          "url": "https://www.jaapeden.nl/praktische-informatie/veelgesteldevragen/",
+          "note": "Operator FAQ covers equipment hire and practical questions."
+        }
+      ]
+    },
   ],
   "follow-the-forest-water-to-balcoes": [
     {
@@ -2637,7 +2817,27 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
           "note": "Advance booking, weather, bike fit and distinction between tour and rental addresses."
         }
       ]
-    }
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-04",
+      "reviewBy": "2026-11-25",
+      "accessUrl": "https://cyclevancouver.com/bike-tours/the-grand-tour/",
+      "sources": [
+        {
+          "title": "Cycle City: Vancouver Grand Tour",
+          "url": "https://cyclevancouver.com/bike-tours/the-grand-tour/",
+          "note": "Cycle City lists the guided Grand Tour, 20 km route, five-hour duration and Hornby Street departure."
+        },
+        {
+          "title": "Cycle City: visitor questions",
+          "url": "https://cyclevancouver.com/about/faqs/",
+          "note": "Operator advice on riders, rental gear and tour logistics."
+        }
+      ]
+    },
   ],
   "see-table-mountain-from-a-kayak": [
     {
@@ -2792,7 +2992,27 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
           "note": "Technique, English, age, duration, group size, included firing and collection delay."
         }
       ]
-    }
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-04",
+      "reviewBy": "2026-12-19",
+      "accessUrl": "https://www.puraceramica.pt/en/whats-on.html",
+      "sources": [
+        {
+          "title": "PURACERÂMICA: current workshop calendar",
+          "url": "https://www.puraceramica.pt/en/whats-on.html",
+          "note": "Studio calendar lists specific Handbuilding dates in November and December."
+        },
+        {
+          "title": "PURACERÂMICA: handbuilding",
+          "url": "https://www.puraceramica.pt/en/handbuilding-workshop.html",
+          "note": "The studio describes the beginner handbuilding class, materials and collection."
+        }
+      ]
+    },
   ],
   "learn-to-read-the-water-before-standing": [
     {
@@ -2940,7 +3160,27 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
           "note": "Official connection to the khon performance offer. Confirm validity before relying on inclusion."
         }
       ]
-    }
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-04",
+      "reviewBy": "2026-12-03",
+      "accessUrl": "https://www.royalgrandpalace.th/en/attraction/khon",
+      "sources": [
+        {
+          "title": "Sala Chalermkrung: visitor performance",
+          "url": "https://salachalermkrung.com/?c=news&cid=90&m=detail",
+          "note": "The theatre describes the staged Khon programme and the performance format."
+        },
+        {
+          "title": "The Grand Palace: Khon visitor information",
+          "url": "https://www.royalgrandpalace.th/en/attraction/khon",
+          "note": "The Grand Palace confirms weekday 25-minute performances and a theatre-only ticket option."
+        }
+      ]
+    },
   ],
   "hear-the-band-without-a-screen-between-you": [
     {
@@ -3069,6 +3309,2945 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
         }
       ]
     }
+  ],
+  "leave-room-for-dublins-next-tune": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-07",
+      "reviewBy": "2026-11-15",
+      "accessUrl": "https://www.cobblestonepub.ie/irish-traditional-music-sessions",
+      "sources": [
+        {
+          "title": "The Cobblestone: traditional music sessions",
+          "url": "https://www.cobblestonepub.ie/irish-traditional-music-sessions",
+          "note": "Public front-bar schedule, musicians' space, listening and photography rules."
+        },
+        {
+          "title": "The Cobblestone: visitor information",
+          "url": "https://www.cobblestonepub.ie/",
+          "note": "No ordinary reservations, no food and under-18 departure rule."
+        },
+        {
+          "title": "Visit Dublin: The Cobblestone",
+          "url": "https://www.visitdublin.com/cobblestone",
+          "note": "Official tourism context, not validation of a future session's line-up."
+        }
+      ]
+    },
+  ],
+  "read-montreal-between-the-canal-locks": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-11-15",
+      "accessUrl": "https://www.parcs.canada.ca/lhn-nhs/qc/canallachine/activ/sentiers-trails",
+      "sources": [
+        {
+          "title": "Parks Canada: Lachine Canal trails",
+          "url": "https://www.parcs.canada.ca/lhn-nhs/qc/canallachine/activ/sentiers-trails",
+          "note": "Path length, cycling use and 15 April to 15 November maintenance."
+        },
+        {
+          "title": "Parks Canada: current canal works",
+          "url": "https://parcs.canada.ca/lhn-nhs/qc/canallachine/visit/infrastructure/travaux-works",
+          "note": "October 2026 Des Seigneurs bridge closure, signed alternatives and CN-Wellington restrictions."
+        },
+        {
+          "title": "Parks Canada: visitor safety",
+          "url": "https://parcs.canada.ca/lhn-nhs/qc/canallachine/securite-safety",
+          "note": "Official preparation and safe use of the canal corridor."
+        }
+      ]
+    },
+  ],
+  "let-the-caller-start-the-dance": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-11-20",
+      "accessUrl": "https://www.myceilidh.co.uk/hotscotchceilidhtickets",
+      "sources": [
+        {
+          "title": "HotScotch Ceilidh Band: tickets for public ceilidhs",
+          "url": "https://www.myceilidh.co.uk/hotscotchceilidhtickets",
+          "note": "First-party list of public 2026 ceilidh dates, Edinburgh-area venues and direct ticket routes. Dates and terms can change."
+        },
+        {
+          "title": "Ghillie Dhu: what's on",
+          "url": "https://ghillie-dhu.co.uk/whats-on/",
+          "note": "Current venue calendar with a separate Burly Ceilidh Club listing and public event details."
+        }
+      ]
+    },
+  ],
+  "give-sand-the-shape-of-a-tin-bowl": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-14",
+      "reviewBy": "2026-12-10",
+      "accessUrl": "https://www.nousaku.co.jp/en/factory/workshop/",
+      "sources": [
+        {
+          "title": "Nousaku: sand-casting workshops",
+          "url": "https://www.nousaku.co.jp/en/factory/workshop/",
+          "note": "Ninety-minute format, objects, time slots, guardian condition and safety instructions."
+        },
+        {
+          "title": "Nousaku: visitor factory",
+          "url": "https://www.nousaku.co.jp/en/factory/",
+          "note": "Advance reservations and the distinction between factory tours and workshops."
+        },
+        {
+          "title": "Nousaku: company history",
+          "url": "https://www.nousaku.co.jp/en/about/",
+          "note": "The producer's account of its Takaoka metalworking history, not independent craft certification."
+        }
+      ]
+    },
+  ],
+  "let-the-ice-change-a-penang-spoonful": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-14",
+      "reviewBy": "2026-12-10",
+      "accessUrl": "https://chendul.my/locate-us/",
+      "sources": [
+        {
+          "title": "Penang Chendul: original location",
+          "url": "https://chendul.my/locate-us/",
+          "note": "Current operator address and hours. Other branches are separately listed."
+        },
+        {
+          "title": "Penang Chendul: food",
+          "url": "https://chendul.my/our-food/",
+          "note": "The original chendul is listed. Marketing and customer testimonials are not used as quality evidence."
+        },
+        {
+          "title": "JKKN: cendol cultural entry",
+          "url": "https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/867",
+          "note": "Government cultural context and regional ingredients. Its history references the operator's own account."
+        }
+      ]
+    },
+  ],
+  "read-the-cellar-before-tasting-jerez": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-14",
+      "reviewBy": "2026-12-10",
+      "accessUrl": "https://www.tiopepe.com/en/experiences/tio-pepe-experience",
+      "sources": [
+        {
+          "title": "Tío Pepe: basic experience",
+          "url": "https://www.tiopepe.com/en/experiences/tio-pepe-experience",
+          "note": "Current ninety-minute format, two-wine tasting and date-dependent language choices."
+        },
+        {
+          "title": "Sherry regulatory council: Bodegas Tío Pepe",
+          "url": "https://www.sherry.wine/sherry-wine/bodegas/bodegas-tio-pepe",
+          "note": "Local bodega context and address. It is not an independent tasting review."
+        }
+      ]
+    },
+  ],
+  "let-the-dog-read-the-forest": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://karlictartufi.hr/en/lov-na-tartufe/",
+      "sources": [
+        {
+          "title": "Karlić Tartufi: truffle hunting experience",
+          "url": "https://karlictartufi.hr/en/lov-na-tartufe/",
+          "note": "First-party public tour, tasting, year-round offering and booking route. The exact date, duration, route and inclusions require confirmation."
+        },
+        {
+          "title": "Karlić Tartufi: family and truffle work",
+          "url": "https://karlictartufi.hr/en/o-nama/",
+          "note": "The family's own account of its work near Buzet and photographs of handlers and dogs. Historical and welfare claims are not independently verified."
+        }
+      ]
+    },
+  ],
+  "play-the-wall-in-biarritz": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.destination-biarritz.fr/en/activite/biarritz-athletic-club-pelote-basque/",
+      "sources": [
+        {
+          "title": "Biarritz Athletic Club: Basque pelota initiation",
+          "url": "https://cestabiarritz.fr/en/pelote-basque-initiation/",
+          "note": "Current first-party description of the beginner session, three forms of pelota, 90-minute duration, minimum age and all-year operation."
+        },
+        {
+          "title": "Destination Biarritz: Biarritz Athletic Club Pelote Basque",
+          "url": "https://www.destination-biarritz.fr/en/activite/biarritz-athletic-club-pelote-basque/",
+          "note": "Official destination listing with visitor format, covered fronton, languages, minimum age, indicative price and an external public online booking link."
+        }
+      ]
+    },
+  ],
+  "spend-the-night-in-a-temple-town": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://koyasan-shukubo.net/en/static/shukubo_instantly_reservation",
+      "sources": [
+        {
+          "title": "Koyasan Shukubo Association: instantly bookable temple stays",
+          "url": "https://koyasan-shukubo.net/en/static/shukubo_instantly_reservation",
+          "note": "Current official list of six temple lodgings with instant booking and live price and availability checks, clearly separated from the request service."
+        },
+        {
+          "title": "Koyasan Shukubo Association: Koyasan and its lodging temples",
+          "url": "https://eng-shukubo.net/shukubo/",
+          "note": "Official association list confirming the network of temples that offer overnight lodging to guests. It does not establish the current contents of an individual plan."
+        },
+        {
+          "title": "Koyasan Shukubo Association: about Koyasan",
+          "url": "https://eng-shukubo.net/about/index.html",
+          "note": "Official place context describing Koyasan as an active monastic centre and Shingon headquarters. It is institutional context, not an independent visitor review."
+        }
+      ]
+    },
+  ],
+  "colour-before-cloth": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.ockpoptok.com/classes/natural-dyeing/",
+      "sources": [
+        {
+          "title": "Ock Pop Tok: natural dyeing",
+          "url": "https://www.ockpoptok.com/classes/natural-dyeing/",
+          "note": "Class content, materials, session length and confirmation process."
+        },
+        {
+          "title": "Ock Pop Tok: classes",
+          "url": "https://www.ockpoptok.com/classes/",
+          "note": "Public teaching programme and the provider’s description of its teachers and textile focus."
+        }
+      ]
+    },
+  ],
+  "cut-the-first-piece-of-a-pattern": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.palais-de-fes.com/artisan-masterclass",
+      "sources": [
+        {
+          "title": "Palais de Fès: Artisan Masterclass from Clay to Mosaic",
+          "url": "https://www.palais-de-fes.com/artisan-masterclass",
+          "note": "First-party description of the two-hour visitor programme, group size, price, activities and public booking route. It is not an independent assessment."
+        },
+        {
+          "title": "Moroccan National Tourist Office: traditional craftsmanship",
+          "url": "https://www.visitmorocco.com/en/discover-morocco/traditional-craftsmanship-revisited",
+          "note": "Official destination context identifying Fez with zellige and placing the tilework within Moroccan architecture and craft. It is not access evidence for the class."
+        }
+      ]
+    },
+  ],
+  "the-fish-behind-the-islands": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.museumnord.no/en/our-venues/skrei/",
+      "sources": [
+        {
+          "title": "Museum Nord: SKREI museum, aquarium and gallery",
+          "url": "https://www.museumnord.no/en/our-venues/skrei/",
+          "note": "Current public visitor page for The Otolith, the other SKREI arenas, opening hours, address, ticket route and transport information."
+        },
+        {
+          "title": "Visit Lofoten: Fishing in Lofoten",
+          "url": "https://visitlofoten.com/en/topic/fishing-in-lofoten/",
+          "note": "Destination context for the winter skrei fishery and for museums as a land-based way to understand its role. It does not review the SKREI exhibition."
+        }
+      ]
+    },
+  ],
+  "spend-an-hour-between-the-hot-rooms": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://deptmapp.shinsegae.com/store/entertainment/centum-spaland.do",
+      "sources": [
+        {
+          "title": "Shinsegae Centum City: Spa Land",
+          "url": "https://deptmapp.shinsegae.com/store/entertainment/centum-spaland.do",
+          "note": "Official venue page with current hours, admission prices, four-hour use limit, age conditions and practical rules. Details can change."
+        },
+        {
+          "title": "Visit Busan: Spa Land Centum City",
+          "url": "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000303011001000&uc_seq=1753",
+          "note": "Official destination listing with location, transport, public access and accessibility information. It is not an independent quality or safety review."
+        }
+      ]
+    },
+  ],
+  "kimchi-before-the-jar": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.kimchikan.com/en",
+      "sources": [
+        {
+          "title": "Museum Kimchikan: official English site",
+          "url": "https://www.kimchikan.com/en",
+          "note": "Official route to the museum's current visitor information and experience programme. Availability and reservation conditions must be confirmed here before travel."
+        },
+        {
+          "title": "VisitKorea: Museum Kimchikan visitor programme",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=189628",
+          "note": "National tourism context for the museum, its interpretation floors and documented kimchi-making programme. The page says its practical details may have changed."
+        },
+        {
+          "title": "UNESCO: Kimjang, making and sharing kimchi",
+          "url": "https://ich.unesco.org/en/decisions/8.COM/8.23",
+          "note": "Practice-level context for kimjang as shared cultural knowledge. It does not establish current museum access or assess a visitor class."
+        }
+      ]
+    },
+  ],
+  "the-weight-of-the-tower": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://castellscat.cat/en/schedule?a=2026&m=09&p=189",
+      "sources": [
+        {
+          "title": "Coordinadora de Colles Castelleres de Catalunya: public schedule",
+          "url": "https://castellscat.cat/en/schedule?a=2026&m=09&p=189",
+          "note": "Current September 2026 calendar listing public Barcelona performances, including times, locations and participating colles. It remains the visitor’s source for changes or cancellation."
+        },
+        {
+          "title": "UNESCO: Human towers",
+          "url": "https://ich.unesco.org/en/RL/human-towers-00364",
+          "note": "Practice-level context on castells as living intangible heritage transmitted through local groups. It does not validate a particular event or visitor access."
+        }
+      ]
+    },
+  ],
+  "read-a-smoke-sauna-before-the-heat": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-13",
+      "reviewBy": "2026-12-12",
+      "accessUrl": "https://mooska.eu/mooska-farm/",
+      "sources": [
+        {
+          "title": "Mooska Farm: smoke sauna farm walk",
+          "url": "https://mooska.eu/mooska-farm/",
+          "note": "First-party current description of the three-sauna farm walk, approximate duration, prebooking, interpretation themes and smoked-meat tasting."
+        },
+        {
+          "title": "Visit Estonia: Mooska smoke sauna farm tour",
+          "url": "https://visitestonia.com/en/tour-in-mooska-smokesauna-farm-introducing-the%C2%A0heritage-of-the-smoke-sauna-tradition-in-vorumaa%C2%A0with-the%C2%A0degustation-of%C2%A0traditionally%C2%A0smoked%C2%A0meat",
+          "note": "Current destination listing for the public route, approximate duration, advance booking, visitor format and direct provider contact."
+        },
+        {
+          "title": "UNESCO: smoke sauna tradition in Võrumaa",
+          "url": "https://ich.unesco.org/en/RL/smoke-sauna-tradition-in-voromaa-00951",
+          "note": "Heritage context for heating, bathing, construction, meat smoking and transmission in Võrumaa. It is not access or quality evidence for a particular farm visit."
+        }
+      ]
+    },
+  ],
+  "let-the-city-take-its-evening-walk": [
+    {
+      "basis": "public_sources",
+      "scope": "public_observation",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-14",
+      "reviewBy": "2026-12-13",
+      "accessUrl": "https://tirana.al/uploads/files/Strolling-Tirana-A-sustainable-Mobility-Guide-for-Tirana-2021-08.pdf",
+      "sources": [
+        {
+          "title": "Tirana Municipality: Strolling Tirana mobility guide",
+          "url": "https://tirana.al/uploads/files/Strolling-Tirana-A-sustainable-Mobility-Guide-for-Tirana-2021-08.pdf",
+          "note": "Municipal guide documenting pedestrian Embassy Row and its evening use as a xhiro promenade, with a mapped public route through the city."
+        },
+        {
+          "title": "Albanian National Tourism Agency: Tirana",
+          "url": "https://akt.gov.al/en/cities/tirane/",
+          "note": "Current national tourism overview of the capital and its public centre, Blloku and Grand Park context. It does not establish a fixed xhiro route."
+        },
+        {
+          "title": "MDR: Albania's evening xhiro",
+          "url": "https://www.mdr.de/nachrichten/welt/osteuropa/land-leute/albanien-xhiro-spaziergang-tradition-120.html",
+          "note": "Locally reported account of contemporary xhiro in Tirana, including the lakeside path and the credited Ilir Tsouko photograph used by this guide."
+        }
+      ]
+    },
+  ],
+  "taste-the-distance-from-pod-to-bar": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-14",
+      "reviewBy": "2026-12-13",
+      "accessUrl": "https://www.clocontela.com/book-online",
+      "sources": [
+        {
+          "title": "Cloçon Téla: reserve a chocolate-factory visit",
+          "url": "https://www.clocontela.com/book-online",
+          "note": "First-party appointment page publishing a 90-minute factory visit and a current price of 125 STN. The page does not promise a plantation or harvest component."
+        },
+        {
+          "title": "São Tomé and Príncipe Tourism: local ingredients and cacao history",
+          "url": "https://turismo.gov.st/en/pourquoi-sao-tome-et-principe/culture-et-patrimoine/local-ingredients",
+          "note": "National tourism account of cacao's arrival, the roça system, the islands' production history and the enslaved labour behind it."
+        },
+        {
+          "title": "UNESCO World Heritage Centre: the roças of São Tomé and Príncipe",
+          "url": "https://whc.unesco.org/en/tentativelists/6644/",
+          "note": "State-submitted heritage record describing the plantation landscape, cacao and coffee monoculture and the way the system transformed the islands."
+        },
+        {
+          "title": "Wikimedia Commons: cacao pod on São Tomé",
+          "url": "https://commons.wikimedia.org/wiki/File:Cabosse_de_cacao_%C3%A0_S%C3%A3o_Tom%C3%A9_(5).jpg",
+          "note": "CC BY-SA photograph of a freshly opened cacao pod on the island of São Tomé. It does not depict Cloçon Téla, its factory or the current tour."
+        }
+      ]
+    },
+  ],
+  "read-the-ring-before-the-horse-runs": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-15",
+      "reviewBy": "2026-12-14",
+      "accessUrl": "https://alka.hr/en/museum/",
+      "sources": [
+        {
+          "title": "Alka Society: Museum and visitor information",
+          "url": "https://alka.hr/en/museum/",
+          "note": "Current official page publishing the Alka Museum's address and opening pattern. The page also carries unrelated template content, so only the identified museum fields are used."
+        },
+        {
+          "title": "UNESCO: Sinjska Alka, a knights' tournament in Sinj",
+          "url": "https://ich.unesco.org/en/RL/sinjska-alka-a-knights-tournament-in-sinj-00357",
+          "note": "Primary heritage record describing the annual contest, three tilts, local eligibility, material care and community role. It does not publish future visitor access."
+        },
+        {
+          "title": "Wikimedia Commons: Alka horseman",
+          "url": "https://commons.wikimedia.org/wiki/File:Alka_-_Horseman.jpg",
+          "note": "Image record identifying L. Carević's 9 August 2009 photograph and its CC0 public-domain dedication."
+        }
+      ]
+    },
+  ],
+  "read-nubia-before-the-sail-opens": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-15",
+      "reviewBy": "2026-12-14",
+      "accessUrl": "https://egymonuments.gov.eg/en/museums/nubia-museum/",
+      "sources": [
+        {
+          "title": "Egypt Ministry of Tourism and Antiquities: Nubia Museum",
+          "url": "https://egymonuments.gov.eg/en/museums/nubia-museum/",
+          "note": "Current official museum page with public hours, ticket information, collections, visitor rules and the garden's relationship with the Nile and Nubian village form."
+        },
+        {
+          "title": "Experience Egypt: Nubian Culture",
+          "url": "https://www.experienceegypt.eg/en/Attraction-Details/209/nubian-culture",
+          "note": "Official national visitor context locating Nubian communities in Aswan and recommending the museum. The broad hospitality language is not treated as guaranteed access."
+        },
+        {
+          "title": "Wikimedia Commons: Feluccas on the Nile at Aswan",
+          "url": "https://commons.wikimedia.org/wiki/File:Nile_River,_Feluccas,_Aswan,_Egypt.jpg",
+          "note": "Image record identifying Vyacheslav Argenberg's May 2007 Aswan photograph and documenting its Creative Commons Attribution 4.0 licence."
+        }
+      ]
+    },
+  ],
+  "follow-kente-one-strip-at-a-time": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-15",
+      "reviewBy": "2026-12-14",
+      "accessUrl": "https://visitghana.com/bonwire-kente/",
+      "sources": [
+        {
+          "title": "Visit Ghana: Bonwire Kente",
+          "url": "https://visitghana.com/bonwire-kente/",
+          "note": "Current national tourism listing with visitor-centre access, daily hours, contact details and a guided workshop route including an introductory try at spinning, warping and weaving."
+        },
+        {
+          "title": "The Metropolitan Museum of Art: Royal man's kente",
+          "url": "https://www.metmuseum.org/art/collection/search/894795",
+          "note": "Museum object research explaining Asante kente's narrow-band loom construction, joined strips, material history, prestige and the skill required to make a complete cloth."
+        },
+        {
+          "title": "Wikimedia Commons: Bonwire man weaving",
+          "url": "https://commons.wikimedia.org/wiki/File:Bonwire_man_weaving.jpg",
+          "note": "Image record identifying Sadads' 2019 photograph of traditional weaving in Bonwire and documenting its Creative Commons Attribution-ShareAlike 4.0 licence."
+        }
+      ]
+    },
+  ],
+  "see-lunch-built-from-fire-stone-and-leaves": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-15",
+      "reviewBy": "2026-12-14",
+      "accessUrl": "https://www.samoa.travel/plan-book/activities/samoa-cultural-village",
+      "sources": [
+        {
+          "title": "Samoa Tourism Authority: Samoa Cultural Village",
+          "url": "https://www.samoa.travel/plan-book/activities/samoa-cultural-village",
+          "note": "Current official listing with location, public hours, prices and umu preparation among the Cultural Village demonstrations."
+        },
+        {
+          "title": "Samoa Tourism Authority: Samoa food guide",
+          "url": "https://www.samoa.travel/experience/foodies/",
+          "note": "Official food context explaining umu stages and stating that the Cultural Village programme serves umu-cooked lunch."
+        },
+        {
+          "title": "Samoa Tourism Authority: Apia",
+          "url": "https://www.samoa.travel/discover/the-islands-of-samoa/upolu-island/apia/",
+          "note": "Official capital guide locating the Cultural Village on Beach Road and independently describing the meal from its stone oven."
+        }
+      ]
+    },
+  ],
+  "let-the-band-open-the-dance-floor": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-15",
+      "reviewBy": "2026-12-14",
+      "accessUrl": "https://bayouvermiliondistrict.org/events/map/",
+      "sources": [
+        {
+          "title": "Vermilionville: events calendar",
+          "url": "https://bayouvermiliondistrict.org/events/map/",
+          "note": "Current first-party calendar listing named Bal du Dimanche dates, performers, times and the possibility of pre-emption."
+        },
+        {
+          "title": "Lafayette Travel: a two-stepping good time",
+          "url": "https://www.lafayettetravel.com/plan/trip-ideas-itineraries/two-stepping-good-time/",
+          "note": "Official destination guidance on local dance venues and beginner two-step context. It does not guarantee instruction at Vermilionville."
+        },
+        {
+          "title": "Lafayette Travel: Vermilionville",
+          "url": "https://www.lafayettetravel.com/listing/vermilionville-living-history-museum-%26-folklife-park/1393/",
+          "note": "Official venue listing and exact source for the dance photograph. Individual people, date and photographer are not named."
+        }
+      ]
+    },
+  ],
+  "follow-a-sheet-back-to-the-mulberry-branch": [
+    {
+      "basis": "public_sources",
+      "scope": "public_observation",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-15",
+      "reviewBy": "2026-12-14",
+      "accessUrl": "https://uzbekistan.travel/en/o/konigil-village-and-meros-paper-mill/",
+      "sources": [
+        {
+          "title": "Uzbekistan Travel: Konigil village and Meros paper mill",
+          "url": "https://uzbekistan.travel/en/o/konigil-village-and-meros-paper-mill/",
+          "note": "Current national tourism guide describing the mill, its location near Samarkand, manual natural-material process, factory excursions and visitor-facing demonstration."
+        },
+        {
+          "title": "Government directorate: Konigil Meros paper mill",
+          "url": "https://www.dkm.gov.uz/en-US/bumaznaa-fabrika-konigil-meros-samarkand",
+          "note": "Government project page with a 2025 gallery stating that the mill operates, production remains manual and visitors can observe the process during continuing site preparation."
+        },
+        {
+          "title": "Wikimedia Commons: Mulberry bark preparation at Meros",
+          "url": "https://commons.wikimedia.org/wiki/File:084_Mol%C3%AD_paperer_Meros_(Konigil,_Samarcanda),_pelant_les_escorces_de_morera.jpg",
+          "note": "Image record identifying Enric's 2018 photograph at the Meros paper mill and documenting its Creative Commons Attribution-ShareAlike 4.0 licence."
+        }
+      ]
+    },
+  ],
+  "cross-to-wards-island-and-let-toronto-recede": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-14",
+      "accessUrl": "https://www.toronto.ca/explore-enjoy/toronto-island-ferries/ferry-routes-schedules/",
+      "sources": [
+        {
+          "title": "City of Toronto: ferry routes and current schedules",
+          "url": "https://www.toronto.ca/explore-enjoy/toronto-island-ferries/ferry-routes-schedules/",
+          "note": "Winter schedule from 14 October, Ward's Island departures and changeable service."
+        },
+        {
+          "title": "City of Toronto: getting around the islands",
+          "url": "https://www.toronto.ca/explore-enjoy/toronto-island-ferries/getting-around/",
+          "note": "Public paths, indicative walking distances, seasonal facilities and Bike Share restrictions."
+        }
+      ]
+    },
+  ],
+  "bread-from-the-tonir": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://tsaghkunk.am/glkhatun/",
+      "sources": [
+        {
+          "title": "Tsaghkunk: Glkhatun and lavash making",
+          "url": "https://tsaghkunk.am/glkhatun/",
+          "note": "Operator description of Anna and Gohar, the baking sequence and guest participation. Archaeological and spiritual claims are not independently verified or repeated as fact."
+        },
+        {
+          "title": "Tsaghkunk: the wider experience and reservations",
+          "url": "https://tsaghkunk.am/",
+          "note": "First-party description connects Glkhatun baking and tastings with a restaurant set menu. A general table reservation is not proof of a confirmed baking session."
+        }
+      ]
+    },
+  ],
+  "the-vineyard-at-the-table": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.pfarrplatz.at/en/",
+      "sources": [
+        {
+          "title": "Mayer am Pfarrplatz: public offer",
+          "url": "https://www.pfarrplatz.at/en/",
+          "note": "Venue location, public dining, current menu and reservation route."
+        },
+        {
+          "title": "Mayer am Pfarrplatz: the Heurige",
+          "url": "https://www.pfarrplatz.at/en/the-heurige/",
+          "note": "The venue’s own account of its wine-tavern history and food/music offer. Promotional claims are not treated as EA findings."
+        }
+      ]
+    },
+  ],
+  "the-tide-brings-the-horses": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.navigomuseum.be/en/shrimp-fishers-on-horseback",
+      "sources": [
+        {
+          "title": "NAVIGO Fisheries Museum: shrimp fishers on horseback",
+          "url": "https://www.navigomuseum.be/en/shrimp-fishers-on-horseback",
+          "note": "Current heritage-holder page explaining public demonstrations, seasonal limits, tide dependence and the route to the current calendar. Individual outings can change."
+        },
+        {
+          "title": "UNESCO: shrimp fishing on horseback in Oostduinkerke",
+          "url": "https://ich.unesco.org/en/RL/shrimp-fishing-on-horseback-in-oostduinkerke-00673",
+          "note": "Practice-level context on the knowledge, families and community connected to the craft. It does not provide a current viewing schedule."
+        },
+        {
+          "title": "Visit Flanders: immaterial cultural heritage",
+          "url": "https://www.visitflanders.com/en/stories/flanders-immaterial-cultural-heritage-always-impressive",
+          "note": "Official regional context and the original source for Dirk van Hove’s photograph. It is not an EA review or the current event calendar."
+        }
+      ]
+    },
+  ],
+  "when-the-sap-starts-to-run": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://tourismeoutaouais.com/en/blog/sugar-shack-maple",
+      "sources": [
+        {
+          "title": "Tourisme Outaouais: 2026 sugar-shack guide",
+          "url": "https://tourismeoutaouais.com/en/blog/sugar-shack-maple",
+          "note": "Regional tourism authority guide updated in March 2026 with public venues, dates, prices and reservation notes. The published season has ended and future dates require a fresh check."
+        },
+        {
+          "title": "Bonjour Québec: sugar-shack introduction",
+          "url": "https://www.bonjourquebec.com/en/to-see-and-do/delicious-discoveries/sugar-shacks",
+          "note": "Official provincial destination context for the seasonal sugar-shack experience. It does not validate an individual Outaouais venue or future opening date."
+        }
+      ]
+    },
+  ],
+  "when-the-sky-moves-as-one": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.vadehavscentret.dk/en/tours-and-activities/black-sun/",
+      "sources": [
+        {
+          "title": "Wadden Sea Centre: Black Sun tours",
+          "url": "https://www.vadehavscentret.dk/en/tours-and-activities/black-sun/",
+          "note": "Current public programme with dated guided tours, booking routes and an explicit no-guarantee boundary for a changing natural phenomenon."
+        },
+        {
+          "title": "National Park Vadehavet: Black Sun",
+          "url": "https://eng.nationalparkvadehavet.dk/experience-the-wadden-sea/animal-and-bird-life/black-sun",
+          "note": "Official national-park context on the birds, marsh habitat, seasons, changing roosts and conduct that reduces disturbance. It is not a tour review."
+        }
+      ]
+    },
+  ],
+  "walk-where-the-sea-was": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://waddenvereniging.nl/ontdekken/agenda/",
+      "sources": [
+        {
+          "title": "Waddenvereniging: current activities calendar",
+          "url": "https://waddenvereniging.nl/ontdekken/agenda/",
+          "note": "Dated public excursions with locations, times and links to details and booking. Each listing remains authoritative for current availability and requirements."
+        },
+        {
+          "title": "Visit Wadden: mudflat walking",
+          "url": "https://www.visitwadden.nl/en/visit/wadlopen",
+          "note": "Regional destination guidance on qualified guides, wildlife respect and organisations offering mudflat walks. It does not assess an individual excursion for EA."
+        },
+        {
+          "title": "Netherlands Enterprise Agency: mudflat walking permit",
+          "url": "https://business.gov.nl/regulations/mud-flat-walking-permit/",
+          "note": "Official government guidance confirming the Dutch permit framework for organised, guided and solo mudflat walking. It does not replace the organiser’s route and safety instructions."
+        }
+      ]
+    },
+  ],
+  "begin-with-rice-not-the-bottle": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://thesoolcompany.com/",
+      "sources": [
+        {
+          "title": "The Sool Company: public Seoul experiences",
+          "url": "https://thesoolcompany.com/",
+          "note": "Current public offer lists a 2.5-hour hands-on makgeolli brewing class and links to its reservation route."
+        },
+        {
+          "title": "KOREA magazine: Korean alcohol, April 2025",
+          "url": "https://www.korean-culture.org/eng/webzine/202504/sub02.html",
+          "note": "Ministry-published interview with Julia Mellor and a dated account of a Sool Company class. Used for context and process, not as current availability evidence."
+        }
+      ]
+    },
+  ],
+  "the-pour-before-the-glass": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-12",
+      "reviewBy": "2026-12-11",
+      "accessUrl": "https://www.sidratrabanco.com/sidra-turismo",
+      "sources": [
+        {
+          "title": "Sidra Trabanco: cider tourism visits",
+          "url": "https://www.sidratrabanco.com/sidra-turismo",
+          "note": "Current operator page for the Orígenes visit, advance booking, listed schedule, language note, route, pouring introduction and tasting. Availability can change."
+        },
+        {
+          "title": "Turismo Asturias: Llagar Sidra Trabanco",
+          "url": "https://www.turismoasturias.es/en/descubre/gastronomia/llagares/llagar-sidra-trabanco",
+          "note": "Official regional listing that identifies Trabanco as a visitable cider maker and outlines the visitor route. It is not an independent quality review."
+        },
+        {
+          "title": "UNESCO: Asturian cider culture",
+          "url": "https://ich.unesco.org/en/RL/asturian-cider-culture-01959",
+          "note": "Practice-level context for cider making, pouring, tasting, social spaces and the rural landscape. It does not validate Trabanco or a particular tour."
+        }
+      ]
+    },
+  ],
+  "build-hudut-from-the-coconut-outward": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.palmentogrove.com/",
+      "sources": [
+        {
+          "title": "Palmento Grove: cultural and culinary programmes",
+          "url": "https://www.palmentogrove.com/",
+          "note": "Current family-run Hopkins programme page naming the team and a hands-on Garifuna cooking class."
+        },
+        {
+          "title": "Travel Belize: a Garifuna cultural experience",
+          "url": "https://www.travelbelize.org/blog/garifuna-cultural-experience/",
+          "note": "Official destination context for the hudut sequence in Hopkins and the exact photograph source."
+        }
+      ]
+    },
+  ],
+  "let-the-room-introduce-mindelo": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://lemetalo.cv/",
+      "sources": [
+        {
+          "title": "Le Metalo Mindelo",
+          "url": "https://lemetalo.cv/",
+          "note": "Current direct venue site with location, opening pattern, live-music positioning and the exact performance photograph."
+        },
+        {
+          "title": "Cabo Verde Tourism: Onda Morna Restaurante",
+          "url": "https://www.turismo.cv/pt_PT/tms/restauration/onda-morna-restaurante-919?default_island=1",
+          "note": "Official tourism-registry context for Mindelo's public music-and-hospitality landscape. It is not evidence for Le Metalo's nightly programme."
+        }
+      ]
+    },
+  ],
+  "read-prague-through-a-movement": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.sokol.eu/aktualita/komentovane-prohlidky-tyrsova-domu-pokracuji-i-v-roce-2026",
+      "sources": [
+        {
+          "title": "Czech Sokol: Tyrš House tours in 2026",
+          "url": "https://www.sokol.eu/aktualita/komentovane-prohlidky-tyrsova-domu-pokracuji-i-v-roce-2026",
+          "note": "Current holder page with the recurring schedule, duration, price, meeting point and accessibility boundary. It is also the exact photograph source."
+        },
+        {
+          "title": "Prague City Tourism: Tyrš House",
+          "url": "https://prague.eu/en/objevujte/tyrsuv-dum-tyrs-house-michna-palace/",
+          "note": "Official city context for the complex, its architectural layers and Sokol history. It is not the reservation source."
+        }
+      ]
+    },
+  ],
+  "raise-a-room-from-a-circle": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://visitkyrgyzstan.kg/tour/yurt-installation-nomadic-life/",
+      "sources": [
+        {
+          "title": "Visit Kyrgyzstan: yurt installation and nomadic life",
+          "url": "https://visitkyrgyzstan.kg/tour/yurt-installation-nomadic-life/",
+          "note": "Current Rural Tourism Alliance activity page supporting visitor participation with local-family explanation. It is also the exact photograph source."
+        },
+        {
+          "title": "Visit Kyrgyzstan: partner guesthouses",
+          "url": "https://visitkyrgyzstan.kg/partners/",
+          "note": "Current partner context identifying family-run rural hosts and yurt-building demonstrations. Exact booking conditions still require confirmation."
+        }
+      ]
+    },
+  ],
+  "follow-the-colour-back-to-the-wool": [
+    {
+      "basis": "public_sources",
+      "scope": "public_observation",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.textilescusco.org/special-activity-detail/weaving-demostration/3",
+      "sources": [
+        {
+          "title": "Center for Traditional Textiles of Cusco: weaving demonstration",
+          "url": "https://www.textilescusco.org/special-activity-detail/weaving-demostration/3",
+          "note": "Current direct page with the association, process, daily hours and directions."
+        },
+        {
+          "title": "Peru Travel: discover Chinchero",
+          "url": "https://www.peru.travel/stories/discover-chinchero-the-most-picturesque-town-in-the-sacred-valley",
+          "note": "Official destination context for Chinchero and its textile culture. It is not the booking or access authority for the CTTC demonstration."
+        }
+      ]
+    },
+  ],
+  "follow-cardboard-toward-bay-street": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.bahamas.com/plan-your-trip/things-to-do/educulture-bahamas-ltd",
+      "sources": [
+        {
+          "title": "The Bahamas: Educulture Bahamas",
+          "url": "https://www.bahamas.com/plan-your-trip/things-to-do/educulture-bahamas-ltd",
+          "note": "Official current visitor listing for the museum, displays, interactive elements, hours and weekend appointment boundary."
+        },
+        {
+          "title": "Educulture Bahamas: services",
+          "url": "https://educulturebahamas.com/services/",
+          "note": "Provider page for museum tours, presentations and workshops. Exact content still requires direct confirmation."
+        },
+        {
+          "title": "Educulture Bahamas",
+          "url": "https://educulturebahamas.com/",
+          "note": "Exact source for the Junkanoo performance photograph used as cultural context rather than a museum-interior claim."
+        }
+      ]
+    },
+  ],
+  "let-the-clay-keep-the-fingerprints": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://ecorandsidimechreg.com/activites/atelier-de-poterie/",
+      "sources": [
+        {
+          "title": "Eco-Rand Sidi Mechreg: pottery workshop",
+          "url": "https://ecorandsidimechreg.com/activites/atelier-de-poterie/",
+          "note": "Current venue page describing the local-women-led workshop, clay preparation, hand shaping and motifs. It is also the exact photograph source."
+        },
+        {
+          "title": "UNESCO: pottery skills of the women of Sejnane",
+          "url": "https://ich.unesco.org/en/RL/pottery-skills-of-the-women-of-sejnane-01406",
+          "note": "Heritage context for the materials, techniques and transmission. It is not a visitor-access source."
+        }
+      ]
+    },
+  ],
+  "move-the-stone-that-holds-the-water": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://paepaeoheeia.org/volunteer/",
+      "sources": [
+        {
+          "title": "Paepae o Heʻeia: volunteer workdays",
+          "url": "https://paepaeoheeia.org/volunteer/",
+          "note": "Current organisation page with schedule pattern, registration, age boundary, timing, task examples and preparation. It is also the exact photograph source."
+        },
+        {
+          "title": "Paepae o Heʻeia: the fishpond",
+          "url": "https://paepaeoheeia.org/the-fishpond/",
+          "note": "Organisation-led context on Heʻeia, its wall, water system and restoration."
+        },
+        {
+          "title": "Paepae o Heʻeia: about",
+          "url": "https://paepaeoheeia.org/about-us/",
+          "note": "The Native Hawaiian organisation's own mission and stewardship context."
+        }
+      ]
+    },
+  ],
+  "montreal-aura-notre-dame-light-and-organ": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-04",
+      "reviewBy": "2026-12-19",
+      "accessUrl": "https://www.basiliquenotredame.ca/en/events/the-aura-experience",
+      "sources": [
+        {
+          "title": "Notre-Dame Basilica AURA tickets",
+          "url": "https://www.basiliquenotredame.ca/en/events/the-aura-experience",
+          "note": "Evening format, arrival, separate admission and photography rules."
+        },
+        {
+          "title": "AURA creative team",
+          "url": "https://momentfactory.com/products/aura",
+          "note": "Production context for the use of light, architecture and sound."
+        }
+      ]
+    },
+  ],
+  "taste-the-age-of-a-parmigiano-wheel": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-27",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.sanpierdamiani.com/en/product/visit/",
+      "sources": [
+        {
+          "title": "San Pier Damiani: Full Experience visit",
+          "url": "https://www.sanpierdamiani.com/en/product/visit/",
+          "note": "Direct programme, duration, languages, booking, tasting and access caveats."
+        },
+        {
+          "title": "Parmigiano Reggiano: San Pier Damiani dairy",
+          "url": "https://www.parmigianoreggiano.com/dairies/latteria-sociale-san-pier-damiani",
+          "note": "Consortium listing confirming location, active production and public visits."
+        }
+      ]
+    },
+  ],
+  "follow-shade-through-buenos-aires": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ambiente/jardin-botanico",
+      "sources": [
+        {
+          "title": "Buenos Aires City: Jardín Botánico",
+          "url": "https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ambiente/jardin-botanico",
+          "note": "Current seasonal hours, free admission, last entry and weather closures. Despite the archive-style URL, the page contains 2026 notices."
+        },
+        {
+          "title": "Buenos Aires tourism: Botanical Garden",
+          "url": "https://turismo.buenosaires.gob.ar/en/atractivo/botanical-garden",
+          "note": "Palermo setting and ordinary public visit, not the different Recoleta park."
+        },
+        {
+          "title": "Argentina: Carlos Thays Botanical Garden heritage",
+          "url": "https://www.argentina.gob.ar/jardin-botanico-carlos-thays",
+          "note": "Landscape context and the named Luis Picarelli photograph. Not current greenhouse admission information."
+        }
+      ]
+    },
+  ],
+  "make-the-irish-ring-you-can-read": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://silverworks.ie/workshop/make-your-own-claddagh-ring-workshop/",
+      "sources": [
+        {
+          "title": "Silver Works: Make Your Own Claddagh Ring",
+          "url": "https://silverworks.ie/workshop/make-your-own-claddagh-ring-workshop/",
+          "note": "Specific two-hour beginner class, supplied strip, supervised role, minimum age and stair restrictions."
+        },
+        {
+          "title": "Silver Works: workshop overview",
+          "url": "https://silverworks.ie/workshops/",
+          "note": "Separate class formats and confirmation of the actual venue, not independent quality assessment."
+        }
+      ]
+    },
+  ],
+  "give-trastevere-a-garden-paced-afternoon": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://ortobotanico.web.uniroma1.it/index.php/it",
+      "sources": [
+        {
+          "title": "Sapienza: Orto Botanico di Roma",
+          "url": "https://ortobotanico.web.uniroma1.it/index.php/it",
+          "note": "Current visitor entrance, hours, payment guidance and dated notices."
+        },
+        {
+          "title": "Sapienza botanical garden: FAQ",
+          "url": "https://ortobotanico.web.uniroma1.it/index.php/it/faq-0",
+          "note": "Tickets, entrances, organised tours and practical visitor conditions."
+        }
+      ]
+    },
+  ],
+  "shape-a-kyoto-season-in-sweet-paste": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.kanshundo.co.jp/class/",
+      "sources": [
+        {
+          "title": "Kanshundo: Kyoto wagashi experience",
+          "url": "https://www.kanshundo.co.jp/class/",
+          "note": "Current Japanese general course, seventy-five-minute estimate, age, language-material and stair limitations."
+        },
+        {
+          "title": "Kanshundo: official class request form",
+          "url": "https://www.kanshundo.co.jp/wagashiform/",
+          "note": "Venue selection and requested dates. Not submitted and no booking made."
+        }
+      ]
+    },
+  ],
+  "find-a-church-inside-an-amsterdam-house": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://opsolder.nl/en/museum-visit/",
+      "sources": [
+        {
+          "title": "Our Lord in the Attic: museum visit",
+          "url": "https://opsolder.nl/en/museum-visit/",
+          "note": "Public museum admission and visitor route."
+        },
+        {
+          "title": "Our Lord in the Attic: the monument",
+          "url": "https://opsolder.nl/en/the-monument/",
+          "note": "Historic house and attic-church context."
+        },
+        {
+          "title": "Our Lord in the Attic: current opening hours",
+          "url": "https://opsolder.nl/en/opening-hours/",
+          "note": "Includes the early closure on 21 October 2026."
+        },
+        {
+          "title": "Our Lord in the Attic: accessibility",
+          "url": "https://opsolder.nl/en/accessibility/",
+          "note": "Narrow stairs, entrance-building lift and temporarily unavailable CoVisit."
+        }
+      ]
+    },
+  ],
+  "fold-taipeis-soup-inside-a-dumpling": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://cookinn.tw/signature-taiwanese-dumplings-and-noodles-2/",
+      "sources": [
+        {
+          "title": "CookInn: Xiao Long Bao & Beef Noodles",
+          "url": "https://cookinn.tw/signature-taiwanese-dumplings-and-noodles-2/",
+          "note": "Current three-hour menu, teaching languages, participant limits and dietary variants."
+        },
+        {
+          "title": "CookInn: locations",
+          "url": "https://cookinn.tw/location-and-transport-2/",
+          "note": "Distinct Zhongshan and Ximen addresses. The booking confirmation decides the venue."
+        },
+        {
+          "title": "Taipei City: Cooking with CookInn Taiwan",
+          "url": "https://www.travel.taipei/en/pictorial/article/58270",
+          "note": "Official 2024 contextual report, accessible through ordinary web search. Direct retrieval returned 403. Not used for current availability."
+        }
+      ]
+    },
+  ],
+  "cook-a-new-orleans-meal-from-the-first-chop": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://neworleansschoolofcooking.com/classes/hands-on-classes/",
+      "sources": [
+        {
+          "title": "New Orleans School of Cooking: Hands-on Classes",
+          "url": "https://neworleansschoolofcooking.com/classes/hands-on-classes/",
+          "note": "Current three-hour adult class, shared cooktops, changing menus and official booking."
+        },
+        {
+          "title": "New Orleans School of Cooking: FAQ",
+          "url": "https://neworleansschoolofcooking.com/faq/",
+          "note": "Arrival, dietary notice, clothing and the distinction from city-pass demonstration entry."
+        },
+        {
+          "title": "New Orleans & Company: the school",
+          "url": "https://www.neworleans.com/listing/the-new-orleans-school-of-cooking/3309/",
+          "note": "City tourism corroborates the institution and location, not an independent review of a particular class."
+        }
+      ]
+    },
+  ],
+  "let-brooklyn-slow-around-a-garden-pond": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.bbg.org/collections/gardens/japanese_garden",
+      "sources": [
+        {
+          "title": "BBG: Japanese Hill-and-Pond Garden",
+          "url": "https://www.bbg.org/collections/gardens/japanese_garden",
+          "note": "Institutional description of the actual landscape and its design."
+        },
+        {
+          "title": "BBG: current hours and admission",
+          "url": "https://www.bbg.org/visit/hours",
+          "note": "Seasonal opening and the 24 October special-event ticket condition."
+        },
+        {
+          "title": "BBG: visitor FAQ",
+          "url": "https://www.bbg.org/visit/faq",
+          "note": "Entrance closure, supervision, garden conduct and photography restrictions."
+        }
+      ]
+    },
+  ],
+  "ride-san-francisco-at-the-grip-operators-pace": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.sfmta.com/getting-around/muni/cable-cars",
+      "sources": [
+        {
+          "title": "SFMTA: cable cars",
+          "url": "https://www.sfmta.com/getting-around/muni/cable-cars",
+          "note": "Current lines, passenger instructions, accessibility and service-alert links."
+        },
+        {
+          "title": "SFMTA: cable car single ride",
+          "url": "https://www.sfmta.com/fares/cable-car-single-ride",
+          "note": "One-way fare, prepayment rules and the absence of a transfer entitlement."
+        },
+        {
+          "title": "SFMTA: cable car history",
+          "url": "https://www.sfmta.com/getting-around/muni/cable-cars/cable-car-history",
+          "note": "Institutional explanation of the cable and grip mechanism."
+        }
+      ]
+    },
+  ],
+  "compare-brussels-and-liege-one-waffle-at-a-time": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://maisondandoy.com/waffles",
+      "sources": [
+        {
+          "title": "Maison Dandoy: Brussels and Liège waffles",
+          "url": "https://maisondandoy.com/waffles",
+          "note": "Two distinct preparations and the branches that serve them."
+        },
+        {
+          "title": "Maison Dandoy: boutiques",
+          "url": "https://maisondandoy.com/boutiques",
+          "note": "Current branch addresses and published hours."
+        }
+      ]
+    },
+  ],
+  "make-a-brussels-chocolate-with-your-own-balance-of-flavours": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://shop.chocolatsgerbaud.be/en/products/chocolate-workshop",
+      "sources": [
+        {
+          "title": "Laurent Gerbaud: Saturday Chocolate Workshop",
+          "url": "https://shop.chocolatsgerbaud.be/en/products/chocolate-workshop",
+          "note": "Current bookable public format, ninety-minute schedule, moulding/decorating sequence and address."
+        },
+        {
+          "title": "Laurent Gerbaud: workshops",
+          "url": "https://www.chocolatsgerbaud.be/en/workshop-en/",
+          "note": "Distinguishes public Saturday beginner sessions from private corporate events."
+        }
+      ]
+    },
+  ],
+  "build-a-montreal-lunch-at-jean-talon-market": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.marchespublics-mtl.com/en/markets/jean-talon-market",
+      "sources": [
+        {
+          "title": "Marchés publics de Montréal: Jean-Talon Market",
+          "url": "https://www.marchespublics-mtl.com/en/markets/jean-talon-market",
+          "note": "Market identity, merchant mix, hours and 19–23 October 2026 winter-wall installation notice."
+        },
+        {
+          "title": "Marchés publics de Montréal: opening hours",
+          "url": "https://www.marchespublics-mtl.com/en/news/montreals-public-markets-opening-hours",
+          "note": "Operator-wide hours and the need to check individual merchants."
+        }
+      ]
+    },
+  ],
+  "meet-berlin-in-a-cabinet-of-ordinary-things": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://museumderdinge.org/visit/opening-hours-tickets/",
+      "sources": [
+        {
+          "title": "Museum der Dinge: opening hours and tickets",
+          "url": "https://museumderdinge.org/visit/opening-hours-tickets/",
+          "note": "Current Berlin-Mitte address, Thursday-to-Monday hours and paid public admission."
+        },
+        {
+          "title": "Museum der Dinge: The Open Storage",
+          "url": "https://museumderdinge.org/programme/exhibitions/permanent-exhibition/",
+          "note": "Updated permanent exhibition at the new venue and everyday-object comparison."
+        },
+        {
+          "title": "Museum der Dinge: accessibility",
+          "url": "https://museumderdinge.org/visit/accessibility/",
+          "note": "Entrance threshold, ground-floor route, display heights and languages."
+        }
+      ]
+    },
+  ],
+  "hear-the-wooden-racket-crack": [
+    {
+      "basis": "public_sources",
+      "scope": "public_observation",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.visitbarbados.org/the-bajan-game-of-road-tennis",
+      "sources": [
+        {
+          "title": "Visit Barbados: the Bajan game of road tennis",
+          "url": "https://www.visitbarbados.org/the-bajan-game-of-road-tennis",
+          "note": "Official destination context for the game, rules, equipment and possible public encounters. It is also the exact photograph source."
+        },
+        {
+          "title": "Commonwealth Sport: Barbados' homegrown sport",
+          "url": "https://www.commonwealthsport.com/news/road-tennis-barbados-homegrown-sport",
+          "note": "Sporting-body context on the game's Barbadian development and equipment. It does not provide a visitor lesson or current court access."
+        }
+      ]
+    },
+  ],
+  "enter-sevdah-through-the-room-that-remembers-it": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.sarajevonavigator.ba/en/text/119",
+      "sources": [
+        {
+          "title": "Sarajevo Navigator: Sevdah Art House",
+          "url": "https://www.sarajevonavigator.ba/en/text/119",
+          "note": "Current visitor listing for the permanent exhibition and opening hours, updated in June 2026."
+        },
+        {
+          "title": "Sarajevo Navigator: Velike Daire",
+          "url": "https://www.sarajevonavigator.ba/en/place/1269",
+          "note": "Place context for the courtyard complex housing the museum. It is the exact photograph source."
+        }
+      ]
+    },
+  ],
+  "let-the-drum-recover-its-history": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.curacao.com/en/activity/museo-di-tambu-shon-cola",
+      "sources": [
+        {
+          "title": "Curaçao Tourism: Museo di Tambú Shon Cola",
+          "url": "https://www.curacao.com/en/activity/museo-di-tambu-shon-cola",
+          "note": "Official public museum listing and exact photograph source. Live programming must be confirmed separately."
+        },
+        {
+          "title": "Curaçao Tourism: tambú, the heartbeat of Curaçao",
+          "url": "https://www.curacao.com/en/article/tambu-the-heartbeat-of-curacao",
+          "note": "Official cultural context for tambú as music, dance and social history. It is not proof of a current session."
+        }
+      ]
+    },
+  ],
+  "let-the-ballad-move-the-circle": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://visitfaroeislands.com/en/whatson/events",
+      "sources": [
+        {
+          "title": "Visit Faroe Islands: current events",
+          "url": "https://visitfaroeislands.com/en/whatson/events",
+          "note": "Current official calendar carrying the 9 October 2026 Nordic House chain-dance listing when checked. Future recurrence is not assumed."
+        },
+        {
+          "title": "Visit Faroe Islands: chain dance for beginners",
+          "url": "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance-for-beginners",
+          "note": "Earlier official event context and exact photograph source. Its old Tuesday schedule is not presented as current access."
+        }
+      ]
+    },
+  ],
+  "stay-until-the-desert-loses-its-colour": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.wadirum-jordan.com/overnight-stay.html",
+      "sources": [
+        {
+          "title": "Real Bedouin Experience Tours and Camp: overnight stay",
+          "url": "https://www.wadirum-jordan.com/overnight-stay.html",
+          "note": "Current direct camp page with accommodation, transfers, dinner, breakfast, tea, price structure and the exact night photograph."
+        },
+        {
+          "title": "Jordan Tourism Board: Wadi Rum",
+          "url": "https://international.visitjordan.com/wheretogo/wadi-rum?experienceId=10&tabId=99",
+          "note": "Official destination context for the protected landscape and visitor planning. It is not an independent review of the named camp."
+        }
+      ]
+    },
+  ],
+  "watch-silver-become-a-line": [
+    {
+      "basis": "public_sources",
+      "scope": "public_observation",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://autostradabiennale.org/venues/filigree-workshop/",
+      "sources": [
+        {
+          "title": "Autostrada Biennale: Filigree Workshop",
+          "url": "https://autostradabiennale.org/venues/filigree-workshop/",
+          "note": "Current venue page supporting visitor observation of production and everyday workshop life. It is also the exact photograph source."
+        },
+        {
+          "title": "Filigrani Prizren: filigree beyond craft",
+          "url": "https://filigrani-pz.com/en/filigree-beyond-craft",
+          "note": "Local training and continuity context. It is not proof of a tourist class or ordinary access to every workspace."
+        }
+      ]
+    },
+  ],
+  "choose-the-harvest-before-the-cellar": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://moldova.travel/en/wine-of-moldova/",
+      "sources": [
+        {
+          "title": "Moldova Travel: wine of Moldova",
+          "url": "https://moldova.travel/en/wine-of-moldova/",
+          "note": "Official tourism guide identifying Et Cetera's October picking and foot-crushing possibility and the need to reserve winery visits."
+        },
+        {
+          "title": "Moldova Travel: why visit Moldova in 2025",
+          "url": "https://moldova.travel/en/why-visit-moldova-in-2024/",
+          "note": "Official article documenting a harvest event at Hill and Valley. It is the exact photograph source, not proof of Et Cetera's current programme."
+        }
+      ]
+    },
+  ],
+  "stay-where-the-town-knows-your-host": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://communityhomestay.com/homestays/panauti",
+      "sources": [
+        {
+          "title": "Community Homestay Network: Panauti",
+          "url": "https://communityhomestay.com/homestays/panauti",
+          "note": "Current direct programme page describing the women-led network, host assignment, accommodation, meals, activities and guest requirements. It is also the exact photograph source."
+        },
+        {
+          "title": "Community Homestay Network: how community homestays work",
+          "url": "https://communityhomestay.com/",
+          "note": "Operator context for the network model and direct booking route. It is not independent verification of every Panauti household."
+        }
+      ]
+    },
+  ],
+  "meet-the-island-through-the-uga": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.niueisland.com/all-tours/a5-tours",
+      "sources": [
+        {
+          "title": "Niue Tourism: A5 Plantation and Uga Tour",
+          "url": "https://www.niueisland.com/all-tours/a5-tours",
+          "note": "Current official listing with duration, departures, contact route, plantation context and uga habitat visit."
+        },
+        {
+          "title": "Niue Tourism: why Niue is a gem for unique holidays",
+          "url": "https://www.niueisland.com/discover-niue/blog/post/discover-why-niue-is-a-gem-for-unique-holidays-in-the-south-pacific",
+          "note": "Official island context and exact photograph source for Tony with uga. It does not depict every A5 departure or establish conservation performance."
+        }
+      ]
+    },
+  ],
+  "pick-the-leaf-before-the-cup": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://visitrwanda.com/interests/tea/",
+      "sources": [
+        {
+          "title": "Visit Rwanda: tea",
+          "url": "https://visitrwanda.com/interests/tea/",
+          "note": "Official current access guidance for Gisakura tours, tastings and operator-arranged visits. It is also the photograph source."
+        },
+        {
+          "title": "Visit Rwanda: destination guide",
+          "url": "https://visitrwanda.com/wp-content/uploads/2024/07/Rwanda-destination-Guide.pdf",
+          "note": "Official guide describing the Gisakura field experience and introductory tea picking. Exact delivery still requires confirmation."
+        }
+      ]
+    },
+  ],
+  "hear-the-drum-after-sunset": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://seychelles.com/listingdetails/68babb9cde95197abe60a4e4",
+      "sources": [
+        {
+          "title": "Tourism Seychelles: Moutya Night at Cap Lazare",
+          "url": "https://seychelles.com/listingdetails/68babb9cde95197abe60a4e4",
+          "note": "Official current listing with the date range, venue and programme outline."
+        },
+        {
+          "title": "UNESCO: Moutya",
+          "url": "https://ich.unesco.org/en/RL/moutya-01690",
+          "note": "Cultural and historical context. It does not validate the commercial event."
+        },
+        {
+          "title": "Petit Futé: Cap Lazare",
+          "url": "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
+          "note": "Exact photograph source for the performance image. Reuse rights are not independently cleared."
+        }
+      ]
+    },
+  ],
+  "hear-the-flute-before-anyone-plays": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://slovakia.travel/en/podpolianske-museum-detva",
+      "sources": [
+        {
+          "title": "Slovakia Travel: Podpolianske Museum Detva",
+          "url": "https://slovakia.travel/en/podpolianske-museum-detva",
+          "note": "Current official visitor listing for the permanent instrument exhibition, hours and access. It is also the exact photograph source."
+        },
+        {
+          "title": "UNESCO: fujara and its music",
+          "url": "https://ich.unesco.org/en/RL/fujara-and-its-music-00099",
+          "note": "Practice-level context for the instrument, music and transmission. It is not a visitor-access source."
+        }
+      ]
+    },
+  ],
+  "meet-the-cloth-before-it-becomes-a-gift": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.tongatourism.travel/discover/people-and-culture/authentic-handicrafts",
+      "sources": [
+        {
+          "title": "Tonga Tourism: authentic handicrafts",
+          "url": "https://www.tongatourism.travel/discover/people-and-culture/authentic-handicrafts",
+          "note": "Official visitor page identifying dedicated ngatu and weaving classes through Ancient Tonga. It is also the photograph source."
+        },
+        {
+          "title": "Tonga Tourism: tapa making and weaving",
+          "url": "https://www.tongatourism.travel/discover/people-and-culture/tapa-making-and-weaving",
+          "note": "Official context for material preparation, decoration and cultural use. It does not guarantee class content."
+        }
+      ]
+    },
+  ],
+  "coil-the-lowcountry-one-stitch-at-a-time": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-19",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
+      "sources": [
+        {
+          "title": "Explore Charleston: Sweetgrass Basket Making Class",
+          "url": "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
+          "note": "Current official destination listing with dates, venue, duration, price, age guidance and contact. It is also the exact photograph source."
+        },
+        {
+          "title": "National Park Service: Gullah Geechee heritage",
+          "url": "https://www.nps.gov/subjects/africanamericanheritage/gullah-geechee.htm",
+          "note": "Public heritage context for Gullah Geechee history. It is not a booking or endorsement source."
+        }
+      ]
+    },
+  ],
+  "saint-nazaire-airbus-atlantic-fuselage": [
+    {
+      "basis": "public_sources",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-20",
+      "reviewBy": "2026-12-18",
+      "accessUrl": "https://www.saint-nazaire-tourisme.uk/attractions-and-tours/industrial-tours/airbus/",
+      "scope": "public_programme",
+      "sources": [
+        {
+          "title": "Saint-Nazaire Tourism, Airbus Atlantic",
+          "url": "https://www.saint-nazaire-tourisme.uk/attractions-and-tours/industrial-tours/airbus/",
+          "note": "Factory tour, language, booking deadline and ID requirements."
+        },
+        {
+          "title": "Saint-Nazaire Tourism, French booking page",
+          "url": "https://www.saint-nazaire-tourisme.com/les-visites/les-visites-industrielles/airbus/",
+          "note": "Booking calendar and original-language visitor rules."
+        }
+      ]
+    },
+  ],
+  "step-below-neukoellns-streets-into-koernerpark": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.berlin.de/ba-neukoelln/ueber-den-bezirk/sehenswertes/artikel.105139.php",
+      "sources": [
+        {
+          "title": "Berlin Neukölln district: Körnerpark",
+          "url": "https://www.berlin.de/ba-neukoelln/ueber-den-bezirk/sehenswertes/artikel.105139.php",
+          "note": "Former quarry, sunken garden history and public setting."
+        },
+        {
+          "title": "Berlin Neukölln tourism: green spaces",
+          "url": "https://www.berlin.de/tourismus-neukoelln/entdecken/artikel.1153452.php",
+          "note": "District context for public parks, separate from café and gallery programmes."
+        }
+      ]
+    },
+  ],
+  "bring-a-book-to-florences-oblate-courtyard": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://cultura.comune.fi.it/biblioteca-delle-oblate",
+      "sources": [
+        {
+          "title": "Florence municipal libraries: Biblioteca delle Oblate",
+          "url": "https://cultura.comune.fi.it/biblioteca-delle-oblate",
+          "note": "Current hours, holiday closures and the limited after-19:00 opening of selected spaces."
+        },
+        {
+          "title": "City of Florence: public library access",
+          "url": "https://www.comune.firenze.it/servizi/cultura-e-tempo-libero/biblioteche-comunali-fiorentine-accesso",
+          "note": "Free ordinary entry for everyone, without an application or entry documentation."
+        },
+        {
+          "title": "City of Florence: consultation and on-site reading services",
+          "url": "https://www.comune.firenze.it/servizi/cultura-e-tempo-libero/biblioteche-comunali-fiorentine-consultazione-e-lettura-sede",
+          "note": "Separate registration conditions for library-document consultation and related services."
+        },
+        {
+          "title": "Florence: the Oblate library's history",
+          "url": "https://cultura.comune.fi.it/pagina/le-biblioteche-comunali-fiorentine/biblioteca-delle-oblate",
+          "note": "History of the complex and its modern municipal-library role."
+        }
+      ]
+    },
+  ],
+  "paint-the-inside-of-a-tokyo-wind-chime": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.edo-fuurin.com/en/workshopContents?name=0",
+      "sources": [
+        {
+          "title": "Shinohara Maruyoshi: painting workshop",
+          "url": "https://www.edo-fuurin.com/en/workshopContents?name=0",
+          "note": "Inside painting, duration, second-floor access, booking confirmation and take-home format."
+        },
+        {
+          "title": "Shinohara Maruyoshi: workshop options",
+          "url": "https://www.edo-fuurin.com/en/workshop",
+          "note": "Separates painting from glassblowing."
+        },
+        {
+          "title": "Shinohara Maruyoshi: questions",
+          "url": "https://www.edo-fuurin.com/en/question",
+          "note": "Craft context and the bell's sounding edge."
+        }
+      ]
+    },
+  ],
+  "read-lake-lucerne-from-a-working-passenger-boat": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://webshop.lakelucerne.ch/en/products/short-lake-cruise",
+      "sources": [
+        {
+          "title": "SGV: Short Lake Cruise",
+          "url": "https://webshop.lakelucerne.ch/en/products/short-lake-cruise",
+          "note": "Lucerne–Beckenried route, duration, pier and winter direct-trip distinction."
+        },
+        {
+          "title": "SGV: timetable",
+          "url": "https://www.lakelucerne.ch/en/information/timetable/",
+          "note": "Current seasonal timetable and notices."
+        }
+      ]
+    },
+  ],
+  "let-bangkok-unfold-between-the-river-piers": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://chaophrayatouristboat.com/",
+      "sources": [
+        {
+          "title": "Chao Phraya Tourist Boat: official service",
+          "url": "https://chaophrayatouristboat.com/",
+          "note": "Operator identity, tickets and current service information."
+        },
+        {
+          "title": "Chao Phraya Tourist Boat: fleet and route",
+          "url": "https://chaophrayatouristboat.com/tourist_boat",
+          "note": "Vessel photographs and published route map. Not the separate express-boat timetable."
+        }
+      ]
+    },
+  ],
+  "give-harris-tweed-a-bag-shaped-afternoon": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://islanderuk.com/pages/islander-workshop-experience",
+      "sources": [
+        {
+          "title": "Islander: workshop experience",
+          "url": "https://islanderuk.com/pages/islander-workshop-experience",
+          "note": "Current multi-city booking, approximately sixty minutes, minimum age twelve and stock-dependent choices."
+        },
+        {
+          "title": "Islander: workshop introduction",
+          "url": "https://islanderuk.com/pages/workshop-introduction",
+          "note": "Prepared components and the distinction between standard materials and upgrades."
+        },
+        {
+          "title": "Forever Edinburgh: Islander Bag Workshop Experience",
+          "url": "https://edinburgh.org/point-of-interest/islander-bag-workshop-experience/",
+          "note": "City-tourism corroboration, not a guarantee that an older listed address is your selected venue."
+        }
+      ]
+    },
+  ],
+  "find-hanois-coffee-beneath-the-egg-cream": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://cafegiang.vn/",
+      "sources": [
+        {
+          "title": "Café Giảng: current menu and Hanoi branches",
+          "url": "https://cafegiang.vn/",
+          "note": "Egg-coffee offer, original-address branch and branch-specific daily hours."
+        },
+        {
+          "title": "Vietnam Tourism: a perfect weekend in Hanoi",
+          "url": "https://vietnam.travel/node/193",
+          "note": "National tourism context for Hanoi's egg-coffee experience, not a food-safety assessment."
+        }
+      ]
+    },
+  ],
+  "learn-the-step-before-joining-the-floor": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://lavirutatangoar.com/en/clases-de-tango-en-buenos-aires/",
+      "sources": [
+        {
+          "title": "La Viruta Tango AR: tango classes",
+          "url": "https://lavirutatangoar.com/en/clases-de-tango-en-buenos-aires/",
+          "note": "Direct beginner class description, no-partner requirement and current timetable reference."
+        },
+        {
+          "title": "La Viruta Tango AR",
+          "url": "https://lavirutatangoar.com/",
+          "note": "Exact venue identity, Palermo address, current programme and documentary dance-floor photograph."
+        }
+      ]
+    },
+  ],
+  "follow-lambic-from-the-brewery-to-the-glass": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://www.cantillon.be/visites?lang=en",
+      "sources": [
+        {
+          "title": "Cantillon: visits",
+          "url": "https://www.cantillon.be/visites?lang=en",
+          "note": "Direct source for guided and self-guided access, tasting, duration and current closure pattern."
+        },
+        {
+          "title": "Cantillon: public events",
+          "url": "https://www.cantillon.be/evenements?lang=en",
+          "note": "Separates dated brewing events from ordinary museum visits. Active brewing is not promised here."
+        },
+        {
+          "title": "Brasserie Cantillon",
+          "url": "https://www.cantillon.be/?lang=en",
+          "note": "Official brewery identity, location and documentary interior photograph."
+        }
+      ]
+    },
+  ],
+  "let-budapest-slow-to-the-pool": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://www.szechenyibath.hu/faq",
+      "sources": [
+        {
+          "title": "Széchenyi Bath: FAQ",
+          "url": "https://www.szechenyibath.hu/faq",
+          "note": "Official current admission and visitor rules, including the under-fourteen exclusion."
+        },
+        {
+          "title": "Széchenyi Bath: available services",
+          "url": "https://www.szechenyibath.hu/available-services",
+          "note": "Official operating-services reference. Recheck pool availability rather than treating the photograph as a live condition report."
+        },
+        {
+          "title": "Széchenyi Bath",
+          "url": "https://www.szechenyibath.hu/",
+          "note": "Official operator and exact outdoor-pool photograph source, not a reseller."
+        }
+      ]
+    },
+  ],
+  "try-the-games-before-you-watch-the-match": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://experiencegaelicgames.com/",
+      "sources": [
+        {
+          "title": "Experience Gaelic Games",
+          "url": "https://experiencegaelicgames.com/",
+          "note": "Direct programme describing hurling, Gaelic football and handball, with the documentary action photograph."
+        },
+        {
+          "title": "Experience Gaelic Games: FAQ",
+          "url": "https://experiencegaelicgames.com/faqs/",
+          "note": "Specific Dublin club, beginner format, clothing, facilities and weather-dependent adaptation."
+        }
+      ]
+    },
+  ],
+  "draw-a-sheet-on-floating-colour": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://ilpapirofirenze.it/en/pages/workshop",
+      "sources": [
+        {
+          "title": "Il Papiro: workshops",
+          "url": "https://ilpapirofirenze.it/en/pages/workshop",
+          "note": "English direct description of marbling, combined bookbinding, enquiry route and workshop photograph."
+        },
+        {
+          "title": "Il Papiro: laboratorio",
+          "url": "https://ilpapirofirenze.it/pages/workshop",
+          "note": "Italian programme description used to cross-check the selectable workshop formats. Not an independent review."
+        }
+      ]
+    },
+  ],
+  "taste-balsamico-before-it-meets-the-plate": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://giusti.com/pages/casa-giusti",
+      "sources": [
+        {
+          "title": "Giusti: Casa Giusti",
+          "url": "https://giusti.com/pages/casa-giusti",
+          "note": "Direct visit description, duration, ageing rooms, tasting and photograph source."
+        },
+        {
+          "title": "Visit Modena: Gran Deposito Aceto Balsamico Giusti",
+          "url": "https://www.visitmodena.it/it/scopri-modena/eccellenze-gastronomiche/le-acetaie/gran-deposito-aceto-balsamico-giusti",
+          "note": "Official local destination listing. Address details differ, so the direct booking confirmation takes precedence."
+        }
+      ]
+    },
+  ],
+  "read-naples-below-the-street": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://www.galleriaborbonica.com/it/percorsi/standard",
+      "sources": [
+        {
+          "title": "Galleria Borbonica: percorso Standard",
+          "url": "https://www.galleriaborbonica.com/it/percorsi/standard",
+          "note": "Italian primary route, duration, public days, entrances, partial accessibility and exact site photograph."
+        },
+        {
+          "title": "Galleria Borbonica",
+          "url": "https://www.galleriaborbonica.com/",
+          "note": "Official visitor portal distinguishing the Standard route from other separately booked routes."
+        }
+      ]
+    },
+  ],
+  "repair-a-bowl-without-hiding-the-join": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://kintsugi.shikataurushi.com/trial/",
+      "sources": [
+        {
+          "title": "Shikata Urushi: kintsugi trial",
+          "url": "https://kintsugi.shikataurushi.com/trial/",
+          "note": "Japanese primary programme with duration, materials, ages, urushi precautions, curing period and exact photograph."
+        },
+        {
+          "title": "Shikata Kizo Urushi: kintsugi studio",
+          "url": "https://kintsugi.shikataurushi.com/",
+          "note": "Official studio and programme context. Not independent evidence of teaching or finished-object safety."
+        }
+      ]
+    },
+  ],
+  "meet-tokyo-in-a-cup-of-dashi": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://www.ninben.co.jp/store/dashiba/",
+      "sources": [
+        {
+          "title": "Ninben: Nihonbashi Dashi Bar",
+          "url": "https://www.ninben.co.jp/store/dashiba/",
+          "note": "Japanese direct source for the counter, current menu approach, location and hours."
+        },
+        {
+          "title": "Ninben: stores",
+          "url": "https://www.ninben.jp/store/",
+          "note": "English explanation of the broth, katsuobushi counter and exact serving photograph."
+        }
+      ]
+    },
+  ],
+  "cross-lisbon-on-the-route-of-its-water": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://www.epal.pt/EPAL/en/menu/water-museum/useful-information/contacts-and-opening-hours",
+      "sources": [
+        {
+          "title": "EPAL: Water Museum contacts and opening hours",
+          "url": "https://www.epal.pt/EPAL/en/menu/water-museum/useful-information/contacts-and-opening-hours",
+          "note": "Primary operator for the entrance, opening days and contact route. Confirm last admission against conflicting tourism hours."
+        },
+        {
+          "title": "EPAL: Águas Livres Aqueduct",
+          "url": "https://www.epal.pt/EPAL/en/menu/water-museum/permanent-collection-and-associated-heritage/%C3%A1guas-livres-aqueduct",
+          "note": "Primary heritage account of the gravity-fed system and the bounded public crossing."
+        },
+        {
+          "title": "Visit Lisboa: Water Museum aqueduct",
+          "url": "https://www.visitlisboa.com/en/places/water-museum-aguas-livres-aqueduct",
+          "note": "Official destination corroboration and actual aqueduct photograph. Its closing time differs from EPAL."
+        }
+      ]
+    },
+  ],
+  "let-the-fado-room-fall-quiet": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://mesadefrades.pt/",
+      "sources": [
+        {
+          "title": "Mesa de Frades",
+          "url": "https://mesadefrades.pt/",
+          "note": "Current direct dinner reservation, set structure and tiled-room photograph. No future singer is guaranteed."
+        },
+        {
+          "title": "Visit Lisboa: Mesa de Frades",
+          "url": "https://www.visitlisboa.com/pt-pt/locais/mesa-de-frades",
+          "note": "Official destination corroboration of the venue and former-chapel setting. Older price data is not adopted."
+        }
+      ]
+    },
+  ],
+  "stitch-the-pair-you-take-home": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://handmadethebrand.com/products/workshop-experience-ticket",
+      "sources": [
+        {
+          "title": "HANDMADE: workshop experience ticket",
+          "url": "https://handmadethebrand.com/products/workshop-experience-ticket",
+          "note": "Direct workshop booking destination linked by the programme. Confirm the city and current session there."
+        },
+        {
+          "title": "The Espadrilles Experience: in-person events",
+          "url": "https://espadrillesexperience.com/in-person-events/",
+          "note": "Official description of public locations, supplied equipment and approximate workshop duration."
+        },
+        {
+          "title": "The Espadrilles Experience: gallery",
+          "url": "https://espadrillesexperience.com/gallery/",
+          "note": "Source of the finished-pair photograph. The image is material context, not a guaranteed participant result."
+        }
+      ]
+    },
+  ],
+  "listen-for-the-conversation-inside-flamenco": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://cardamomo.com/en/flamenco-show-in-madrid/",
+      "sources": [
+        {
+          "title": "Cardamomo: live shows and schedule",
+          "url": "https://cardamomo.com/en/flamenco-show-in-madrid/",
+          "note": "Primary performance calendar, changing artistic programme and direct ticket route."
+        },
+        {
+          "title": "Madrid Tourism: Cardamomo",
+          "url": "https://www.esmadrid.com/en/nightlife/cardamomo",
+          "note": "Official city corroboration of the tablao and Barrio de las Letras location, not a guarantee of a particular line-up."
+        },
+        {
+          "title": "Cardamomo",
+          "url": "https://cardamomo.com/en/",
+          "note": "Official venue source for the documentary stage photograph and current programme."
+        }
+      ]
+    },
+  ],
+  "turn-the-world-around-in-vienna": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.onb.ac.at/en/opening-hours/globe-museum",
+      "sources": [
+        {
+          "title": "Austrian National Library: Globe Museum opening hours",
+          "url": "https://www.onb.ac.at/en/opening-hours/globe-museum",
+          "note": "Current museum-specific opening days, holiday notes and barrier-free access information."
+        },
+        {
+          "title": "Austrian National Library: Globe Museum",
+          "url": "https://www.onb.ac.at/en/museums/globe-museum",
+          "note": "Collection and historical-instrument context. Not an independent review of today's display."
+        }
+      ]
+    },
+  ],
+  "read-a-little-of-helsinki-from-oodis-top-floor": [
+    {
+      "basis": "public_sources",
+      "scope": "public_observation",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://oodihelsinki.fi/en/oodis-services-for-tourists/",
+      "sources": [
+        {
+          "title": "Oodi: services for tourists",
+          "url": "https://oodihelsinki.fi/en/oodis-services-for-tourists/",
+          "note": "Free public access, third-floor reading and the distinction between browsing and bookable services."
+        },
+        {
+          "title": "Oodi: contact and visiting information",
+          "url": "https://oodihelsinki.fi/en/contact-information/",
+          "note": "Current address, hours and contact routes for access questions."
+        }
+      ]
+    },
+  ],
+  "cook-athens-from-market-to-table": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.greekkitchenathens.com/cooking-in-athens",
+      "sources": [
+        {
+          "title": "The Greek Kitchen: Classic Cooking Class",
+          "url": "https://www.greekkitchenathens.com/cooking-in-athens",
+          "note": "Current menu, four-hour scope, prepared phyllo, dietary notice and reservation link."
+        },
+        {
+          "title": "The Greek Kitchen: practical FAQ",
+          "url": "https://www.greekkitchenathens.com/faq",
+          "note": "Communal participation, arrival and clothing advice. The school's claims are not independent quality validation."
+        }
+      ]
+    },
+  ],
+  "pause-where-kowloons-towers-meet-a-garden": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.lcsd.gov.hk/en/parks/nlg/",
+      "sources": [
+        {
+          "title": "LCSD: Nan Lian Garden",
+          "url": "https://www.lcsd.gov.hk/en/parks/nlg/",
+          "note": "Current official public opening hours, Diamond Hill address and facilities."
+        },
+        {
+          "title": "Hong Kong Tourism Board: Nan Lian Garden and Chi Lin Nunnery",
+          "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-chi-lin-nunnery-and-nan-lian-garden.html",
+          "note": "Official contextual description read through ordinary web search. Direct retrieval returned 403. Not evidence of a private hosted visit."
+        }
+      ]
+    },
+  ],
+  "taste-palermo-between-the-market-counters": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.streaty.com/street-food-tours/palermo-morning-tour/",
+      "sources": [
+        {
+          "title": "Streaty: Palermo morning market tour",
+          "url": "https://www.streaty.com/street-food-tours/palermo-morning-tour/",
+          "note": "Three-hour English route, changing food selection, mobility and dietary constraints."
+        },
+        {
+          "title": "Streaty: Palermo programme overview",
+          "url": "https://www.streaty.com/city/street-food-tours-in-palermo/",
+          "note": "Distinguishes morning, evening and other products. Provider claims are not independent cultural validation."
+        }
+      ]
+    },
+  ],
+  "give-a-venetian-mask-a-face-of-your-own": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.camacana.com/en-UK/venice-with-kids-abc-course.php",
+      "sources": [
+        {
+          "title": "Ca' Macana: ABC decoration course",
+          "url": "https://www.camacana.com/en-UK/venice-with-kids-abc-course.php",
+          "note": "Specific one-hour prepared-mask class, age, active participants, observers, cash payment and language caveat."
+        },
+        {
+          "title": "Ca' Macana: course comparison",
+          "url": "https://www.camacana.com/en-UK/find-your-course.php",
+          "note": "Separates decoration, private family course and construction formats."
+        }
+      ]
+    },
+  ],
+  "read-mexico-citys-volcanic-stone-at-anahuacalli": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://museoanahuacalli.org.mx/acerca/planea-tu-visita/",
+      "sources": [
+        {
+          "title": "Anahuacalli: plan your visit",
+          "url": "https://museoanahuacalli.org.mx/acerca/planea-tu-visita/",
+          "note": "Current hours, admission, photo permit and guide restrictions."
+        },
+        {
+          "title": "Anahuacalli: history",
+          "url": "https://museoanahuacalli.org.mx/acerca/historia/",
+          "note": "Rivera's collection and the modern museum project."
+        },
+        {
+          "title": "Mexico's Cultural Information System: Anahuacalli",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=442",
+          "note": "Official institutional corroboration only. Older hours and prices are not used as current instructions."
+        }
+      ]
+    },
+  ],
+  "watch-oaxacas-blue-appear-in-the-air": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://tenidoamano.com/workshops/",
+      "sources": [
+        {
+          "title": "Teñido a Mano: workshops and short experiences",
+          "url": "https://tenidoamano.com/workshops/",
+          "note": "Specific two-hour city activity, minimum participants and age, distinct from longer courses and Teotitlán visits."
+        },
+        {
+          "title": "Teñido a Mano: the studio and teachers",
+          "url": "https://tenidoamano.com/about-2/",
+          "note": "Named teaching and textile backgrounds. Provider biography, not independent quality validation."
+        }
+      ]
+    },
+  ],
+  "follow-a-museum-guide-beyond-cape-towns-silo-atrium": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://zeitzmocaa.museum/plan-your-visit/",
+      "sources": [
+        {
+          "title": "Zeitz MOCAA: plan your visit",
+          "url": "https://zeitzmocaa.museum/plan-your-visit/",
+          "note": "Current Monday to Friday 12:30 public tour, arrival booking and admission conditions."
+        },
+        {
+          "title": "Zeitz MOCAA: museum and exhibitions",
+          "url": "https://zeitzmocaa.museum/",
+          "note": "Institutional remit and changing exhibition context. Older schedules are not used as current availability."
+        }
+      ]
+    },
+  ],
+  "find-barcelonas-daylight-inside-a-concert-hall": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-20",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.palaumusica.cat/en/guided-tour_1649781/",
+      "sources": [
+        {
+          "title": "Palau de la Música Catalana: guided tour",
+          "url": "https://www.palaumusica.cat/en/guided-tour_1649781/",
+          "note": "Current visit, conditional stage access, language slots and fifty versus fifty-five-minute summaries."
+        },
+        {
+          "title": "Palau: official visit tickets",
+          "url": "https://tickets.palaumusica.cat/es",
+          "note": "Distinct guided, audio-guided and independent tickets. No purchase made."
+        }
+      ]
+    },
+  ],
+  "oslo-bla-frank-znort-sunday": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-04",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.blaaoslo.no/?p=535",
+      "sources": [
+        {
+          "title": "BLÅ public programme",
+          "url": "https://www.blaaoslo.no/?p=535",
+          "note": "Upcoming Frank Znort Quartet Sundays at the venue."
+        },
+        {
+          "title": "BLÅ programme notes for Frank Znort Quartet",
+          "url": "https://www.blaaoslo.no/events/frank-znort-quartet/IW8aMLZe26",
+          "note": "A dated example of the recurring Sunday programme and its two phases."
+        }
+      ]
+    },
+  ],
+  "hear-a-colombian-ensemble-in-a-concert-hall-on-bogotas-northern-edge": [
+    {
+      "basis": "public_sources",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-20",
+      "scope": "public_programme",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.tuboleta.com/es/eventos/navidad-filarmonica",
+      "sources": [
+        {
+          "title": "Tuboleta public ticket dates at Teatro Mayor",
+          "url": "https://www.tuboleta.com/es/eventos/navidad-filarmonica",
+          "note": "Published visitor information for the access described in this guide."
+        },
+        {
+          "title": "Teatro Mayor programme with the orchestra and choirs",
+          "url": "https://cms.teatropedia.teatromayor.org/es/evento/musica/navidad-filarmonica-orquesta-filarmonica-de-bogota-15115?function=3619",
+          "note": "Provides background, itinerary or practical details for the visit described here."
+        },
+        {
+          "title": "Bogotá tourism introduction to Teatro Mayor",
+          "url": "https://visitbogota.co/es/que-hacer-en-bogota/cultura/teatro-mayor-julio-mario-santo-domingo",
+          "note": "Provides background, itinerary or practical details for the visit described here."
+        }
+      ]
+    },
+  ],
+  "auckland-holy-trinity-nine-lessons-and-carols": [
+    {
+      "basis": "public_sources",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-11-20",
+      "scope": "public_programme",
+      "reviewBy": "2026-12-20",
+      "accessUrl": "https://www.holy-trinity.org.nz/event-details/a-festival-of-nine-lessons-and-carols-2",
+      "sources": [
+        {
+          "title": "Holy Trinity Cathedral Festival of Nine Lessons and Carols",
+          "url": "https://www.holy-trinity.org.nz/event-details/a-festival-of-nine-lessons-and-carols-2",
+          "note": "Published visitor information for the access described in this guide."
+        },
+        {
+          "title": "Cathedral choir and public service information",
+          "url": "https://www.holy-trinity.org.nz/music",
+          "note": "Provides background, itinerary or practical details for the visit described here."
+        }
+      ]
+    },
+  ],
+  "give-buenos-aires-an-afternoon-at-las-violetas": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.lasvioletas.com/confiteria/",
+      "sources": [
+        {
+          "title": "Las Violetas: confitería",
+          "url": "https://www.lasvioletas.com/confiteria/",
+          "note": "Operator's afternoon-tea and pastry offer."
+        },
+        {
+          "title": "Las Violetas: contact and reservations",
+          "url": "https://www.lasvioletas.com/contacto/",
+          "note": "Rivadavia 3899 address, daily service and reservation contact."
+        },
+        {
+          "title": "Buenos Aires: Las Violetas heritage record",
+          "url": "https://buenosaires.gob.ar/areas/cultura/cpphc/sitios/detalle.php?id=35",
+          "note": "Municipal confirmation of the café's identity and history."
+        }
+      ]
+    },
+  ],
+  "give-a-viennese-coffeehouse-an-unhurried-hour": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.cafesperl.at/en",
+      "sources": [
+        {
+          "title": "Café Sperl: the café and menu",
+          "url": "https://www.cafesperl.at/en",
+          "note": "The working coffeehouse and its own history, not an independent quality ranking."
+        },
+        {
+          "title": "Café Sperl: current contact and hours",
+          "url": "https://www.cafesperl.at/kontakt",
+          "note": "Weekly hours and the July-August Sunday closure."
+        },
+        {
+          "title": "Vienna Tourism: Café Sperl as a film location",
+          "url": "https://www.wien.info/en/caf%C3%A9-sperl-film-location-920732",
+          "note": "City-tourism corroboration of the venue and screen context, not a promise of a particular table."
+        }
+      ]
+    },
+  ],
+  "turn-loose-glass-beads-into-a-ponikla-ornament": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.rautis.cz/tours/?lang=en",
+      "sources": [
+        {
+          "title": "Rautis: production tours and creative workshop",
+          "url": "https://www.rautis.cz/tours/?lang=en",
+          "note": "Forty-minute Czech tours, translated texts, public bead-assembly workshop, separate charges, closures and visitor address."
+        },
+        {
+          "title": "Crystal Valley: Rautis in Poniklá",
+          "url": "https://crystalvalley.cz/en/videt/rautis",
+          "note": "Regional corroboration of the bead-making context and public creative workshop."
+        }
+      ]
+    },
+  ],
+  "give-copenhagen-an-hour-beneath-the-winter-garden-dome": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://glyptoteket.com/visit/opening-hours",
+      "sources": [
+        {
+          "title": "Glyptotek: opening hours",
+          "url": "https://glyptoteket.com/visit/opening-hours",
+          "note": "Regular hours, exceptions and 2026 last-Wednesday free admission, including crowding warning."
+        },
+        {
+          "title": "Glyptotek: architecture",
+          "url": "https://glyptoteket.com/explore/architecture",
+          "note": "The Winter Garden and the museum's 1906 expansion."
+        },
+        {
+          "title": "Glyptotek: accessibility",
+          "url": "https://glyptoteket.com/visit/accessibility",
+          "note": "Listed-building constraints, lifts and guidance for individual access needs."
+        }
+      ]
+    },
+  ],
+  "hear-the-instruments-inside-pariss-music-museum": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://philharmoniedeparis.fr/fr/activite/exposition/29954-collection-permanente",
+      "sources": [
+        {
+          "title": "Philharmonie de Paris: permanent collection 2026-27",
+          "url": "https://philharmoniedeparis.fr/fr/activite/exposition/29954-collection-permanente",
+          "note": "Current collection, free visioguide languages, opening pattern and separate activities."
+        },
+        {
+          "title": "Philharmonie de Paris: Musée de la musique",
+          "url": "https://philharmoniedeparis.fr/fr/musee-de-la-musique",
+          "note": "Institutional context and the distinction between collection, exhibitions and concerts."
+        }
+      ]
+    },
+  ],
+  "let-paris-rise-around-a-canal-boat": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.canauxrama.com/fr/croisieres/croisiere-canal-saint-martin-vieux-paris.html",
+      "sources": [
+        {
+          "title": "Canauxrama: Vieux Paris Canal Saint-Martin cruise",
+          "url": "https://www.canauxrama.com/fr/croisieres/croisiere-canal-saint-martin-vieux-paris.html",
+          "note": "Specific two-and-a-half-hour one-way route, dated booking and direction-dependent boarding points."
+        },
+        {
+          "title": "Canauxrama: Canal Saint-Martin",
+          "url": "https://www.canauxrama.com/fr/canal-saint-martin.htm",
+          "note": "Operator context for the canal, locks and covered Bastille section, not a municipal engineering audit."
+        }
+      ]
+    },
+  ],
+  "let-the-star-ferry-put-hong-kong-in-motion": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.starferry.com.hk/en/service",
+      "sources": [
+        {
+          "title": "Star Ferry: current services",
+          "url": "https://www.starferry.com.hk/en/service",
+          "note": "Central to Tsim Sha Tsui schedule, deck and fare distinctions and weather-dependent service."
+        },
+        {
+          "title": "Hong Kong Transport Department: ferry services",
+          "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index_t.html",
+          "note": "Transport-authority corroboration of the franchised ferry route, distinct from sightseeing tours."
+        }
+      ]
+    },
+  ],
+  "draw-kyoto-in-wax-before-the-indigo-arrives": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.roketsu.com/en/home-en/",
+      "sources": [
+        {
+          "title": "Roketsu Dyeing Studio Yamamoto: experience course",
+          "url": "https://www.roketsu.com/en/home-en/",
+          "note": "Wax-resist process, selectable items, ninety-to-120-minute format and inconsistent daily-hours graphic versus Wednesday-closed footer."
+        },
+        {
+          "title": "Yamamoto: reservations",
+          "url": "https://www.roketsu.com/en/reservation1/",
+          "note": "Confirmation process, availability guidance and Wednesday closure."
+        },
+        {
+          "title": "Kyoto Tourism Navi: Yamamoto dyeing studio",
+          "url": "https://ja.kyoto.travel/tourism/single01.php?category_id=3&tourism_id=1890",
+          "note": "Municipal-tourism corroboration of the actual Kyoto studio, not an assessment of teaching."
+        }
+      ]
+    },
+  ],
+  "rise-above-wellington-in-a-working-cable-car": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.wellingtoncablecar.co.nz/timetable-fares",
+      "sources": [
+        {
+          "title": "Wellington Cable Car: timetable and fares",
+          "url": "https://www.wellingtoncablecar.co.nz/timetable-fares",
+          "note": "Current operating hours, ticket types and departure pattern."
+        },
+        {
+          "title": "Wellington Cable Car: accessibility",
+          "url": "https://www.wellingtoncablecar.co.nz/accessibility",
+          "note": "Terminal and intermediate-station distinctions, mobility equipment and boarding information."
+        },
+        {
+          "title": "Wellington Cable Car: official visitor information",
+          "url": "https://www.wellingtoncablecar.co.nz/",
+          "note": "Three-to-five-minute journey, 1902 history, city address and separate nearby attractions."
+        }
+      ]
+    },
+  ],
+  "paint-a-lisbon-tile-and-collect-it-after-firing": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://lisbontilepainting.com/",
+      "sources": [
+        {
+          "title": "Lisbon Tile Painting: public sessions and collection",
+          "url": "https://lisbontilepainting.com/",
+          "note": "One- and two-tile formats, booking, address and next-day firing/collection conditions."
+        },
+        {
+          "title": "Visit My Lisbon: tile-painting workshop",
+          "url": "https://visitmylisbon.com/tile-painting-lisbon/",
+          "note": "Partner description of the same Graça activity, not independent quality validation."
+        }
+      ]
+    },
+  ],
+  "meet-portos-trees-at-canopy-height": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.serralves.pt/institucional-serralves/parque_treetop-walk/",
+      "sources": [
+        {
+          "title": "Serralves: Treetop Walk",
+          "url": "https://www.serralves.pt/institucional-serralves/parque_treetop-walk/",
+          "note": "Elevated public route, design authorship and separate guided educational formats."
+        },
+        {
+          "title": "Serralves: visiting the park",
+          "url": "https://www.serralves.pt/institucional-serralves/parque_visitar-o-parque/",
+          "note": "Managed eighteen-hectare park and different independent visit circuits."
+        },
+        {
+          "title": "Serralves official ticketing: park and Treetop Walk",
+          "url": "https://serralves.byblueticket.pt/Eventos/11210",
+          "note": "Current ordinary park-admission product. Separate from Serralves em Luz and all-institution tickets."
+        }
+      ]
+    },
+  ],
+  "meet-the-capes-plants-on-a-gentler-city-walk": [
+    {
+      "basis": "public_sources",
+      "scope": "public_observation",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.capetown.gov.za/see-all-city-facilities/our-recreational-facilities/regional-parks/green-point-park-and-biodiversity-showcase-garden/",
+      "sources": [
+        {
+          "title": "City of Cape Town: Green Point Park and Biodiversity Showcase Garden",
+          "url": "https://www.capetown.gov.za/see-all-city-facilities/our-recreational-facilities/regional-parks/green-point-park-and-biodiversity-showcase-garden/",
+          "note": "Public facility, opening hours, ordinary free access and separately arranged guiding."
+        },
+        {
+          "title": "Cape Town Green Map: Biodiversity Showcase Garden",
+          "url": "https://www.capetowngreenmap.co.za/cape-town-green-map-online-map/nature/garden/biodiversity-showcase-garden",
+          "note": "Garden's indigenous-plant and educational context."
+        }
+      ]
+    },
+  ],
+  "find-the-silk-behind-valencias-streets": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.museodelasedavalencia.com/en/museum/",
+      "sources": [
+        {
+          "title": "Silk Museum of Valencia: museum and admission",
+          "url": "https://www.museodelasedavalencia.com/en/museum/",
+          "note": "Operator information, collection and current opening hours."
+        },
+        {
+          "title": "Comunitat Valenciana: College of the Fine Art of Silk",
+          "url": "https://www.comunitatvalenciana.com/en/valencia/valencia/museums/the-fine-art-of-silk-college",
+          "note": "Regional context for the guild building, decorated rooms and collection."
+        },
+        {
+          "title": "Visit Valencia: Silk Museum",
+          "url": "https://www.visitvalencia.com/en/what-to-do-valencia/valencian-culture/museum-in-valencia/silk-museum",
+          "note": "City corroboration. Operator notices take precedence where listed hours differ."
+        }
+      ]
+    },
+  ],
+  "let-nang-loeng-choose-a-bangkok-lunch": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.am2026thailand.go.th/th/explore-bangkok/nang-loeng-market",
+      "sources": [
+        {
+          "title": "Thailand 2026: Nang Loeng Market",
+          "url": "https://www.am2026thailand.go.th/th/explore-bangkok/nang-loeng-market",
+          "note": "Government visitor guide, address and general access. Individual stall hours vary."
+        },
+        {
+          "title": "Tourism Authority of Thailand: Nang Loeng Market",
+          "url": "https://www.thailandtravel.or.jp/nang-loeng-market/",
+          "note": "Japanese-language official context for prepared food and Thai sweets."
+        }
+      ]
+    },
+  ],
+  "find-a-victorian-painters-world-behind-a-london-door": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.rbkc.gov.uk/museums/plan-your-visit",
+      "sources": [
+        {
+          "title": "RBKC Museums: plan your visit",
+          "url": "https://www.rbkc.gov.uk/museums/plan-your-visit",
+          "note": "Leighton House hours, last entry, paid/free boundaries, step-free access and 14–15 November 2026 closure."
+        },
+        {
+          "title": "RBKC Museums: Leighton House",
+          "url": "https://www.rbkc.gov.uk/museums/leighton-house",
+          "note": "The artist's former home and studio, with links to the house history and Arab Hall interpretation."
+        },
+        {
+          "title": "RBKC Museums: free-to-visit areas",
+          "url": "https://www.rbkc.gov.uk/museums/free-visit-areas-leighton-house",
+          "note": "Distinguishes the free new-wing and garden areas from admission to the historic interiors."
+        }
+      ]
+    },
+  ],
+  "find-a-manhattan-pause-between-medieval-columns": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-12-21",
+      "accessUrl": "https://www.metmuseum.org/plan-your-visit/met-cloisters",
+      "sources": [
+        {
+          "title": "The Met: plan a visit to The Cloisters",
+          "url": "https://www.metmuseum.org/plan-your-visit/met-cloisters",
+          "note": "Official admission, closures, directions and step-free shuttle information. Automated request rate-limited, official indexed page checked."
+        },
+        {
+          "title": "The Met: Cuxa Cloister collection record",
+          "url": "https://www.metmuseum.org/art/collection/search/470314",
+          "note": "Origins of the medieval architectural elements and distinction from the modern New York reconstruction."
+        },
+        {
+          "title": "The Met: accessibility at The Cloisters",
+          "url": "https://www.metmuseum.org/visit-guides/accessibility-at-the-met-cloisters",
+          "note": "Site-specific step-free shuttle, stairs, restricted access and available assistance."
+        }
+      ]
+    },
+  ],
+  "read-the-veld-with-a-san-guide": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://www.khwattu.org/visit-and-explore/tours-and-trails/",
+      "sources": [
+        {
+          "title": "!Khwa ttu: tours and trails",
+          "url": "https://www.khwattu.org/visit-and-explore/tours-and-trails/",
+          "note": "Direct named Tracking programme, duration, San guiding, vehicle component and booking route."
+        },
+        {
+          "title": "!Khwa ttu: heritage centre museum",
+          "url": "https://www.khwattu.org/heritage-centre-museum/",
+          "note": "Institutional and interpretive context for a separate museum visit, not permission to access community knowledge."
+        }
+      ]
+    },
+  ],
+  "meet-la-concha-through-warm-seawater": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-23",
+      "reviewBy": "2026-12-22",
+      "accessUrl": "https://la-perla.net/en/thalassotherapy/",
+      "sources": [
+        {
+          "title": "La Perla: thalassotherapy circuit",
+          "url": "https://la-perla.net/en/thalassotherapy/",
+          "note": "Direct description of the seawater circuit and public reservation route. Medical claims are not adopted."
+        },
+        {
+          "title": "La Perla: circuit FAQ",
+          "url": "https://la-perla.net/en/thalassotherapy/frequently-asked-questions-thalassotherapy/",
+          "note": "Ticket duration, changing time, swimming-cap and practical visitor requirements."
+        },
+        {
+          "title": "La Perla: official gallery",
+          "url": "https://la-perla.net/en/thalassotherapy-gallery/",
+          "note": "Exact high-resolution circuit photograph source. Not evidence of current occupancy or service availability."
+        }
+      ]
+    },
   ],
 };
 

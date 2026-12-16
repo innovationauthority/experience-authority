@@ -448,13 +448,13 @@ export const guideBatch44: PublicExperience[] = [
     participation:
       "Independent public skating, not a guided lesson or club session",
     access:
-      "Select outdoor public admission in Jaap Eden's current web shop and check the session date. Confirm rental arrangements separately. No canal skating, EA booking or partnership is implied.",
+      "Choose a public outdoor session in the Jaap Eden web shop. Check weather disruptions, skate rental and shoe sizes. The indoor rink has its own opening and admission. No canal skating, EA booking or partnership is implied.",
     guideReview: {
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-20",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-21",
       accessUrl:
         "https://www.jaapeden.nl/praktische-informatie/openingstijden/",
       sources: [
@@ -787,10 +787,16 @@ export const guideBatch44: PublicExperience[] = [
     participation:
       "Respectful listening in a public pub, not an included lesson or automatic invitation to play",
     access:
-      "Check the Cobblestone's session page and current entry conditions before visiting Smithfield. Front-bar access is not a backroom-event ticket. No EA reservation or partnership is implied.",
-    guideReview: review(
-      "public_hospitality",
-      [
+      "Look up the front-bar session for your day in Smithfield. The Cobblestone lists music every day, with different start times. Leave the seats nearest the players free. The ticket link for a backroom concert gets you into a different room. No EA reservation or partnership is implied.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_hospitality",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-03",
+      accessUrl:
+        "https://www.cobblestonepub.ie/irish-traditional-music-sessions",
+      sources: [
         {
           title: "The Cobblestone: traditional music sessions",
           url: "https://www.cobblestonepub.ie/irish-traditional-music-sessions",
@@ -807,8 +813,7 @@ export const guideBatch44: PublicExperience[] = [
           note: "Official tourism context, not validation of a future session's line-up.",
         },
       ],
-      "2026-11-15",
-    ),
+    },
   },
   {
     id: "new-orleans-bacchanal",
@@ -840,13 +845,13 @@ export const guideBatch44: PublicExperience[] = [
     participation:
       "Public live-music hospitality, with food and drinks ordered separately",
     access:
-      "Check Bacchanal's official music page and FAQ, then visit the Bywater venue during current public hours. Do not treat a saved EA guide as a table reservation. No EA booking or partnership is implied.",
+      "Check the Bywater music calendar and the weather before you set out. Bacchanal admits visitors aged 21 and over. Bring valid ID and leave room for a change of plans if the outdoor set moves or is cancelled. No EA booking or partnership is implied.",
     guideReview: {
       basis: "public_sources",
       scope: "public_hospitality",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-05",
-      reviewBy: "2026-11-24",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-13",
       accessUrl: "https://www.bacchanalwine.com/music",
       sources: [
         {

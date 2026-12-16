@@ -108,7 +108,7 @@ export const guideBatch04: PublicExperience[] = [
         },
         {
           title: "UNESCO: Táncház method",
-          url: "https://ich.unesco.org/en/BSP/tanchaz-method-a-hungarian-model-for-the-transmission-of-intangible-cultural-heritage-00515?Art18=00515",
+          url: "https://ich.unesco.org/en/BSP/tnchz-method-a-hungarian-model-for-the-transmission-of-intangible-cultural-heritage-00515",
           note: "Practice-level context for learning folk dance and music through live accompaniment, observation and participation. It does not review Fonó or a named event.",
         },
       ],

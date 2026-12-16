@@ -28,7 +28,7 @@ export const guideBatch51: PublicExperience[] = [
     duration: "Allow 30 to 60 minutes, plus a possible queue",
     participation: "Self-directed comparison over an ordinary food purchase",
     access:
-      "Choose the Buls or Galeries branch from the official directory. Buy at the venue under its current service arrangements. Confirm group or seating needs directly. No EA booking, hosted workshop or provider relationship is implied.",
+      "Check waffle service at Maison Dandoy’s Buls or Galeries branch before going. If you want to try both styles, ask which are available before ordering and check ingredients at the counter. No EA booking or provider relationship is implied.",
     status: "public_guide",
     demo: false,
     ...guideImage("brussels-dandoy-waffles"),
@@ -36,8 +36,8 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_hospitality",
       requiresSpecialPermission: false,
-      checkedOn: "2026-10-21",
-      reviewBy: "2026-12-21",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-14",
       accessUrl: "https://maisondandoy.com/waffles",
       sources: [
         {
@@ -79,7 +79,7 @@ export const guideBatch51: PublicExperience[] = [
     duration: "Allow 60 to 90 minutes, with extra time for a table",
     participation: "An ordinary café visit for merienda",
     access:
-      "Check the café's own contact page and current menu, then visit or arrange a table directly. Meals are purchased separately from any transport or other Buenos Aires experience. This is a public hospitality visit, not a private cultural encounter.",
+      "Use the entrance at Avenida Rivadavia 3899 in Almagro. Confirm current service with Las Violetas, especially on holidays. Leave time to wait for a table and check the menu before ordering.",
     status: "public_guide",
     demo: false,
     ...guideImage("buenos-aires-las-violetas-merienda"),
@@ -87,8 +87,8 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_hospitality",
       requiresSpecialPermission: false,
-      checkedOn: "2026-10-21",
-      reviewBy: "2026-12-21",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-02",
       accessUrl: "https://www.lasvioletas.com/confiteria/",
       sources: [
         {
@@ -136,7 +136,7 @@ export const guideBatch51: PublicExperience[] = [
     participation:
       "Independent market browsing, food purchases and a seated meal where offered",
     access:
-      "Use the official location for Nang Loeng Market in Wat Sommanat, Pom Prap Sattru Phai. Ordinary shopping needs no private permission. Travel to the market separately and confirm the return route. This guide does not include a food tour or a guaranteed selection of open stalls.",
+      "Find Nang Loeng Market in Wat Sommanat and go around lunchtime. Ask what each stall is serving that day. Opening times and menus vary by merchant, especially on holidays.",
     status: "public_guide",
     demo: false,
     ...guideImage("bangkok-nang-loeng-lunch"),
@@ -144,8 +144,8 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_hospitality",
       requiresSpecialPermission: false,
-      checkedOn: "2026-10-21",
-      reviewBy: "2026-12-21",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-06",
       accessUrl:
         "https://www.am2026thailand.go.th/th/explore-bangkok/nang-loeng-market",
       sources: [
@@ -189,7 +189,7 @@ export const guideBatch51: PublicExperience[] = [
       "One hour or ninety minutes of painting, with collection on a later day",
     participation: "Supervised painting on prepared ceramic tiles",
     access:
-      "Reserve through Lisbon Tile Painting for Rua da Senhora do Monte 38C. Wait for the dated confirmation and arrange collection before paying for travel plans that depend on it. Optional wine or walking activities are separate offers.",
+      "Book the tile-painting class at Rua da Senhora do Monte 38C. Ask whether to expect one hour or 90 minutes at the table. Confirm collection after firing or shipping before you leave Lisbon.",
     status: "public_guide",
     demo: false,
     ...guideImage("lisbon-graca-tile-painting"),
@@ -197,8 +197,8 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-10-21",
-      reviewBy: "2026-12-21",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-09",
       accessUrl: "https://lisbontilepainting.com/",
       sources: [
         {
@@ -234,14 +234,14 @@ export const guideBatch51: PublicExperience[] = [
     humanReturn:
       "Share what you made and explain the ingredient you chose to leave out.",
     responsibility:
-      "The current public offer runs on Saturdays from 11:30 to 13:00 by reservation. The shop sells adult and adult-with-child places, but confirm the child's suitability, the actual dated seat and teaching language before paying. An order or gift voucher should not be assumed to secure a particular Saturday without confirmation. Discuss nuts, dairy, fruit and other allergies, cross-contact, hand dexterity and step-free access directly. Follow instructions around warm chocolate and tools. This is moulding and decorating prepared chocolate, not processing raw cacao into a finished bar. Ordinary shop hours differ from workshop times.",
+      "The Saturday workshop lists two possible sessions, 11:30 to 13:00 and 15:00 to 16:30. Check which is offered on your date. The shop sells adult and adult-with-child places, but confirm the child's suitability, the actual dated seat and teaching language before paying. An order or gift voucher should not be assumed to secure a particular Saturday without confirmation. Discuss nuts, dairy, fruit and other allergies, cross-contact, hand dexterity and step-free access directly. Follow instructions around warm chocolate and tools. This is moulding and decorating prepared chocolate, not processing raw cacao into a finished bar. Ordinary shop hours differ from workshop times.",
     evidence:
       "Gerbaud's public workshop page and specific booking product confirm the beginner format, making sequence, tasting, address and Saturday schedule. EA has not attended, tasted the products or audited sourcing and food handling. The operator's named-host description is not a guarantee of who teaches every future session.",
     duration: "Ninety minutes at the confirmed Saturday session",
     participation:
       "Supervised chocolate moulding, decorating and comparative tasting",
     access:
-      "Use the official Saturday workshop page for Rue Ravenstein 2D, Brussels. Confirm a date and any access or dietary needs directly. The nearby Amigo shop is a different address. No transport, private event or EA booking is included.",
+      "Reserve a dated Saturday workshop at Rue Ravenstein 2D. Confirm the start time, language and any dietary needs directly. The Amigo shop is at another address. No transport, private event or EA booking is included.",
     status: "public_guide",
     demo: false,
     ...guideImage("brussels-gerbaud-chocolate-workshop"),
@@ -249,8 +249,8 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-10-21",
-      reviewBy: "2026-12-21",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-15",
       accessUrl:
         "https://shop.chocolatsgerbaud.be/en/products/chocolate-workshop",
       sources: [
@@ -293,7 +293,7 @@ export const guideBatch51: PublicExperience[] = [
     duration: "Thirty to ninety minutes at a confirmed session",
     participation: "Supervised painting of a pre-blown glass wind chime",
     access:
-      "Request the painting workshop through the official site for 4-25-10 Taitō, Tokyo. Keep the shop's confirmation and check closure notices. No separate glassblowing experience, shipping or transport is included.",
+      "Choose inside painting when you request a wind chime workshop at Shinohara Maruyoshi, 4-25-10 Taitō. Ask what is included and wait for confirmation. Allow thirty to ninety minutes and confirm which piece you can take home.",
     status: "public_guide",
     demo: false,
     ...guideImage("tokyo-maruyoshi-furin"),
@@ -301,8 +301,8 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-10-21",
-      reviewBy: "2026-12-21",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-13",
       accessUrl: "https://www.edo-fuurin.com/en/workshopContents?name=0",
       sources: [
         {
@@ -349,7 +349,7 @@ export const guideBatch51: PublicExperience[] = [
     duration: "Allow 2 to 3 hours for a short outing with one or two stops",
     participation: "Public passenger-boat travel and independent visits ashore",
     access:
-      "Start from a pier shown on the official blue-flag service map and buy the appropriate current ticket through the operator or authorised pier counter. Verify direction and last departure at boarding. Each activity ashore remains a separate decision and purchase.",
+      "Check the blue-flag operator’s pier map and final departures before buying a single ride or a day pass. Pick two places to step ashore, then read the display at your return pier. Tickets for other operators are separate.",
     status: "public_guide",
     demo: false,
     ...guideImage("bangkok-chao-phraya-boat"),
@@ -357,19 +357,19 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-10-21",
-      reviewBy: "2026-12-21",
-      accessUrl: "https://chaophrayatouristboat.com/",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-19",
+      accessUrl: "https://www.chaophrayatouristboat.com/",
       sources: [
         {
           title: "Chao Phraya Tourist Boat: official service",
-          url: "https://chaophrayatouristboat.com/",
+          url: "https://www.chaophrayatouristboat.com/",
           note: "Operator identity, tickets and current service information.",
         },
         {
-          title: "Chao Phraya Tourist Boat: fleet and route",
-          url: "https://chaophrayatouristboat.com/tourist_boat",
-          note: "Vessel photographs and published route map. Not the separate express-boat timetable.",
+          title: "Tourism Authority of Thailand: Bangkok river journeys",
+          url: "https://www.tourismthailand.org/Articles/1-day-trip-boat-journey-in-bangkok-enjoy-a-great-time-alongside-the-river-with-bangkok-s-boat-service",
+          note: "Context on public pier services and choosing the boat route. Check the operator for changes to stops and fares.",
         },
       ],
     },
@@ -400,7 +400,7 @@ export const guideBatch51: PublicExperience[] = [
     duration: "About 2 hours 30 minutes, plus boarding time",
     participation: "Scheduled public passenger-boat travel",
     access:
-      "Choose the Short Lake Cruise through SGV's official site and check the dated timetable before travelling to Lucerne Pier 1. Verify whether an existing travel pass covers the selected class and service. Arrange any optional meal separately.",
+      "Choose Short Lake Cruise in the dated SGV timetable. Confirm the winter route from Lucerne Pier 1 and allow around two and a half hours. A different named product may require a change of boat.",
     status: "public_guide",
     demo: false,
     ...guideImage("lucerne-sgv-lake-cruise"),
@@ -408,8 +408,8 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-10-21",
-      reviewBy: "2026-12-21",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-27",
       accessUrl: "https://webshop.lakelucerne.ch/en/products/short-lake-cruise",
       sources: [
         {
@@ -452,7 +452,7 @@ export const guideBatch51: PublicExperience[] = [
       "About twenty-five minutes one way, plus station and return travel",
     participation: "A reserved-seat scenic rail journey",
     access:
-      "Use the operator's official reservation link for the exact train, date and direction. Arrange a separate return by train or other verified transport. Do not assume Torokko Kameoka is the same station as JR Kameoka or that a riverboat connection is included.",
+      "Reserve the Sagano Scenic Railway for the date and direction you want. Check the seasonal operating calendar before travel. The one-way journey is about 25 minutes. Reserve a return train or plan a separate way back.",
     status: "public_guide",
     demo: false,
     ...guideImage("kyoto-sagano-railway"),
@@ -460,8 +460,8 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_programme",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-22",
-      reviewBy: "2026-12-22",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-01-08",
       accessUrl: "https://www.sagano-kanko.co.jp/en/train-info/",
       sources: [
         {
@@ -504,7 +504,7 @@ export const guideBatch51: PublicExperience[] = [
     participation:
       "Independent museum observation with optional separately booked interpretation",
     access:
-      "Use the Silk Museum's own ticket route for Calle Hospital 7. Check whether the chosen ticket is museum-only or a combined offer, and what each includes. A shop purchase or restaurant table is separate from museum entry.",
+      "Choose the Silk Museum admission for Calle Hospital 7. Check visiting hours and available interpretation on your date, then leave time for a walk through the nearby silk district.",
     status: "public_guide",
     demo: false,
     ...guideImage("valencia-silk-museum"),
@@ -512,8 +512,8 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_admission",
       requiresSpecialPermission: false,
-      checkedOn: "2026-10-21",
-      reviewBy: "2026-12-21",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-11",
       accessUrl: "https://www.museodelasedavalencia.com/en/museum/",
       sources: [
         {
@@ -721,7 +721,7 @@ export const guideBatch51: PublicExperience[] = [
     participation:
       "Independent walking, reading and resting in a public garden",
     access:
-      "Use the city's Green Point Park listing for current access from the Green Point area. Choose the biodiversity garden within the park, not a ticket for the nearby stadium. Arrange any guided interpretation separately through the published municipal route.",
+      "Check Cape Town’s visitor information for Green Point Park and choose a public entrance near the Biodiversity Showcase Garden. Allow a short loop and respect closures for maintenance or events.",
     status: "public_guide",
     demo: false,
     ...guideImage("cape-town-green-point-pause"),
@@ -729,8 +729,8 @@ export const guideBatch51: PublicExperience[] = [
       basis: "public_sources",
       scope: "public_observation",
       requiresSpecialPermission: false,
-      checkedOn: "2026-10-21",
-      reviewBy: "2026-12-21",
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-16",
       accessUrl:
         "https://www.capetown.gov.za/see-all-city-facilities/our-recreational-facilities/regional-parks/green-point-park-and-biodiversity-showcase-garden/",
       sources: [

@@ -89,24 +89,32 @@ export const guideBatch23: PublicExperience[] = [
     participation:
       "Host-led farm walk and interpretation, with a listed meat tasting",
     access:
-      "Request and confirm the farm walk directly with Mooska before travelling. Check the date, language, group format, exact meeting point, price, dietary details, weather arrangements, terrain and accessibility. Do not confuse this public introduction with the separately described smoke-sauna session. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Mooska Farm: smoke sauna farm walk",
-        url: "https://mooska.eu/mooska-farm/",
-        note: "First-party current description of the three-sauna farm walk, approximate duration, prebooking, interpretation themes and smoked-meat tasting.",
-      },
-      {
-        title: "Visit Estonia: Mooska smoke sauna farm tour",
-        url: "https://visitestonia.com/en/tour-in-mooska-smokesauna-farm-introducing-the%C2%A0heritage-of-the-smoke-sauna-tradition-in-vorumaa%C2%A0with-the%C2%A0degustation-of%C2%A0traditionally%C2%A0smoked%C2%A0meat",
-        note: "Current destination listing for the public route, approximate duration, advance booking, visitor format and direct provider contact.",
-      },
-      {
-        title: "UNESCO: smoke sauna tradition in Võrumaa",
-        url: "https://ich.unesco.org/en/RL/smoke-sauna-tradition-in-voromaa-00951",
-        note: "Heritage context for heating, bathing, construction, meat smoking and transmission in Võrumaa. It is not access or quality evidence for a particular farm visit.",
-      },
-    ]),
+      "Ask Mooska Farm for the 90-minute walk through the three smoke saunas. Reserve ahead and mention dietary needs when you ask about the smoked pork tasting. Bathing is a separate arrangement. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-19",
+      accessUrl: "https://mooska.eu/mooska-farm/",
+      sources: [
+        {
+          title: "Mooska Farm: smoke sauna farm walk",
+          url: "https://mooska.eu/mooska-farm/",
+          note: "First-party current description of the three-sauna farm walk, approximate duration, prebooking, interpretation themes and smoked-meat tasting.",
+        },
+        {
+          title: "Visit Estonia: Mooska smoke sauna farm tour",
+          url: "https://visitestonia.com/en/tour-in-mooska-smokesauna-farm-introducing-the%C2%A0heritage-of-the-smoke-sauna-tradition-in-vorumaa%C2%A0with-the%C2%A0degustation-of%C2%A0traditionally%C2%A0smoked%C2%A0meat",
+          note: "Current destination listing for the public route, approximate duration, advance booking, visitor format and direct provider contact.",
+        },
+        {
+          title: "UNESCO: smoke sauna tradition in Võrumaa",
+          url: "https://ich.unesco.org/en/RL/smoke-sauna-tradition-in-voromaa-00951",
+          note: "Heritage context for heating, bathing, construction, meat smoking and transmission in Võrumaa. It is not access or quality evidence for a particular farm visit.",
+        },
+      ],
+    },
   },
   {
     id: "suchitoto-arte-anil-workshop",

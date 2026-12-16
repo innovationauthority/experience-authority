@@ -145,30 +145,38 @@ export const guideBatch29: PublicExperience[] = [
     participation:
       "Guided factory visit with tasting. No farm, harvest or hands-on production is implied",
     access:
-      "Request the current factory visit directly through Cloçon Téla's booking page. Obtain written confirmation of the address, date, language, price, inclusions and payment terms before building a day around it. No EA booking or commission.",
-    guideReview: review("public_programme", [
-      {
-        title: "Cloçon Téla: reserve a chocolate-factory visit",
-        url: "https://www.clocontela.com/book-online",
-        note: "First-party appointment page publishing a 90-minute factory visit and a current price of 125 STN. The page does not promise a plantation or harvest component.",
-      },
-      {
-        title:
-          "São Tomé and Príncipe Tourism: local ingredients and cacao history",
-        url: "https://turismo.gov.st/en/pourquoi-sao-tome-et-principe/culture-et-patrimoine/local-ingredients",
-        note: "National tourism account of cacao's arrival, the roça system, the islands' production history and the enslaved labour behind it.",
-      },
-      {
-        title:
-          "UNESCO World Heritage Centre: the roças of São Tomé and Príncipe",
-        url: "https://whc.unesco.org/en/tentativelists/6644/",
-        note: "State-submitted heritage record describing the plantation landscape, cacao and coffee monoculture and the way the system transformed the islands.",
-      },
-      {
-        title: "Wikimedia Commons: cacao pod on São Tomé",
-        url: "https://commons.wikimedia.org/wiki/File:Cabosse_de_cacao_%C3%A0_S%C3%A3o_Tom%C3%A9_(5).jpg",
-        note: "CC BY-SA photograph of a freshly opened cacao pod on the island of São Tomé. It does not depict Cloçon Téla, its factory or the current tour.",
-      },
-    ]),
+      "Request a factory visit through Cloçon Téla. The published price is 125 STN for 90 minutes. Wait for confirmation, ask which stages will be visible and check tasting ingredients before you go. No EA booking or commission.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-10",
+      accessUrl: "https://www.clocontela.com/book-online",
+      sources: [
+        {
+          title: "Cloçon Téla: reserve a chocolate-factory visit",
+          url: "https://www.clocontela.com/book-online",
+          note: "First-party appointment page publishing a 90-minute factory visit and a current price of 125 STN. The page does not promise a plantation or harvest component.",
+        },
+        {
+          title:
+            "São Tomé and Príncipe Tourism: local ingredients and cacao history",
+          url: "https://turismo.gov.st/en/pourquoi-sao-tome-et-principe/culture-et-patrimoine/local-ingredients",
+          note: "National tourism account of cacao's arrival, the roça system, the islands' production history and the enslaved labour behind it.",
+        },
+        {
+          title:
+            "UNESCO World Heritage Centre: The Roças of São Tomé and Príncipe",
+          url: "https://whc.unesco.org/en/list/1750/",
+          note: "Historical context for the plantation system and forced migration. The inscription concerns the landscape and does not endorse a chocolate maker.",
+        },
+        {
+          title: "Wikimedia Commons: cacao pod on São Tomé",
+          url: "https://commons.wikimedia.org/wiki/File:Cabosse_de_cacao_%C3%A0_S%C3%A3o_Tom%C3%A9_(5).jpg",
+          note: "CC BY-SA photograph of a freshly opened cacao pod on the island of São Tomé. It does not depict Cloçon Téla, its factory or the current tour.",
+        },
+      ],
+    },
   },
 ];

@@ -49,19 +49,27 @@ export const guideBatch43: PublicExperience[] = [
     participation:
       "Guided observation and tasting, with no visitor cheesemaking",
     access:
-      "Choose an available date directly with San Pier Damiani at Strada Gazzano 35/A, San Prospero. Check its non-refundable terms and transport from Parma. No EA booking or partnership is implied.",
-    guideReview: review("public_programme", [
-      {
-        title: "San Pier Damiani: Full Experience visit",
-        url: "https://www.sanpierdamiani.com/en/product/visit/",
-        note: "Direct programme, duration, languages, booking, tasting and access caveats.",
-      },
-      {
-        title: "Parmigiano Reggiano: San Pier Damiani dairy",
-        url: "https://www.parmigianoreggiano.com/dairies/latteria-sociale-san-pier-damiani",
-        note: "Consortium listing confirming location, active production and public visits.",
-      },
-    ]),
+      "Buy a dairy visit on San Pier Damiani’s own site for Strada Gazzano 35/A in San Prospero. Allow two hours including the tasting. Check your confirmation for changes to the start time. The restaurant takes separate reservations.",
+    guideReview: {
+      basis: "public_sources",
+      scope: "public_programme",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-16",
+      reviewBy: "2027-02-09",
+      accessUrl: "https://www.sanpierdamiani.com/en/product/visit/",
+      sources: [
+        {
+          title: "San Pier Damiani: Full Experience visit",
+          url: "https://www.sanpierdamiani.com/en/product/visit/",
+          note: "Direct programme, duration, languages, booking, tasting and access caveats.",
+        },
+        {
+          title: "Parmigiano Reggiano: San Pier Damiani dairy",
+          url: "https://www.parmigianoreggiano.com/dairies/latteria-sociale-san-pier-damiani",
+          note: "Consortium listing confirming location, active production and public visits.",
+        },
+      ],
+    },
   },
   {
     id: "bogota-catacion-plus",

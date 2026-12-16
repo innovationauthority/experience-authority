@@ -34,7 +34,43 @@ export type FinderQuery = {
   time?: string;
   view?: string;
   surprise?: string;
+  shown?: string;
 };
+// Peel away common question grammar. Activity, timing and access words
+// still have to match, even when they leave the search with no results.
+const questionWords = new Set([
+  "a",
+  "an",
+  "the",
+  "can",
+  "could",
+  "where",
+  "what",
+  "is",
+  "are",
+  "i",
+  "we",
+  "in",
+  "on",
+  "inside",
+  "at",
+  "of",
+  "to",
+  "by",
+  "try",
+  "please",
+]);
+
+export function finderLimit(value?: string) {
+  const count = Number(value);
+  return Number.isInteger(count) &&
+    count >= 18 &&
+    count <= 2000 &&
+    count % 18 === 0
+    ? count
+    : 18;
+}
+
 export function matchesFinder(item: FinderItem, query: FinderQuery) {
   const search = (query.q ?? "").trim();
   const isNewYorkCityAlias = search.toLowerCase() === "nyc";
@@ -53,11 +89,19 @@ export function matchesFinder(item: FinderItem, query: FinderQuery) {
       ...(profile?.keywords ?? []),
     ].join(" "),
   );
-  const terms = normalizeSearch(search).split(/\s+/).filter(Boolean);
+  const words = normalizeSearch(search).match(/[\p{L}\p{N}]+/gu) ?? [];
+  const indexed = new Set(haystack.match(/[\p{L}\p{N}]+/gu) ?? []);
+  const meaningful = words.filter((word) => !questionWords.has(word));
+  const terms = meaningful.length ? meaningful : words;
   return (
     (isNewYorkCityAlias
       ? item.regionSlug === "new-york-city"
-      : terms.every((term) => haystack.includes(term))) &&
+      : terms.every(
+          (term) =>
+            indexed.has(term) ||
+            indexed.has(term + "s") ||
+            (term.length > 4 && haystack.includes(term)),
+        )) &&
     (!interest || matchesInterest(item, interest)) &&
     (!query.place || item.countrySlug === query.place) &&
     (!query.region || item.regionSlug === query.region) &&
@@ -78,17 +122,25 @@ const finderKeys = [
   "time",
   "view",
   "surprise",
+  "shown",
 ] as const satisfies readonly (keyof FinderQuery)[];
 
 export function readFinderQuery(
   read: (key: keyof FinderQuery) => unknown,
 ): FinderQuery {
-  return Object.fromEntries(
+  const query: FinderQuery = Object.fromEntries(
     finderKeys.map((key) => {
       const value = read(key);
       return [key, typeof value === "string" ? value.slice(0, 200) : ""];
     }),
   );
+  if (query.region?.includes("|")) {
+    const [country, region] = query.region.split("|");
+    query.place = country;
+    query.region = region;
+  }
+  query.shown = finderLimit(query.shown) > 18 ? query.shown : "";
+  return query;
 }
 
 export function finderUrl(query: FinderQuery) {
