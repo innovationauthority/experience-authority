@@ -1,4 +1,8 @@
-import type { PublicExperience } from "./catalog";
+import {
+  browseInterests,
+  matchesInterest,
+  type PublicExperience,
+} from "./catalog";
 import type { EditorialPathway } from "./editorial-pathways";
 import { guideMediaFor } from "./media";
 import { recentGuideReleases } from "./releases";
@@ -101,6 +105,9 @@ export function selectHomeHero(
   ];
   const scheduled = editions.find(([slug]) => bySlug.has(slug));
   const selected: PublicExperience[] = [];
+  const interest = (item: PublicExperience) =>
+    browseInterests.find((group) => matchesInterest(item, group))?.slug ??
+    item.field;
   const consider = (item: PublicExperience | undefined) => {
     if (
       item &&
@@ -109,6 +116,7 @@ export function selectHomeHero(
         (other) =>
           other.image === item.image ||
           other.field === item.field ||
+          interest(other) === interest(item) ||
           other.countrySlug === item.countrySlug,
       )
     )

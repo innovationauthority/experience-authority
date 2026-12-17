@@ -1,4 +1,4 @@
-import { publicGuides } from "../src/lib/public-guides";
+import { catalogueGuides } from "../src/lib/public-guides";
 import { canPublishGuide } from "../src/lib/publication";
 import { resolveCityChapters } from "../src/lib/city-chapters";
 import { publishedDiscoveries } from "../src/lib/daily-discovery";
@@ -21,7 +21,7 @@ if (
     "Supply an inclusive end date from today onwards (YYYY-MM-DD).",
   );
 }
-const current = publicGuides.filter((g) => canPublishGuide(g, today));
+const current = catalogueGuides.filter((g) => canPublishGuide(g, today));
 const chapters = resolveCityChapters(current, today);
 const articles = getJournalArticles(current);
 const covers = new Set<string>([
@@ -32,7 +32,7 @@ const covers = new Set<string>([
 const dates = publishedDiscoveries.filter(
   (d) => d.date >= today && d.date <= through,
 );
-const bySlug = new Map(publicGuides.map((g) => [g.slug, g]));
+const bySlug = new Map(catalogueGuides.map((g) => [g.slug, g]));
 const gaps = dates.filter((d) => {
   const guide = bySlug.get(d.slug);
   return !guide || !canPublishGuide(guide, d.date);

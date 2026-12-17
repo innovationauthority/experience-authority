@@ -31,7 +31,7 @@ export type JourneyProposal = {
   pace: string;
   destinationHref?: string;
   dayTitle?: string;
-  choices: { id: string; role: string; note: string }[];
+  choices: { id: string; role: string; note: string; access?: string }[];
 };
 export function TripPlanner({
   initialItems,
@@ -402,6 +402,9 @@ export function TripPlanner({
                         </Link>
                       </ChoiceHeading>
                       <p>{choice.note}</p>
+                      {choice.access && (
+                        <p className="trip-choice-access">{choice.access}</p>
+                      )}
                       <p className="small-note">{item.duration}</p>
                       {(!proposal.dayTitle || choosingStops) && (
                         <label className="trip-choice-select">

@@ -1,5 +1,4 @@
-/* The cover uses the publication palette with a lighter paper stock.
-   The rest of the site keeps its existing masthead and navigation. */
+/* Shared masthead and homepage use the same paper and hairlines. */
 body:has(.front-header) {
   --front-paper: color-mix(in srgb, var(--ea-paper) 30%, var(--ea-white));
   --front-hairline: color-mix(in srgb, var(--ea-night) 20%, transparent);
@@ -38,7 +37,7 @@ body:has(.front-header) {
   align-items: center;
 }
 .front-bar {
-  height: 104px;
+  height: 88px;
   gap: clamp(24px, 2.4vw, 48px);
   font-size: 15px;
   font-weight: 700;
@@ -226,10 +225,10 @@ body:has(.front-header) {
 .front-cover {
   display: grid;
   grid-template-columns: 42% 58%;
-  padding: 24px 0 28px;
+  padding: 20px 0 23px;
 }
 .front-cover .front-visual {
-  min-height: clamp(420px, 35vw, 605px);
+  min-height: clamp(360px, 29vw, 515px);
 }
 .front-copy {
   display: flex;
@@ -354,6 +353,8 @@ body:has(.front-header) {
   min-height: 44px;
   margin-right: auto;
   margin-left: 12px;
+  padding-inline: 12px;
+  border: 1px solid var(--front-hairline);
   letter-spacing: -0.008em;
 }
 .front-choice select {
@@ -379,7 +380,7 @@ body:has(.front-header) {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .front-grid .front-visual {
-  aspect-ratio: 1.8;
+  aspect-ratio: 2;
 }
 .front-card .front-meta-row {
   margin-top: 5px;
@@ -993,5 +994,61 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
   }
   .front-open span {
     padding-left: 10px;
+  }
+}
+
+.front-nav [aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--ea-vermilion);
+  text-underline-offset: 7px;
+}
+.front-card .front-card-time {
+  margin-top: 6px;
+  color: var(--ea-stone);
+  font-size: 13px;
+  line-height: 1.3;
+}
+@media (max-width: 740px) {
+  .front-picks .front-visual .image-source-badge {
+    font-size: 11px;
+    text-align: left;
+    margin-left: 0;
+  }
+}
+
+.front-today-actions {
+  display: grid;
+  align-content: center;
+  gap: 2px;
+}
+@media (max-width: 740px) {
+  .front-today-actions {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+}
+
+.experience-page,
+.experience-page .prototype-detail-copy {
+  background: var(--front-paper);
+}
+.experience-page .prototype-detail-copy h1 {
+  font-weight: 700;
+}
+.trip-choice-access {
+  padding-block: 9px;
+  border-top: 1px solid var(--front-hairline);
+  font-size: 14px;
+  font-weight: 700;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .front-nav a,
+  .front-passport {
+    transition: color 160ms ease;
+  }
+  .front-nav a:hover,
+  .front-passport:hover {
+    color: var(--ea-accent-text);
   }
 }

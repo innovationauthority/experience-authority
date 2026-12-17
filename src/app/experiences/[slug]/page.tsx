@@ -155,6 +155,13 @@ export default async function Experience({ params, searchParams }: Props) {
     )
       ? from
       : undefined;
+  const homeHref =
+    typeof from === "string" &&
+    /^(?:\/(?:\?interest=[a-z0-9-]+(?:&shown=(?:6|9))?|\?shown=(?:6|9))?#find-experiences|\/#home-title)$/.test(
+      from,
+    )
+      ? from
+      : undefined;
   const compassHref = compassReturnHref(from) || "/explore";
   const accessFact = visitAccess(item);
   const media = guideMediaFor(item.id);
@@ -175,7 +182,9 @@ export default async function Experience({ params, searchParams }: Props) {
       {structuredData && <StructuredData data={structuredData} />}
       <div className="detail-toolbar wrap">
         <nav aria-label="Breadcrumb">
-          {destinationHref ? (
+          {homeHref ? (
+            <Link href={homeHref}>← Back to Home</Link>
+          ) : destinationHref ? (
             <a href={destinationHref}>← Back to destination</a>
           ) : (
             <Link href={compassHref}>

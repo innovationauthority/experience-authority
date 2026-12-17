@@ -1,3 +1,4 @@
+import { lateJanuaryDiscoveries } from "./daily-discovery-january";
 import { modernDiscoveries } from "./daily-modern-edit";
 import type { PublicExperience } from "./catalog";
 import { discoveryEdition44 } from "./daily-discovery-batch-44";
@@ -1126,6 +1127,7 @@ export const dailyDiscoveries: readonly Discovery[] = [
   ),
   ...discoveryEdition51,
   ...discoveryEdition56,
+  ...lateJanuaryDiscoveries,
   ...discoveryEdition55,
   ...discoveryEdition54,
   ...discoveryEdition53,

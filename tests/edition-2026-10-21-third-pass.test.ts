@@ -199,7 +199,10 @@ test("three complementary local chapters remain complete, sourced and separately
 });
 test("six appended discoveries preserve prior authored slots and expire with their evidence", () => {
   assert.equal(discoveryEdition51.length, 6);
-  assert.equal(dailyDiscoveries.length, 128);
+  assert.equal(
+    dailyDiscoveries.filter(({ date }) => date <= "2027-01-18").length,
+    128,
+  );
   for (const d of discoveryEdition51) {
     assert.ok(d.date >= "2026-12-19" && d.date <= "2026-12-24");
     assert.ok(d.angle.length > 180);

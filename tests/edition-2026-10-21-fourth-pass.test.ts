@@ -183,7 +183,10 @@ test("Hamburg and Oslo connect contrasting public experiences without a fabricat
 });
 test("six holiday-aware discoveries append without overwriting or repeating earlier slots", () => {
   assert.equal(discoveryEdition52.length, 6);
-  assert.equal(dailyDiscoveries.length, 128);
+  assert.equal(
+    dailyDiscoveries.filter(({ date }) => date <= "2027-01-18").length,
+    128,
+  );
   for (const d of discoveryEdition52) {
     assert.ok(d.date >= "2026-12-25" && d.date <= "2026-12-30");
     assert.ok(d.angle.length > 180);
@@ -203,8 +206,14 @@ test("six holiday-aware discoveries append without overwriting or repeating earl
       dailyDiscoveries.find((x) => x.date === d.date),
       d,
     );
-  assert.equal(new Set(dailyDiscoveries.map((d) => d.date)).size, 128);
-  assert.equal(new Set(dailyDiscoveries.map((d) => d.slug)).size, 128);
+  assert.equal(
+    new Set(dailyDiscoveries.map((d) => d.date)).size,
+    dailyDiscoveries.length,
+  );
+  assert.equal(
+    new Set(dailyDiscoveries.map((d) => d.slug)).size,
+    dailyDiscoveries.length,
+  );
   assert.match(discoveryEdition52[0].notice, /Christmas Day as closed/);
 });
 test("five passes remain one dated release with ninety unique guides", () => {

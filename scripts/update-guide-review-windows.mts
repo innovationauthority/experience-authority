@@ -1,10 +1,10 @@
 import fs from "node:fs/promises";
-import { publicGuides } from "../src/lib/public-guides";
+import { catalogueGuides } from "../src/lib/public-guides";
 import { guideMediaFor } from "../src/lib/media";
 
 /** Mechanical smoke-test input. Unit tests require an exact match to the catalogue. */
 const windows = Object.fromEntries(
-  publicGuides.map((guide) => {
+  catalogueGuides.map((guide) => {
     const review = guide.guideReview;
     const media = guideMediaFor(guide.id);
     if (!review || !media) throw new Error(`Incomplete guide: ${guide.id}`);

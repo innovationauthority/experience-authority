@@ -51,7 +51,10 @@ test("ninth-pass practical boundaries reflect current primary evidence", () => {
 test("new guides have complementary routes without extending unverified daily scheduling", () => {
   const current = publicGuides.filter((g) => canPublishGuide(g, "2026-10-21"));
   assert.equal(resolveCityChapters(current, "2026-10-21").length, 44);
-  assert.equal(dailyDiscoveries.length, 128);
+  assert.equal(
+    dailyDiscoveries.filter(({ date }) => date <= "2027-01-18").length,
+    128,
+  );
   for (const g of guideBatch57) {
     const related = connectedExperiences(g, current, 3);
     assert.ok(related.length, g.id);

@@ -4,7 +4,7 @@ export function normalizeSearch(value: string) {
     .replace(/\p{Diacritic}/gu, "")
     .toLocaleLowerCase();
   const aliases: Record<string, string> = {
-    nyc: "new york",
+    nyc: "new york city",
     usa: "united states",
     uk: "united kingdom",
   };

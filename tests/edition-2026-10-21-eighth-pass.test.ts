@@ -168,9 +168,18 @@ test("Ljubljana links contrasting local experiences without claiming a shared bo
 
 test("one daily discovery stays within the verified source window", () => {
   assert.equal(discoveryEdition56.length, 1);
-  assert.equal(dailyDiscoveries.length, 128);
-  assert.equal(new Set(dailyDiscoveries.map((d) => d.date)).size, 128);
-  assert.equal(new Set(dailyDiscoveries.map((d) => d.slug)).size, 128);
+  assert.equal(
+    dailyDiscoveries.filter(({ date }) => date <= "2027-01-18").length,
+    128,
+  );
+  assert.equal(
+    new Set(dailyDiscoveries.map((d) => d.date)).size,
+    dailyDiscoveries.length,
+  );
+  assert.equal(
+    new Set(dailyDiscoveries.map((d) => d.slug)).size,
+    dailyDiscoveries.length,
+  );
   assert.equal(discoveryEdition56[0].date, "2027-01-18");
   assert.equal(discoveryEdition56.at(-1)!.date, "2027-01-18");
   for (const d of discoveryEdition56) {

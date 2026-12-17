@@ -9,7 +9,7 @@ import {
   isDemoEnabled,
   toPublicExperience,
 } from "./publication";
-import { publicGuides } from "./public-guides";
+import { catalogueGuides } from "./public-guides";
 
 export const demoMode = isDemoEnabled(process.env);
 const evidence =
@@ -189,7 +189,7 @@ function makeDemo(seed: Seed): PublicExperience {
   };
 }
 export function getExperiences(): PublicExperience[] {
-  return (demoMode ? seeds.map(makeDemo) : publicGuides).flatMap((p) => {
+  return (demoMode ? seeds.map(makeDemo) : catalogueGuides).flatMap((p) => {
     const dto = toPublicExperience({
       id: p.id,
       status: p.status,
@@ -204,7 +204,7 @@ export function getExperience(slug: string) {
 }
 export function getExpiredGuideLocation(slug: string) {
   if (demoMode) return undefined;
-  const guide = publicGuides.find((item) => item.slug === slug);
+  const guide = catalogueGuides.find((item) => item.slug === slug);
   const review = guide?.guideReview;
   const today = new Date().toISOString().slice(0, 10);
   if (

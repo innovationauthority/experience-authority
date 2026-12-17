@@ -4,12 +4,15 @@ import config from "../next.config";
 import { legacyIaRedirects } from "../src/lib/legacy-ia-redirects";
 
 test("historical IA paths resolve permanently to the same IA record", async () => {
-  const redirects = await config.redirects!();
+  const allRedirects = await config.redirects!();
+  const redirects = allRedirects.filter((entry) =>
+    entry.destination.startsWith("https://innovationauthority.com/"),
+  );
   assert.deepEqual(redirects, legacyIaRedirects());
   assert.equal(redirects.length, 156);
   assert.equal(
-    new Set(redirects.map((entry) => entry.source)).size,
-    redirects.length,
+    new Set(allRedirects.map((entry) => entry.source)).size,
+    allRedirects.length,
   );
   for (const entry of redirects) {
     assert.match(entry.source, /^\/(entries|reports|patterns)\/[a-z0-9-]+$/);

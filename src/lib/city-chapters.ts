@@ -94,7 +94,7 @@ export const cityChapters: readonly CityChapter[] = [
       "Watch a silk thread become cloth in old Hakata. Head towards the baseball dome in the afternoon and finish at the counter of an Akasaka yatai.",
     pace: "Aim for Thursday through Saturday outside the summer weaving break. The slide and the evening stall both depend on weather.",
     planning:
-      "Get to the Hakata Machiya Folk Museum around 11:00 for the weaving demonstration. Have lunch around the Kawabata arcade before taking the Airport Line towards Tojinmachi. Allow a 15-minute walk from exit 3 to the ballpark complex and aim for about 14:30 at E・ZO. Check the slide’s operating status and who can ride before buying. The Oh Sadaharu Baseball Museum and 89 Park on the fourth floor offer a separately ticketed indoor alternative. Later, take the Airport Line back to Akasaka. Keiji lists a 19:00 start, so leave a break and check the stall is setting up before you head over. The loom demonstration pauses in July through September and on Wednesdays. Check holiday dates separately.",
+      "Get to the Hakata Machiya Folk Museum around 11:00 for the weaving demonstration. Have lunch around the Kawabata arcade before taking the Airport Line towards Tojinmachi. Allow a 15-minute walk from exit 3 to the ballpark complex and aim for about 14:30 at E・ZO. Check the slide’s operating status and who can ride before buying. The Oh Sadaharu Baseball Museum and 89 Park on the fourth floor offer a separately ticketed indoor alternative. Later, take the Airport Line back to Akasaka. Keiji lists a 19:00 start, so leave a break and check the stall is setting up before you head over. The loom demonstration pauses in July through September and on Wednesdays. Keiji normally closes Sunday to Tuesday. For the full sequence choose Thursday to Saturday and check holiday exceptions.",
     stops: [
       {
         slug: "fukuoka-follow-a-silk-thread-on-a-hakata-loom",
@@ -237,7 +237,7 @@ export const cityChapters: readonly CityChapter[] = [
     title: "A backyard discovery and two ways to meet the spring",
     intro:
       "Start in the garden where William Herschel discovered Uranus. After lunch, follow the hot spring through the Roman Baths and finish in the warm water of the modern rooftop spa.",
-    pace: "The Herschel Museum usually opens Tuesday to Sunday. Skip the morning stop on 17, 25 and 26 December or during the museum’s 4 to 29 January 2027 closure. Reserve the spa separately.",
+    pace: "The Herschel Museum usually opens Tuesday to Sunday. On 17 December it opens at 13:00, so visit the Roman Baths first. On 25 and 26 December and from 4 to 29 January the museum is closed. Check each venue for your date and reserve the spa separately.",
     planning:
       "Book Thermae Bath Spa first, especially for a weekend. It is for ages 16 and over. Choose an earlier timed ticket for the Roman Baths with about 90 minutes for the visit and time to get to Hot Bath Street. Check the Herschel Museum’s hours before setting out. All three stops are in the centre. The townhouse has stairs and the Roman Baths publish a lift route.",
     stops: [

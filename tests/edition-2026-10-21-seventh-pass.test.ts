@@ -164,9 +164,18 @@ test("Ljubljana links contrasting local experiences without claiming a shared bo
 
 test("six new daily discoveries extend publication without pretending to schedule an event", () => {
   assert.equal(discoveryEdition55.length, 6);
-  assert.equal(dailyDiscoveries.length, 128);
-  assert.equal(new Set(dailyDiscoveries.map((d) => d.date)).size, 128);
-  assert.equal(new Set(dailyDiscoveries.map((d) => d.slug)).size, 128);
+  assert.equal(
+    dailyDiscoveries.filter(({ date }) => date <= "2027-01-18").length,
+    128,
+  );
+  assert.equal(
+    new Set(dailyDiscoveries.map((d) => d.date)).size,
+    dailyDiscoveries.length,
+  );
+  assert.equal(
+    new Set(dailyDiscoveries.map((d) => d.slug)).size,
+    dailyDiscoveries.length,
+  );
   assert.equal(discoveryEdition55[0].date, "2027-01-12");
   assert.equal(discoveryEdition55.at(-1)!.date, "2027-01-17");
   for (const d of discoveryEdition55) {

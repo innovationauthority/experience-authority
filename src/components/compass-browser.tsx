@@ -21,6 +21,7 @@ import {
 } from "@/lib/catalog";
 import {
   matchesFinder,
+  orderFinderMatches,
   finderUrl,
   readFinderQuery,
   timeFits,
@@ -109,7 +110,7 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
     [items],
   );
   const matches = useMemo(
-    () => items.filter((item) => matchesFinder(item, query)),
+    () => orderFinderMatches(items, query),
     [items, query],
   );
   const limit = finderLimit(shown);

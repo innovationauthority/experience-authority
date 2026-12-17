@@ -1,3 +1,4 @@
+import { guideReplacements } from "./src/lib/guide-replacements";
 import type { NextConfig } from "next";
 import { indexingEnabled } from "./src/lib/seo";
 import { imageEdition } from "./src/lib/image-revisions";
@@ -6,7 +7,14 @@ import { legacyIaRedirects } from "./src/lib/legacy-ia-redirects";
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   async redirects() {
-    return legacyIaRedirects();
+    return [
+      ...Object.entries(guideReplacements).map(([source, destination]) => ({
+        source: "/experiences/" + source,
+        destination: "/experiences/" + destination,
+        permanent: true,
+      })),
+      ...legacyIaRedirects(),
+    ];
   },
   images: {
     localPatterns: [

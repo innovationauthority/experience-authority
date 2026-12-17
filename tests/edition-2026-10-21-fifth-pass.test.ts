@@ -200,9 +200,18 @@ test("Lima connects a class and a public pause without a fabricated package", ()
 });
 test("six new daily discoveries respect the year boundary and holiday uncertainty", () => {
   assert.equal(discoveryEdition53.length, 6);
-  assert.equal(dailyDiscoveries.length, 128);
-  assert.equal(new Set(dailyDiscoveries.map((d) => d.date)).size, 128);
-  assert.equal(new Set(dailyDiscoveries.map((d) => d.slug)).size, 128);
+  assert.equal(
+    dailyDiscoveries.filter(({ date }) => date <= "2027-01-18").length,
+    128,
+  );
+  assert.equal(
+    new Set(dailyDiscoveries.map((d) => d.date)).size,
+    dailyDiscoveries.length,
+  );
+  assert.equal(
+    new Set(dailyDiscoveries.map((d) => d.slug)).size,
+    dailyDiscoveries.length,
+  );
   assert.equal(discoveryEdition53[0].date, "2026-12-31");
   assert.equal(discoveryEdition53.at(-1)!.date, "2027-01-05");
   for (const d of discoveryEdition53) {

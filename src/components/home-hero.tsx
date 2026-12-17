@@ -23,7 +23,7 @@ export function HomeHero({ item }: { item?: PublicExperience }) {
     );
   const cover = homeCovers.find((row) => row.slug === item.slug);
   const title = cover?.title ?? item.title;
-  const href = "/experiences/" + item.slug;
+  const href = "/experiences/" + item.slug + "?from=%2F%23home-title";
   const card = toCardExperience(item);
   const time = cover?.time ?? card.planning?.time;
   return (

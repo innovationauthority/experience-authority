@@ -97,9 +97,18 @@ test("local planning preserves the named venue and visitor role, including Singa
 });
 
 test("daily editions are authored, distinct, date-gated and do not silently loop", () => {
-  assert.equal(dailyDiscoveries.length, 128);
-  assert.equal(new Set(dailyDiscoveries.map((item) => item.slug)).size, 128);
-  assert.equal(new Set(dailyDiscoveries.map((item) => item.date)).size, 128);
+  assert.equal(
+    dailyDiscoveries.filter(({ date }) => date <= "2027-01-18").length,
+    128,
+  );
+  assert.equal(
+    new Set(dailyDiscoveries.map((item) => item.slug)).size,
+    dailyDiscoveries.length,
+  );
+  assert.equal(
+    new Set(dailyDiscoveries.map((item) => item.date)).size,
+    dailyDiscoveries.length,
+  );
   assert.equal(availableDiscoveries(publicGuides, "2026-09-12").length, 0);
   assert.equal(availableDiscoveries(publicGuides, "2026-09-13").length, 1);
   assert.equal(availableDiscoveries(publicGuides, "2026-09-20").length, 8);
@@ -217,7 +226,7 @@ test("Miami and Bologna each gain a full day from two new guides and an existing
     assert.equal(day.stops.length, 3);
     assert.equal(
       day.stops.filter(
-        ({ item }) => item.guideReview?.checkedOn === "2026-12-04",
+        ({ item }) => !canPublishGuide(item, "2026-12-03"),
       ).length,
       2,
     );
@@ -255,7 +264,7 @@ test("Québec City and Fukuoka gain three-stop days with practical access bounda
     );
     assert.equal(sameArea.length, 3);
     assert.equal(
-      sameArea.filter((guide) => guide.guideReview?.checkedOn === date).length,
+      sameArea.filter((guide) => !canPublishGuide(guide, "2026-12-03")).length,
       2,
     );
   }

@@ -194,11 +194,41 @@ const dayEdits = [
   },
 ] as const;
 
+/** Skip dates when a checked closure makes the published sequence unusable. */
+function canFeatureDay(slug: string, date: string) {
+  const weekday = new Date(date + "T12:00:00Z").getUTCDay();
+  if (slug === "bath") {
+    return (
+      weekday !== 1 &&
+      !["2026-12-17", "2026-12-25", "2026-12-26"].includes(date) &&
+      !(date >= "2027-01-04" && date <= "2027-01-29")
+    );
+  }
+  if (slug === "fukuoka") {
+    return (
+      [4, 5, 6].includes(weekday) &&
+      !["2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31"].includes(
+        date,
+      ) &&
+      !(date.slice(5) >= "07-01" && date.slice(5) <= "09-30")
+    );
+  }
+  if (slug === "matsuyama") {
+    return (
+      [0, 6].includes(weekday) &&
+      !(date >= "2026-12-30" && date <= "2027-01-03")
+    );
+  }
+  if (slug === "bologna") return weekday > 1;
+  return true;
+}
+
 export function selectHomeDay(
   chapters: ReturnType<typeof resolveCityChapters>,
   date: string,
 ) {
   const available = dayEdits.flatMap((edit) => {
+    if (!canFeatureDay(edit.slug, date)) return [];
     const chapter = chapters.find((entry) => entry.slug === edit.slug);
     const photoItem = chapter?.stops.find(
       (stop) => stop.slug === edit.photoSlug,

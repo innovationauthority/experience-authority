@@ -125,6 +125,35 @@ export function matchesFinder(item: FinderItem, query: FinderQuery) {
   );
 }
 
+/** Sort exact locality matches ahead of general keyword matches. */
+export function orderFinderMatches<T extends FinderItem>(
+  items: T[],
+  query: FinderQuery,
+) {
+  const matches = items.filter((item) => matchesFinder(item, query));
+  const needle = normalizeSearch(query.q ?? "").trim();
+  if (!needle) return matches;
+  const ranked = matches.map((item) => {
+    const area = normalizeSearch(
+      item.regionSlug
+        ? regionDisplayName(item.countrySlug, item.regionSlug, item.place)
+        : "",
+    );
+    const place = normalizeSearch(item.place.split(",")[0]);
+    const title = normalizeSearch(item.title);
+    const score =
+      area === needle || place === needle
+        ? 3
+        : area.startsWith(needle + " ")
+          ? 2
+          : title.includes(needle)
+            ? 1
+            : 0;
+    return { item, score };
+  });
+  return ranked.sort((a, b) => b.score - a.score).map(({ item }) => item);
+}
+
 const finderKeys = [
   "q",
   "interest",

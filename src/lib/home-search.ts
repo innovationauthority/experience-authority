@@ -62,6 +62,13 @@ export function searchSuggestions(
     new RegExp(`(^|[^a-z0-9])${escape(v)}([^a-z0-9]|$)`, "i");
   const allWords = needle.split(/\s+/).map(word);
   const phrase = word(needle);
+  const localScore = (place: string, area?: string) => {
+    const name = normalizeSearch(place.split(",")[0]).trim();
+    const region = normalizeSearch(area ?? "").trim();
+    if (region === needle || name === needle) return 60;
+    if (phrase.test(region) || phrase.test(name)) return 40;
+    return 0;
+  };
   const matches = index.guides
     .flatMap(({ item, identity, text }) => {
       const full = allWords.every((re) => re.test(text));
@@ -70,36 +77,48 @@ export function searchSuggestions(
         {
           item,
           score:
-            identity === needle
+            localScore(item.place, item.area) +
+            (identity === needle
               ? 50
               : phrase.test(identity)
                 ? 30
                 : full
                   ? 20
-                  : 5,
+                  : 5),
         },
       ];
     })
     .sort((a, b) => b.score - a.score);
   const places = [...index.areas]
-    .filter(([, area]) => [...area.terms].some((term) => term.includes(needle)))
-    .sort(
-      ([, a], [, b]) =>
-        Number(normalizeSearch(b.name) === needle) -
-        Number(normalizeSearch(a.name) === needle),
-    )
-    .slice(0, 2)
     .map(([href, area]) => ({
+      href,
+      area,
+      score:
+        localScore(area.name) ||
+        ([...area.terms].some((term) => phrase.test(term))
+          ? 10
+          : [...area.terms].some((term) => term.startsWith(needle))
+            ? 5
+            : 0),
+    }))
+    .filter(({ score }) => score)
+    .sort((a, b) => b.score - a.score || b.area.count - a.area.count)
+    .slice(0, 2)
+    .map(({ href, area, score }) => ({
+      score,
       slug: href,
       place: area.name,
       country: area.country,
       destination: href,
       title: `${area.count} ${area.count === 1 ? "experience" : "experiences"} in ${area.country}`,
     }));
+  const exactPlaces = places.filter(({ score }) => score >= 40);
   return [
-    ...places,
+    ...exactPlaces,
+    ...(exactPlaces.length ? [] : places),
     ...matches
       .filter((m) => m.score >= 20 || matches[0].score < 20)
       .map((m) => m.item),
+    ...places.filter(({ score }) => exactPlaces.length && score < 40),
   ].slice(0, 5);
 }

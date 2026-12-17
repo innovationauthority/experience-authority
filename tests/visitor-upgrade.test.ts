@@ -29,8 +29,17 @@ test("cover stories have distinct photographs with documented use", () => {
   const available = publicGuides.filter((item) =>
     canPublishGuide(item, "2026-12-17"),
   );
-  const slugs = heroGuideRotations.flat();
-  assert.equal(new Set(slugs).size, slugs.length);
+  const leads = heroGuideRotations.map(([slug]) => slug);
+  assert.equal(new Set(leads).size, leads.length);
+  assert.ok(leads.length >= 45);
+  const slugs = new Set(heroGuideRotations.flat());
+  for (const rotation of heroGuideRotations) {
+    const photos = rotation.map(
+      (slug) => available.find((item) => item.slug === slug)?.image,
+    );
+    assert.ok(photos.every(Boolean));
+    assert.equal(new Set(photos).size, rotation.length);
+  }
   for (const slug of slugs) {
     const item = available.find((item) => item.slug === slug);
     assert.ok(item, slug);

@@ -9,7 +9,7 @@ import {
 import { discoveryEdition45 } from "../src/lib/daily-discovery-batch-45";
 import { discoveryEdition44 } from "../src/lib/daily-discovery-batch-44";
 import { dailyDiscoveries } from "../src/lib/daily-discovery";
-import { publicGuides } from "../src/lib/public-guides";
+import { catalogueGuides, publicGuides } from "../src/lib/public-guides";
 import {
   interests,
   matchesInterest,
@@ -173,7 +173,7 @@ test("smoke review windows match all catalogue dates and photo credits do not re
   assert.deepEqual(
     windows,
     Object.fromEntries(
-      publicGuides.map((g) => [
+      catalogueGuides.map((g) => [
         `/experiences/${g.slug}`,
         {
           availableFrom: [

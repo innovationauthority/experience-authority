@@ -72,165 +72,74 @@ export function Header() {
     ["/journal", "Journal"],
   ];
   const count = Object.keys(data.saved).length;
-  if (pathname === "/")
-    return (
-      <header className="front-header">
-        <div className="front-width front-bar">
-          <Wordmark />
-          <nav
-            ref={nav}
-            className="front-nav"
-            aria-label="Main navigation"
-            id="main-navigation"
-            data-open={open}
-          >
-            {[
-              ...links,
-              ["/today", "Today"],
-              ["/new", "New guides"],
-              ["/plan", "Plan a journey"],
-            ].map(([href, label]) => (
-              <Link
-                key={href}
-                href={href}
-                className={
-                  href === "/new" || href === "/plan"
-                    ? "front-mobile"
-                    : undefined
-                }
-                onClick={() => setOpen(false)}
-              >
-                {label}
-              </Link>
-            ))}
-          </nav>
-          <HomeDiscovery closeMenu={() => setOpen(false)} />
-          <Link
-            href="/passport"
-            className="front-passport"
-            aria-label={`EA Passport, ${count} saved`}
-          >
-            <Bookmark
-              size={19}
-              aria-hidden="true"
-              fill={count ? "currentColor" : "none"}
-            />
-            <span>Passport</span>
-            {count > 0 && <b>{count}</b>}
-          </Link>
-          <button
-            ref={menuButton}
-            type="button"
-            className="front-menu"
-            aria-label={open ? "Close navigation" : "Open navigation"}
-            aria-expanded={open}
-            aria-controls="main-navigation"
-            onClick={() => {
-              setOpen(!open);
-              if (!open)
-                requestAnimationFrame(() =>
-                  nav.current
-                    ?.querySelector("a")
-                    ?.focus({ preventScroll: true }),
-                );
-            }}
-          >
-            {open ? (
-              <X size={22} aria-hidden="true" />
-            ) : (
-              <Menu size={22} aria-hidden="true" />
-            )}
-          </button>
-        </div>
-      </header>
-    );
   return (
-    <header className="site-header">
-      <div className="header-inner">
+    <header className="front-header">
+      <div className="front-width front-bar">
         <Wordmark />
         <nav
           ref={nav}
+          className="front-nav"
           aria-label="Main navigation"
-          className={`main-nav ${open ? "is-open" : ""}`}
           id="main-navigation"
+          data-open={open}
         >
-          {links.map(([href, label]) => (
+          {[
+            ...links,
+            ["/today", "Today"],
+            ["/new", "New guides"],
+            ["/plan", "Plan a journey"],
+          ].map(([href, label]) => (
             <Link
               key={href}
               href={href}
-              aria-current={pathname.startsWith(href) ? "page" : undefined}
+              aria-current={
+                pathname === href || pathname.startsWith(href + "/")
+                  ? "page"
+                  : undefined
+              }
+              className={
+                href === "/new" || href === "/plan" ? "front-mobile" : undefined
+              }
               onClick={() => setOpen(false)}
             >
               {label}
             </Link>
           ))}
-          <Link
-            className="nav-mobile-only"
-            href="/today"
-            aria-current={pathname.startsWith("/today") ? "page" : undefined}
-            onClick={() => setOpen(false)}
-          >
-            Daily discovery
-          </Link>
-          <Link
-            className="nav-mobile-only"
-            href="/new"
-            aria-current={pathname.startsWith("/new") ? "page" : undefined}
-            onClick={() => setOpen(false)}
-          >
-            New guides
-          </Link>
-          <Link
-            className="nav-mobile-only"
-            href="/plan"
-            aria-current={pathname.startsWith("/plan") ? "page" : undefined}
-            onClick={() => setOpen(false)}
-          >
-            Plan a journey
-          </Link>
         </nav>
-        <div className="header-actions">
-          <Link
-            href="/today"
-            className="today-link"
-            aria-current={pathname.startsWith("/today") ? "page" : undefined}
-            onClick={() => setOpen(false)}
-          >
-            Daily discovery
-          </Link>
-          <Link
-            href="/explore"
-            className="header-search-link"
-            aria-label="Search Experience Authority"
-            onClick={() => setOpen(false)}
-          >
-            <Search size={18} aria-hidden="true" />
-          </Link>
-          <Link
-            href="/passport"
-            className="passport-link"
-            aria-label={`EA Passport, ${Object.keys(data.saved).length} saved`}
-            onClick={() => setOpen(false)}
-          >
-            <Bookmark size={17} aria-hidden="true" />
-            <span>EA Passport</span>
-            <span
-              className="passport-count"
-              aria-label={`${Object.keys(data.saved).length} saved`}
-            >
-              {Object.keys(data.saved).length}
-            </span>
-          </Link>
-        </div>
+        <HomeDiscovery key={pathname} closeMenu={() => setOpen(false)} />
+        <Link
+          href="/passport"
+          className="front-passport"
+          aria-label={`EA Passport, ${count} saved`}
+        >
+          <Bookmark
+            size={19}
+            aria-hidden="true"
+            fill={count ? "currentColor" : "none"}
+          />
+          <span>Passport</span>
+          {count > 0 && <b>{count}</b>}
+        </Link>
         <button
           ref={menuButton}
-          className="icon-button menu-button"
+          type="button"
+          className="front-menu"
           aria-label={open ? "Close navigation" : "Open navigation"}
           aria-expanded={open}
           aria-controls="main-navigation"
-          onClick={() => setOpen(!open)}
+          onClick={() => {
+            setOpen(!open);
+            if (!open)
+              requestAnimationFrame(() =>
+                nav.current?.querySelector("a")?.focus({ preventScroll: true }),
+              );
+          }}
         >
-          {open ? <X /> : <Menu />}
+          {open ? (
+            <X size={22} aria-hidden="true" />
+          ) : (
+            <Menu size={22} aria-hidden="true" />
+          )}
         </button>
       </div>
     </header>

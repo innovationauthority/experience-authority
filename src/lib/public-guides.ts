@@ -1,3 +1,4 @@
+import { guideReplacements } from "./guide-replacements";
 import { decemberGuideRenewals } from "./guide-renewals-2026-12-17";
 import { guideBatch79 } from "./guide-batch-79";
 import { guideBatch80 } from "./guide-batch-80";
@@ -539,3 +540,7 @@ export const publicGuides = publicGuideDrafts.map((guide) => {
   const renewal = decemberGuideRenewals[guide.slug];
   return renewal ? { ...guide, ...renewal } : guide;
 });
+
+export const catalogueGuides = publicGuides.filter(
+  (guide) => !Object.hasOwn(guideReplacements, guide.slug),
+);

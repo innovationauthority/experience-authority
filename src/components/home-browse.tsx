@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, Plus } from "lucide-react";
 import type { CardExperience } from "@/lib/catalog-projections";
@@ -8,7 +8,14 @@ import { ExperienceActions } from "./passport-provider";
 
 export type FrontCard = Pick<
   CardExperience,
-  "id" | "slug" | "place" | "category" | "title" | "media" | "image"
+  | "id"
+  | "slug"
+  | "place"
+  | "category"
+  | "title"
+  | "media"
+  | "image"
+  | "planning"
 >;
 export type HomeBrowseGroup = {
   slug: string;
@@ -17,8 +24,9 @@ export type HomeBrowseGroup = {
   items: FrontCard[];
 };
 
-function Pick({ item }: { item: FrontCard }) {
-  const href = "/experiences/" + item.slug;
+function Pick({ item, from }: { item: FrontCard; from: string }) {
+  const href =
+    "/experiences/" + item.slug + "?from=" + encodeURIComponent(from);
   return (
     <article className="front-card">
       <figure className="front-visual">
@@ -51,6 +59,9 @@ function Pick({ item }: { item: FrontCard }) {
         <h3>
           <Link href={href}>{item.title}</Link>
         </h3>
+        {item.planning?.time && (
+          <p className="front-card-time">{item.planning.time}</p>
+        )}
       </div>
     </article>
   );
@@ -63,10 +74,21 @@ export function HomeBrowse({
   groups: HomeBrowseGroup[];
   shortVisits: boolean;
 }) {
-  const [active, setActive] = useState(groups[0]?.slug);
-  const [limit, setLimit] = useState(3);
-  const group = groups.find((entry) => entry.slug === active) ?? groups[0];
+  const params = useSearchParams();
+  const group =
+    groups.find((entry) => entry.slug === params.get("interest")) ?? groups[0];
   if (!group) return null;
+  const requested = Number(params.get("shown"));
+  const limit = requested === 6 || requested === 9 ? requested : 3;
+  function browseHref(slug: string, count: number) {
+    const next = new URLSearchParams();
+    if (slug !== "edit") next.set("interest", slug);
+    if (count > 3) next.set("shown", String(count));
+    return "/" + (next.size ? "?" + next : "") + "#find-experiences";
+  }
+  function update(slug: string, count: number) {
+    window.history.replaceState(null, "", browseHref(slug, count));
+  }
   const visible = group.items.slice(0, limit);
   const remaining = group.items.length - visible.length;
   const nextLabel =
@@ -89,10 +111,7 @@ export function HomeBrowse({
             aria-label="Choose an interest"
             aria-controls="home-browse-results"
             value={group.slug}
-            onChange={(e) => {
-              setActive(e.target.value);
-              setLimit(3);
-            }}
+            onChange={(e) => update(e.target.value, 3)}
           >
             {groups.map((g) => (
               <option key={g.slug} value={g.slug}>
@@ -111,7 +130,11 @@ export function HomeBrowse({
       </div>
       <div id="home-browse-results" className="front-grid">
         {visible.map((item) => (
-          <Pick key={item.id} item={item} />
+          <Pick
+            key={item.id}
+            item={item}
+            from={browseHref(group.slug, limit)}
+          />
         ))}
       </div>
       <div className="front-browse-foot">
@@ -120,7 +143,7 @@ export function HomeBrowse({
             type="button"
             className="front-link"
             aria-controls="home-browse-results"
-            onClick={() => setLimit((n) => n + 3)}
+            onClick={() => update(group.slug, Math.min(9, limit + 3))}
           >
             Show {remaining >= 3 ? "three " : ""}more{" "}
             <Plus size={18} aria-hidden="true" />
@@ -132,7 +155,7 @@ export function HomeBrowse({
               className="front-link"
               aria-controls="home-browse-results"
               onClick={() => {
-                setLimit(3);
+                update(group.slug, 3);
                 document.getElementById("home-interest")?.focus();
               }}
             >

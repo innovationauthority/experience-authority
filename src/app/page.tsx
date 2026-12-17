@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { fitsHour } from "@/lib/visit-time";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -51,7 +52,7 @@ export const metadata = {
 };
 
 function frontCard(item: PublicExperience): FrontCard {
-  const { id, slug, title, place, category, media, image } =
+  const { id, slug, title, place, category, media, image, planning } =
     toCardExperience(item);
   return {
     id,
@@ -59,6 +60,7 @@ function frontCard(item: PublicExperience): FrontCard {
     title,
     place: place.split(",")[0],
     category,
+    planning,
     media,
     image,
   };
@@ -197,10 +199,12 @@ export default function Home() {
   return (
     <div className="front-page front-width">
       <HomeHero item={lead} />
-      <HomeBrowse
-        groups={groups}
-        shortVisits={experiences.some((item) => fitsHour(item.slug))}
-      />
+      <Suspense>
+        <HomeBrowse
+          groups={groups}
+          shortVisits={experiences.some((item) => fitsHour(item.slug))}
+        />
+      </Suspense>
       {day && dayPhoto && (
         <section
           className="front-day front-section"
@@ -233,7 +237,6 @@ export default function Home() {
               {day.chapter.stops.map((stop, index) => (
                 <li key={stop.slug}>
                   <Link href={"/experiences/" + stop.slug}>
-                    <span aria-hidden="true">0{index + 1}</span>
                     {day.labels[index]}
                     <ArrowRight size={17} aria-hidden="true" />
                   </Link>
@@ -244,7 +247,7 @@ export default function Home() {
               className="front-link"
               href={`/plan?chapter=${day.slug}#main`}
             >
-              Use this day <ArrowRight size={22} aria-hidden="true" />
+              See the plan <ArrowRight size={22} aria-hidden="true" />
             </Link>
           </div>
         </section>
@@ -329,9 +332,14 @@ export default function Home() {
               {discovery.item.place}, {discovery.item.country}
             </p>
           </div>
-          <Link href="/today" className="front-link">
-            Read the story <ArrowRight size={21} aria-hidden="true" />
-          </Link>
+          <div className="front-today-actions">
+            <Link href="/today" className="front-link">
+              Read the story <ArrowRight size={21} aria-hidden="true" />
+            </Link>
+            <Link href="/new" className="front-link">
+              New guides <ArrowRight size={17} aria-hidden="true" />
+            </Link>
+          </div>
         </section>
       )}
       {homePathways.length > 0 && (

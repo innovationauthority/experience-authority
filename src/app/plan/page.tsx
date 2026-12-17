@@ -1,9 +1,10 @@
+import { visitAccess } from "@/lib/visit-access";
 import { cityChoices } from "@/lib/city-choices";
 import { resolveCityEdits } from "@/lib/city-edits";
 import Link from "next/link";
 import { TripPlanner, type JourneyProposal } from "@/components/trip-planner";
 import { getExperiences } from "@/lib/data";
-import { resolveCityChapters } from "@/lib/city-chapters";
+import { cityChapters, resolveCityChapters } from "@/lib/city-chapters";
 import { pageMetadata } from "@/lib/seo";
 import { Photo, ImageCredit } from "@/components/editorial";
 import { guideMediaFor } from "@/lib/media";
@@ -60,10 +61,25 @@ export default async function PlanPage({
     typeof editSlug === "string"
       ? resolveCityEdits(items).find((edit) => edit.slug === editSlug)
       : undefined;
+  const originalChapter =
+    !selectedChapter && typeof chapterSlug === "string"
+      ? cityChapters.find((entry) => entry.slug === chapterSlug)
+      : undefined;
   const localGuides =
-    destination && !selectedEdit && !selectedChapter
-      ? destinationPlanGuides(orderExperienceDirectory(items), destination)
-      : [];
+    selectedEdit || selectedChapter
+      ? []
+      : destination
+        ? destinationPlanGuides(orderExperienceDirectory(items), destination)
+        : originalChapter
+          ? orderExperienceDirectory(items)
+              .filter(
+                (item) =>
+                  item.countrySlug === originalChapter.country &&
+                  item.regionSlug &&
+                  originalChapter.regions.includes(item.regionSlug),
+              )
+              .slice(0, 8)
+          : [];
   const localAnchor = localGuides[0];
   const proposal: JourneyProposal | undefined = selectedEdit
     ? {
@@ -80,10 +96,9 @@ export default async function PlanPage({
       ? {
           slug: selectedChapter.slug,
           name: selectedChapter.name,
-          dayTitle:
-            cityChoices(selectedChapter)
-              ? `One day in ${selectedChapter.name}`
-              : undefined,
+          dayTitle: cityChoices(selectedChapter)
+            ? `One day in ${selectedChapter.name}`
+            : undefined,
           pace: selectedChapter.pace,
           choices: selectedChapter.stops.map((stop) => {
             const starter = chapterStartingPoints(selectedChapter).find(
@@ -93,19 +108,23 @@ export default async function PlanPage({
               id: stop.item.id,
               role: starter?.role || stop.moment,
               note: starter?.note || stop.why,
+              access: visitAccess(stop.item)?.label,
             };
           }),
         }
       : localAnchor
         ? {
             slug: `area-${localAnchor.countrySlug}/${localAnchor.regionSlug}`,
-            name: regionDisplayName(
-              localAnchor.countrySlug,
-              localAnchor.regionSlug,
-              localAnchor.place,
-            ),
-            pace:
-              localGuides.length === 1
+            name:
+              originalChapter?.name ??
+              regionDisplayName(
+                localAnchor.countrySlug,
+                localAnchor.regionSlug,
+                localAnchor.place,
+              ),
+            pace: originalChapter
+              ? "The full day is awaiting a source check. Choose from these currently published guides."
+              : localGuides.length === 1
                 ? "Choose the day you want to go."
                 : "Choose the stops you want and give each a day.",
             destinationHref: `/places/${localAnchor.countrySlug}/${localAnchor.regionSlug}`,
@@ -134,7 +153,12 @@ export default async function PlanPage({
       <div className="plan-workspace-heading">
         <div>
           <p className="eyebrow">Your EA journey</p>
-          <h1>{proposal?.dayTitle ?? "Plan your journey"}</h1>
+          <h1>
+            {proposal?.dayTitle ??
+              (originalChapter && localAnchor
+                ? "Plan a day in " + originalChapter.name
+                : "Plan your journey")}
+          </h1>
         </div>
         <Link className="text-link" href="/passport">
           Your saved experiences ↗
