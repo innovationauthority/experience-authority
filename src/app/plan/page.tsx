@@ -1,3 +1,4 @@
+import { cityChoices } from "@/lib/city-choices";
 import { resolveCityEdits } from "@/lib/city-edits";
 import Link from "next/link";
 import { TripPlanner, type JourneyProposal } from "@/components/trip-planner";
@@ -80,13 +81,10 @@ export default async function PlanPage({
           slug: selectedChapter.slug,
           name: selectedChapter.name,
           dayTitle:
-            selectedChapter.slug === "bologna"
-              ? "One day in Bologna"
+            cityChoices(selectedChapter)
+              ? `One day in ${selectedChapter.name}`
               : undefined,
-          pace:
-            selectedChapter.slug === "bologna"
-              ? "Book the theatre first, leave lunch flexible and aim for the music museum after 14:30 on weekdays. Choose a different day on 24 and 31 December, when the museum closes at 14:00."
-              : selectedChapter.pace,
+          pace: selectedChapter.pace,
           choices: selectedChapter.stops.map((stop) => {
             const starter = chapterStartingPoints(selectedChapter).find(
               (choice) => choice.slug === stop.slug,

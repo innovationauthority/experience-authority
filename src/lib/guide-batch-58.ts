@@ -5,11 +5,12 @@ const review = (
   scope: NonNullable<PublicExperience["guideReview"]>["scope"],
   sources: [string, string, string][],
   reviewBy = "2027-01-24",
+  checkedOn = "2026-10-27",
 ): PublicExperience["guideReview"] => ({
   basis: "public_sources",
   scope,
   requiresSpecialPermission: false,
-  checkedOn: "2026-10-27",
+  checkedOn,
   reviewBy,
   accessUrl: sources[0][1],
   sources: sources.map(([title, url, note]) => ({ title, url, note })),
@@ -398,16 +399,16 @@ const drafts: Draft[] = [
   {
     id: "bologna-archiginnasio-theatre",
     slug: "read-a-bologna-lecture-room-carved-in-wood",
-    title: "Read a Bologna lecture room carved in wood",
+    title: "Step inside Bologna’s wooden anatomy theatre",
     field: "learn",
     country: "Italy",
     countrySlug: "italy",
     regionSlug: "bologna",
     place: "Bologna, Archiginnasio",
     summary:
-      "Step into the Archiginnasio's anatomical theatre and see how a room was designed to organise looking, teaching and authority.",
+      "Stand beside the benches of the Archiginnasio and follow the gaze of a roomful of medical students towards the central table.",
     kernel:
-      "Book the theatre visit, then give the room a few quiet minutes before searching for its most photographed detail. Look at the relationship between the central table, the surrounding benches and the carved figures above. Imagine where attention would have been directed from different positions. Read the interpretation rather than treating every carved body as merely decoration. Outside the theatre, the palace's inscriptions and coats of arms offer another way to notice who belonged to its academic world. A short visit works best when you leave with one spatial question answered rather than every name memorised.",
+      "Look up at the two figures flanking the lecturer’s chair. A sculptor has carved the muscles beneath their skin. Now turn towards the central table and follow the sightlines from the benches. The room gave students two ways to study anatomy, even before the lecturer spoke. On your way out, look for the coats of arms that students left on the walls of the palace.",
     rootedness:
       "The Archiginnasio brought Bologna's university teaching into one sixteenth-century palace. The institution identifies the wooden anatomical theatre as a seventeenth-century teaching room. Today the building also houses a working library, and tourist admission is deliberately bounded. This guide concerns the architecture and history of learning, not a medical demonstration or access to human remains. The attraction is how an institution made knowledge visible, and how much that ambition can still be read in the arrangement of a room.",
     shift:
@@ -418,23 +419,39 @@ const drafts: Draft[] = [
       "Online reservation is mandatory for the anatomical theatre. The Stabat Mater room is included only when library activities allow. Library rooms themselves are not open for tourist visits. The current palace schedule closes on Sundays. Follow quiet-use and photography rules. Visitors with mobility needs should read the separate entrance instructions for Via de' Foscherari 2 and contact staff within the published access hours. Do not assume that a standard entrance ticket covers every room or a guided explanation in your language.",
     evidence:
       "The Archiginnasio's September 2026 visitor update establishes compulsory booking and room boundaries. Its visit page provides the official planning route. EA has not toured the rooms or tested the access arrangement.",
-    duration: "Allow 45 to 75 minutes",
+    duration:
+      "Allow 45 to 75 minutes, including arrival. The audio visit takes about 40 minutes.",
     participation:
       "A reserved public visit focused on a historic teaching space",
     access:
-      "Book the anatomical theatre through the Archiginnasio's official visitor links for Piazza Galvani 1. Check which adjoining room is available on your date. No EA ticket or guided tour is included.",
-    guideReview: review("public_admission", [
+      "Reserve online for Piazza Galvani 1 and arrive ten minutes early. Bring a smartphone and earphones for the audio visit. If you prefer a guide, check the language against the time slot. The Stabat Mater room depends on library use.",
+    guideReview: review(
+      "public_admission",
       [
-        "Archiginnasio: palace and visiting rules",
-        "https://www.archiginnasio.it/palazzo-dell-archiginnasio",
-        "Primary September 2026 access update, mandatory booking, room limits and mobility entrance.",
+        [
+          "Bologna Welcome: theatre tickets and visiting times",
+          "https://www.bolognawelcome.com/it/esperienze/331861/Il-Palazzo-dell-Archiginnasio-e-il-Teatro-Anatomico---Visita-guidata-o-con-audioguida",
+          "Authorised booking calendar, full and reduced prices, arrival time and audio requirements.",
+        ],
+        [
+          "Archiginnasio: palace and visiting rules",
+          "https://www.archiginnasio.it/palazzo-dell-archiginnasio",
+          "Primary September 2026 access update, mandatory booking, room limits and mobility entrance.",
+        ],
+        [
+          "Archiginnasio: visit the palace",
+          "https://www.archiginnasio.it/visita-l-archiginnasio",
+          "Official room-by-room historical interpretation.",
+        ],
+        [
+          "Archiginnasio: the anatomical theatre",
+          "https://www.archiginnasio.it/visita-l-archiginnasio/il-teatro-anatomico",
+          "The figures beside the lecturer’s chair, their design and the reconstruction of the theatre.",
+        ],
       ],
-      [
-        "Archiginnasio: visit the palace",
-        "https://www.archiginnasio.it/visita-l-archiginnasio",
-        "Official room-by-room historical interpretation, not independent review.",
-      ],
-    ]),
+      "2027-01-24",
+      "2026-12-17",
+    ),
   },
   {
     id: "osaka-housing-living-street",

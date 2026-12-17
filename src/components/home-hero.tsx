@@ -1,3 +1,4 @@
+import { fitsHour } from "@/lib/visit-time";
 import { HomeDayLink } from "./passport-return";
 import { HomeDiscovery } from "./home-discovery";
 import { HomeHeroMosaic, type HomeHeroStory } from "./home-hero-mosaic";
@@ -94,7 +95,9 @@ export function HomeHero({
         aria-label="Continue from the Experience Authority cover"
       >
         {[
-          ["Sources in every guide", "/method"],
+          items.some((item) => fitsHour(item.slug))
+            ? ["Have an hour?", "/explore?time=hour"]
+            : ["Sources in every guide", "/method"],
           ["Daily discovery", "/today"],
         ].map(([title, href]) => (
           <Link href={href} key={title}>

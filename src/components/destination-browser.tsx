@@ -6,6 +6,7 @@ import { interestForSlug, matchesInterest } from "@/lib/catalog";
 import {
   discoveryProfiles,
   timeFits,
+  matchesTime,
   participationModes,
 } from "@/lib/experience-finder";
 
@@ -49,12 +50,14 @@ export function DestinationBrowser({
     const profile = discoveryProfiles[item.slug];
     return (
       (!interest || matchesInterest(item, interest)) &&
-      (!time || profile?.time === time) &&
+      matchesTime(item.slug, time) &&
       (!mode || profile?.modes.some((value) => value === mode))
     );
   });
-  const availableTimes = timeFits.filter((fit) =>
-    items.some((item) => discoveryProfiles[item.slug]?.time === fit.value),
+  const availableTimes = timeFits.filter(
+    (fit) =>
+      fit.value === time ||
+      items.some((item) => matchesTime(item.slug, fit.value)),
   );
   const availableModes = participationModes.filter((fit) =>
     items.some((item) =>
@@ -91,7 +94,7 @@ export function DestinationBrowser({
           </a>
         ))}
       </nav>
-      {items.length > 1 && (
+      {(items.length > 1 || time || mode) && (
         <details
           className="destination-refine"
           open={time || mode ? true : undefined}
@@ -133,12 +136,14 @@ export function DestinationBrowser({
                 ))}
               </select>
             </label>
-            <p>
-              Time describes the experience, not travel between stops. Check
-              dates and access in each guide.
-            </p>
           </div>
         </details>
+      )}
+      {(time === "hour" || time === "two-hours") && (
+        <p className="visit-time-note">
+          Allow extra time for travel and queues. Check opening hours in each
+          guide.
+        </p>
       )}
       <p className="destination-result" aria-live="polite" aria-atomic="true">
         {visible.length} {visible.length === 1 ? "experience" : "experiences"}

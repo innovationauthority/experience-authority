@@ -371,6 +371,12 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
           {active.length > 0 && ` (${active.length})`}
         </button>
       )}
+      {(time === "hour" || time === "two-hours") && (
+        <p className="visit-time-note">
+          Allow extra time for travel and queues. Check opening hours and entry
+          in each guide.
+        </p>
+      )}
       {active.length > 0 && (
         <div className="compass-active" aria-label="Active filters">
           {active.map(({ key, label }) => (

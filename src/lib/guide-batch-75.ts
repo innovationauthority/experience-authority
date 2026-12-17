@@ -13,7 +13,10 @@ type CityGuide = Omit<
   | "imageAlt"
   | "guideReview"
 > & {
-  guideReview: Pick<GuideReview, "scope" | "accessUrl" | "sources">;
+  guideReview: Pick<
+    GuideReview,
+    "scope" | "accessUrl" | "sources" | "reviewBy"
+  >;
 };
 
 const cities = {
@@ -37,8 +40,7 @@ function cityGuide(
       ...guideReview,
       basis: "public_sources",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-23",
+      checkedOn: "2026-12-17",
     },
   };
 }
@@ -46,7 +48,7 @@ function cityGuide(
 const redStarVisit = "https://redstarline.be/en/plan-your-visit";
 const breweryTour = "https://www.dekoninck.be/en/interactive-tour";
 const castleVisit = "https://www.matsuyamajo.jp/en/guide.html";
-const botchanTimetable = "https://www.iyotetsu.co.jp/botchan/";
+const botchanTimetable = "https://www.iyotetsu.co.jp/botchan/index.html";
 
 export const antwerpMatsuyamaGuides = [
   cityGuide("antwerp", {
@@ -72,8 +74,9 @@ export const antwerpMatsuyamaGuides = [
     participation:
       "Timed museum admission with a self-guided exhibition visit.",
     access:
-      "Enter at Montevideostraat 3. Regular hours are Tuesday to Sunday, 10:00 to 17:00, with holiday exceptions. Reserve an entry block online or ask about same-day tickets at the counter. Ask at reception for English, French or German exhibition texts if needed.",
+      "Enter at Montevideostraat 3. Regular hours are Tuesday to Sunday, 10:00 to 17:00. The museum closes at 15:00 on 24 and 31 December and stays closed on 25 December, 1 January and 1 May. Reserve an entry block online or ask about same-day tickets at the counter. Ask at reception for English, French or German exhibition texts if needed.",
     guideReview: {
+      reviewBy: "2027-02-13",
       scope: "public_admission",
       accessUrl: redStarVisit,
       sources: [
@@ -128,8 +131,9 @@ export const antwerpMatsuyamaGuides = [
     participation:
       "Self-guided brewery visit, with optional tastings included in admission.",
     access:
-      "Go to Mechelsesteenweg 291. The brewery lists Tuesday to Sunday, 11:00 to 17:30. Use the ticket calendar to confirm an entry time and leave a full hour before closing. Ticket payments are by card. Confirm current tasting and access options with the operator.",
+      "At Mechelsesteenweg 291, the usual Tuesday to Sunday hours are 11:00 to 17:30. Check the ticket calendar for earlier closing on 24 and 31 December. The tour closes on 25 December and 1 and 2 January 2027. Last entry on 15 January is 15:00. Pay by card.",
     guideReview: {
+      reviewBy: "2027-01-16",
       scope: "public_admission",
       accessUrl: breweryTour,
       sources: [
@@ -137,6 +141,11 @@ export const antwerpMatsuyamaGuides = [
           title: "De Koninck: interactive brewery tour",
           url: breweryTour,
           note: "Ticket calendar, hours, wheelchair access and tasting format.",
+        },
+        {
+          title: "De Koninck: December and January changes",
+          url: "https://www.dekoninck.be/en/news/aangepaste-openingsuren-en-sluitingsdagen-in-december-en-januari",
+          note: "The brewery lists full closures and an early last admission on 15 January. Confirm the two December early finishes directly.",
         },
         {
           title: "De Koninck: Bolleke",
@@ -174,8 +183,9 @@ export const antwerpMatsuyamaGuides = [
     participation:
       "Independent visit to the upper grounds, with optional tower admission.",
     access:
-      "From the Ōkaidō tram stop, use the Shinonome-guchi ropeway station. The ropeway usually starts at 08:30 and the keep at 09:00. The upper square is free. The ropeway or chairlift and the keep are separately ticketed. Check seasonal closing times and maintenance notices before setting out.",
+      "From the Ōkaidō tram stop, use the Shinonome-guchi ropeway station. The ropeway usually starts at 08:30 and the keep at 09:00. The upper square is free. The ropeway or chairlift and the keep are separately ticketed. In December and January the keep closes at 16:30 with last entry at 16:00. Check the day’s service before setting out. The chairlift stops in rain.",
     guideReview: {
+      reviewBy: "2027-02-01",
       scope: "public_admission",
       accessUrl: castleVisit,
       sources: [
@@ -219,8 +229,9 @@ export const antwerpMatsuyamaGuides = [
     participation:
       "Ride a limited-capacity heritage service on the city tram network.",
     access:
-      "Check Iyotetsu’s timetable for Saturday, Sunday and Japanese public holiday service, with year-end exclusions and possible cancellations. The checked Ōkaidō departures towards Dōgo include 14:12 and 15:52. Tickets can be bought from the crew when boarding at Ōkaidō. Reservations are unavailable and advance purchase does not hold a place.",
+      "Check Iyotetsu’s timetable for Saturday, Sunday and Japanese public holiday service, and confirm service before leaving. The train does not run from 30 December to 3 January, even at weekends. The checked Ōkaidō departures towards Dōgo include 14:12 and 15:52. Tickets can be bought from the crew when boarding at Ōkaidō. Reservations are unavailable and advance purchase does not hold a place.",
     guideReview: {
+      reviewBy: "2027-01-23",
       scope: "public_admission",
       accessUrl: botchanTimetable,
       sources: [

@@ -5,24 +5,6 @@ export type DiscoveryChoice = Pick<
   "id" | "slug" | "title" | "field" | "countrySlug" | "regionSlug"
 >;
 
-/** No unreviewed, overdue or illustrative entries in the surprise pool. */
-export function canSurprise(
-  item: PublicExperience,
-  approvedPhoto: boolean,
-  today = new Date().toISOString().slice(0, 10),
-) {
-  return Boolean(
-    item.status === "public_guide" &&
-    !item.demo &&
-    item.image &&
-    approvedPhoto &&
-    item.guideReview &&
-    item.guideReview.checkedOn <= today &&
-    item.guideReview.reviewBy >= today &&
-    !item.guideReview.requiresSpecialPermission,
-  );
-}
-
 /** Exhaust unseen choices before repeating. Vary place and activity where possible. */
 export function nextDiscovery<T extends DiscoveryChoice>(
   items: T[],

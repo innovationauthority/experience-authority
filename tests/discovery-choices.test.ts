@@ -1,7 +1,7 @@
+import { canSurprise } from "../src/lib/publication";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
-  canSurprise,
   nextDiscovery,
   savedAreas,
   withinPublicationWeek,

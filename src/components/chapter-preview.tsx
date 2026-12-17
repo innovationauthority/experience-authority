@@ -1,3 +1,5 @@
+import { cityChoices } from "@/lib/city-choices";
+import { VisitChoices } from "./visit-choices";
 import Link from "next/link";
 import { chapterStartingPoints } from "@/lib/chapter-starting-points";
 import type { resolveCityChapters } from "@/lib/city-chapters";
@@ -6,6 +8,7 @@ export function ChapterPreview({
 }: {
   chapter: ReturnType<typeof resolveCityChapters>[number];
 }) {
+  if (cityChoices(chapter)) return <VisitChoices chapter={chapter} />;
   const startingPoints = chapterStartingPoints(chapter);
   return (
     <section

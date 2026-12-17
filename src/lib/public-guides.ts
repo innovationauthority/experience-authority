@@ -1,3 +1,4 @@
+import { decemberGuideRenewals } from "./guide-renewals-2026-12-17";
 import { guideBatch79 } from "./guide-batch-79";
 import { guideBatch80 } from "./guide-batch-80";
 import { guideBatch78 } from "./guide-batch-78";
@@ -534,4 +535,7 @@ const publicGuideDrafts: PublicExperience[] = [
   },
 ];
 
-export const publicGuides = publicGuideDrafts;
+export const publicGuides = publicGuideDrafts.map((guide) => {
+  const renewal = decemberGuideRenewals[guide.slug];
+  return renewal ? { ...guide, ...renewal } : guide;
+});

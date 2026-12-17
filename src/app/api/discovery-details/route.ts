@@ -1,5 +1,5 @@
 import { getExperiences } from "@/lib/data";
-import { canSurprise } from "@/lib/discovery-choices";
+import { canSurprise } from "@/lib/publication";
 import { guideMediaFor } from "@/lib/media";
 
 export function GET() {

@@ -99,6 +99,15 @@ export function canPublishGuide(
   );
 }
 
+/** The surprise pool uses the same evidence window as the public catalogue. */
+export function canSurprise(
+  item: PublicExperience,
+  approvedPhoto: boolean,
+  today = new Date().toISOString().slice(0, 10),
+) {
+  return approvedPhoto && canPublishGuide(item, today);
+}
+
 /** An explicit allowlist. Never serialize the editorial record or spread its copy. */
 export function toPublicExperience(
   record: EditorialRecord,

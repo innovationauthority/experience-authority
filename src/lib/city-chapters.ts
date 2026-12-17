@@ -150,9 +150,9 @@ export const cityChapters: readonly CityChapter[] = [
     title: "A wooden theatre, a market lunch and the tools behind a violin",
     intro:
       "Book a morning in the Archiginnasio’s wooden theatre. Browse the Erbe stalls before lunch, then follow a string from the instrument case to a violin maker’s tools at Palazzo Sanguinetti.",
-    pace: "Choose Tuesday through Saturday for the best overlap. Walk between stops in the historic centre. The music museum usually reopens at 14:30 on weekdays. Avoid 24 and 31 December for this route, when it closes at 14:00.",
+    pace: "Go Tuesday to Saturday. Book the theatre first and aim for the music museum after 14:30. Skip 24, 25 and 31 December and 1 January.",
     planning:
-      "Book the anatomical theatre around 10:30 and allow about an hour. Walk from Piazza Galvani via the central streets to Via Ugo Bassi for lunch around noon. Leave time to browse the stalls and eat. Return east through the centre to Strada Maggiore, aiming for about 15:00 at the music museum. Allow at least an hour inside. Reserve the theatre online in advance. Check stall hours and both museums’ holiday schedules. On 24 and 31 December the afternoon stop would be too late.",
+      "Book a morning visit at the Archiginnasio. Arrive ten minutes early and allow about an hour. Bring your own phone and earphones for the audio option. Walk from Piazza Galvani via the central streets to Via Ugo Bassi for lunch around noon. Leave time to browse the stalls and eat. Return east through the centre to Strada Maggiore, aiming for about 15:00 at the music museum. Allow at least an hour inside. Check stall hours and both museums’ holiday schedules. On 24 and 31 December the afternoon stop would be too late.",
     stops: [
       {
         slug: "read-a-bologna-lecture-room-carved-in-wood",
@@ -179,9 +179,9 @@ export const cityChapters: readonly CityChapter[] = [
     title: "From the departure docks to Antwerp’s round glass",
     intro:
       "Begin with one passenger’s story at the Red Star Line docks. After lunch, look closely at the way clothes are built at MoMu, then finish at the city brewery behind the Bolleke.",
-    pace: "Tuesday to Sunday usually works for all three. Start north at Eilandje and work south through the centre towards the brewery. Plan around the last admission.",
+    pace: "Tuesday to Sunday usually works for all three. Check the brewery first. The afternoon finish changes on 24 and 31 December and 15 January. Skip this sequence on 25 December and 1 and 2 January.",
     planning:
-      "Choose a morning entry block for the Red Star Line Museum and allow about 90 minutes before lunch in the centre. Give MoMu 60 to 90 minutes. Its Antwerp Six exhibition runs through 17 January 2027 and is an optional addition. Check current tram routes or walk the final leg. Aim for the brewery by 16:00 for a one-hour tour and check its last available slot.",
+      "Choose a morning entry block for the Red Star Line Museum and allow about 90 minutes before lunch in the centre. Give MoMu 60 to 90 minutes. Check the tram south to the brewery. Allow an hour there and work back from the last slot, especially on 15 January 2027 when admission ends at 15:00.",
     stops: [
       {
         slug: "antwerp-red-star-line-follow-a-passenger",
@@ -208,7 +208,7 @@ export const cityChapters: readonly CityChapter[] = [
     title: "From a hilltop keep to the bathhouse by little train",
     intro:
       "Read the gates on Katsuyama in the morning. After lunch, take the little Botchan through the city to Dōgo and leave time for a bath in the historic wooden Honkan.",
-    pace: "Choose a weekend or Japanese public holiday for the Botchan. Use a regular tram on other days or when the heritage train fills up. Leave the bath time flexible for queues.",
+    pace: "Choose a weekend or Japanese public holiday for the Botchan, outside its 30 December to 3 January break. Use a regular tram on other days or when the heritage train fills up. Leave the bath time flexible for queues.",
     planning:
       "Start at the castle ropeway in the morning. Leave time for lunch in the centre before returning to Ōkaidō. Matsuyama’s nabeyaki udon is served in a small pot. Check Iyotetsu for the 14:12 departure towards Dōgo or the next available train. In Dōgo, check the Honkan queue first. If you have time to wait, follow the shopping arcade back to the station clock or take a break nearby.",
     stops: [
@@ -237,7 +237,7 @@ export const cityChapters: readonly CityChapter[] = [
     title: "A backyard discovery and two ways to meet the spring",
     intro:
       "Start in the garden where William Herschel discovered Uranus. After lunch, follow the hot spring through the Roman Baths and finish in the warm water of the modern rooftop spa.",
-    pace: "Tuesday to Sunday usually fits the Herschel Museum. Set the afternoon around two separate admissions and keep a lunch break between the museums.",
+    pace: "The Herschel Museum usually opens Tuesday to Sunday. Skip the morning stop on 17, 25 and 26 December or during the museum’s 4 to 29 January 2027 closure. Reserve the spa separately.",
     planning:
       "Book Thermae Bath Spa first, especially for a weekend. It is for ages 16 and over. Choose an earlier timed ticket for the Roman Baths with about 90 minutes for the visit and time to get to Hot Bath Street. Check the Herschel Museum’s hours before setting out. All three stops are in the centre. The townhouse has stairs and the Roman Baths publish a lift route.",
     stops: [

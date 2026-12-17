@@ -22,6 +22,7 @@ export function sitemapEntries(
   const paths = [
     "/",
     "/about",
+    "/partners",
     "/method",
     "/transparency",
     "/contact",

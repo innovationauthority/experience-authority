@@ -13,7 +13,10 @@ type CityGuide = Omit<
   | "imageAlt"
   | "guideReview"
 > & {
-  guideReview: Pick<GuideReview, "scope" | "accessUrl" | "sources">;
+  guideReview: Pick<
+    GuideReview,
+    "scope" | "accessUrl" | "sources" | "reviewBy"
+  >;
 };
 
 const cities = {
@@ -37,8 +40,7 @@ function cityGuide(
       ...guideReview,
       basis: "public_sources",
       requiresSpecialPermission: false,
-      checkedOn: "2026-11-04",
-      reviewBy: "2026-12-23",
+      checkedOn: "2026-12-17",
     },
   };
 }
@@ -71,8 +73,9 @@ export const bathTampereGuides = [
     duration: "Allow 45 to 60 minutes for the house, workshop and garden.",
     participation: "Independent visit to the house museum and garden.",
     access:
-      "Go to 19 New King Street. The current schedule lists Tuesday to Sunday, 10:00 to 17:00, with last full entry at 16:00 and holiday exceptions. Reserve a ticket or ask about walk-in space. Check the current timetable before going.",
+      "The museum at 19 New King Street usually opens Tuesday to Sunday from 10:00 to 17:00, last entry 16:00. On 17 December it opens at 13:00. It closes on 25 and 26 December and from 4 to 29 January 2027. Check for school visits before making a special trip.",
     guideReview: {
+      reviewBy: "2027-01-03",
       scope: "public_admission",
       accessUrl: herschelVisit,
       sources: [
@@ -117,8 +120,9 @@ export const bathTampereGuides = [
     participation:
       "Timed museum admission with a self-paced archaeological route.",
     access:
-      "Book timed admission for the Roman Baths at Abbey Church Yard. Use the museum’s visit page for current opening and last entry. An audio guide is included. Ask staff about the lift route if you need to avoid the stairs.",
+      "Book a timed ticket at Abbey Church Yard. Allow up to 15 minutes for entry, then pick up the included audio guide. If you need the lifts, contact the museum in advance to check capacity for your time slot.",
     guideReview: {
+      reviewBy: "2027-02-15",
       scope: "public_admission",
       accessUrl: bathsVisit,
       sources: [
@@ -162,15 +166,21 @@ export const bathTampereGuides = [
     duration: "Allow 75 to 120 minutes for the games museum alone.",
     participation: "Self-guided museum visit with play at available stations.",
     access:
-      "Go to Vapriikki at Alaverstaanraitti 5. The general museum ticket includes the exhibition. Published hours are Tuesday to Sunday, 10:00 to 18:00, with exceptions. Exhibition texts are available in Finnish and English. Check the current tickets and exceptions before visiting.",
+      "Go to Vapriikki at Alaverstaanraitti 5. Choose the Finnish Museum of Games inside the centre. Usual opening is Tuesday to Sunday, 10:00 to 18:00. Check holiday exceptions and admission before you go. The language and controls vary from game to game.",
     guideReview: {
+      reviewBy: "2027-02-09",
       scope: "public_admission",
       accessUrl: vapriikkiVisit,
       sources: [
         {
           title: "Vapriikki: opening and admission",
           url: vapriikkiVisit,
-          note: "Address, weekly opening, general admission and exhibition language.",
+          note: "Address, weekly opening and the visitor centre’s link to exceptions.",
+        },
+        {
+          title: "Vapriikki: Finnish Museum of Games exhibition",
+          url: "https://www.vapriikki.fi/en/exhibition/the-finnish-museum-of-games/",
+          note: "The centre identifies playable exhibits, period rooms and the range of game formats.",
         },
         {
           title: "Vapriikki: the renewed Finnish Museum of Games",
@@ -206,8 +216,9 @@ export const bathTampereGuides = [
     duration: "Allow 30 to 45 minutes for a counter lunch.",
     participation: "Order a portion during public opening hours.",
     access:
-      "Enter Tampere Market Hall from Hämeenkatu 19. Lihakipparit lists weekdays 09:00 to 18:00 and Saturdays 09:00 to 16:00 in the hall directory. Aim for lunch and check the counter if warm service matters. Individual stalls keep their own hours.",
+      "Enter Tampere Market Hall from Hämeenkatu 19. Lihakipparit lists weekdays 09:00 to 18:00 and Saturdays 09:00 to 16:00 in the hall directory. Go before the lunch rush and ask which batch is still warm. Check the counter’s holiday hours separately from the hall’s.",
     guideReview: {
+      reviewBy: "2027-01-27",
       scope: "public_hospitality",
       accessUrl: marketShops,
       sources: [

@@ -6,12 +6,25 @@ import {
   type Field,
 } from "./catalog";
 
-import { discoveryProfiles } from "./discovery-profiles";
-export {
+import {
   discoveryProfiles,
-  participationModes,
-  timeFits,
+  timeFits as profileTimes,
 } from "./discovery-profiles";
+import { fitsHour, fitsTwoHours } from "./visit-time";
+
+export const timeFits = [
+  { value: "hour", label: "About an hour or less" },
+  { value: "two-hours", label: "One to two hours" },
+  ...profileTimes,
+] as const;
+export function matchesTime(slug: string, value?: string) {
+  if (!value) return true;
+  if (value === "two-hours") return fitsTwoHours(slug);
+  return value === "hour"
+    ? fitsHour(slug)
+    : discoveryProfiles[slug]?.time === value;
+}
+export { discoveryProfiles, participationModes } from "./discovery-profiles";
 export type { DiscoveryProfile } from "./discovery-profiles";
 
 export type FinderItem = {
@@ -108,7 +121,7 @@ export function matchesFinder(item: FinderItem, query: FinderQuery) {
     (!query.field || item.field === query.field) &&
     (!query.mode ||
       Boolean(profile?.modes.some((mode) => mode === query.mode))) &&
-    (!query.time || profile?.time === query.time)
+    matchesTime(item.slug, query.time)
   );
 }
 

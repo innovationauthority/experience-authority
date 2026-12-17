@@ -1,5 +1,6 @@
 import { ViewTransition } from "react";
 import Link from "next/link";
+import { visitAccess } from "@/lib/visit-access";
 import { guidePhotoSizes } from "@/lib/image-sizing";
 import { notFound } from "next/navigation";
 import { LockKeyhole } from "lucide-react";
@@ -155,6 +156,7 @@ export default async function Experience({ params, searchParams }: Props) {
       ? from
       : undefined;
   const compassHref = compassReturnHref(from) || "/explore";
+  const accessFact = visitAccess(item);
   const media = guideMediaFor(item.id);
   const interest = browseInterests.find((entry) =>
     matchesInterest(item, entry),
@@ -249,9 +251,24 @@ export default async function Experience({ params, searchParams }: Props) {
               </dd>
             </div>
             <div>
-              <dt>EA edition</dt>
+              <dt>{accessFact ? "Entry" : "EA edition"}</dt>
               <dd>
-                <StatusBadge status={item.status} demo={item.demo} />
+                {accessFact ? (
+                  <a
+                    href={accessFact.source}
+                    className="visit-source"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {accessFact.label} ↗
+                    <span className="sr-only">
+                      {" "}
+                      (opens source in a new tab)
+                    </span>
+                  </a>
+                ) : (
+                  <StatusBadge status={item.status} demo={item.demo} />
+                )}
               </dd>
             </div>
             <div className="prototype-detail-time">

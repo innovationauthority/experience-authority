@@ -1,3 +1,5 @@
+import { DestinationTimeLinks } from "@/components/destination-time-links";
+import { cityChoices } from "@/lib/city-choices";
 import { resolveCityEdits } from "@/lib/city-edits";
 import { CityEdits } from "@/components/city-edits";
 import Link from "next/link";
@@ -119,6 +121,7 @@ export default async function Place({ params }: Props) {
         .sort((a, b) => b.count - a.count)
         .slice(0, 3);
   const openingChapter = region ? chapters[0] : undefined;
+  const timedEdit = openingChapter && cityChoices(openingChapter);
   const featuredDay = openingChapter?.publishedOn ? openingChapter : undefined;
   const localEdits = region
     ? resolveCityEdits(orderedExperiences).filter(
@@ -192,9 +195,16 @@ export default async function Place({ params }: Props) {
             <ImageCredit media={openingMedia} />
           </figure>
         )}
-        {openingChapter && (featuredDay || localEdits.length === 0) && (
-          <ChapterPreview chapter={openingChapter} />
+        {!timedEdit && planRegion && (
+          <DestinationTimeLinks
+            items={items}
+            path={`/places/${segments.join("/")}`}
+          />
         )}
+        {openingChapter &&
+          (timedEdit || featuredDay || localEdits.length === 0) && (
+            <ChapterPreview chapter={openingChapter} />
+          )}
         {planForArea && (
           <section
             className="chapter-preview destination-plan-preview"

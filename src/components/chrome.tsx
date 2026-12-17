@@ -201,6 +201,7 @@ export function Footer({
           reserved.
         </span>
         <nav className="footer-legal-nav" aria-label="Company and legal">
+          <Link href="/partners">For partners</Link>
           <Link href="/contact">Contact</Link>
           <Link href="/accessibility">Accessibility</Link>
           <Link href="/privacy">Privacy</Link>

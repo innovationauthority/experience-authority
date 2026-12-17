@@ -604,24 +604,29 @@ export const guideBatch42: PublicExperience[] = [
     participation:
       "Public thermal bathing and included wellness facilities. Treatments require a separate booking",
     access:
-      "Reserve Thermae Welcome directly with Thermae Bath Spa on Hot Bath Street. Check what the ticket includes, what to bring and when to arrive. This is a separate admission from the Roman Baths at Abbey Church Yard.",
-    guideReview: review("public_admission", [
-      {
-        title: "Thermae Bath Spa: New Royal Bath sessions",
-        url: "https://www.thermaebathspa.com/spa-sessions-new-royal-bath",
-        note: "Thermae Welcome booking, the two-hour format and the rooftop and indoor pools.",
-      },
-      {
-        title: "Thermae Bath Spa: visitor questions",
-        url: "https://www.thermaebathspa.com/news-info/FAQs",
-        note: "Main-spa age, booking, bathing rules and practical restrictions.",
-      },
-      {
-        title: "Thermae Bath Spa: current spa experience",
-        url: "https://www.thermaebathspa.com/",
-        note: "Thermae Welcome, modern pools and separate treatment offering.",
-      },
-    ]),
+      "Reserve the two-hour Thermae Welcome on Hot Bath Street. A robe and towel are included. The minimum age is 16 for the spa and 18 for treatments. Book the Roman Baths separately if you want to see the historic spring.",
+    guideReview: review(
+      "public_admission",
+      [
+        {
+          title: "Thermae Bath Spa: New Royal Bath sessions",
+          url: "https://www.thermaebathspa.com/spa-sessions-new-royal-bath",
+          note: "Thermae Welcome booking, the two-hour format and the rooftop and indoor pools.",
+        },
+        {
+          title: "Thermae Bath Spa: visitor questions",
+          url: "https://www.thermaebathspa.com/news-info/FAQs",
+          note: "Main-spa age, booking, bathing rules and practical restrictions.",
+        },
+        {
+          title: "Thermae Bath Spa: current spa experience",
+          url: "https://www.thermaebathspa.com/",
+          note: "Thermae Welcome, modern pools and separate treatment offering.",
+        },
+      ],
+      "2027-01-31",
+      "2026-12-17",
+    ),
   },
   {
     id: "baden-fortyseven-pools",
