@@ -1,4 +1,8 @@
-import type { PublicExperience } from "./catalog";
+import {
+  browseInterests,
+  matchesInterest,
+  type PublicExperience,
+} from "./catalog";
 import type { resolveCityChapters } from "./city-chapters";
 
 /** Photographs reviewed at card size on 5 November 2026. This is an
@@ -84,6 +88,49 @@ export function selectHomeEdit(
   return result;
 }
 
+// The visible interest can span several archive fields. Give each a turn,
+// and avoid pairing a workshop with a tasting of the very same ingredient.
+export function selectFrontPicks(
+  lead: PublicExperience | undefined,
+  companions: PublicExperience[],
+  edit: PublicExperience[],
+  reservedPlaces: ReadonlySet<string>,
+) {
+  const category = (item: PublicExperience) =>
+    browseInterests.find((group) => matchesInterest(item, group))?.slug ??
+    item.field;
+  const occupied = lead ? [lead, ...companions] : companions;
+  const picks = [...companions];
+  const countries = new Set(occupied.map((item) => item.countrySlug));
+  const images = new Set(occupied.map((item) => item.image));
+  const categories = new Set(occupied.map(category));
+  const chocolate = (item: PublicExperience) => item.slug.includes("chocolate");
+  // Start the second row from the top, so entries sharing a category
+  // with the lead still get a chance after the first row is complete.
+  for (const limit of [3, 6]) {
+    if (limit === 6) categories.clear();
+    for (const item of edit) {
+      if (picks.length === limit) break;
+      if (
+        !item.image ||
+        images.has(item.image) ||
+        countries.has(item.countrySlug) ||
+        reservedPlaces.has(item.countrySlug + "/" + item.regionSlug) ||
+        (chocolate(item) && picks.some(chocolate))
+      )
+        continue;
+      const interest = category(item);
+      if (categories.has(interest)) continue;
+      picks.push(item);
+      countries.add(item.countrySlug);
+      images.add(item.image);
+      categories.add(interest);
+    }
+    if (picks.length < limit) break;
+  }
+  return picks;
+}
+
 const dayEdits = [
   {
     slug: "quebec-city",
@@ -101,13 +148,21 @@ const dayEdits = [
     slug: "miami",
     photoSlug: "miami-vizcaya-stone-barge-from-the-terrace",
     title: "A day in Miami, from stone to light.",
-    labels: ["Vizcaya’s stone ship", "Lunch on Calle Ocho", "Light in Allapattah"],
+    labels: [
+      "Vizcaya’s stone ship",
+      "Lunch on Calle Ocho",
+      "Light in Allapattah",
+    ],
   },
   {
     slug: "bologna",
     photoSlug: "bologna-read-how-a-musical-instrument-was-made",
     title: "A day in Bologna, from carved wood to strings.",
-    labels: ["The anatomical theatre", "Lunch at Erbe", "A violin maker’s tools"],
+    labels: [
+      "The anatomical theatre",
+      "Lunch at Erbe",
+      "A violin maker’s tools",
+    ],
   },
   {
     slug: "bath",

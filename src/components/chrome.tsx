@@ -11,6 +11,7 @@ import {
   Search,
   X,
 } from "lucide-react";
+import { HomeDiscovery } from "./home-discovery";
 import { usePassport } from "./passport-provider";
 import { AnalyticsPreferencesButton } from "./analytics-consent";
 export function Wordmark({ light = false }: { light?: boolean }) {
@@ -34,6 +35,10 @@ export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
+  const nav = useRef<HTMLElement>(null);
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
   useEffect(() => {
     if (!open) return;
     const closeOnEscape = (event: KeyboardEvent) => {
@@ -42,8 +47,22 @@ export function Header() {
         menuButton.current?.focus();
       }
     };
+    const outside = (e: PointerEvent | FocusEvent) => {
+      const target = e.target as Node;
+      if (
+        !nav.current?.contains(target) &&
+        !menuButton.current?.contains(target)
+      )
+        setOpen(false);
+    };
     document.addEventListener("keydown", closeOnEscape);
-    return () => document.removeEventListener("keydown", closeOnEscape);
+    document.addEventListener("pointerdown", outside);
+    document.addEventListener("focusin", outside);
+    return () => {
+      document.removeEventListener("keydown", closeOnEscape);
+      document.removeEventListener("pointerdown", outside);
+      document.removeEventListener("focusin", outside);
+    };
   }, [open]);
   const { data } = usePassport();
   const links = [
@@ -52,11 +71,85 @@ export function Header() {
     ["/collections", "Collections"],
     ["/journal", "Journal"],
   ];
+  const count = Object.keys(data.saved).length;
+  if (pathname === "/")
+    return (
+      <header className="front-header">
+        <div className="front-width front-bar">
+          <Wordmark />
+          <nav
+            ref={nav}
+            className="front-nav"
+            aria-label="Main navigation"
+            id="main-navigation"
+            data-open={open}
+          >
+            {[
+              ...links,
+              ["/today", "Today"],
+              ["/new", "New guides"],
+              ["/plan", "Plan a journey"],
+            ].map(([href, label]) => (
+              <Link
+                key={href}
+                href={href}
+                className={
+                  href === "/new" || href === "/plan"
+                    ? "front-mobile"
+                    : undefined
+                }
+                onClick={() => setOpen(false)}
+              >
+                {label}
+              </Link>
+            ))}
+          </nav>
+          <HomeDiscovery closeMenu={() => setOpen(false)} />
+          <Link
+            href="/passport"
+            className="front-passport"
+            aria-label={`EA Passport, ${count} saved`}
+          >
+            <Bookmark
+              size={19}
+              aria-hidden="true"
+              fill={count ? "currentColor" : "none"}
+            />
+            <span>Passport</span>
+            {count > 0 && <b>{count}</b>}
+          </Link>
+          <button
+            ref={menuButton}
+            type="button"
+            className="front-menu"
+            aria-label={open ? "Close navigation" : "Open navigation"}
+            aria-expanded={open}
+            aria-controls="main-navigation"
+            onClick={() => {
+              setOpen(!open);
+              if (!open)
+                requestAnimationFrame(() =>
+                  nav.current
+                    ?.querySelector("a")
+                    ?.focus({ preventScroll: true }),
+                );
+            }}
+          >
+            {open ? (
+              <X size={22} aria-hidden="true" />
+            ) : (
+              <Menu size={22} aria-hidden="true" />
+            )}
+          </button>
+        </div>
+      </header>
+    );
   return (
     <header className="site-header">
       <div className="header-inner">
         <Wordmark />
         <nav
+          ref={nav}
           aria-label="Main navigation"
           className={`main-nav ${open ? "is-open" : ""}`}
           id="main-navigation"

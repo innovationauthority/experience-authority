@@ -1,5 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { selectHomeHero, heroGuideRotations } from "../src/lib/home-curation";
+import { toCardExperience } from "../src/lib/catalog-projections";
+import { canPublishGuide } from "../src/lib/publication";
 import { publicGuides } from "../src/lib/public-guides";
 import { resolveCityChapters } from "../src/lib/city-chapters";
 import { guideMediaFor } from "../src/lib/media";
@@ -7,6 +10,7 @@ import {
   homeEditSlugs,
   homeInterestCoverSlugs,
   selectHomeEdit,
+  selectFrontPicks,
   selectHomeDay,
 } from "../src/lib/home-edit";
 
@@ -83,4 +87,42 @@ test("an incomplete day cannot keep advertising a three-stop plan", () => {
     stops: chapter.stops.slice(0, 2),
   }));
   assert.equal(selectHomeDay(chapters, "2026-11-05"), undefined);
+});
+
+test("each cover opens with four different reader interests and avoids repeating cities or chocolate", () => {
+  const available = publicGuides.filter((item) =>
+    canPublishGuide(item, "2026-12-17"),
+  );
+  for (let i = 0; i < heroGuideRotations.length; i++) {
+    const date = new Date(Date.UTC(2026, 11, 17 + i))
+      .toISOString()
+      .slice(0, 10);
+    const [lead, ...companions] = selectHomeHero(available, date);
+    const edit = [
+      ...selectHomeEdit(available, date),
+      ...homeInterestCoverSlugs.flatMap(
+        (slug) => available.find((item) => item.slug === slug) ?? [],
+      ),
+    ];
+    const reserved = new Set(["singapore/singapore"]);
+    const picks = selectFrontPicks(lead, companions, edit, reserved);
+    const all = [lead, ...picks];
+    assert.equal(picks.length, 6, date);
+    assert.equal(new Set(all.map((item) => item.countrySlug)).size, 7, date);
+    assert.equal(new Set(all.map((item) => item.image)).size, 7, date);
+    assert.equal(
+      new Set(all.slice(0, 4).map((item) => toCardExperience(item).category))
+        .size,
+      4,
+      date,
+    );
+    assert.ok(
+      picks.filter((item) => item.slug.includes("chocolate")).length <= 1,
+    );
+    assert.ok(
+      !picks
+        .slice(2)
+        .some((item) => reserved.has(item.countrySlug + "/" + item.regionSlug)),
+    );
+  }
 });

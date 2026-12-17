@@ -37,76 +37,50 @@ function useStoredTrip() {
   return trip;
 }
 
-export function HomeDayLink({ day }: { day?: { name: string; slug: string } }) {
-  const trip = useStoredTrip();
-  const draft = trip && hasTripDraft(trip);
-  const count = trip?.entries.length || 0;
-  return (
-    <Link
-      className="home-day-shortcut"
-      href={
-        draft
-          ? "/plan#your-plan-stops"
-          : day
-            ? `/plan?chapter=${day.slug}`
-            : "/plan"
-      }
-      onClick={() => {
-        if (draft) trackEaEvent("journey_resume");
-      }}
-    >
-      <span>
-        {draft
-          ? `Continue your plan${count ? ` · ${count} ${count === 1 ? "stop" : "stops"}` : ""}`
-          : day
-            ? `A day in ${day.name}`
-            : "Plan a journey"}
-      </span>
-      <ArrowRight aria-hidden="true" size={17} />
-    </Link>
-  );
-}
-
 export function PassportReturn() {
   const { data, ready } = usePassport();
   const count = Object.keys(data.saved).length;
   const trip = useStoredTrip();
   const hasJourney = Boolean(trip && hasTripDraft(trip));
   return (
-    <aside className="passport-return" aria-label="Your next step">
+    <aside
+      className="front-planner front-section"
+      aria-label="Your EA Passport"
+    >
       <div>
-        <p className="eyebrow">
-          {hasJourney || (ready && count)
-            ? "Pick up your thread"
-            : "Your EA Passport"}
-        </p>
         <h2>
           {hasJourney
-            ? "Your journey is taking shape."
+            ? "Your day so far"
             : ready && count
-              ? `${count} ${count === 1 ? "discovery" : "discoveries"}. Your next chapter.`
-              : "Found something worth going for?"}
+              ? "Your saved experiences"
+              : "Make a day of it."}
         </h2>
         <p>
           {hasJourney
-            ? "Return to your days, keep the details together and send the draft to someone you'd like to go with."
+            ? "Return to your stops, notes and plans on this device."
             : ready && count
-              ? "Your saved experiences are waiting in this browser. Compare them, arrange your days, or share a plan with someone."
-              : "Save your favourites, arrange them by day and share your plan. Private in this browser, with no account needed."}
+              ? `You have ${count} saved ${count === 1 ? "guide" : "guides"}. Choose what goes into your day.`
+              : "Save guides to your Passport, put them in order and share a day with friends. No account needed."}
         </p>
       </div>
-      <div className="passport-return-links">
-        <Link className="button button-dark" href="/plan">
+      <div>
+        <Link
+          className="front-link"
+          href={hasJourney ? "/plan#your-plan-stops" : "/plan"}
+          onClick={() => {
+            if (hasJourney) trackEaEvent("journey_resume");
+          }}
+        >
           {hasJourney
             ? "Continue my journey"
             : ready && count
-              ? "Plan my saved experiences"
-              : "Start a journey"}{" "}
-          →
+              ? "Plan with saved guides"
+              : "Plan a day"}{" "}
+          <ArrowRight size={20} aria-hidden="true" />
         </Link>
         {ready && count > 0 && (
-          <Link className="text-link" href="/new#saved-places">
-            See what’s new in your saved places →
+          <Link className="front-link" href="/new#saved-places">
+            New in saved places <ArrowRight size={17} aria-hidden="true" />
           </Link>
         )}
       </div>

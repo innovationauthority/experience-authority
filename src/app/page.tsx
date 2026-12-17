@@ -1,27 +1,30 @@
+import { fitsHour } from "@/lib/visit-time";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { ImageCredit, Photo } from "@/components/editorial";
 import {
-  ImageCredit,
-  PathwayCard,
-  SectionHeading,
-  Photo,
-} from "@/components/editorial";
-import { browseInterests as interests, matchesInterest } from "@/lib/catalog";
-import { HomeBrowse, type HomeBrowseGroup } from "@/components/home-browse";
+  HomeBrowse,
+  type FrontCard,
+  type HomeBrowseGroup,
+} from "@/components/home-browse";
+import { HomeHero } from "@/components/home-hero";
+import { PassportReturn } from "@/components/passport-return";
+import {
+  browseInterests as interests,
+  matchesInterest,
+  type PublicExperience,
+} from "@/lib/catalog";
 import { toCardExperience } from "@/lib/catalog-projections";
 import { featuredChapterSlugs } from "@/lib/chapter-starting-points";
 import {
   curateHome,
   orderExperienceDirectory,
-  homeHeroRotationIndex,
-  resolveHomeHeroEditions,
   selectHomeHero,
 } from "@/lib/home-curation";
+import { homeCovers } from "@/lib/home-covers";
 import { guideMediaFor } from "@/lib/media";
 import { publishedEditorialPathways as editorialPathways } from "@/lib/editorial-pathways";
 import { getExperiences } from "@/lib/data";
-import { HomeHero } from "@/components/home-hero";
-import { PassportReturn } from "@/components/passport-return";
 import { currentDiscovery, editionDate } from "@/lib/daily-discovery";
 import {
   chapterHref,
@@ -30,6 +33,7 @@ import {
 } from "@/lib/city-chapters";
 import {
   selectHomeEdit,
+  selectFrontPicks,
   selectHomeDay,
   homeInterestCoverSlugs,
 } from "@/lib/home-edit";
@@ -46,298 +50,243 @@ export const metadata = {
   },
 };
 
+function frontCard(item: PublicExperience): FrontCard {
+  const { id, slug, title, place, category, media, image } =
+    toCardExperience(item);
+  return {
+    id,
+    slug,
+    title,
+    place: place.split(",")[0],
+    category,
+    media,
+    image,
+  };
+}
+
 export default function Home() {
   const experiences = getExperiences();
-  const discovery = currentDiscovery(experiences);
-  const discoveryMedia = discovery && guideMediaFor(discovery.item.id);
-  const chapters = resolveCityChapters(experiences);
   const today = new Date().toISOString().slice(0, 10);
-  const dayEdit = selectHomeDay(chapters, today);
-  const dayChapter = dayEdit?.chapter;
-  const dayPhotoItem = dayEdit?.photoItem;
-  const dayPhoto = dayPhotoItem && guideMediaFor(dayPhotoItem.id);
-  const dayOffset =
+  const chapters = resolveCityChapters(experiences);
+  const day = selectHomeDay(chapters, today);
+  const dayPhoto = day && guideMediaFor(day.photoItem.id);
+  const discovery = currentDiscovery(experiences, today);
+  const discoveryMedia = discovery && guideMediaFor(discovery.item.id);
+  const used = new Set<string>();
+  const free = (item: PublicExperience) =>
+    Boolean(item.image && !used.has(item.image) && guideMediaFor(item.id));
+  const reserve = (item: PublicExperience) => {
+    if (item.image) used.add(item.image);
+  };
+  day?.chapter.stops.forEach((stop) => reserve(stop.item));
+  const showDiscovery = discovery && discoveryMedia && free(discovery.item);
+  if (showDiscovery) reserve(discovery.item);
+
+  const [lead, ...companions] = selectHomeHero(experiences.filter(free), today);
+  const cover = homeCovers.find((row) => row.slug === lead?.slug);
+  if (lead) reserve(lead);
+  companions.forEach(reserve);
+
+  const preferred: Record<string, string> = {
+    london: "ask-the-market-where-london-came-from",
+    kyoto: "build-a-pattern-in-colour",
+    singapore: "look-closer-at-a-mountain-of-plants-in-singapore",
+  };
+  const offset =
     Math.floor(Date.parse(today) / 86400000) % featuredChapterSlugs.length;
-  const dailyPlaces = [
-    ...featuredChapterSlugs.slice(dayOffset),
-    ...featuredChapterSlugs.slice(0, dayOffset),
+  const order = [
+    ...featuredChapterSlugs.slice(offset),
+    ...featuredChapterSlugs.slice(0, offset),
   ];
-  const featuredChapters = [...chapters].sort((a, b) => {
-    const rank = (slug: string) => {
-      const index = dailyPlaces.indexOf(slug);
-      return index < 0 ? featuredChapterSlugs.length : index;
-    };
-    return rank(a.slug) - rank(b.slug);
-  });
-  const initialHeroIndex = homeHeroRotationIndex();
-  const editions = resolveHomeHeroEditions(experiences).filter(
-    (edition) => !edition.some((item) => item.image === discoveryMedia?.src),
-  );
-  const availableHeroEditions = editions.length
-    ? editions
-    : [
-        selectHomeHero(
-          experiences.filter((item) => item.image !== discoveryMedia?.src),
-        ),
-      ];
-  const hero =
-    availableHeroEditions[initialHeroIndex % availableHeroEditions.length];
-  const coverImages = new Set<string>(
-    availableHeroEditions
-      .flat()
-      .flatMap((item) => (item.image ? [item.image] : [])),
-  );
-  const coverSlugs = new Set(
-    availableHeroEditions.flat().map((item) => item.slug),
-  );
-  for (const stop of dayChapter?.stops || []) {
-    coverSlugs.add(stop.slug);
-    if (stop.item.image) coverImages.add(stop.item.image);
-  }
-  const showDiscovery = discoveryMedia && !coverImages.has(discoveryMedia.src);
-  if (showDiscovery) {
-    coverImages.add(discoveryMedia.src);
-    coverSlugs.add(discovery.item.slug);
-  }
-  let featuredChapterCount = 0;
-  const featuredChapterCards = featuredChapters
-    .flatMap((chapter) => {
-      if (featuredChapterCount === 4) return [];
-      const preferred: Record<string, string> = {
-        london: "ask-the-market-where-london-came-from",
-        kyoto: "build-a-pattern-in-colour",
-        singapore: "look-closer-at-a-mountain-of-plants-in-singapore",
-      };
-      const localCover = experiences.find(
-        (item) =>
-          item.slug === preferred[chapter.slug] &&
-          item.countrySlug === chapter.country &&
-          chapter.regions.includes(item.regionSlug),
-      );
-      const orderedStops = [
-        ...(localCover ? [{ slug: localCover.slug, item: localCover }] : []),
-        ...chapter.stops,
-      ];
-      const stop = orderedStops.find(({ item }) =>
-        Boolean(
-          item.image &&
-          !coverSlugs.has(item.slug) &&
-          !coverImages.has(item.image) &&
-          guideMediaFor(item.id),
-        ),
-      );
-      const media = stop && guideMediaFor(stop.item.id);
-      if (media) {
-        coverImages.add(media.src);
-        if (stop) coverSlugs.add(stop.slug);
-        featuredChapterCount += 1;
-      }
-      return stop && media ? [{ chapter, media }] : [];
-    })
-    .slice(0, 4);
-  const homeEdit = selectHomeEdit(experiences, today, coverSlugs, coverImages);
-  const { homePathways } = curateHome(
-    experiences.filter(
-      (item) => !coverSlugs.has(item.slug) && !homeEdit.includes(item),
+  const cityCards = [];
+  const bySlug = new Map(experiences.map((item) => [item.slug, item]));
+  const frontPlaces = new Set(
+    [lead, ...companions, day?.photoItem, discovery?.item].flatMap((item) =>
+      item ? [item.countrySlug + "/" + item.regionSlug] : [],
     ),
+  );
+  const orderedChapters = [
+    ...order.flatMap((slug) => chapters.find((c) => c.slug === slug) ?? []),
+    ...chapters.filter((c) => !order.includes(c.slug)),
+  ];
+  for (const chapter of orderedChapters) {
+    if (cityCards.length === 4) break;
+    if (
+      chapter.regions.some((region) =>
+        frontPlaces.has(chapter.country + "/" + region),
+      )
+    )
+      continue;
+    const local = bySlug.get(preferred[chapter.slug]);
+    const choices = chapter.stops.map((stop) => stop.item);
+    if (
+      local &&
+      local.countrySlug === chapter.country &&
+      local.regionSlug &&
+      chapter.regions.includes(local.regionSlug)
+    )
+      choices.unshift(local);
+    const item = choices.find(free);
+    const media = item && guideMediaFor(item.id);
+    if (!item || !media) continue;
+    reserve(item);
+    cityCards.push({ chapter, media });
+    for (const region of chapter.regions)
+      frontPlaces.add(chapter.country + "/" + region);
+  }
+
+  const edit = selectHomeEdit(experiences, today, [], used);
+  const extraCovers = homeInterestCoverSlugs.flatMap((slug) => {
+    const item = bySlug.get(slug);
+    return item && free(item) ? [item] : [];
+  });
+  const picks = selectFrontPicks(
+    lead,
+    companions,
+    [...edit, ...extraCovers],
+    frontPlaces,
+  );
+  picks.forEach(reserve);
+  const { homePathways } = curateHome(
+    experiences.filter((item) => free(item) && !edit.includes(item)),
     editorialPathways,
-    hero,
+    lead ? [lead, ...companions] : [],
     today,
-    [
-      ...coverImages,
-      ...homeEdit.flatMap((item) => (item.image ? [item.image] : [])),
-    ],
+    [...used, ...edit.flatMap((item) => item.image ?? [])],
   );
-  const reserved = new Set([
-    ...coverImages,
-    ...homePathways.map(({ item }) => item.image),
-  ]);
-  const browsePool = [
-    ...homeEdit,
-    ...homeInterestCoverSlugs.flatMap((slug) => {
-      const item = experiences.find((entry) => entry.slug === slug);
-      return item ? [item] : [];
-    }),
+  for (const { item } of homePathways) reserve(item);
+  const pool: PublicExperience[] = [];
+  const seen = new Set<string>();
+  for (const item of [
+    ...picks,
+    ...extraCovers,
     ...orderExperienceDirectory(experiences, today),
-  ].filter(
-    (item, index, all) =>
-      item.image &&
-      !coverSlugs.has(item.slug) &&
-      !reserved.has(item.image) &&
-      all.findIndex((entry) => entry.image === item.image) === index,
-  );
+  ]) {
+    if (
+      !item.image ||
+      seen.has(item.image) ||
+      (!picks.includes(item) && !free(item))
+    )
+      continue;
+    pool.push(item);
+    seen.add(item.image);
+  }
+  function card(item: PublicExperience) {
+    const prepared = frontCard(item);
+    const related = cover?.related.find((entry) => entry.slug === item.slug);
+    return related ? { ...prepared, title: related.title } : prepared;
+  }
   const groups: HomeBrowseGroup[] = [
     {
       slug: "edit",
       name: "Editor’s picks",
       href: "/explore",
-      items: homeEdit.slice(0, 6).map(toCardExperience),
+      items: picks.map(card),
     },
     ...interests.map((interest) => ({
       slug: interest.slug,
       name: interest.name,
-      href: `/explore?interest=${interest.slug}`,
-      items: browsePool
+      href: "/explore?interest=" + interest.slug,
+      items: pool
         .filter((item) => matchesInterest(item, interest))
         .slice(0, 9)
-        .map(toCardExperience),
+        .map(card),
     })),
   ].filter((group) => group.items.length > 0);
+
   return (
-    <div className="home-edition">
-      <HomeHero
-        items={experiences}
-        heroEditions={availableHeroEditions}
-        initialHeroIndex={initialHeroIndex}
-        day={dayChapter && { name: dayChapter.name, slug: dayChapter.slug }}
+    <div className="front-page front-width">
+      <HomeHero item={lead} />
+      <HomeBrowse
+        groups={groups}
+        shortVisits={experiences.some((item) => fitsHour(item.slug))}
       />
-      {groups.length > 0 && (
+      {day && dayPhoto && (
         <section
-          className="section wrap home-experience-discovery"
-          id="find-experiences"
+          className="front-day front-section"
+          aria-labelledby="front-day-title"
         >
-          <SectionHeading
-            eyebrow="Find your way in"
-            title="What would you like to do?"
-            href="/explore"
-            link="All experiences"
-          />
-          <HomeBrowse groups={groups} />
-        </section>
-      )}
-      {dayEdit && dayChapter && (
-        <section
-          className="section wrap home-day-plan"
-          aria-labelledby="home-day-title"
-        >
-          {dayPhoto && dayPhotoItem && (
-            <div className="home-day-photo">
-              <Link
-                href={`/experiences/${dayPhotoItem.slug}`}
-                aria-label={`Explore ${dayPhotoItem.title}`}
-              >
-                <Photo
-                  src={dayPhoto.src}
-                  alt={dayPhoto.alt}
-                  sizes="(max-width: 700px) 100vw, 40vw"
-                />
-              </Link>
-              <ImageCredit media={dayPhoto} />
-            </div>
-          )}
-          <div className="home-day-intro">
-            <p className="eyebrow">Make it a day / {dayChapter.name}</p>
-            <h2 id="home-day-title">{dayEdit.title}</h2>
-            <p>{dayChapter.intro}</p>
-            <a
-              className="button button-dark"
-              href={`/plan?chapter=${dayChapter.slug}#main`}
+          <figure className="front-visual">
+            <Link
+              className="front-photo"
+              href={`/plan?chapter=${day.slug}#main`}
+              aria-label={`Open a day in ${day.chapter.name}`}
             >
-              Use this day <ArrowRight size={18} aria-hidden="true" />
-            </a>
-          </div>
-          <ol className="home-day-stops">
-            {dayChapter.stops.map((stop, index) => (
-              <li key={stop.slug}>
-                <Link href={`/experiences/${stop.slug}`}>
-                  <span aria-hidden="true">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  {dayEdit.labels[index]}{" "}
-                  <ArrowRight size={16} aria-hidden="true" />
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </section>
-      )}
-      {discovery && showDiscovery && (
-        <section
-          className="wrap home-daily-feature"
-          aria-labelledby="home-daily-title"
-        >
-          <div className="home-daily-photo">
-            <Link href="/today" aria-label={`Read ${discovery.title}`}>
               <Photo
-                src={discoveryMedia.src}
-                alt={discoveryMedia.alt}
-                sizes="(max-width: 700px) 100vw, 55vw"
+                src={dayPhoto.src}
+                alt={dayPhoto.alt}
+                sizes="(max-width:740px) 94vw, 45vw"
               />
             </Link>
-            <ImageCredit media={discoveryMedia} />
-          </div>
-          <div className="home-daily-copy">
-            <p className="eyebrow">
-              {discovery.date === today
-                ? "Today's discovery"
-                : "Latest discovery"}
-              {" / "}
-              <time dateTime={discovery.date}>
-                {editionDate(discovery.date)}
-              </time>
-            </p>
-            <h2 id="home-daily-title">
-              <Link href="/today">{discovery.title}</Link>
+            <ImageCredit media={dayPhoto} />
+          </figure>
+          <div className="front-day-copy">
+            <div className="front-kicker">
+              <strong>One day</strong>
+              <span>{day.chapter.name}</span>
+            </div>
+            <h2 id="front-day-title">
+              <Link href={`/plan?chapter=${day.slug}#main`}>{day.title}</Link>
             </h2>
-            <p>
-              {discovery.angle
-                .split(/(?<=[.!?])\s+/)
-                .slice(0, 2)
-                .join(" ")}
-            </p>
-            <span className="home-daily-place">
-              {discovery.item.place}, {discovery.item.country}
-            </span>
-            <Link className="text-link" href="/today">
-              Read the discovery <ArrowRight size={18} aria-hidden="true" />
+            <p>{day.chapter.intro}</p>
+            <ol>
+              {day.chapter.stops.map((stop, index) => (
+                <li key={stop.slug}>
+                  <Link href={"/experiences/" + stop.slug}>
+                    <span aria-hidden="true">0{index + 1}</span>
+                    {day.labels[index]}
+                    <ArrowRight size={17} aria-hidden="true" />
+                  </Link>
+                </li>
+              ))}
+            </ol>
+            <Link
+              className="front-link"
+              href={`/plan?chapter=${day.slug}#main`}
+            >
+              Use this day <ArrowRight size={22} aria-hidden="true" />
             </Link>
           </div>
         </section>
       )}
-      {featuredChapterCards.length > 0 && (
-        <section className="section wrap home-destinations">
-          <SectionHeading
-            title="Explore by city"
-            href="/places"
-            link="All destinations"
-          />
-          <p className="section-note">
-            Familiar cities. Less expected ways to spend your time there.
-          </p>
-          <div className="home-destination-grid">
-            {featuredChapterCards.map(({ chapter, media }) => {
+      {cityCards.length > 0 && (
+        <section
+          className="front-section front-cities"
+          aria-labelledby="front-cities"
+        >
+          <div className="front-heading">
+            <h2 id="front-cities">Explore by city</h2>
+            <Link className="front-link" href="/places">
+              All destinations <ArrowRight size={19} aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="front-city-grid">
+            {cityCards.map(({ chapter, media }) => {
               const href = chapterHref(chapter).split("#")[0];
+              const count = chapterDestinationCount(chapter, experiences);
               return (
-                <article className="home-destination-card" key={chapter.slug}>
-                  <div className="home-destination-visual">
+                <article key={chapter.slug}>
+                  <figure className="front-visual">
                     <Link
-                      className="home-destination-photo"
+                      className="front-photo"
                       href={href}
                       aria-label={`Explore ${chapter.name}`}
                     >
                       <Photo
                         src={media.src}
-                        alt=""
-                        sizes="(max-width: 700px) 46vw, (max-width: 1100px) 50vw, 25vw"
+                        alt={media.alt}
+                        sizes="(max-width:740px) 45vw, 23vw"
                       />
                     </Link>
-                  </div>
-                  <div className="home-destination-credit">
                     <ImageCredit media={media} />
-                  </div>
-                  <div className="home-destination-copy">
-                    <span className="eyebrow">
-                      {chapterDestinationCount(chapter, experiences)}{" "}
-                      experiences
-                    </span>
+                  </figure>
+                  <div className="front-city-copy">
                     <h3>
                       <Link href={href}>{chapter.name}</Link>
                     </h3>
-
-                    <Link className="home-destination-cta" href={href}>
-                      Explore the place
-                      <ArrowRight size={18} aria-hidden="true" />
-                    </Link>
+                    <span>
+                      {count} {count === 1 ? "experience" : "experiences"}
+                    </span>
                   </div>
                 </article>
               );
@@ -345,38 +294,97 @@ export default function Home() {
           </div>
         </section>
       )}
-      {homePathways.length > 0 && (
-        <section className="section wrap home-collections">
-          <SectionHeading
-            title="Explore the collections"
-            href="/collections"
-            link="All collections"
-          />
-          <div className="collection-grid">
-            {homePathways.map(({ pathway, item }, index) => (
-              <PathwayCard
-                key={pathway.slug}
-                pathway={{
-                  ...pathway,
-                  guideSlugs: pathway.guideSlugs.filter((slug) =>
-                    experiences.some((guide) => guide.slug === slug),
-                  ),
-                }}
-                item={item}
-                index={index}
-                showNumber={false}
+      {showDiscovery && discovery && discoveryMedia && (
+        <section
+          className="front-section front-today"
+          aria-labelledby="front-daily-title"
+        >
+          <figure className="front-visual">
+            <Link
+              href="/today"
+              className="front-photo"
+              aria-label={`Read ${discovery.title}`}
+            >
+              <Photo
+                src={discoveryMedia.src}
+                alt={discoveryMedia.alt}
+                sizes="(max-width:740px) 94vw, 24vw"
               />
-            ))}
+            </Link>
+            <ImageCredit media={discoveryMedia} />
+          </figure>
+          <div>
+            <div className="front-kicker">
+              <strong>
+                {discovery.date === today ? "Today" : "Latest discovery"}
+              </strong>
+              <time dateTime={discovery.date}>
+                {editionDate(discovery.date)}
+              </time>
+            </div>
+            <h2 id="front-daily-title">
+              <Link href="/today">{discovery.title}</Link>
+            </h2>
+            <p>
+              {discovery.item.place}, {discovery.item.country}
+            </p>
+          </div>
+          <Link href="/today" className="front-link">
+            Read the story <ArrowRight size={21} aria-hidden="true" />
+          </Link>
+        </section>
+      )}
+      {homePathways.length > 0 && (
+        <section
+          className="front-section front-collections"
+          aria-labelledby="front-collections"
+        >
+          <div className="front-heading">
+            <h2 id="front-collections">Collections</h2>
+            <Link className="front-link" href="/collections">
+              All collections <ArrowRight size={19} aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="front-grid">
+            {homePathways.map(({ pathway, item }) => {
+              const media = guideMediaFor(item.id);
+              const href = "/collections/" + pathway.slug;
+              if (!media) return null;
+              return (
+                <article className="front-card" key={pathway.slug}>
+                  <figure className="front-visual">
+                    <Link
+                      href={href}
+                      className="front-photo"
+                      aria-label={`Explore ${pathway.title}`}
+                    >
+                      <Photo
+                        src={media.src}
+                        alt={media.alt}
+                        sizes="(max-width:740px) 36vw, 31vw"
+                      />
+                    </Link>
+                    <ImageCredit media={media} />
+                  </figure>
+                  <div className="front-caption">
+                    <h3>
+                      <Link href={href}>{pathway.title}</Link>
+                    </h3>
+                    <p>{pathway.promise}</p>
+                  </div>
+                </article>
+              );
+            })}
           </div>
         </section>
       )}
-      <section className="section wrap home-keep">
-        <PassportReturn />
-        <p className="home-method-note">
-          Independent public-source guides. Practical access notes and linked
-          sources in every guide. <Link href="/method">Our method →</Link>
-        </p>
-      </section>
+      <PassportReturn />
+      <div className="front-notes">
+        <span>Independent guides with practical details and sources.</span>{" "}
+        <Link href="/method" className="front-link">
+          Our method <ArrowRight size={16} aria-hidden="true" />
+        </Link>
+      </div>
     </div>
   );
 }

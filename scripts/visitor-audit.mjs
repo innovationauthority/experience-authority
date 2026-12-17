@@ -87,10 +87,10 @@ try {
     }
     await visit(page, "/");
     await expect(
-      page.getByRole("link", { name: "Continue my journey" }),
+      page.getByRole("link", { name: "Plan with saved guides" }),
     ).toBeVisible();
-    await expect(page.locator(".prototype-hero-image-link")).toHaveCount(3);
-    await page.getByRole("link", { name: "Continue my journey" }).click();
+    await expect(page.locator(".front-cover .front-photo")).toHaveCount(1);
+    await page.getByRole("link", { name: "Plan with saved guides" }).click();
     await expect(
       page.getByLabel("Journey name", { exact: true }),
     ).toBeVisible();

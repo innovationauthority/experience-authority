@@ -4,64 +4,14 @@ import { guideMediaFor } from "./media";
 import { recentGuideReleases } from "./releases";
 import { collectionOpening } from "./collection-opening";
 
-/**
- * Hand-composed hero editions. Each row balances a recognisable point of entry
- * with two less expected ways into a place. The order is main image, upper
- * story and lower story. It is editorial rotation, never a random shuffle.
- */
-export const heroGuideRotations = [
-  [
-    "mexico-city-grown-on-water",
-    "step-into-one-of-seouls-former-oil-tanks",
-    "make-a-brussels-chocolate-with-your-own-balance-of-flavours",
-  ],
-  [
-    "helsinki-allas-harbour-pool",
-    "open-the-egg-around-bangkoks-pad-thai",
-    "naoshima-watch-a-ferry-port-under-one-roof",
-  ],
-  [
-    "hear-paris-through-the-glass-of-sainte-chapelle",
-    "montevideo-mercado-del-puerto-parrilla",
-    "braid-a-small-kyoto-cord-one-crossing-at-a-time",
-  ],
-  [
-    "trace-the-glass-wall-around-brnos-onyx-living-room",
-    "dublin-guinness-storehouse-grain-to-glass",
-    "find-a-garden-inside-seouls-old-waterworks",
-  ],
-  [
-    "let-the-ferry-redraw-istanbul",
-    "join-viennas-opera-audience-from-a-standing-place",
-    "bologna-mercato-delle-erbe-from-stall-to-lunch",
-  ],
-] as const;
+import { homeCovers } from "./home-covers";
 
-/** Focal points for the lead photographs at portrait and landscape crops.
- * Other documentary images remain in the catalogue, but are not automatic covers.
- */
-export const heroLeadPositions: Record<string, string> = {
-  "helsinki-allas-harbour-pool": "50% 63%",
-  "hear-paris-through-the-glass-of-sainte-chapelle": "52% 50%",
-  "trace-the-glass-wall-around-brnos-onyx-living-room": "53% 50%",
-  "let-the-ferry-redraw-istanbul": "50% 60%",
-  "follow-the-art-beyond-the-room-in-tokyo": "50% 50%",
-  "let-light-change-the-room-in-miami": "50% 50%",
-  "compare-buildings-on-foot-at-the-vitra-campus": "50% 50%",
-  "walk-inside-colour-at-inhotim": "50% 50%",
-
-  "pick-the-leaf-before-the-cup": "35% 50%",
-  "marble-steam-istanbul": "50% 64%",
-  "follow-balis-water-before-the-rice": "60% 55%",
-  "mexico-city-grown-on-water": "44% 60%",
-  "follow-kyotos-river-gorge-by-slow-train": "52% 50%",
-  "venice-through-an-oar": "42% 75%",
-  "lift-a-pattern-from-the-water": "48% 52%",
-  "a-bowl-of-attention": "50% 40%",
-  "cook-beyond-the-postcard": "58% 62%",
-  "shape-a-kyoto-season-in-sweet-paste": "50% 60%",
-  "raise-a-room-from-a-circle": "50% 40%",
-};
+export const heroGuideRotations = homeCovers.map(
+  ({ slug, related }) => [slug, ...related.map((item) => item.slug)] as const,
+);
+export const heroLeadPositions: Record<string, string> = Object.fromEntries(
+  homeCovers.map(({ slug, position }) => [slug, position]),
+);
 
 const compassOpeningGuideSlugs = [
   "follow-the-art-beyond-the-room-in-tokyo",
@@ -108,12 +58,14 @@ const compassOpeningGuideSlugs = [
   "paint-the-pattern-you-noticed",
 ] as const;
 
-const heroEditionMilliseconds = 3 * 60 * 60 * 1000;
-
+// Use the same UTC date as Today and the publication gate. No client-side
+// rotation or visitor storage can replace a story while someone reads it.
+const firstCover = Date.UTC(2026, 11, 17);
 export function homeHeroRotationIndex(date: Date | string = new Date()) {
-  const value = typeof date === "string" ? new Date(`${date}T00:00:00Z`) : date;
-  const edition = Math.floor(value.getTime() / heroEditionMilliseconds);
-  return edition % heroGuideRotations.length;
+  const ms = typeof date === "string" ? Date.parse(date) : date.getTime();
+  const day = Math.floor((ms - firstCover) / 86400000);
+  const length = heroGuideRotations.length;
+  return Number.isFinite(day) ? ((day % length) + length) % length : 0;
 }
 
 /** Resolve only complete hand-composed editions so an expired guide cannot leave a gap. */
@@ -133,28 +85,43 @@ function coverEligible(item: PublicExperience) {
   );
 }
 
-/** A stable three-hour selection. Missing or expired guides fail over gracefully. */
+/** Keep a scheduled cover even if one of its companion guides expires.
+ * Only reviewed photographs may lead while a curated cover is available. */
 export function selectHomeHero(
   items: PublicExperience[],
   date: Date | string = new Date(),
 ) {
-  const edition = heroGuideRotations[homeHeroRotationIndex(date)];
-  const bySlug = new Map(items.map((item) => [item.slug, item]));
-  const selected = edition
-    .flatMap((slug) => bySlug.get(slug) ?? [])
-    .filter(coverEligible);
-  for (const item of items) {
-    if (selected.length === 3) break;
+  const bySlug = new Map(
+    items.filter(coverEligible).map((item) => [item.slug, item]),
+  );
+  const offset = homeHeroRotationIndex(date);
+  const editions = [
+    ...heroGuideRotations.slice(offset),
+    ...heroGuideRotations.slice(0, offset),
+  ];
+  const scheduled = editions.find(([slug]) => bySlug.has(slug));
+  const selected: PublicExperience[] = [];
+  const consider = (item: PublicExperience | undefined) => {
     if (
-      coverEligible(item) &&
+      item &&
+      selected.length < 3 &&
       !selected.some(
-        (cover) =>
-          cover.image === item.image ||
-          cover.countrySlug === item.countrySlug ||
-          cover.field === item.field,
+        (other) =>
+          other.image === item.image ||
+          other.field === item.field ||
+          other.countrySlug === item.countrySlug,
       )
     )
       selected.push(item);
+  };
+  if (scheduled) for (const slug of scheduled) consider(bySlug.get(slug));
+  for (const row of editions) {
+    if (selected.length === 3) break;
+    for (const slug of row.slice(1)) consider(bySlug.get(slug));
+  }
+  for (const item of bySlug.values()) {
+    if (selected.length === 3) break;
+    consider(item);
   }
   return selected;
 }
@@ -203,8 +170,7 @@ export function curateHome(
     usedImages.add(key);
     return true;
   };
-  // The client can show any edition without replacing the server-rendered sections.
-  // Reserve every available hero photograph, not only the initial three.
+  // Keep the curated cover pool separate from other editorial features.
   resolveHomeHeroEditions(items).flat().forEach(claim);
   hero.forEach(claim);
   const familiar = [

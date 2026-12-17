@@ -370,52 +370,39 @@ try {
     }
     await page.goto(base + "/", { waitUntil: "networkidle" });
     const analyticsChoice = page.getByRole("button", {
-      name: "Keep analytics off",
+      name: "Decline analytics",
     });
     if (await analyticsChoice.isVisible()) await analyticsChoice.click();
-    const firstHeroGuide = page
-      .locator(".prototype-hero-place figcaption > a")
-      .first();
+    const firstHeroGuide = page.locator(".front-cover h1 a");
     const firstHeroHref = await firstHeroGuide.getAttribute("href");
-    const coverImages = "**/_next/image?*";
-    let releaseImages;
-    const imagesHeld = new Promise((resolve) => {
-      releaseImages = resolve;
-    });
-    const holdImage = async (route) => {
-      await imagesHeld;
-      await route.continue();
-    };
-    await page.route(coverImages, holdImage);
-    try {
-      await page.getByRole("button", { name: "Next ways in" }).click();
-      await expect(page.locator(".prototype-hero-mosaic")).toHaveAttribute(
-        "aria-busy",
-        "true",
-      );
-      await expect(firstHeroGuide).toHaveAttribute("href", firstHeroHref);
-    } finally {
-      releaseImages();
-    }
-    await expect(firstHeroGuide).not.toHaveAttribute("href", firstHeroHref);
-    await page.unroute(coverImages, holdImage);
+    assert.match(firstHeroHref, /^\/experiences\//);
+    await expect(page.locator(".front-cover .front-photo")).toHaveAttribute(
+      "href",
+      firstHeroHref,
+    );
+    await page.reload({ waitUntil: "domcontentloaded" });
+    await expect(firstHeroGuide).toHaveAttribute("href", firstHeroHref);
+    await expect(page.locator("#home-browse-results article")).toHaveCount(3);
     const homeSearch = page.getByRole("combobox", {
       name: "Search by place or experience",
     });
+    if (!(await homeSearch.isVisible()))
+      await page
+        .getByRole("button", { name: "Search Experience Authority" })
+        .click();
     await homeSearch.focus();
     await expect(page.locator(".home-search-options a")).toHaveCount(5);
     const startingPlaces = await page
       .locator(".home-search-options a strong")
       .allTextContents();
     assert.equal(new Set(startingPlaces).size, 5);
-    await page
-      .getByRole("combobox", { name: "Search by place or experience" })
-      .fill("cacao");
-    await page
-      .getByRole("button", { name: "Search all experiences", exact: true })
-      .click();
-    await page.waitForURL(/q=cacao/);
-    await expect(page.locator(".experience-card")).toHaveCount(3);
+    await homeSearch.fill("Kyoto");
+    await expect(
+      page.getByRole("option", { name: /^Kyoto \d+ experiences/ }),
+    ).toHaveAttribute("href", "/places/japan/kyoto");
+    await homeSearch.press("Enter");
+    await page.waitForURL(/q=Kyoto/);
+    await expect(page.locator(".experience-card").first()).toBeVisible();
     await page.goto(base + "/explore", { waitUntil: "networkidle" });
     const firstCard = page.locator(".experience-card").first();
     const firstCredit = firstCard.locator(".image-source-badge");

@@ -1,268 +1,241 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, MapPin, Search } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
-import { discoveryProfiles } from "@/lib/experience-finder";
+import { ArrowRight, MapPin, Search, X } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  searchIndex,
+  searchSuggestions,
+  type SearchEntry,
+} from "@/lib/home-search";
 import { selectHomeStartingPoints } from "@/lib/home-starting-points";
 import { trackEaEvent } from "@/lib/analytics";
-import { normalizeSearch, regionDisplayName } from "@/lib/catalog";
 
-type DiscoveryItem = {
-  slug: string;
-  title: string;
-  place: string;
-  country: string;
-  field: string;
-  summary: string;
-  countrySlug?: string;
-  regionSlug?: string;
-  href?: string;
-};
-
-function normalize(value: string) {
-  return normalizeSearch(value);
-}
-
-function searchText(item: DiscoveryItem) {
-  return normalize(
-    [
-      item.title,
-      item.place,
-      item.countrySlug && item.regionSlug
-        ? regionDisplayName(item.countrySlug, item.regionSlug, item.place)
-        : "",
-      item.country,
-      item.field,
-      item.summary,
-      ...(discoveryProfiles[item.slug]?.keywords ?? []),
-    ].join(" "),
-  );
-}
-
-function relevance(item: DiscoveryItem, needle: string) {
-  const text = searchText(item);
-  const escape = (value: string) =>
-    value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const words = needle.split(/\s+/).filter(Boolean);
-  const exactWords = words.every((word) =>
-    new RegExp(`(^|[^a-z0-9])${escape(word)}([^a-z0-9]|$)`, "i").test(text),
-  );
-  if (!exactWords && !text.includes(needle)) return 0;
-  const identity = normalize(
-    [item.title, item.place, item.country, item.field].join(" "),
-  );
-  if (identity === needle) return 50;
-  if (
-    new RegExp(`(^|[^a-z0-9])${escape(needle)}([^a-z0-9]|$)`, "i").test(
-      identity,
-    )
-  )
-    return 30;
-  if (exactWords) return 20;
-  return 5;
-}
-
-export function HomeDiscovery({ items }: { items: DiscoveryItem[] }) {
-  const [query, setQuery] = useState("");
+export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
+  const [entries, setEntries] = useState<SearchEntry[]>();
+  const [failed, setFailed] = useState(false);
   const [open, setOpen] = useState(false);
+  const [query, setQuery] = useState("");
   const [active, setActive] = useState(-1);
-  const [startingPoints, setStartingPoints] = useState<DiscoveryItem[]>([]);
+  const [startingPoints, setStartingPoints] = useState<SearchEntry[]>([]);
+  const input = useRef<HTMLInputElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const root = useRef<HTMLDivElement>(null);
+  const index = useMemo(() => searchIndex(entries ?? []), [entries]);
+  const matches = useMemo<
+    (Pick<SearchEntry, "slug" | "title" | "place" | "country"> & {
+      destination?: string;
+    })[]
+  >(
+    () => (query.trim() ? searchSuggestions(index, query) : startingPoints),
+    [index, query, startingPoints],
+  );
   useEffect(() => {
-    setStartingPoints(selectHomeStartingPoints(items));
-  }, [items]);
-  const matches = useMemo(() => {
-    const needle = normalize(query.trim());
-    if (!needle) return startingPoints;
-    const ranked = items
-      .map((item) => ({ item, score: relevance(item, needle) }))
-      .filter(({ score }) => score > 0);
-    const threshold = ranked.some(({ score }) => score >= 20) ? 20 : 1;
-    const guides = ranked
-      .filter(({ score }) => score >= threshold)
-      .sort((a, b) => b.score - a.score)
-      .map(({ item }) => item)
-      .slice(0, 5);
-    const places = new Map<string, DiscoveryItem>();
-    for (const item of items) {
-      if (
-        !item.countrySlug ||
-        !item.regionSlug ||
-        !normalize(
-          `${regionDisplayName(item.countrySlug, item.regionSlug, item.place)} ${item.place} ${item.country}`,
-        ).includes(needle)
-      )
-        continue;
-      const href = `/places/${item.countrySlug}/${item.regionSlug}`;
-      if (places.has(href)) continue;
-      const count = items.filter(
-        (other) =>
-          other.countrySlug === item.countrySlug &&
-          other.regionSlug === item.regionSlug,
-      ).length;
-      places.set(href, {
-        ...item,
-        place: regionDisplayName(item.countrySlug, item.regionSlug, item.place),
-        slug: href,
-        href,
-        title: `${count} ${count === 1 ? "experience" : "experiences"} in ${item.country}`,
+    if (!open || entries) return;
+    const controller = new AbortController();
+    setFailed(false);
+    fetch("/api/home-search", { signal: controller.signal })
+      .then((r) => {
+        if (!r.ok) throw Error();
+        return r.json();
+      })
+      .then((items: SearchEntry[]) => {
+        if (controller.signal.aborted) return;
+        setEntries(items);
+        setStartingPoints(selectHomeStartingPoints(items));
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) setFailed(true);
       });
+    return () => controller.abort();
+  }, [open, entries]);
+  useEffect(() => {
+    if (!open) return;
+    function outside(event: PointerEvent) {
+      if (!root.current?.contains(event.target as Node)) setOpen(false);
     }
-    return [...[...places.values()].slice(0, 2), ...guides].slice(0, 5);
-  }, [items, query, startingPoints]);
-
-  function openStartingPoints() {
-    if (!query.trim() && !open)
-      setStartingPoints(selectHomeStartingPoints(items));
+    document.addEventListener("pointerdown", outside);
+    return () => document.removeEventListener("pointerdown", outside);
+  }, [open]);
+  useEffect(() => {
+    if (open && active >= 0)
+      document
+        .getElementById("home-search-result-" + active)
+        ?.scrollIntoView({ block: "nearest" });
+  }, [open, active]);
+  function show() {
+    if (open) return;
+    closeMenu();
+    if (entries && !query.trim())
+      setStartingPoints(selectHomeStartingPoints(entries));
+    setActive(-1);
     setOpen(true);
   }
-
-  function moveActive(direction: 1 | -1) {
-    if (!matches.length) return;
-    setOpen(true);
-    setActive((current) => {
-      if (current < 0) return direction === 1 ? 0 : matches.length - 1;
-      return (current + direction + matches.length) % matches.length;
-    });
+  function close() {
+    setActive(-1);
+    setOpen(false);
+    if (trigger.current?.getClientRects().length) trigger.current.focus();
   }
-
   return (
     <div
-      className="home-discovery"
-      onBlur={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget as Node | null))
-          setOpen(false);
+      ref={root}
+      className="front-search"
+      data-open={open}
+      onKeyDown={(e) => {
+        if (e.key === "Escape" && open) {
+          e.preventDefault();
+          close();
+        }
+      }}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false);
       }}
     >
-      <form
-        action="/explore"
-        method="get"
-        className="prototype-hero-search"
-        role="search"
-        onSubmit={() => trackEaEvent("home_search")}
-      >
-        <label className="sr-only" htmlFor="home-search">
-          Search by place or experience
-        </label>
-        <Search size={20} aria-hidden="true" />
-        <input
-          id="home-search"
-          name="q"
-          type="search"
-          value={query}
-          onChange={(event) => {
-            setQuery(event.target.value);
-            setOpen(true);
-            setActive(-1);
-          }}
-          onFocus={openStartingPoints}
-          onKeyDown={(event) => {
-            if (event.key === "ArrowDown") {
-              event.preventDefault();
-              moveActive(1);
-            }
-            if (event.key === "ArrowUp") {
-              event.preventDefault();
-              moveActive(-1);
-            }
-            if (event.key === "Escape") {
-              event.preventDefault();
-              setOpen(false);
-              setActive(-1);
-            }
-            if (
-              event.key === "Enter" &&
-              open &&
-              active >= 0 &&
-              matches[active]
-            ) {
-              event.preventDefault();
-              window.location.assign(
-                matches[active].href || `/experiences/${matches[active].slug}`,
-              );
-            }
-          }}
-          role="combobox"
-          aria-expanded={open}
-          aria-controls="home-search-results"
-          aria-activedescendant={
-            open && active >= 0 ? `home-search-result-${active}` : undefined
+      <button
+        type="button"
+        className="front-search-trigger"
+        aria-controls="front-search-panel"
+        aria-expanded={open}
+        aria-label={open ? "Close search" : "Search Experience Authority"}
+        ref={trigger}
+        onClick={() => {
+          if (open) close();
+          else {
+            show();
+            requestAnimationFrame(() => input.current?.focus());
           }
-          aria-autocomplete="list"
-          autoComplete="off"
-          maxLength={200}
-          placeholder="Try Kyoto, pottery or jazz"
-        />
-        <button type="submit" aria-label="Search all experiences">
-          <ArrowRight size={22} aria-hidden="true" />
-        </button>
-      </form>
-
-      {open && (
-        <div className="home-search-results">
-          <div className="home-search-results-head">
-            <span>
-              {query.trim() ? "Places & experiences" : "Fresh starting points"}
-            </span>
-            <Link href={`/explore?q=${encodeURIComponent(query)}`}>
-              Explore all
-            </Link>
-          </div>
-          <div
-            id="home-search-results"
-            className="home-search-options"
-            role="listbox"
-            aria-label={
-              query.trim() ? "Places & experiences" : "Fresh starting points"
-            }
-          >
-            {matches.length ? (
-              matches.map((item, index) => (
-                <Link
-                  id={`home-search-result-${index}`}
-                  key={item.slug}
-                  href={item.href || `/experiences/${item.slug}`}
-                  role="option"
-                  aria-selected={active === index}
-                  className={active === index ? "is-active" : undefined}
-                  onMouseEnter={() => setActive(index)}
-                >
-                  <MapPin size={16} aria-hidden="true" />
-                  <span>
-                    <strong>
-                      {item.place}
-                      {!item.href && `, ${item.country}`}
-                    </strong>
-                    <small>{item.title}</small>
-                  </span>
-                  <ArrowRight size={16} aria-hidden="true" />
-                </Link>
-              ))
-            ) : (
-              <div
-                className="home-search-empty"
-                role="option"
-                aria-disabled="true"
-                aria-selected="false"
-              >
-                <strong>No exact match yet.</strong>
-                <span>
-                  Search all guides or begin with a way you want to feel.
-                </span>
-              </div>
-            )}
-          </div>
-        </div>
-      )}
-
-      <nav
-        className="prototype-hero-interests"
-        aria-label="Explore by what you feel like doing"
+        }}
       >
-        <Link href="/explore">
-          Explore all interests <ArrowRight size={14} aria-hidden="true" />
-        </Link>
-      </nav>
+        {open ? (
+          <X size={20} aria-hidden="true" />
+        ) : (
+          <Search size={19} aria-hidden="true" />
+        )}
+        <span>Search</span>
+      </button>
+      <div id="front-search-panel">
+        <form
+          role="search"
+          action="/explore"
+          method="get"
+          onSubmit={() => trackEaEvent("home_search")}
+        >
+          <label htmlFor="home-search" className="sr-only">
+            Search by place or experience
+          </label>
+          <input
+            id="home-search"
+            name="q"
+            type="search"
+            ref={input}
+            value={query}
+            autoComplete="off"
+            maxLength={200}
+            placeholder="Search places or activities"
+            role="combobox"
+            aria-expanded={open}
+            aria-controls={open ? "home-search-results" : undefined}
+            aria-activedescendant={
+              open && active >= 0 ? "home-search-result-" + active : undefined
+            }
+            aria-autocomplete="list"
+            onClick={show}
+            onFocus={show}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              show();
+              setActive(-1);
+            }}
+            onKeyDown={(e) => {
+              if (e.key === "ArrowUp" || e.key === "ArrowDown") {
+                e.preventDefault();
+                show();
+                const n = matches.length;
+                if (n)
+                  setActive((i) =>
+                    e.key === "ArrowDown"
+                      ? (i + 1) % n
+                      : i <= 0
+                        ? n - 1
+                        : i - 1,
+                  );
+              } else if (
+                e.key === "Enter" &&
+                open &&
+                active >= 0 &&
+                matches[active]
+              ) {
+                e.preventDefault();
+                const choice = matches[active];
+                window.location.assign(
+                  choice.destination || "/experiences/" + choice.slug,
+                );
+              }
+            }}
+          />
+          <button type="submit" aria-label="Search all experiences">
+            <Search size={19} aria-hidden="true" />
+          </button>
+        </form>
+        {open && (
+          <div className="front-results">
+            <div className="front-results-head">
+              <strong>
+                {query.trim()
+                  ? "Places & experiences"
+                  : "Fresh starting points"}
+              </strong>
+              <Link href={"/explore?q=" + encodeURIComponent(query)}>
+                Explore all <ArrowRight size={15} aria-hidden="true" />
+              </Link>
+            </div>
+            <div
+              className="home-search-options"
+              role="listbox"
+              id="home-search-results"
+              aria-label="Search suggestions"
+            >
+              {matches.length ? (
+                matches.map((item, i) => (
+                  <Link
+                    key={item.slug}
+                    id={"home-search-result-" + i}
+                    href={item.destination || "/experiences/" + item.slug}
+                    prefetch={false}
+                    role="option"
+                    aria-selected={active === i}
+                    onMouseEnter={() => setActive(i)}
+                    onClick={() => setOpen(false)}
+                  >
+                    <MapPin size={16} aria-hidden="true" />
+                    <span>
+                      <strong>
+                        {item.place}
+                        {!item.destination && ", " + item.country}
+                      </strong>
+                      <small>{item.title}</small>
+                    </span>
+                    <ArrowRight size={16} aria-hidden="true" />
+                  </Link>
+                ))
+              ) : (
+                <div
+                  role="option"
+                  aria-selected="false"
+                  aria-disabled="true"
+                  className="front-search-message"
+                >
+                  {failed
+                    ? "Suggestions are unavailable. Press Enter to search all guides."
+                    : !entries
+                      ? "Loading suggestions…"
+                      : "Try a different place or activity, or search all guides."}
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+      </div>
     </div>
   );
 }

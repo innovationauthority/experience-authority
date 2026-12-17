@@ -1,111 +1,79 @@
-import { fitsHour } from "@/lib/visit-time";
-import { HomeDayLink } from "./passport-return";
-import { HomeDiscovery } from "./home-discovery";
-import { HomeHeroMosaic, type HomeHeroStory } from "./home-hero-mosaic";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
-import {
-  browseInterests as interests,
-  matchesInterest,
-  type PublicExperience,
-} from "@/lib/catalog";
-import { guideMediaFor, imageCreditText } from "@/lib/media";
+import { homeCovers } from "@/lib/home-covers";
+import { guideMediaFor } from "@/lib/media";
+import { imageSource } from "@/lib/image-revisions";
 import { homeCoverPhotoSizes } from "@/lib/image-sizing";
-import { heroLeadPositions } from "@/lib/home-curation";
+import { toCardExperience } from "@/lib/catalog-projections";
+import type { PublicExperience } from "@/lib/catalog";
+import { ImageCredit } from "./editorial";
+import { ExperienceActions } from "./passport-provider";
 
-export function HomeHero({
-  items,
-  heroEditions,
-  initialHeroIndex,
-  day,
-}: {
-  items: PublicExperience[];
-  heroEditions: PublicExperience[][];
-  initialHeroIndex: number;
-  day?: { name: string; slug: string };
-}) {
-  const mosaicEditions = heroEditions.flatMap((edition) => {
-    const stories = edition.flatMap((item) => {
-      const media = guideMediaFor(item.id);
-      if (!item.image || !media) return [];
-      return [
-        {
-          slug: item.slug,
-          title: item.title,
-          place: item.place,
-          field:
-            interests.find((interest) => matchesInterest(item, interest))
-              ?.name || item.field,
-          image: item.image,
-          imageAlt: item.imageAlt,
-          coverSizes: homeCoverPhotoSizes(item.image),
-          sourceUrl: media.sourceUrl,
-          credit: imageCreditText(media),
-          leadPosition: heroLeadPositions[item.slug],
-        } satisfies HomeHeroStory,
-      ];
-    });
-    return stories.length === 3 ? [stories] : [];
-  });
-  return (
-    <>
-      <section className="prototype-hero" aria-labelledby="home-title">
-        <div className="prototype-hero-copy">
-          <h1 id="home-title">
-            <span className="home-title-line">Experience</span>{" "}
-            <span className="home-title-line">the world</span>{" "}
-            <em>from within.</em>
-          </h1>
-          <p className="prototype-hero-lead">
-            Find a place through its food, art and people. Save the experiences
-            that make a day yours.
-          </p>
-          <HomeDiscovery
-            items={items.map(
-              ({
-                slug,
-                title,
-                place,
-                country,
-                field,
-                summary,
-                countrySlug,
-                regionSlug,
-              }) => ({
-                slug,
-                title,
-                place,
-                country,
-                field,
-                summary,
-                countrySlug,
-                regionSlug,
-              }),
-            )}
-          />
-          <HomeDayLink day={day} />
-        </div>
-        <HomeHeroMosaic
-          editions={mosaicEditions}
-          initialIndex={initialHeroIndex}
-        />
+export function HomeHero({ item }: { item?: PublicExperience }) {
+  const media = item && guideMediaFor(item.id);
+  if (!item || !media)
+    return (
+      <section className="front-empty">
+        <h1>Experience the world from within.</h1>
+        <Link href="/explore" className="front-link">
+          Explore experiences <ArrowRight aria-hidden="true" />
+        </Link>
       </section>
-      <nav
-        className="home-cover-links"
-        aria-label="Continue from the Experience Authority cover"
-      >
-        {[
-          items.some((item) => fitsHour(item.slug))
-            ? ["Have an hour?", "/explore?time=hour"]
-            : ["Sources in every guide", "/method"],
-          ["Daily discovery", "/today"],
-        ].map(([title, href]) => (
-          <Link href={href} key={title}>
-            <span>{title}</span>
-            <ArrowRight aria-hidden="true" size={17} />
+    );
+  const cover = homeCovers.find((row) => row.slug === item.slug);
+  const title = cover?.title ?? item.title;
+  const href = "/experiences/" + item.slug;
+  const card = toCardExperience(item);
+  const time = cover?.time ?? card.planning?.time;
+  return (
+    <section className="front-cover" aria-labelledby="home-title">
+      <div className="front-copy">
+        <div className="front-meta-row">
+          <div className="front-kicker">
+            <strong>{card.category}</strong>
+            <span>{cover?.place ?? item.place}</span>
+          </div>
+          <ExperienceActions
+            compact
+            item={{ id: item.id, title: item.title }}
+          />
+        </div>
+        <h1
+          id="home-title"
+          data-length={
+            title.length > 34 ? "long" : title.length > 28 ? "medium" : "short"
+          }
+        >
+          <Link href={href}>{title}</Link>
+        </h1>
+        <p>{cover?.description ?? item.summary}</p>
+        <div className="front-open">
+          <Link className="front-link" href={href}>
+            Open the guide{" "}
+            <ArrowRight size={29} strokeWidth={1.5} aria-hidden="true" />
           </Link>
-        ))}
-      </nav>
-    </>
+          {time && <span>{time}</span>}
+        </div>
+      </div>
+      <figure className="front-visual">
+        <Link
+          className="front-photo"
+          href={href}
+          aria-label={`Explore ${item.title}`}
+        >
+          <Image
+            src={imageSource(media.src)}
+            alt={media.alt}
+            fill
+            fetchPriority="high"
+            loading="eager"
+            sizes={homeCoverPhotoSizes(media.src)}
+            style={{ objectPosition: cover?.position ?? "center" }}
+          />
+        </Link>
+        <ImageCredit media={media} />
+      </figure>
+    </section>
   );
 }

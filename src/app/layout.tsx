@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import { StructuredData } from "@/components/structured-data";
 import localFont from "next/font/local";
 import { headers } from "next/headers";
-import { indexingEnabled, SITE_DESCRIPTION, SITE_ORIGIN, websiteStructuredData } from "@/lib/seo";
+import {
+  indexingEnabled,
+  SITE_DESCRIPTION,
+  SITE_ORIGIN,
+  websiteStructuredData,
+} from "@/lib/seo";
 import "@/styles/tokens.css";
 import "@/styles/global.css";
 import "@/styles/prototype.css";
@@ -18,6 +23,7 @@ import "@/styles/experience-upgrade.css";
 import "@/styles/home-polish.css";
 import "@/styles/compass.css";
 import "@/styles/visit.css";
+import "@/styles/front-page.css";
 import { Header, Footer } from "@/components/chrome";
 import { PassportProvider } from "@/components/passport-provider";
 import { demoMode, getExperiences } from "@/lib/data";

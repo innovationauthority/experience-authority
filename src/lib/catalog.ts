@@ -1,3 +1,5 @@
+import { normalizeSearch } from "./normalize-search";
+export { normalizeSearch };
 import { publishedEditorialPathways as editorialPathways } from "./editorial-pathways";
 import { discoveryProfiles } from "./discovery-profiles";
 import { edition76 } from "./discovery-batch-76";
@@ -374,18 +376,6 @@ export type Query = {
   status?: string;
   view?: string;
 };
-export function normalizeSearch(value: string) {
-  const normalized = value
-    .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "")
-    .toLocaleLowerCase();
-  const aliases: Record<string, string> = {
-    nyc: "new york",
-    usa: "united states",
-    uk: "united kingdom",
-  };
-  return aliases[normalized.trim()] ?? normalized;
-}
 export function filterExperiences(items: PublicExperience[], query: Query) {
   const q = normalizeSearch((query.q ?? "").trim());
   const interest = interestForSlug(query.interest);

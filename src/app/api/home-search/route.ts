@@ -1,0 +1,42 @@
+import { getExperiences } from "@/lib/data";
+import { regionDisplayName } from "@/lib/catalog";
+import { discoveryProfiles } from "@/lib/discovery-profiles";
+import type { SearchEntry } from "@/lib/home-search";
+
+// The browser fetches this public index on demand. Keystrokes and Passport
+// contents stay on the device. Only explicit submissions navigate to Compass.
+export function GET() {
+  const entries: SearchEntry[] = getExperiences().map(
+    ({
+      slug,
+      title,
+      place,
+      country,
+      countrySlug,
+      regionSlug,
+      field,
+      summary,
+    }) => ({
+      slug,
+      title,
+      place,
+      country,
+      field,
+      keywords: [summary, ...(discoveryProfiles[slug]?.keywords ?? [])].join(
+        " ",
+      ),
+      ...(regionSlug && countrySlug
+        ? {
+            area: regionDisplayName(countrySlug, regionSlug, place),
+            href: `/places/${countrySlug}/${regionSlug}`,
+          }
+        : {}),
+    }),
+  );
+  return Response.json(entries, {
+    headers: {
+      "Cache-Control": "private, no-store",
+      "X-Robots-Tag": "noindex",
+    },
+  });
+}

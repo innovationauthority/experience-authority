@@ -65,7 +65,7 @@ test("destination photographs are reserved from new guides, collections and late
   assert.ok(reserved.every((image) => home.usedImages.has(image)));
 });
 
-test("the homepage hero follows a stable, hand-curated three-hour rotation", () => {
+test("the homepage hero follows a stable, hand-curated daily schedule", () => {
   const date = "2026-09-12";
   const index = homeHeroRotationIndex(date);
   const first = selectHomeHero(publicGuides, date).map((item) => item.slug);
@@ -75,6 +75,19 @@ test("the homepage hero follows a stable, hand-curated three-hour rotation", () 
   );
   assert.deepEqual(first, [...heroGuideRotations[index]]);
   assert.deepEqual(repeated, first);
+  assert.equal(homeHeroRotationIndex(new Date(date + "T23:59:59Z")), index);
+  assert.equal(
+    homeHeroRotationIndex("2026-09-13"),
+    (index + 1) % heroGuideRotations.length,
+  );
+  const withoutSide = publicGuides.filter((item) => item.slug !== first[1]);
+  const replacement = selectHomeHero(withoutSide, date);
+  assert.equal(replacement[0].slug, first[0]);
+  assert.equal(new Set(replacement.map((item) => item.image)).size, 3);
+  assert.equal(new Set(replacement.map((item) => item.countrySlug)).size, 3);
+  assert.equal(new Set(replacement.map((item) => item.field)).size, 3);
+  assert.ok(!replacement.some((item) => item.slug === first[1]));
+  assert.equal(selectHomeHero([], date).length, 0);
   assert.notDeepEqual(next, first);
   assert.equal(new Set(first).size, 3);
   const editions = resolveHomeHeroEditions(publicGuides);
