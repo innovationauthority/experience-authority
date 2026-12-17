@@ -385,3 +385,15 @@
 .experience-actions .button-dark {
   transition-property: transform;
 }
+
+@media (max-width: 360px) {
+  .compass-results-bar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .compass-display {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
