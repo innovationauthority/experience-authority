@@ -2600,24 +2600,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "xochimilco-find-the-birds-at-the-reed-edge",
+    title: "Reeds border still water in the Parque Ecológico de Xochimilco",
     src: "/images/guides/xochimilco-find-the-birds-at-the-reed-edge.jpg",
-    title: "Cuemanco patitos",
-    alt: "Ducks paddle past reeds and low palms at the ecological park in Cuemanco, Xochimilco.",
-    photographer: "Gatito bigotes",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Cuemanco_patitos.jpg",
-    licenseName: "CC0 1.0",
-    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    alt: "Reeds border still water in the Parque Ecológico de Xochimilco.",
+    photographer: "Svein Meinguer",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Paisaje_de_lago_en_Parque_Ecol%C3%B3gico_de_Xochimilco.JPG",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
     rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
+    depiction:
+      "The actual park shows the point where shoreline vegetation meets open water. Resized for web and cropped where needed. Resized for web display with responsive crops under the same licence.",
     visualReview: {
       outcome: "approved",
       checkedOn: "2026-12-22",
       rationale:
-        "Ducks paddle past reeds and low palms at the ecological park in Cuemanco, Xochimilco. The birds are visible against their reed habitat. The waterline and species vary with the season.",
+        "The actual park shows the point where shoreline vegetation meets open water.",
     },
-    depiction:
-      "The birds are visible against their reed habitat. The waterline and species vary with the season. Resized for web and cropped responsively.",
   },
   {
     guideId: "xochimilco-ask-what-grows-in-the-shade",

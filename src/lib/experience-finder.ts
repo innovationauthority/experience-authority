@@ -10,6 +10,7 @@ import {
   discoveryProfiles,
   timeFits as profileTimes,
 } from "./discovery-profiles";
+import { searchTerms, activityVocabulary, variants } from "./normalize-search";
 import { fitsHour, fitsTwoHours } from "./visit-time";
 
 export const timeFits = [
@@ -49,31 +50,6 @@ export type FinderQuery = {
   surprise?: string;
   shown?: string;
 };
-// Peel away common question grammar. Activity, timing and access words
-// still have to match, even when they leave the search with no results.
-const questionWords = new Set([
-  "a",
-  "an",
-  "the",
-  "can",
-  "could",
-  "where",
-  "what",
-  "is",
-  "are",
-  "i",
-  "we",
-  "in",
-  "on",
-  "inside",
-  "at",
-  "of",
-  "to",
-  "by",
-  "try",
-  "please",
-]);
-
 export function finderLimit(value?: string) {
   const count = Number(value);
   return Number.isInteger(count) &&
@@ -99,19 +75,20 @@ export function matchesFinder(item: FinderItem, query: FinderQuery) {
         : "",
       item.country,
       item.field,
+      activityVocabulary[item.slug] ?? "",
       ...(profile?.keywords ?? []),
     ].join(" "),
   );
-  const words = normalizeSearch(search).match(/[\p{L}\p{N}]+/gu) ?? [];
+  const words = searchTerms(search);
   const indexed = new Set(haystack.match(/[\p{L}\p{N}]+/gu) ?? []);
-  const meaningful = words.filter((word) => !questionWords.has(word));
-  const terms = meaningful.length ? meaningful : words;
+  const terms = words;
   return (
     (isNewYorkCityAlias
       ? item.regionSlug === "new-york-city"
       : terms.every(
           (term) =>
             indexed.has(term) ||
+            indexed.has(variants[term]) ||
             indexed.has(term + "s") ||
             (term.length > 4 && haystack.includes(term)),
         )) &&

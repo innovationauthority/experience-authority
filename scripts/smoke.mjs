@@ -401,7 +401,7 @@ for (const path of checkedPaths) {
           "Official access link does not match any cited source",
         );
         assert.ok(
-          html.includes("not visited, locally validated or"),
+          /<aside[^>]*class="guide-disclosure"[^>]*>[\s\S]*?Independent public-source guide\.<\/strong>\s+No EA visit, local validation or provider partnership\.[\s\S]*?href="#sources"[\s\S]*?<\/aside>/.test(html),
           "Missing evidence boundary",
         );
       }

@@ -239,7 +239,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/sacred-valley-follow-brine-into-the-maras-pans.jpg":
     "18cd58a1888f",
   "/images/guides/xochimilco-find-the-birds-at-the-reed-edge.jpg":
-    "7aeaae025986",
+    "2840f432235a",
   "/images/guides/xochimilco-ask-what-grows-in-the-shade.jpg": "3dee82f9cf20",
   "/images/guides/xochimilco-open-a-tlapique-at-the-market.jpg": "20b2ed482a2e",
   "/images/guides/swakopmund-trace-the-wagon-out-of-the-port.jpg":
@@ -651,7 +651,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/antwerp-momu-silhouettes.jpg": "72d223337334",
   "/images/guides/turin-mauto-car-design.jpg": "32d78aa1e1fa",
   "/images/guides/zurich-polybahn-ascent.jpg": "8dc35a7210cd",
-  "/images/guides/medellin-arvi-cable.jpg": "d4d1cbfb373f",
+  "/images/guides/medellin-arvi-cable.jpg": "2744163ddbdd",
   "/images/guides/bilbao-bizkaia-gondola.jpg": "e0b000b5cd93",
   "/images/guides/london-gather-glass-bauble.jpg": "0e5b25228fc2",
   "/images/guides/kyoto-shibori-itajime.jpg": "f256bb6841d3",
@@ -983,7 +983,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/glasgow-sloans-ceilidh.jpg": "bab8eb897978",
   "/images/guides/amsterdam-lunchtime-concert.jpg": "5ffc445da4d4",
   "/images/guides/tokyo-kabukiza-single-act.jpg": "56c1a8a88bb2",
-  "/images/guides/melbourne-qvm-counter.jpg": "812e042d0907",
+  "/images/guides/melbourne-qvm-counter.jpg": "8168428ab76b",
   "/images/guides/taipei-wangtea-draft.jpg": "8d28294ebbb0",
   "/images/guides/mexico-city-mucho-room.jpg": "58d6b3bee1bd",
   "/images/guides/lisbon-handbuilt-clay.jpg": "5825da70d6c8",
@@ -1262,7 +1262,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/order-kebab-and-pistachio-baklava-at-a-gaziantep-family-table.jpg":
     "86bb9c8d964d",
   "/images/guides/paddle-bilbaos-river-through-the-former-industrial-city.jpg":
-    "165e64f3083f",
+    "dbd6908cea9d",
   "/images/guides/put-a-painted-motif-on-a-ceramic-piece-in-deruta.jpg":
     "9dcb69efb6f7",
   "/images/guides/read-a-pre-columbian-textile-by-following-one-thread-in-lima.jpg":
@@ -1293,7 +1293,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/take-time-between-aachens-warm-mineral-pools.jpg":
     "c815bbb6fa45",
   "/images/guides/taste-a-vila-franca-queijada-at-the-bakery-that-makes-it.jpg":
-    "42489753b491",
+    "a88d4978a5d2",
   "/images/guides/taste-the-difference-a-barrel-battery-makes-in-spilamberto.jpg":
     "d5030d168ca1",
   "/images/guides/taste-what-different-casks-do-to-tasmanian-whisky-in-hobart.jpg":
@@ -1337,7 +1337,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "c7bd974e0b04";
+export const imageEdition = "2ee5ad04185b";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

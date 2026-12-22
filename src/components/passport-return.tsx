@@ -37,6 +37,27 @@ function useStoredTrip() {
   return trip;
 }
 
+export function FrontShortcuts({ today }: { today?: string }) {
+  const trip = useStoredTrip();
+  return (
+    <div className="front-shortcuts">
+      {today && (
+        <Link href="/today">
+          Today in {today} <ArrowRight size={16} aria-hidden="true" />
+        </Link>
+      )}
+      {trip && hasTripDraft(trip) && (
+        <Link
+          href="/plan#your-plan-stops"
+          onClick={() => trackEaEvent("journey_resume")}
+        >
+          Continue my plan <ArrowRight size={16} aria-hidden="true" />
+        </Link>
+      )}
+    </div>
+  );
+}
+
 export function PassportReturn() {
   const { data, ready } = usePassport();
   const count = Object.keys(data.saved).length;

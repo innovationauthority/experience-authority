@@ -1,3 +1,4 @@
+import { currentGuideId } from "./guide-replacements";
 import type { PlanExperience } from "./catalog-projections";
 import { isLocalGuideId } from "./passport";
 
@@ -89,6 +90,7 @@ export function sanitizeTrip(value: unknown): Trip {
   const input = value as Record<string, unknown>;
   const seen = new Set<string>();
   const entries: TripEntry[] = [];
+  const originals = new Map<string, string>();
   if (Array.isArray(input.entries))
     for (const item of input.entries.slice(0, 100)) {
       if (
@@ -99,8 +101,28 @@ export function sanitizeTrip(value: unknown): Trip {
       )
         continue;
       seen.add(item.id);
+      const id = currentGuideId(item.id);
+      const previous = entries.find((entry) => entry.id === id);
+      if (previous) {
+        const note =
+          typeof item.note === "string" ? item.note.slice(0, 600) : "";
+        const combined = [
+          ...new Set([previous.note, note].filter(Boolean)),
+        ].join("\n");
+        // Preserve both private entries if merging would lose a note or day.
+        if (previous.day === item.day && combined.length <= 600) {
+          previous.note = combined;
+          if (
+            item.stage === "arranged" ||
+            (item.stage === "checking" && previous.stage !== "arranged")
+          )
+            previous.stage = item.stage;
+          continue;
+        }
+        if (id === item.id) previous.id = originals.get(id) ?? id;
+      } else originals.set(id, item.id);
       entries.push({
-        id: item.id,
+        id: previous ? item.id : id,
         day:
           Number.isInteger(item.day) && item.day >= 1 && item.day <= 60
             ? item.day

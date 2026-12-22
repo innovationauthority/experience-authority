@@ -1,0 +1,188 @@
+/* Keep the first decision close to the title. */
+.experience-page .detail-start-actions .experience-actions,
+.place-shortcuts,
+.front-shortcuts {
+  display: flex;
+  gap: 4px 20px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+}
+.experience-page .detail-start-actions .experience-actions > *,
+.experience-page .guide-section-nav a,
+.experience-page .fact-panel .text-link,
+.place-shortcuts a,
+.front-shortcuts a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  font-size: var(--ea-type-body-small);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.experience-page .guide-section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  padding-block: 4px;
+  align-items: center;
+}
+.experience-page .guide-section-nav .guide-official {
+  margin-left: auto;
+}
+.experience-page .guide-disclosure {
+  margin-block: 16px;
+  padding: 14px 18px;
+}
+.experience-page .guide-disclosure-copy .guide-disclosure-label {
+  display: none;
+}
+.experience-page .guide-disclosure-copy p {
+  font-size: var(--ea-type-body-small);
+  margin: 0;
+}
+.experience-page .fact-panel {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.experience-page .fact-panel > * {
+  margin: 0;
+}
+.experience-page .fact-panel .text-link {
+  margin: 0;
+  justify-self: start;
+}
+.experience-page .story-section .detail-decision-band {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin: 18px 0;
+  gap: 18px;
+  padding: clamp(16px, 2vw, 26px);
+  background: var(--ea-paper);
+}
+.experience-page .story-section .detail-decision-band p {
+  margin: 6px 0 0;
+  font-size: var(--ea-type-body);
+  line-height: 1.55;
+}
+.experience-page .story-section .detail-decision-band > div {
+  padding: 0;
+  border: 0;
+}
+.front-shortcuts {
+  justify-content: space-between;
+}
+.front-shortcuts a[href="/today"] {
+  display: none;
+}
+.front-shortcuts a {
+  padding-block: 10px;
+}
+.place-shortcuts {
+  margin-top: 14px;
+}
+.place-shortcuts a,
+.front-shortcuts a {
+  color: var(--ea-night);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-color: currentColor;
+}
+.place-shortcuts a:is(:hover, :focus-visible),
+.front-shortcuts a:is(:hover, :focus-visible) {
+  text-decoration-color: var(--ea-vermilion);
+  text-decoration-thickness: 2px;
+}
+#destination-guides,
+#city-edit-heading,
+#before-you-go,
+#the-experience,
+#why-here,
+#sources {
+  scroll-margin-top: 100px;
+}
+.destination-opening .page-intro h1,
+.plan-workspace-heading h1 {
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.compass-browser .experience-card .card-content h3,
+.front-card h3 {
+  text-wrap: balance;
+}
+.experience-card .card-actions .save-button,
+.front-card .card-actions .save-button {
+  min-width: 44px;
+  min-height: 44px;
+}
+@media (max-width: 960px) {
+  .experience-page .detail-layout > .fact-panel {
+    display: none;
+  }
+  .experience-page .detail-layout {
+    display: block;
+  }
+  .experience-page .prototype-detail-copy .detail-start-actions {
+    grid-row: 5;
+    margin: 12px var(--ea-page-inset) 0;
+  }
+  .experience-page .prototype-detail-facts {
+    grid-row: 6;
+    margin: 12px var(--ea-page-inset) 20px;
+    padding-top: 12px;
+  }
+  .experience-page .detail-toolbar {
+    min-height: 56px;
+    padding-block: 6px;
+  }
+  .experience-page .detail-toolbar .button {
+    min-height: 44px;
+    padding: 8px 14px;
+  }
+  .experience-page .detail-start-actions .experience-actions {
+    gap: 4px 16px;
+  }
+  .experience-page .guide-section-nav {
+    gap: 0 16px;
+  }
+  .experience-page .guide-section-nav .guide-official {
+    margin-left: 0;
+  }
+  .experience-page .guide-disclosure {
+    gap: 6px;
+    margin: 12px 0;
+    padding: 12px;
+  }
+  .front-shortcuts a[href="/today"] {
+    display: inline-flex;
+  }
+  .front-shortcuts {
+    gap: 0 14px;
+    border-bottom: 1px solid var(--ea-line);
+  }
+}
+@media (max-width: 740px) {
+  .experience-page .prototype-detail-kicker {
+    padding-top: 18px;
+  }
+  .experience-page .prototype-detail-copy h1 {
+    margin-block: 12px;
+  }
+  .experience-page .prototype-detail-summary {
+    margin-bottom: 16px;
+  }
+  .experience-page .detail-start-actions .experience-actions .button {
+    padding-inline: 12px;
+  }
+  .experience-page .guide-section-nav a {
+    font-size: var(--ea-type-ui);
+  }
+  .experience-page .prototype-detail-facts dd {
+    font-size: var(--ea-type-body-small);
+  }
+  .place-shortcuts {
+    margin-top: 8px;
+  }
+}

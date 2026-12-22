@@ -1,3 +1,4 @@
+import { guideReplacements } from "./guide-replacements";
 export type EditorialPathwayKind =
   | "food-and-drink"
   | "water-and-coast"
@@ -1026,7 +1027,14 @@ export const publishedEditorialPathways: readonly EditorialPathway[] =
           returnAndShare:
             "Send this collection to the person who would laugh through a first attempt with you, then save the skill you would like to try together.",
         }
-      : pathway,
+      : {
+          ...pathway,
+          guideSlugs: [
+            ...new Set(
+              pathway.guideSlugs.map((slug) => guideReplacements[slug] ?? slug),
+            ),
+          ],
+        },
   );
 
 export function getEditorialPathway(slug: string) {

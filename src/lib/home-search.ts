@@ -1,4 +1,9 @@
-import { normalizeSearch } from "./normalize-search";
+import {
+  normalizeSearch,
+  activityVocabulary,
+  searchTerms,
+  variants,
+} from "./normalize-search";
 
 export type SearchEntry = {
   slug: string;
@@ -44,7 +49,11 @@ export function searchIndex(entries: SearchEntry[]) {
       item,
       identity,
       text:
-        identity + " " + normalizeSearch([item.area, item.keywords].join(" ")),
+        identity +
+        " " +
+        normalizeSearch(
+          [item.area, item.keywords, activityVocabulary[item.slug]].join(" "),
+        ),
     };
   });
   return { areas, guides };
@@ -60,7 +69,14 @@ export function searchSuggestions(
     value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const word = (v: string) =>
     new RegExp(`(^|[^a-z0-9])${escape(v)}([^a-z0-9]|$)`, "i");
-  const allWords = needle.split(/\s+/).map(word);
+  const terms = searchTerms(needle);
+  if (!terms.length) return [];
+  const allWords = terms.map((term) => {
+    const exact = word(term);
+    const variant = Object.hasOwn(variants, term) && word(variants[term]);
+    return (text: string) =>
+      exact.test(text) || (variant && variant.test(text));
+  });
   const phrase = word(needle);
   const localScore = (place: string, area?: string) => {
     const name = normalizeSearch(place.split(",")[0]).trim();
@@ -71,7 +87,7 @@ export function searchSuggestions(
   };
   const matches = index.guides
     .flatMap(({ item, identity, text }) => {
-      const full = allWords.every((re) => re.test(text));
+      const full = allWords.every((matches) => matches(text));
       if (!full && !text.includes(needle)) return [];
       return [
         {

@@ -6,7 +6,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/sharjah-read-the-waterline-from-a-wasit-hide.jpg": "50% 43%",
   "/images/guides/brasilia-follow-the-cerrado-out-of-the-open.jpg": "42% 55%",
   "/images/guides/accra-read-a-courtyard-at-osu-castle.jpg": "42% 45%",
-  "/images/guides/xochimilco-find-the-birds-at-the-reed-edge.jpg": "46% 50%",
+  "/images/guides/xochimilco-find-the-birds-at-the-reed-edge.jpg": "12% 50%",
   "/images/guides/naoshima-follow-the-time-displays-inside-kadoya.jpg":
     "72% 54%",
   "/images/guides/mclaren-vale-ride-the-line-between-two-towns.jpg": "50% 56%",
@@ -23,10 +23,10 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/barbados-ask-what-is-on-the-grill-at-oistins.jpg": "53% 37%",
   "/images/guides/miami-calle-ocho-cafecito-and-cubano.jpg": "43% 45%",
   "/images/guides/taste-a-vila-franca-queijada-at-the-bakery-that-makes-it.jpg":
-    "50% 50%",
+    "46% 52%",
   "/images/guides/lausanne-olympic-park-steps-from-the-lake.jpg": "53% 58%",
   "/images/guides/paddle-bilbaos-river-through-the-former-industrial-city.jpg":
-    "45% 45%",
+    "38% 50%",
   "/images/guides/watch-a-rotterdam-bus-become-a-boat-on-the-maas.jpg":
     "50% 52%",
   "/images/guides/walk-into-kaohsiungs-restored-chouchai-wetland.jpg":
@@ -46,7 +46,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/bali-john-hardy-customisation.jpg": "48% 4%",
   "/images/guides/tokyo-kakimori-ink.jpg": "56% 50%",
   "/images/guides/barcelona-disfrutar.jpg": "48% 55%",
-  "/images/guides/medellin-arvi-cable.jpg": "33% 39%",
+  "/images/guides/medellin-arvi-cable.jpg": "48% 65%",
   "/images/guides/lisbon-gulbenkian-garden.jpg": "42% 55%",
   "/images/guides/buenos-aires-fileteado-introduction.jpg": "48% 0%",
   "/images/guides/budapest-zugliget-chairlift.jpg": "46% 50%",
@@ -64,7 +64,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/valencia-turia-cycle.jpg": "58% 50%",
   "/images/guides/berlin-tempelhofer-cycle.jpg": "50% 55%",
   "/images/guides/zurich-hurlimann.jpg": "28% 67%",
-  "/images/guides/melbourne-qvm-counter.jpg": "52% 52%",
+  "/images/guides/melbourne-qvm-counter.jpg": "50% 65%",
   "/images/guides/london-parliament-hill-pool.jpg": "25% 46%",
   "/images/guides/charleston-sweetgrass.png": "60% 5%",
   "/images/guides/barbados-road-tennis.jpg": "47% 65%",

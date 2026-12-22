@@ -46,5 +46,13 @@ test("questions find relevant guides without discarding access or activity requi
     "fukuoka-eat-ramen-at-an-akasaka-yatai",
   ]);
   assert.deepEqual(lookup("wheelchair accessible jazz in Istanbul"), []);
-  assert.deepEqual(lookup("learn to surf in Lisbon"), []);
+  // The documented beginner lesson is on the Lisbon coast at Carcavelos.
+  assert.deepEqual(lookup("learn to surf in Lisbon"), [
+    "meet-lisbons-coast-on-a-surfboard",
+  ]);
+  assert.deepEqual(
+    lookup("free wheelchair accessible surf lesson in Lisbon"),
+    [],
+  );
+  assert.deepEqual(lookup("flight simulator Singapore"), []);
 });

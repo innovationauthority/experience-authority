@@ -48,7 +48,7 @@ const records: LocalGuide[] = [
     evidence:
       "Vizcaya documents the public terrace view, the purpose of the barge and admission rules. EA’s review is based on those sources. The photograph shows the structure from shore.",
     duration:
-      "Allow 90 minutes to two hours for the house, terrace and nearby gardens.",
+      "Allow 90 to 120 minutes for the house, terrace and nearby gardens.",
     participation:
       "Self-guided house and garden visit with a waterfront viewpoint.",
     access:

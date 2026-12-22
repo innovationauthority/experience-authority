@@ -206,7 +206,7 @@ export function ExperienceActions({
           {compared ? "In comparison" : "Compare"}
         </button>
       )}
-      {!compact && saved && (
+      {!compact && (guidePrimary || saved) && (
         <Link
           className="text-link"
           href={`/plan?add=${encodeURIComponent(item.id)}`}

@@ -1,3 +1,4 @@
+import { currentGuideId } from "@/lib/guide-replacements";
 import { visitAccess } from "@/lib/visit-access";
 import { cityChoices } from "@/lib/city-choices";
 import { resolveCityEdits } from "@/lib/city-edits";
@@ -41,8 +42,9 @@ export default async function PlanPage({
     destination,
   } = await searchParams;
   const suggestedItemId =
-    typeof add === "string" && items.some((item) => item.id === add)
-      ? add
+    typeof add === "string" &&
+    items.some((item) => item.id === currentGuideId(add))
+      ? currentGuideId(add)
       : undefined;
   const allChapters = resolveCityChapters(items);
   const selectedChapter =

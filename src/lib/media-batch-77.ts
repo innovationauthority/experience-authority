@@ -26,13 +26,13 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "taste-a-vila-franca-queijada-at-the-bakery-that-makes-it",
     src: "/images/guides/taste-a-vila-franca-queijada-at-the-bakery-that-makes-it.jpg",
-    title: "Queijadas aus Vila Franca do Campo, Azoren 2016 02",
-    alt: "Six paper-wrapped Queijadas da Vila sit in two rows, each wrapper stamped in green with the Morgado name.",
+    title: "Queijadas da Vila • Morgado",
+    alt: "A Vila Franca queijada with its yellow filling visible and its original bakery paper underneath.",
     photographer: "Kritzolina",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Queijadas_aus_Vila_Franca_do_Campo,_Azoren_2016_02.JPG",
+      "https://commons.wikimedia.org/wiki/File:Queijadas_aus_Vila_Franca_do_Campo,_Azoren_2016_03.JPG",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     rightsBasis: "documented_license",
     rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
@@ -40,10 +40,10 @@ export const mediaBatch77: GuideMedia[] = [
       outcome: "approved",
       checkedOn: "2026-12-22",
       rationale:
-        "Six paper-wrapped Queijadas da Vila sit in two rows, each wrapper stamped in green with the Morgado name. The 2016 photograph shows the bakery’s distinctive wrappers. Pack sizes and labels can change.",
+        "A Vila Franca queijada with its yellow filling visible and its original bakery paper underneath. Resized for web.",
     },
     depiction:
-      "The 2016 photograph shows the bakery’s distinctive wrappers. Pack sizes and labels can change. Resized for web and cropped responsively.",
+      "A Vila Franca queijada with its yellow filling visible and its original bakery paper underneath. Resized for web. Resized for web display with responsive crops under the same licence.",
   },
   {
     guideId: "laguiole-jeune-montagne-cheesemaking-and-tasting",
@@ -1066,13 +1066,13 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "paddle-bilbaos-river-through-the-former-industrial-city",
     src: "/images/guides/paddle-bilbaos-river-through-the-former-industrial-city.jpg",
-    title: "Bilbao - Mercado de la Ribera 10",
-    alt: "Bilbao’s Ribera market and a bridge line the bend of the river below the old town.",
-    photographer: "Zarateman",
+    title: "Bilbobentura",
+    alt: "The Nervión from La Salve Bridge. This image shows the river setting independently of the kayak operator’s departure and route.",
+    photographer: "kallerna",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Bilbao_-_Mercado_de_la_Ribera_10.jpg",
-    licenseName: "CC0 1.0",
-    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Nervi%C3%B3n_river_Puente_de_la_Salve_Bilbao_1.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     rightsBasis: "documented_license",
     rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
@@ -1080,10 +1080,10 @@ export const mediaBatch77: GuideMedia[] = [
       outcome: "approved",
       checkedOn: "2026-12-22",
       rationale:
-        "Bilbao’s Ribera market and a bridge line the bend of the river below the old town. The frame shows how the market faces the river. Actual paddle routes depend on the session.",
+        "The Nervión from La Salve Bridge. This image shows the river setting independently of the kayak operator’s departure and route. Resized for web.",
     },
     depiction:
-      "The frame shows how the market faces the river. Actual paddle routes depend on the session. Resized for web and cropped responsively.",
+      "The Nervión from La Salve Bridge. This image shows the river setting independently of the kayak operator’s departure and route. Resized for web. Resized for web display with responsive crops under the same licence.",
   },
   {
     guideId: "watch-a-rotterdam-bus-become-a-boat-on-the-maas",

@@ -29,24 +29,24 @@ export const mediaBatch41: readonly GuideMedia[] = [
   {
     guideId: "melbourne-qvm-foodie-tour",
     src: "/images/guides/melbourne-qvm-counter.jpg",
-    title: "Queen Victoria Market Daily Product Hall 201708",
-    alt: "Counters and lights converge along a covered aisle at Queen Victoria Market in Melbourne.",
-    photographer: "Wpcpey",
+    title: "Queen Victoria Market Fresh Vegetables",
+    alt: "Shoppers choosing vegetables across a produce counter at Queen Victoria Market in Melbourne.",
+    photographer: "Nick carson",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Queen_Victoria_Market_Daily_Product_Hall_201708.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://commons.wikimedia.org/wiki/File:Queen_Victoria_Market_Fresh_Vegetables.JPG",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
     rightsCheckedOn: "2026-12-22",
-    firstPublishedOn: "2026-09-24",
     visualReview: {
       outcome: "approved",
       checkedOn: "2026-12-22",
       rationale:
-        "Counters and lights converge along a covered aisle at Queen Victoria Market in Melbourne. The market hall in 2017 shows the setting for a food walk. Individual stalls and tastings may change.",
+        "A busy Melbourne counter places the exchange between shoppers and stallholders behind the vegetables. Keep the shoppers above the handwritten prices in the crop.",
     },
     depiction:
-      "The market hall in 2017 shows the setting for a food walk. Individual stalls and tastings may change. Resized for web and cropped responsively.",
+      "A produce stall inside the market. The photograph does not establish a particular tour stop, tasting or current price. Resized for web display with responsive crops under the same licence.",
+    firstPublishedOn: "2026-09-24",
   },
   official(
     "taipei-wangtea-lab",

@@ -38,7 +38,7 @@ export const discoveryEdition51: readonly Discovery[] = [
   {
     date: "2026-12-22",
     slug: "read-stockholm-through-a-collectors-house",
-    title: "An ordinary object can be a deliberate choice.",
+    title: "What would you keep from a room at Hallwyl House?",
     angle:
       "A collector's house is easy to read as a list of impressive possessions. Try starting with something smaller instead: a piece of furniture, an arrangement or the relationship between two things in a room. At Hallwyl House, preservation makes such decisions unusually visible. The setting belongs to a particular wealthy household, not a model of everyone's Stockholm. That boundary makes it more interesting. You can look closely at one person's choices without asking the room to stand for an entire city or culture.",
     notice:
@@ -49,7 +49,7 @@ export const discoveryEdition51: readonly Discovery[] = [
   {
     date: "2026-12-23",
     slug: "slow-tokyo-to-the-distance-between-garden-stones",
-    title: "A short circuit can change the scale of a city.",
+    title: "How far apart are the stepping stones in Tokyo’s Kiyosumi Gardens?",
     angle:
       "A garden pond gives the eye a distance it can cross slowly. At Kiyosumi, a stone, a reflection and the next patch of planting can become enough to organise a visit around. Follow the permitted route that suits your footing. You do not need to reach every edge or step onto every surface to notice how the composition changes. Tokyo remains around the garden, but for a while its scale is measured in intervals you can take on foot rather than in journeys to the next district.",
     notice:
@@ -60,7 +60,7 @@ export const discoveryEdition51: readonly Discovery[] = [
   {
     date: "2026-12-24",
     slug: "let-a-san-francisco-garden-change-your-pace",
-    title: "You do not have to cross the bridge to notice it.",
+    title: "A bridge to look at in San Francisco’s Japanese Tea Garden",
     angle:
       "A recognisable garden feature can quietly turn into a task: reach it, cross it, photograph yourself on it. San Francisco's Japanese Tea Garden allows another approach. Stay with a view from a comfortable path and watch how water, planting and the bridge change one another. The visit can be complete without every structure becoming something to climb. A slower encounter is not a reduced version of an adventurous one. Sometimes it gives the shape of a place enough time to become memorable.",
     notice:

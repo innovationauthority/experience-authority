@@ -39,10 +39,22 @@ const pageSize = 18;
 export function CompassBrowser({ items }: { items: CardExperience[] }) {
   // Next's router restores these parameters on browser Back and Forward.
   const parameters = useSearchParams();
-  const query = useMemo(
+  const applied = useMemo(
     () => readFinderQuery((key) => parameters.get(key)),
     [parameters],
   );
+  // Preview locally. Only submission or a filter change adds a history entry.
+  const [draft, setDraft] = useState<string | null>(null);
+  const query = useMemo(
+    () =>
+      draft === null ? applied : { ...applied, q: draft.trim(), shown: "" },
+    [applied, draft],
+  );
+  useEffect(() => {
+    const restore = () => setDraft(null);
+    window.addEventListener("popstate", restore);
+    return () => window.removeEventListener("popstate", restore);
+  }, []);
   const {
     q,
     place,
@@ -160,9 +172,9 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
   const moreCount = [region, mode, time].filter(Boolean).length;
 
   function change(patch: FinderQuery, preserveCount = false) {
-    const current = new URLSearchParams(window.location.search);
+    setDraft(null);
     const next = {
-      ...readFinderQuery((key) => current.get(key)),
+      ...query,
       ...(!preserveCount && { shown: "" }),
       ...patch,
     };
@@ -234,11 +246,11 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
             <input
               id="compass-query-input"
               ref={searchInput}
-              key={q}
+              onChange={(event) => setDraft(event.currentTarget.value)}
               type="search"
               name="q"
               maxLength={200}
-              defaultValue={q}
+              value={draft ?? q ?? ""}
               placeholder="Try Kyoto, pottery or jazz"
             />
             <button
@@ -518,6 +530,14 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
       ) : (
         <div
           className="compass-results-frame"
+          onClickCapture={(event) => {
+            if (
+              draft !== null &&
+              event.target instanceof Element &&
+              event.target.closest("a[href^='/experiences/']")
+            )
+              window.history.replaceState(null, "", finderUrl(query));
+          }}
           onClick={(event) => {
             if (
               event.target instanceof Element &&

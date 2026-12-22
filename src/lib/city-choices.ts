@@ -17,6 +17,20 @@ type CityChoices = {
 /** A short cut to a single visit or an authored day. No inferred journeys
  * from a region name, and no implication that all stops are open today. */
 const choices: Record<string, CityChoices> = {
+  miami: {
+    first: {
+      slug: "miami-calle-ocho-cafecito-and-cubano",
+      title: "Cafecito at a Calle Ocho window",
+      detail:
+        "Order coffee at the window. Leave extra time if you stay for a pressed sandwich.",
+    },
+    second: {
+      slug: "let-light-change-the-room-in-miami",
+      title: "A room of changing light at Superblue",
+      detail: "Book a timed entry in Allapattah and allow about 90 minutes.",
+    },
+    day: "Vizcaya, lunch on Calle Ocho and an afternoon at Superblue",
+  },
   bologna: {
     first: {
       slug: "bologna-mercato-delle-erbe-from-stall-to-lunch",

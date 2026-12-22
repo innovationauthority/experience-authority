@@ -52,8 +52,7 @@ const notes = new Map<
     "bath-herschel-garden-uranus",
     {
       source: "https://herschelmuseum.org.uk/visit/",
-      label:
-        "Opens at 13:00 on 17 December. Closed 25 and 26 December, then 4 to 29 January.",
+      label: "Closed 25 and 26 December, then 4 to 29 January.",
       through: "2027-01-03",
     },
   ],

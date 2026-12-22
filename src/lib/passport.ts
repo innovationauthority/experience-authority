@@ -1,3 +1,4 @@
+import { currentGuideId } from "./guide-replacements";
 export const passportStages = [
   "saved",
   "want-to",
@@ -45,16 +46,27 @@ export function sanitizePassport(
     !Array.isArray(input.saved)
   ) {
     for (const [id, stage] of Object.entries(input.saved).slice(0, 2000)) {
-      if (isLocalGuideId(id) && passportStages.includes(stage as PassportStage))
-        saved[id] = stage as PassportStage;
+      if (
+        isLocalGuideId(id) &&
+        passportStages.includes(stage as PassportStage)
+      ) {
+        const key = currentGuideId(id);
+        const next = stage as PassportStage;
+        if (
+          !saved[key] ||
+          passportStages.indexOf(next) > passportStages.indexOf(saved[key])
+        )
+          saved[key] = next;
+      }
     }
   }
   const compare = Array.isArray(input.compare)
     ? [
         ...new Set(
-          input.compare.filter(
-            (id): id is string => typeof id === "string" && allow.has(id),
-          ),
+          input.compare
+            .filter(isLocalGuideId)
+            .map(currentGuideId)
+            .filter((id) => allow.has(id)),
         ),
       ].slice(0, 3)
     : [];

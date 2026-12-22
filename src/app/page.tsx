@@ -10,7 +10,7 @@ import {
   type HomeBrowseGroup,
 } from "@/components/home-browse";
 import { HomeHero } from "@/components/home-hero";
-import { PassportReturn } from "@/components/passport-return";
+import { FrontShortcuts, PassportReturn } from "@/components/passport-return";
 import {
   browseInterests as interests,
   type PublicExperience,
@@ -189,6 +189,13 @@ export default async function Home() {
   return (
     <div className="front-page front-width">
       <HomeHero item={lead} />
+      <FrontShortcuts
+        today={
+          discovery?.date === today
+            ? discovery.item.place.split(",")[0]
+            : undefined
+        }
+      />
       <HomeBrowse
         groups={groups}
         shortVisits={experiences.some((item) => fitsHour(item.slug))}

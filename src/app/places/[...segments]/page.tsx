@@ -181,6 +181,17 @@ export default async function Place({ params }: Props) {
                     ? openingItem.summary
                     : place.intro}
           </p>
+          {items.length > 2 && (
+            <nav
+              aria-label="Explore this destination"
+              className="place-shortcuts"
+            >
+              <a href="#destination-guides">See all {items.length} guides ↓</a>
+              {localEdits.length > 0 && (
+                <a href="#city-edit-heading">Choose a route ↓</a>
+              )}
+            </nav>
+          )}
         </PageIntro>
         {openingMedia && (
           <figure className="destination-opening-photo">
@@ -341,7 +352,11 @@ export default async function Place({ params }: Props) {
           ))}
         </nav>
       )}
-      <div className="destination-browse-heading">
+      <div
+        className="destination-browse-heading"
+        id="destination-guides"
+        tabIndex={-1}
+      >
         <SectionHeading
           eyebrow="Closer to place"
           title={demoMode ? "Stories taking shape." : "Find your kind of day."}

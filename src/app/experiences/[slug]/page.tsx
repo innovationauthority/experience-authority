@@ -251,6 +251,11 @@ export default async function Experience({ params, searchParams }: Props) {
           </div>
           <h1 id="experience-title">{item.title}</h1>
           <p className="prototype-detail-summary">{item.summary}</p>
+          {item.guideReview && (
+            <div className="detail-start-actions">
+              <ExperienceActions item={item} guidePrimary />
+            </div>
+          )}
           <dl className="prototype-detail-facts">
             <div>
               <dt>Place</dt>
@@ -285,23 +290,6 @@ export default async function Experience({ params, searchParams }: Props) {
               <dd>{item.duration}</dd>
             </div>
           </dl>
-          {item.guideReview && (
-            <div className="detail-start-actions">
-              <ExperienceActions item={item} guidePrimary />
-              <a
-                className="text-link"
-                href={item.guideReview.accessUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Visit official website <span aria-hidden="true">↗</span>
-                <span className="sr-only"> (opens a new tab)</span>
-              </a>
-              <span className="small-note">
-                Check current access with the host.
-              </span>
-            </div>
-          )}
         </header>
       </section>
       <div className="wrap">
@@ -320,41 +308,34 @@ export default async function Experience({ params, searchParams }: Props) {
               <span className="guide-disclosure-slash" aria-hidden="true" />
               <div className="guide-disclosure-copy">
                 <p id="guide-provenance" className="guide-disclosure-label">
-                  Editorial provenance
+                  About this guide
                 </p>
                 <p>
-                  <strong>Independent public-source guide.</strong> EA has
-                  reviewed public information, not visited, locally validated or
-                  partnered with the provider.
+                  <strong>Independent public-source guide.</strong> No EA visit,
+                  local validation or provider partnership.
                 </p>
               </div>
             </div>
             <a href="#sources" className="text-link">
-              Read sources & scope <span aria-hidden="true">↘</span>
+              Sources & scope <span aria-hidden="true">↘</span>
             </a>
           </aside>
         ) : null}
-        {item.guideReview && (
-          <section
-            className="detail-decision-band"
-            id="practical-fit"
-            aria-label="Practical fit at a glance"
-          >
-            <div>
-              <span>How you take part</span>
-              <p>{item.participation}</p>
-            </div>
-            <div>
-              <span>Before you commit</span>
-              <p>{item.access}</p>
-            </div>
-          </section>
-        )}
         <nav className="guide-section-nav" aria-label="In this guide">
           <a href="#the-experience">The experience</a>
           <a href="#why-here">Why here</a>
           <a href="#before-you-go">Before you go</a>
-          {item.guideReview && <a href="#sources">Sources & scope</a>}
+          {item.guideReview && (
+            <a
+              className="guide-official text-link"
+              href={item.guideReview.accessUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit official website <span aria-hidden="true">↗</span>
+              <span className="sr-only"> (opens a new tab)</span>
+            </a>
+          )}
         </nav>
         <div className="detail-layout">
           <article>
@@ -378,6 +359,18 @@ export default async function Experience({ params, searchParams }: Props) {
                 03 / Responsible presence
               </p>
               <h2>Before you go.</h2>
+              {item.guideReview && (
+                <div className="detail-decision-band" id="practical-fit">
+                  <div>
+                    <span>How you take part</span>
+                    <p>{item.participation}</p>
+                  </div>
+                  <div>
+                    <span>Before you commit</span>
+                    <p>{item.access}</p>
+                  </div>
+                </div>
+              )}
               <p>{item.responsibility}</p>
             </section>
             <section className="story-section">
@@ -394,7 +387,7 @@ export default async function Experience({ params, searchParams }: Props) {
             </section>
             {item.guideReview && (
               <section className="story-section source-section" id="sources">
-                <p className="eyebrow">07 / Source notes</p>
+                <p className="eyebrow">05 / Source notes</p>
                 <h2>Read what this guide rests on.</h2>
                 <p>
                   Public sources checked{" "}
@@ -450,70 +443,29 @@ export default async function Experience({ params, searchParams }: Props) {
             )}
           </article>
           <aside className="fact-panel">
-            <h2>At a glance.</h2>
-            <dl>
-              <dt>Interest</dt>
-              <dd>
-                {interest ? (
-                  <Link href={`/explore?interest=${interest.slug}`}>
-                    {interest.name}
-                  </Link>
-                ) : (
-                  item.field
-                )}
-              </dd>
-              <dt>Place</dt>
-              <dd>
-                {item.place}
-                {item.countrySlug && `, ${item.country}`}
-              </dd>
-              <dt>Time needed</dt>
-              <dd>{item.duration}</dd>
-              <dt>Participation</dt>
-              <dd>{item.participation}</dd>
-              <dt>Access</dt>
-              <dd>
-                {item.guideReview
-                  ? {
-                      public_programme: "Publicly offered programme",
-                      public_admission: "Public admission",
-                      public_hospitality: "Public hospitality",
-                      public_observation: "Public observation",
-                    }[item.guideReview.scope]
-                  : "No access offered"}
-              </dd>
-            </dl>
-            <ExperienceActions item={item} guidePrimary />
-            <Link
-              className="text-link"
-              href={`/plan?add=${encodeURIComponent(item.id)}`}
-            >
-              Open in planner →
-            </Link>
+            <h2>Plan your visit</h2>
+            <p>{item.duration}</p>
             {item.guideReview ? (
-              <a className="text-link" href="#practical-fit">
-                Check the practical details <span aria-hidden="true">↑</span>
-              </a>
+              <>
+                <a
+                  className="button official-access"
+                  href={item.guideReview.accessUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Visit official website <span aria-hidden="true">↗</span>
+                  <span className="sr-only"> (opens a new tab)</span>
+                </a>
+                <Link
+                  className="text-link"
+                  href={`/plan?add=${encodeURIComponent(item.id)}`}
+                >
+                  Open in planner →
+                </Link>
+              </>
             ) : (
               <p>{item.access}</p>
             )}
-            {item.guideReview && (
-              <a
-                className="button official-access"
-                href={item.guideReview.accessUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Visit official website <span aria-hidden="true">↗</span>
-                <span className="sr-only"> (opens a new tab)</span>
-              </a>
-            )}
-            <Link
-              className="text-link"
-              href={`/corrections?experience=${item.slug}`}
-            >
-              Suggest a correction <span aria-hidden="true">↗</span>
-            </Link>
           </aside>
         </div>
         <section className="section">

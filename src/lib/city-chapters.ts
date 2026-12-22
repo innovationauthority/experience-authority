@@ -121,9 +121,9 @@ export const cityChapters: readonly CityChapter[] = [
     title: "From Biscayne Bay to a room made of light",
     intro:
       "Start with a stone ship on Biscayne Bay. Take a coffee and lunch break on Calle Ocho, then give an artwork time to change around you in Allapattah.",
-    pace: "Start at Vizcaya in the morning. Keep lunch flexible and book Superblue for the late afternoon. Check Vizcaya’s Tuesday and December closures.",
+    pace: "Allow 90 minutes to two hours at Vizcaya, closed Tuesdays and 25 December. Keep lunch flexible and book Superblue separately for late afternoon. Leave time for traffic between stops.",
     planning:
-      "On a day when Vizcaya is open, aim for a 10:00 arrival and allow 90 minutes to two hours. Leave room for a separate ride to 3555 SW 8th Street, a coffee at the window and lunch in the restaurant. Book Superblue on NW 23rd Street around 15:30 or later, subject to availability, and give it about 90 minutes. These stops span three neighbourhoods. Check travel between each pair of addresses and leave extra room for traffic or a wait at lunch. Vizcaya is closed Tuesdays and has posted closures on 11 to 15 and 25 December 2026.",
+      "On a day when Vizcaya is open, aim for a 10:00 arrival and allow 90 minutes to two hours. Leave room for a separate ride to 3555 SW 8th Street, a coffee at the window and lunch in the restaurant. Book Superblue on NW 23rd Street around 15:30 or later, subject to availability, and give it about 90 minutes. These stops span three neighbourhoods. Check travel between each pair of addresses and leave extra room for traffic or a wait at lunch. Vizcaya closes on Tuesdays and on 25 December 2026.",
     stops: [
       {
         slug: "miami-vizcaya-stone-barge-from-the-terrace",
@@ -237,7 +237,7 @@ export const cityChapters: readonly CityChapter[] = [
     title: "A backyard discovery and two ways to meet the spring",
     intro:
       "Start in the garden where William Herschel discovered Uranus. After lunch, follow the hot spring through the Roman Baths and finish in the warm water of the modern rooftop spa.",
-    pace: "The Herschel Museum usually opens Tuesday to Sunday. On 17 December it opens at 13:00, so visit the Roman Baths first. On 25 and 26 December and from 4 to 29 January the museum is closed. Check each venue for your date and reserve the spa separately.",
+    pace: "The Herschel Museum usually opens Tuesday to Sunday. On 25 and 26 December and from 4 to 29 January the museum is closed. Check each venue for your date and reserve the spa separately.",
     planning:
       "Book Thermae Bath Spa first, especially for a weekend. It is for ages 16 and over. Choose an earlier timed ticket for the Roman Baths with about 90 minutes for the visit and time to get to Hot Bath Street. Check the Herschel Museum’s hours before setting out. All three stops are in the centre. The townhouse has stairs and the Roman Baths publish a lift route.",
     stops: [
@@ -556,7 +556,7 @@ export const cityChapters: readonly CityChapter[] = [
         why: "A civic reading room offers a useful pause without a purchase. Let the library's actual floor rules and available seats shape the visit.",
       },
       {
-        slug: "give-an-oslo-sunday-to-the-frank-znort-quartet",
+        slug: "oslo-bla-frank-znort-sunday",
         moment: "On a confirmed Sunday, join the next set",
         why: "A recurring musical gathering gives the evening a specific local focus. Choose a set and a return plan that suit your energy and the venue's admission conditions.",
       },
@@ -1797,11 +1797,16 @@ export function resolveCityChapters(
   return cityChapters.flatMap((chapter) => {
     if (chapter.publishedOn && chapter.publishedOn > date) return [];
     const stops = chapter.stops.flatMap((stop) => {
-      const item = bySlug.get(stop.slug);
+      // The original Oslo guide belongs to the October archive only.
+      const key =
+        stop.slug === "oslo-bla-frank-znort-sunday" && date < "2026-11-04"
+          ? "give-an-oslo-sunday-to-the-frank-znort-quartet"
+          : stop.slug;
+      const item = bySlug.get(key);
       return item &&
         item.countrySlug === chapter.country &&
         chapter.regions.includes(item.regionSlug)
-        ? [{ ...stop, item }]
+        ? [{ ...stop, slug: key, item }]
         : [];
     });
     // Partial sequences can leave misleading instructions. Hide until all stops are available.
