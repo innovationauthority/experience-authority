@@ -160,15 +160,31 @@ export const mediaBatch44: readonly GuideMedia[] = [
     "The licensed chamber photograph uses people to reveal scale and keeps the columns in focus. Two initially found G-Cans photographs showed the control equipment and surface grounds and were rejected.",
     "A previous tour in the pressure-adjusting chamber, not a promise of floor access during flood operations.",
   ),
-  official(
-    "zurich-hurlimann",
-    "Water above Zürich",
-    "Warm-water jets and the edge of Hürlimannbad's rooftop pool overlook Zürich under a cloudy sky.",
-    "Hürlimannbad Zürich / Aqua Spa Resorts. Individual photographer not named",
-    "https://www.aquaspa.ch/en/huerlimannbad-zuerich/offer/thermal-bath/",
-    "The official 3000-pixel rooftop view shows the actual waterline and city relationship, with restrained natural light rather than a generic spa or fabricated sunset.",
-    "The venue's rooftop bath, not a guarantee of weather, occupancy, temperature or uninterrupted operation.",
-  ),
+  {
+    guideId: "zurich-hurlimann",
+    src: "/images/guides/zurich-hurlimann.jpg",
+    title: "Hürlimannbad rooftop thermal pool",
+    alt: "A bather looks across the water towards Zürich’s skyline from the rooftop thermal pool.",
+    photographer:
+      "Hürlimannbad Zürich / Aqua Spa Resorts. Individual photographer not named",
+    sourceUrl:
+      "https://www.aquaspa.ch/en/huerlimannbad-zuerich/offer/thermal-bath/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.aquaspa.ch/en/huerlimannbad-zuerich/offer/thermal-bath/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-07",
+    visualReview: {
+      outcome: "approved",
+      checkedOn: "2026-12-22",
+      rationale:
+        "A bather looks across the water towards Zürich’s skyline from the rooftop thermal pool. The operator shows the rooftop pool. Visibility and access depend on conditions on the day.",
+    },
+    depiction:
+      "The operator shows the rooftop pool. Visibility and access depend on conditions on the day. Resized for web and cropped responsively. Reuse rights have not been independently cleared.",
+  },
   licensed(
     "kyoto-shoseien",
     "A quieter Kyoto crossing",

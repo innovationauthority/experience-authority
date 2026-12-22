@@ -182,23 +182,24 @@ export const mediaBatch41: readonly GuideMedia[] = [
   {
     guideId: "london-parliament-hill-lido",
     src: "/images/guides/london-parliament-hill-pool.jpg",
-    title: "Parliament Hill Lido",
-    alt: "Blue water fills the outdoor Parliament Hill Lido, with swimmers, low pool buildings and trees along the far side.",
+    title: "Parliament Hill Lido (7321241562)",
+    alt: "A steel handrail leads into the open-air water at Parliament Hill Lido beside a line of trees.",
     photographer: "Tom Page",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Parliament_Hill_Lido_(7321222708).jpg",
+      "https://commons.wikimedia.org/wiki/File:Parliament_Hill_Lido_%287321241562%29.jpg",
     licenseName: "CC BY-SA 2.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-09-24",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-09-24",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-24",
+      checkedOn: "2026-12-22",
       rationale:
-        "The water-level view identifies the real outdoor pool and its generous scale. It avoids promotional events, jumping shots and a warning-sign-led composition.",
+        "A steel handrail leads into the open-air water at Parliament Hill Lido beside a line of trees. Tom Page photographed the pool in June 2012. The image shows the pool layout at the time, not current lane arrangements.",
     },
     depiction:
-      "Parliament Hill Lido photographed on 2 June 2012. Historical place context, not evidence of current temperature, facilities, weather or access. Resized and cropped responsively, available under CC BY-SA 2.0. Not an EA visit.",
+      "Tom Page photographed the pool in June 2012. The image shows the pool layout at the time, not current lane arrangements. Resized for web and cropped responsively.",
   },
   official(
     "rotorua-pavilion-pools",

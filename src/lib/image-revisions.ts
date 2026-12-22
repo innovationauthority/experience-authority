@@ -286,7 +286,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/lausanne-follow-the-two-spirals-at-sauvabelin.jpg":
     "884a16d082cd",
   "/images/guides/mclaren-vale-ride-the-line-between-two-towns.jpg":
-    "dde0d08a0f35",
+    "7a2a2c85752a",
   "/images/guides/port-willunga-trace-the-jetty-to-the-sea.jpg": "dfacb12a161b",
   "/images/guides/tirana-pick-a-morning-bite-at-the-new-bazaar.jpg":
     "859d9ab622d7",
@@ -438,7 +438,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/bath-herschel-garden-uranus.jpg": "caf2fa6cf5d3",
   "/images/guides/bath-roman-baths-follow-the-spring.jpg": "354efac95be9",
   "/images/guides/tampere-vapriikki-play-finnish-games.jpg": "0a748f069a81",
-  "/images/guides/tampere-kauppahalli-warm-mustamakkara.jpg": "63120fdeca98",
+  "/images/guides/tampere-kauppahalli-warm-mustamakkara.jpg": "0a10f97760e0",
   "/images/guides/tallinn-lennusadam-lembit-submarine.jpg": "852879613783",
   "/images/guides/tallinn-kalma-neighbourhood-sauna.jpg": "ffdfd05f1f59",
   "/images/guides/seattle-ballard-locks-watch-a-lockage.jpg": "da99d771b304",
@@ -644,7 +644,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/osaka-namikiza-english-rakugo.jpg": "e9f99a07f53d",
   "/images/guides/toronto-rex-jazz-set.jpg": "5c87a1ea3d53",
   "/images/guides/marrakech-clock-storytelling.jpg": "b0da409eeddb",
-  "/images/guides/lisbon-gulbenkian-garden.jpg": "72b5e52ae700",
+  "/images/guides/lisbon-gulbenkian-garden.jpg": "2c54da69cf1a",
   "/images/guides/naples-santa-chiara-cloister.jpg": "224132344f7d",
   "/images/guides/bangkok-benjakitti-wetland.jpg": "0ff38f011028",
   "/images/guides/madrid-cerralbo-interiors.jpg": "5106dd2c45c8",
@@ -899,7 +899,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/bagru-qala.jpg": "44e9a3492218",
   "/images/guides/london-lcba-foundation.jpg": "b3d87dd0ab46",
   "/images/guides/kuala-lumpur-pewter.jpg": "fd57f7c34b13",
-  "/images/guides/valencia-turia-cycle.jpg": "d35648b30b86",
+  "/images/guides/valencia-turia-cycle.jpg": "f28b58211845",
   "/images/guides/london-thames-riverbus.jpg": "51d0d46d17db",
   "/images/guides/melbourne-lake-punt.jpg": "0e38d9596ce9",
   "/images/guides/istanbul-koc-museum.jpg": "9c6f84d97e20",
@@ -941,7 +941,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/edinburgh-mary-kings-close.jpg": "5266987bd1e0",
   "/images/guides/paris-arts-forains.jpg": "095e78c69a65",
   "/images/guides/kasukabe-flood-chamber.jpg": "485e4b973637",
-  "/images/guides/zurich-hurlimann.jpg": "4ba6dbcc1c38",
+  "/images/guides/zurich-hurlimann.jpg": "dc01d934d202",
   "/images/guides/kyoto-shoseien.jpg": "0dec7e17071c",
   "/images/guides/vancouver-bloedel.jpg": "99f47476f404",
   "/images/guides/dublin-cobblestone.jpg": "f2b5fc1c05a1",
@@ -996,7 +996,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/kirstenbosch-canopy-path.jpg": "921c099b2cc8",
   "/images/guides/taipei-ri-xing-type.jpg": "963434b4a22e",
   "/images/guides/tokyo-haginoyu-washing.jpg": "bc46597deb1e",
-  "/images/guides/london-parliament-hill-pool.jpg": "5e719fe52760",
+  "/images/guides/london-parliament-hill-pool.jpg": "6e0b1ac5b576",
   "/images/guides/rotorua-pavilion-steam.jpg": "42d38140929c",
   "/images/guides/bangkok-khon-gesture.jpg": "268e1565aa6e",
   "/images/guides/new-orleans-preservation-ensemble.jpg": "d22b010b5f37",
@@ -1187,7 +1187,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/book-a-short-sulphur-bath-under-tbilisis-brick-domes.jpg":
     "9b43736bcda7",
   "/images/guides/catch-a-first-inland-wave-outside-bristol.jpg":
-    "04b1f469aa9b",
+    "1c97d761805c",
   "/images/guides/change-light-and-sound-in-medellins-sala-abierta.jpg":
     "522056c73955",
   "/images/guides/clermont-ferrand-bal-barre-bourree.jpg": "265048f70cfb",
@@ -1293,7 +1293,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/take-time-between-aachens-warm-mineral-pools.jpg":
     "c815bbb6fa45",
   "/images/guides/taste-a-vila-franca-queijada-at-the-bakery-that-makes-it.jpg":
-    "59160a8e4821",
+    "42489753b491",
   "/images/guides/taste-the-difference-a-barrel-battery-makes-in-spilamberto.jpg":
     "d5030d168ca1",
   "/images/guides/taste-what-different-casks-do-to-tasmanian-whisky-in-hobart.jpg":
@@ -1337,7 +1337,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "8cb86dc68411";
+export const imageEdition = "c94f706fdb5f";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

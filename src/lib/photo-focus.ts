@@ -9,7 +9,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/xochimilco-find-the-birds-at-the-reed-edge.jpg": "46% 50%",
   "/images/guides/naoshima-follow-the-time-displays-inside-kadoya.jpg":
     "72% 54%",
-  "/images/guides/mclaren-vale-ride-the-line-between-two-towns.jpg": "32% 61%",
+  "/images/guides/mclaren-vale-ride-the-line-between-two-towns.jpg": "50% 56%",
   "/images/guides/alboraya-follow-the-carraixet-out-of-the-fields.jpg":
     "54% 44%",
   "/images/guides/ashanti-stamp-an-adinkra-print-at-ntonso.jpg": "44% 34%",
@@ -23,7 +23,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/barbados-ask-what-is-on-the-grill-at-oistins.jpg": "53% 37%",
   "/images/guides/miami-calle-ocho-cafecito-and-cubano.jpg": "43% 45%",
   "/images/guides/taste-a-vila-franca-queijada-at-the-bakery-that-makes-it.jpg":
-    "53% 50%",
+    "50% 50%",
   "/images/guides/lausanne-olympic-park-steps-from-the-lake.jpg": "50% 63%",
   "/images/guides/paddle-bilbaos-river-through-the-former-industrial-city.jpg":
     "45% 45%",
@@ -47,7 +47,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/tokyo-kakimori-ink.jpg": "56% 50%",
   "/images/guides/barcelona-disfrutar.jpg": "48% 55%",
   "/images/guides/medellin-arvi-cable.jpg": "33% 39%",
-  "/images/guides/lisbon-gulbenkian-garden.jpg": "38% 53%",
+  "/images/guides/lisbon-gulbenkian-garden.jpg": "42% 55%",
   "/images/guides/buenos-aires-fileteado-introduction.jpg": "48% 0%",
   "/images/guides/budapest-zugliget-chairlift.jpg": "46% 50%",
   "/images/guides/oslo-hovedoya-ferry-walk.jpg": "53% 55%",
@@ -61,15 +61,17 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/seoul-yeouinaru-cycling.jpg": "52% 50%",
   "/images/guides/oslo-frank-znort-sunday.jpg": "52% 0%",
   "/images/guides/athens-greek-kitchen.jpg": "49% 2%",
-  "/images/guides/valencia-turia-cycle.jpg": "72% 60%",
+  "/images/guides/valencia-turia-cycle.jpg": "58% 50%",
   "/images/guides/berlin-tempelhofer-cycle.jpg": "50% 55%",
-  "/images/guides/zurich-hurlimann.jpg": "50% 22%",
+  "/images/guides/zurich-hurlimann.jpg": "28% 67%",
   "/images/guides/melbourne-qvm-counter.jpg": "52% 52%",
-  "/images/guides/london-parliament-hill-pool.jpg": "42% 5%",
+  "/images/guides/london-parliament-hill-pool.jpg": "25% 46%",
   "/images/guides/charleston-sweetgrass.png": "60% 5%",
   "/images/guides/barbados-road-tennis.jpg": "38% 27%",
   "/images/guides/heeia-fishpond-workday.jpg": "8% 30%",
   "/images/guides/rome-pasta-faini.jpg": "43% 55%",
   "/images/guides/istria-truffle-handler.jpg": "52% 39%",
   "/images/guides/istanbul-hurrem-hammam-interior.jpg": "50% 48%",
+  "/images/guides/catch-a-first-inland-wave-outside-bristol.jpg": "48% 60%",
+  "/images/guides/tampere-kauppahalli-warm-mustamakkara.jpg": "50% 82%",
 };

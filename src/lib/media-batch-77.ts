@@ -26,24 +26,24 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "taste-a-vila-franca-queijada-at-the-bakery-that-makes-it",
     src: "/images/guides/taste-a-vila-franca-queijada-at-the-bakery-that-makes-it.jpg",
-    title: "Queijadas da Vila • Morgado",
-    alt: "A Vila Franca queijada with its yellow filling visible and its original bakery paper underneath.",
+    title: "Queijadas aus Vila Franca do Campo, Azoren 2016 02",
+    alt: "Six paper-wrapped Queijadas da Vila sit in two rows, each wrapper stamped in green with the Morgado name.",
     photographer: "Kritzolina",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Queijadas_aus_Vila_Franca_do_Campo,_Azoren_2016_03.JPG",
+      "https://commons.wikimedia.org/wiki/File:Queijadas_aus_Vila_Franca_do_Campo,_Azoren_2016_02.JPG",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "A Vila Franca queijada with its yellow filling visible and its original bakery paper underneath. Resized for web.",
+        "Six paper-wrapped Queijadas da Vila sit in two rows, each wrapper stamped in green with the Morgado name. The 2016 photograph shows the bakery’s distinctive wrappers. Pack sizes and labels can change.",
     },
     depiction:
-      "A Vila Franca queijada with its yellow filling visible and its original bakery paper underneath. Resized for web.",
+      "The 2016 photograph shows the bakery’s distinctive wrappers. Pack sizes and labels can change. Resized for web and cropped responsively.",
   },
   {
     guideId: "laguiole-jeune-montagne-cheesemaking-and-tasting",
@@ -990,24 +990,26 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "catch-a-first-inland-wave-outside-bristol",
     src: "/images/guides/catch-a-first-inland-wave-outside-bristol.jpg",
-    title: "The Wave, Easter Compton",
-    alt: "The inland wave pool at Easter Compton. The water and retaining banks identify the actual location of the beginner lesson.",
-    photographer: "Derek Harper",
+    title: "Beginner surf coaching at The Wave",
+    alt: "An instructor in a purple top steadies a board beside a learner in a red helmet in the Bristol surf lake.",
+    photographer: "Image Cabin / The Wave Bristol",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:The_Wave_-_geograph.org.uk_-_7741869.jpg",
-    licenseName: "CC BY-SA 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+      "https://www.thewave.com/surf/surf-lessons-and-coaching/beginner-surf-lessons/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.thewave.com/surf/surf-lessons-and-coaching/beginner-surf-lessons/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "The inland wave pool at Easter Compton. The water and retaining banks identify the actual location of the beginner lesson. Resized for web.",
+        "An instructor in a purple top steadies a board beside a learner in a red helmet in the Bristol surf lake. The Wave shows the coached part of a lesson. Instructor and group arrangements depend on the session.",
     },
     depiction:
-      "The inland wave pool at Easter Compton. The water and retaining banks identify the actual location of the beginner lesson. Resized for web.",
+      "The Wave shows the coached part of a lesson. Instructor and group arrangements depend on the session. Resized for web and cropped responsively. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "arrive-in-lyons-former-docklands-by-river-shuttle",

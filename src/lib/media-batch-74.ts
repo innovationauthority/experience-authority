@@ -69,22 +69,25 @@ export const bathTampereMedia: GuideMedia[] = [
   {
     guideId: "tampere-kauppahalli-warm-mustamakkara",
     src: "/images/guides/tampere-kauppahalli-warm-mustamakkara.jpg",
-    title: "Mustamakkara with lingonberry jam",
-    alt: "Dark Tapola mustamakkara lies on white serving paper with a small dish of red lingonberry jam alongside.",
-    photographer: "Cryonic07",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Mustamakkara1.jpg",
-    licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-04",
+    title: "Eating mustamakkara in Kauppahalli",
+    alt: "A diner cuts into dark mustamakkara beside red lingonberries on a fluted paper plate at Tampere Market Hall.",
+    photographer: "Laura Vanzo / Visit Tampere",
+    sourceUrl:
+      "https://visittampere.fi/en/articles/must-try-foods-from-finland-where-to-find-them-in-tampere/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://visittampere.fi/en/articles/must-try-foods-from-finland-where-to-find-them-in-tampere/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-04",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "A direct overhead view shows the sausage and its customary berry pairing in an ordinary paper serving.",
+        "A diner cuts into dark mustamakkara beside red lingonberries on a fluted paper plate at Tampere Market Hall. Laura Vanzo photographed the serving in Kauppahalli. Portions and accompaniments depend on the counter.",
     },
     depiction:
-      "Tapola mustamakkara with lingonberry jam, photographed in 2007. This illustrates the dish and pairing. Vendors and serving styles vary. Resized for web and responsively cropped under CC BY-SA 3.0.",
+      "Laura Vanzo photographed the serving in Kauppahalli. Portions and accompaniments depend on the counter. Resized for web and cropped responsively. Reuse rights have not been independently cleared.",
   },
 ];

@@ -311,24 +311,24 @@ export const mediaBatch60: readonly GuideMedia[] = [
   {
     guideId: "lisbon-gulbenkian-garden",
     src: "/images/guides/lisbon-gulbenkian-garden.jpg",
-    title:
-      "A shaded path beside reeds and water in the Gulbenkian Garden in Lisbon",
-    alt: "A shaded path beside reeds and water in the Gulbenkian Garden in Lisbon",
-    photographer: "Fundação Calouste Gulbenkian",
-    sourceUrl: "https://gulbenkian.pt/fundacao/jardim-gulbenkian/",
-    licenseName:
-      "Official source photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://gulbenkian.pt/fundacao/jardim-gulbenkian/",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-10-28",
+    title: "330483 - Fundação Calouste Gulbenkian jardins",
+    alt: "Waterbirds cross a blue reflection below sunlit trees on the lake in Lisbon’s Gulbenkian Garden.",
+    photographer: "Pedro Macedo Matos",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:330483_-_Funda%C3%A7%C3%A3o_Calouste_Gulbenkian_jardins.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-28",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-28",
+      checkedOn: "2026-12-22",
       rationale:
-        "The foundation’s own garden photograph gives a sharper, more inviting view of the actual waterside path and planting. It replaces an older panoramic image whose portrait crop lost useful detail.",
+        "Waterbirds cross a blue reflection below sunlit trees on the lake in Lisbon’s Gulbenkian Garden. The photograph records the garden in August 2018. Foliage and wildlife vary with the season.",
     },
     depiction:
-      "Official foundation photograph of the Gulbenkian Garden. The publishing source is credited because the page does not identify the individual photographer. Current planting and path access may differ. Reuse rights have not been independently cleared. Attribution is not permission. No EA attendance or partnership is implied.",
+      "The photograph records the garden in August 2018. Foliage and wildlife vary with the season. Resized for web and cropped responsively.",
   },
   {
     guideId: "marrakech-clock-storytelling",

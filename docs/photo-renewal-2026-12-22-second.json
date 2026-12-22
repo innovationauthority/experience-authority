@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-22",
+  "replacements": [
+    {
+      "id": "mclaren-vale-ride-the-line-between-two-towns",
+      "source": "https://mclarenvale.info/shiraz-trail",
+      "asset": "https://mclarenvale.info/assets/_1400xAUTO_crop_center-center_100_none/ShirazTrailMcLarenVale-BikeRiding.jpg",
+      "credit": "McLaren Vale Grape Wine & Tourism Association. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The regional association shows the vineyard section. The colour of the vines changes through the year."
+    },
+    {
+      "id": "taste-a-vila-franca-queijada-at-the-bakery-that-makes-it",
+      "source": "https://commons.wikimedia.org/wiki/File:Queijadas_aus_Vila_Franca_do_Campo,_Azoren_2016_02.JPG",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/15/Queijadas_aus_Vila_Franca_do_Campo%2C_Azoren_2016_02.JPG",
+      "credit": "Kritzolina",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The 2016 photograph shows the bakery’s distinctive wrappers. Pack sizes and labels can change."
+    },
+    {
+      "id": "catch-a-first-inland-wave-outside-bristol",
+      "source": "https://www.thewave.com/surf/surf-lessons-and-coaching/beginner-surf-lessons/",
+      "asset": "https://www.thewave.com/wp-content/uploads/2021/09/creditImageCabin_LOTP1881-1-scaled.jpg",
+      "credit": "Image Cabin / The Wave Bristol",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The Wave shows the coached part of a lesson. Instructor and group arrangements depend on the session."
+    },
+    {
+      "id": "tampere-kauppahalli-warm-mustamakkara",
+      "source": "https://visittampere.fi/en/articles/must-try-foods-from-finland-where-to-find-them-in-tampere/",
+      "asset": "https://visittampere.fi/wp-content/uploads/2026/04/Visit_Tampere_Eating_Mustamakkara_in_Kauppahalli_Laura_Vanzo-kopio.jpg",
+      "credit": "Laura Vanzo / Visit Tampere",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "Laura Vanzo photographed the serving in Kauppahalli. Portions and accompaniments depend on the counter."
+    },
+    {
+      "id": "lisbon-gulbenkian-garden",
+      "source": "https://commons.wikimedia.org/wiki/File:330483_-_Funda%C3%A7%C3%A3o_Calouste_Gulbenkian_jardins.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/97/330483_-_Funda%C3%A7%C3%A3o_Calouste_Gulbenkian_jardins.jpg",
+      "credit": "Pedro Macedo Matos",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The photograph records the garden in August 2018. Foliage and wildlife vary with the season."
+    },
+    {
+      "id": "valencia-turia-cycle",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_09_25_Turistes_en_bicicleta_al_Jard%C3%AD_del_T%C3%BAria_de_Val%C3%A8ncia_03.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/14/2019_09_25_Turistes_en_bicicleta_al_Jard%C3%AD_del_T%C3%BAria_de_Val%C3%A8ncia_03.jpg",
+      "credit": "Pacopac",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The 2019 photograph shows one stretch of the former riverbed. Follow the marked cycle route on the day."
+    },
+    {
+      "id": "zurich-hurlimann",
+      "source": "https://www.aquaspa.ch/en/huerlimannbad-zuerich/offer/thermal-bath/",
+      "asset": "https://www.aquaspa.ch/media/rmhp4hdt/huerlimannbad-dachbad-frau-mann.jpg?width=3000&height=3690&format=webp&v=1dc691b6d79bb00",
+      "credit": "Hürlimannbad Zürich / Aqua Spa Resorts. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The operator shows the rooftop pool. Visibility and access depend on conditions on the day."
+    },
+    {
+      "id": "london-parliament-hill-lido",
+      "source": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_Lido_%287321241562%29.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/54/Parliament_Hill_Lido_%287321241562%29.jpg",
+      "credit": "Tom Page",
+      "licence": "CC BY-SA 2.0",
+      "reason": "Tom Page photographed the pool in June 2012. The image shows the pool layout at the time, not current lane arrangements."
+    }
+  ]
+}

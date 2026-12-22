@@ -3302,26 +3302,26 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "mclaren-vale-ride-the-line-between-two-towns",
-    title:
-      "The sealed rail trail runs beside vines and dry grass on the way to Willunga",
     src: "/images/guides/mclaren-vale-ride-the-line-between-two-towns.jpg",
-    alt: "The sealed rail trail runs beside vines and dry grass on the way to Willunga.",
-    photographer: "Wikipedian",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Coast_to_Vines_Bike_Path_-_panoramio_%283%29.jpg",
-    licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    title: "Riding the Shiraz Trail",
+    alt: "Three cyclists crest a gentle rise between rows of vines on the Shiraz Trail.",
+    photographer:
+      "McLaren Vale Grape Wine & Tourism Association. Individual photographer not named",
+    sourceUrl: "https://mclarenvale.info/shiraz-trail",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://mclarenvale.info/shiraz-trail",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The actual trail north of Willunga. No image of an organised ride is implied. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The actual trail north of Willunga. No image of an organised ride is implied.",
+        "Three cyclists crest a gentle rise between rows of vines on the Shiraz Trail. The regional association shows the vineyard section. The colour of the vines changes through the year.",
     },
+    depiction:
+      "The regional association shows the vineyard section. The colour of the vines changes through the year. Resized for web and cropped responsively. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "port-willunga-trace-the-jetty-to-the-sea",

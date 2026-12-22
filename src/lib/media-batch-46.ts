@@ -104,17 +104,28 @@ export const mediaBatch46: readonly GuideMedia[] = [
     "The native 1417-pixel historical programme photograph shows the correct hammering activity without an overprinted logo. Current 324-pixel derivatives, casting images and retail displays were rejected.",
     "A historical photograph from the operator's older visitor page. Current programme conditions come from its current visitor-centre site, not the old page's prices or shuttle list.",
   ),
-  licensed(
-    "valencia-turia-cycle",
-    "The old river at bicycle pace",
-    "A cyclist follows a broad path through the planted Turia Garden beneath Valencia's city level.",
-    "Dorieo",
-    "https://commons.wikimedia.org/wiki/File:Jardin_del_Turia_-Tramo_X_01.JPG",
-    "CC BY-SA 3.0",
-    "https://creativecommons.org/licenses/by-sa/3.0/",
-    "The sharp documentary photograph shows actual cycling and the exact public garden, rather than a Segway group or an obsolete diversion notice.",
-    "A historical public-path view. It is not today's surface or an audited accessible route. The derivative remains under CC BY-SA 3.0.",
-  ),
+  {
+    guideId: "valencia-turia-cycle",
+    src: "/images/guides/valencia-turia-cycle.jpg",
+    title: "2019 09 25 Turistes en bicicleta al Jardí del Túria de València 03",
+    alt: "Cyclists follow a curving path beside a stone wall under the trees in Valencia’s Turia Garden.",
+    photographer: "Pacopac",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:2019_09_25_Turistes_en_bicicleta_al_Jard%C3%AD_del_T%C3%BAria_de_Val%C3%A8ncia_03.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-17",
+    visualReview: {
+      outcome: "approved",
+      checkedOn: "2026-12-22",
+      rationale:
+        "Cyclists follow a curving path beside a stone wall under the trees in Valencia’s Turia Garden. The 2019 photograph shows one stretch of the former riverbed. Follow the marked cycle route on the day.",
+    },
+    depiction:
+      "The 2019 photograph shows one stretch of the former riverbed. Follow the marked cycle route on the day. Resized for web and cropped responsively.",
+  },
   licensed(
     "london-thames-riverbus",
     "A real riverbus at Greenwich",
