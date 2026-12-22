@@ -1,6 +1,6 @@
 /** Percentage anchors keep the subject inside both a tall guide and a wide card. */
 export const photoFocus: Readonly<Record<string, string>> = {
-  "/images/guides/toronto-taste-peameal-at-the-south-market.jpg": "50% 40%",
+  "/images/guides/toronto-taste-peameal-at-the-south-market.jpg": "45% 55%",
   "/images/guides/portland-rise-from-the-waterfront-in-a-tram.jpg": "74% 50%",
   "/images/guides/santos-notice-the-forest-beside-the-beach.jpg": "26% 50%",
   "/images/guides/sharjah-read-the-waterline-from-a-wasit-hide.jpg": "50% 43%",
@@ -24,7 +24,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/miami-calle-ocho-cafecito-and-cubano.jpg": "43% 45%",
   "/images/guides/taste-a-vila-franca-queijada-at-the-bakery-that-makes-it.jpg":
     "50% 50%",
-  "/images/guides/lausanne-olympic-park-steps-from-the-lake.jpg": "50% 63%",
+  "/images/guides/lausanne-olympic-park-steps-from-the-lake.jpg": "53% 58%",
   "/images/guides/paddle-bilbaos-river-through-the-former-industrial-city.jpg":
     "45% 45%",
   "/images/guides/watch-a-rotterdam-bus-become-a-boat-on-the-maas.jpg":
@@ -97,4 +97,18 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/venetian-standing-rowing.jpg": "61% 50%",
   "/images/guides/samarkand-order-plov-before-the-pot-empties.jpg": "50% 50%",
   "/images/guides/melbourne-fitzroy-barefoot-bowls.jpg": "39% 57%",
+  "/images/guides/busan-read-the-wire-factory-at-f1963.jpg": "47% 31%",
+  "/images/guides/istria-read-a-letter-between-roc-and-hum.jpg": "43% 43%",
+  "/images/guides/tbilisi-try-khinkali-with-and-without-herbs.jpg": "50% 50%",
+  "/images/guides/walk-between-monumental-sculptures-in-the-middle-of-des-moines.jpg":
+    "45% 100%",
+  "/images/guides/follow-ajloun-olive-oil-to-the-soap-house-in-orjan.jpg":
+    "50% 56%",
+  "/images/guides/spend-a-slow-morning-in-budapests-dandar-baths.jpg":
+    "50% 69%",
+  "/images/guides/try-giving-tempo-to-a-recorded-viennese-orchestra.jpg":
+    "69% 50%",
+  "/images/guides/mexico-city-sona-listening.jpg": "50% 65%",
+  "/images/guides/florence-leather.jpg": "50% 50%",
+  "/images/guides/detva-fujara-museum.jpg": "48% 42%",
 };

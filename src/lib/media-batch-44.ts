@@ -77,15 +77,28 @@ export const mediaBatch44: readonly GuideMedia[] = [
     "The estate's original photograph places the tasting and human exchange together without borrowing an unrelated cocktail image or implying a meeting with Joy Spence.",
     "An estate promotional photograph of adult tasting, not a guarantee of the same host, rums or group.",
   ),
-  official(
-    "florence-leather",
-    "A cover before its pages",
-    "Close-up of a red leather book cover with pale stitched edges, displayed for Scuola del Cuoio's three-hour workshop.",
-    "Scuola del Cuoio. Individual photographer not named",
-    "https://scuoladelcuoio.it/en/content/8-workshops",
-    "The native high-resolution workshop image reveals the finished object's material and edge detail. It belongs to the three-hour cover format, not a different course or exotic-skin product.",
-    "A finished example shown for the book-cover workshop, not a guarantee of its colour, materials or every visitor's result.",
-  ),
+  {
+    guideId: "florence-leather",
+    src: "/images/guides/florence-leather.jpg",
+    title: "The three-hour book cover workshop in Florence",
+    alt: "Hands guiding a tool along a straightedge over leather at Scuola del Cuoio in Florence.",
+    photographer: "Scuola del Cuoio. Individual photographer not named",
+    sourceUrl: "https://scuoladelcuoio.it/en/content/8-workshops",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://scuoladelcuoio.it/en/content/8-workshops",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-07",
+    visualReview: {
+      outcome: "approved",
+      checkedOn: "2026-12-22",
+      rationale:
+        "Hands guiding a tool along a straightedge over leather at Scuola del Cuoio in Florence. The school identifies this demonstration with its three-hour book cover course. The instructor guides the cutting and assembly.",
+    },
+    depiction:
+      "The school identifies this demonstration with its three-hour book cover course. The instructor guides the cutting and assembly. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
+  },
   official(
     "puebla-talavera",
     "Brush on Talavera",

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-22",
+  "replacements": [
+    {
+      "id": "toronto-taste-peameal-at-the-south-market",
+      "source": "https://travel.destinationcanada.com/en-gb/things-to-do/best-sandwiches-toronto",
+      "asset": "https://admin.destinationcanada.com/sites/default/files/images/article/torontos_best_sandwiches_-_carousel_bakery_2.jpg",
+      "credit": "Carousel Bakery / Destination Canada. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://travel.destinationcanada.com/en-gb/things-to-do/best-sandwiches-toronto",
+      "reason": "Destination Canada identifies the bakery. The photograph shows the sandwich being assembled at the counter."
+    },
+    {
+      "id": "busan-read-the-wire-factory-at-f1963",
+      "source": "https://www.visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA013888&menuCd=36",
+      "asset": "https://www.visitbusan.net/archive/upload/2025/09/12/20250912104024002676_m.png",
+      "credit": "하이픈그룹 (Hyphen Group) / Busan Tourism Organization, 2025",
+      "licence": "KOGL Type 1",
+      "terms": "https://www.mcst.go.kr/site/s_open/kogl/licenseType.jsp?pTab=2&pType=A",
+      "reason": "The 2025 photograph shows the interior span of the former factory. The display beneath it was temporary. Source: Busan Tourism Organization, 2025, KOGL Type 1."
+    },
+    {
+      "id": "istria-read-a-letter-between-roc-and-hum",
+      "source": "https://commons.wikimedia.org/wiki/File:Glago_Table_2006-08-26.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Glago_Table_2006-08-26.jpg",
+      "credit": "Klaus-Dieter Keller",
+      "licence": "Public domain",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "reason": "The Table of Cyril and Methodius is a separate stop along the avenue, distinct from the pillar and the Lapidarium. Photographed in 2006."
+    },
+    {
+      "id": "tbilisi-try-khinkali-with-and-without-herbs",
+      "source": "https://wolt.com/en/geo/tbilisi/restaurant/cafe-daphna/items/filled-pastry-6",
+      "asset": "https://wolt-menu-images-cdn.wolt.com/menu-images/3a0cd6f6-e44e-11e9-b80e-0a5864604c63_Khinkali.jpeg",
+      "credit": "Café Daphna / Wolt. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://wolt.com/en/geo/tbilisi/restaurant/cafe-daphna/items/filled-pastry-6",
+      "reason": "The Atoneli Street menu identifies the kalakuri version. The other filling is a separate order and the number served can vary."
+    },
+    {
+      "id": "walk-between-monumental-sculptures-in-the-middle-of-des-moines",
+      "source": "https://www.catchdesmoines.com/things-to-do/attractions/pappajohn-sculpture-park/",
+      "asset": "https://assets.simpleviewinc.com/sv-desmoines/image/upload/c_limit,h_1200,q_75,w_1200/v1/cms_resources/clients/desmoines-redesign/John_and_Mary_Pappajohn_Sculpture_Park_Downtown_Des_Moines_215bd014-f75a-4461-a182-4c4564623fa8.jpg",
+      "credit": "Catch Des Moines. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.catchdesmoines.com/things-to-do/attractions/pappajohn-sculpture-park/",
+      "reason": "The city view places the works in relation to nearby buildings. Use the current park map to locate individual sculptures."
+    },
+    {
+      "id": "follow-ajloun-olive-oil-to-the-soap-house-in-orjan",
+      "source": "https://international.visitjordan.com/sustainabletourism/",
+      "asset": "https://international.visitjordan.com/Content/images/soap-house.jpg",
+      "credit": "Jordan Tourism Board / Visit Jordan. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://international.visitjordan.com/sustainabletourism/",
+      "reason": "Visit Jordan identifies these as Orjan soaps. The finished bars show the surface marks without implying that visitors make or cut them."
+    },
+    {
+      "id": "lausanne-olympic-park-steps-from-the-lake",
+      "source": "https://www.myswitzerland.com/en-ch/experiences/the-olympic-museum/",
+      "asset": "https://media.myswitzerland.com/image/fetch/c_lfill,g_auto,w_3200,h_1800/f_auto,q_80,fl_keep_iptc/https://www.myswitzerland.com/-/media/dam/resources/experience/t/h/the%20olympic%20museum/meta%20page%20image%20all%20season/36805_32001800.jpeg",
+      "credit": "Lydie Nesvadba / CIO via Switzerland Tourism",
+      "licence": "Partner image for editorial and touristic use / CIO / Lydie Nesvadba",
+      "terms": "https://www.myswitzerland.com/en-ch/experiences/the-olympic-museum/",
+      "reason": "The approach from below shows how the steps lead into the museum grounds. The planting and any displays can change."
+    },
+    {
+      "id": "spend-a-slow-morning-in-budapests-dandar-baths",
+      "source": "https://www.dandarfurdo.hu/en/galleries/photos-of-dandar-thermal-bath",
+      "asset": "https://budapestgyogyfurdoi.synergyfox.app/public/7/galeria/dandar/82_b.jpg",
+      "credit": "Dandár Thermal Bath / Budapest Spas. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.dandarfurdo.hu/en/galleries/photos-of-dandar-thermal-bath",
+      "reason": "The bath’s own gallery shows the pool hall. Check the current bathing schedule for access to each pool."
+    },
+    {
+      "id": "try-giving-tempo-to-a-recorded-viennese-orchestra",
+      "source": "https://www.hdm.at/museum/",
+      "asset": "https://www.hdm.at/wp-content/uploads/2023/10/Haus-Der-Musik_VirtuellerDirigent-2©HannaPribitzer.jpg",
+      "credit": "Hanna Pribitzer / Haus der Musik",
+      "licence": "Haus der Musik editorial use with source credit",
+      "terms": "https://www.hdm.at/presse/",
+      "reason": "The Virtual Conductor installation shows the visitor’s position relative to the orchestra on screen. The repertoire can change."
+    },
+    {
+      "id": "mexico-city-sona-listening",
+      "source": "https://www.azuremagazine.com/article/sona-listening-room-mexico-city/",
+      "asset": "https://www.azuremagazine.com/wp-content/uploads/2026/09/Azure-Sona-Mexico-City-05.jpg",
+      "credit": "Maria Fernanda López and Erik López / Azure",
+      "licence": "Source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.azuremagazine.com/article/sona-listening-room-mexico-city/",
+      "reason": "The room is shown during a listening session. The colour of the lighting and the seating arrangement can vary."
+    },
+    {
+      "id": "florence-leather",
+      "source": "https://scuoladelcuoio.it/en/content/8-workshops",
+      "asset": "https://scuoladelcuoio.it/img/cms/25.png",
+      "credit": "Scuola del Cuoio. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://scuoladelcuoio.it/en/content/8-workshops",
+      "reason": "The school identifies this demonstration with its three-hour book cover course. The instructor guides the cutting and assembly."
+    },
+    {
+      "id": "detva-podpolianske-fujara-museum",
+      "source": "https://www.detva.sk/stala-expozicia-predstavuje-slovenske-ludove-hudobne-nastroje-oznam/mid/522721/ma0/all/.html",
+      "asset": "https://www.detva.sk/portals_pictures/i_006257/i_6257296.jpg",
+      "credit": "Milan Suja / City of Detva",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.detva.sk/stala-expozicia-predstavuje-slovenske-ludove-hudobne-nastroje-oznam/mid/522721/ma0/all/.html",
+      "reason": "Milan Suja photographed the permanent exhibition for the city in 2020. The display illustrates the instruments without promising a live performance."
+    }
+  ]
+}

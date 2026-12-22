@@ -4,25 +4,28 @@ export const mediaBatch79: GuideMedia[] = [
   // Images for the additional destination guides.
   {
     guideId: "toronto-taste-peameal-at-the-south-market",
-    title: "A peameal bacon sandwich in a roll on foil at St. Lawrence Market",
     src: "/images/guides/toronto-taste-peameal-at-the-south-market.jpg",
-    alt: "A peameal bacon sandwich in a roll on foil at St. Lawrence Market.",
-    photographer: "Leventio",
+    title: "Building the peameal sandwich at Carousel Bakery",
+    alt: "A cook using tongs to layer hot peameal bacon inside a split roll at Carousel Bakery.",
+    photographer:
+      "Carousel Bakery / Destination Canada. Individual photographer not named",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Peameal_bacon_sandwich.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+      "https://travel.destinationcanada.com/en-gb/things-to-do/best-sandwiches-toronto",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://travel.destinationcanada.com/en-gb/things-to-do/best-sandwiches-toronto",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The actual Carousel sandwich. Cropped around the food to reduce the drink and packaging in the frame. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The actual Carousel sandwich. Cropped around the food to reduce the drink and packaging in the frame.",
+        "A cook using tongs to layer hot peameal bacon inside a split roll at Carousel Bakery. Destination Canada identifies the bakery. The photograph shows the sandwich being assembled at the counter.",
     },
+    depiction:
+      "Destination Canada identifies the bakery. The photograph shows the sandwich being assembled at the counter. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "portland-rise-from-the-waterfront-in-a-tram",
@@ -636,27 +639,27 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "busan-read-the-wire-factory-at-f1963",
-    title:
-      "The large former wire factory buildings at F1963 sit below a hillside in Busan",
     src: "/images/guides/busan-read-the-wire-factory-at-f1963.jpg",
-    alt: "The large former wire factory buildings at F1963 sit below a hillside in Busan.",
-    photographer: "하이픈그룹 (Hyphen Group) / Busan Tourism Organization",
+    title: "Inside F1963 in Busan",
+    alt: "Dark steel roof framing and exposed services above a bright exhibition space at F1963 in Busan.",
+    photographer:
+      "하이픈그룹 (Hyphen Group) / Busan Tourism Organization, 2025",
     sourceUrl:
-      "https://www.visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA013878",
+      "https://www.visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA013888&menuCd=36",
     licenseName: "KOGL Type 1",
     licenseUrl:
       "https://www.mcst.go.kr/site/s_open/kogl/licenseType.jsp?pTab=2&pType=A",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "An exterior view of the former factory. A work of the Busan Tourism Organization used under KOGL Type 1. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "An exterior view of the former factory. A work of the Busan Tourism Organization used under KOGL Type 1.",
+        "Dark steel roof framing and exposed services above a bright exhibition space at F1963 in Busan. The 2025 photograph shows the interior span of the former factory. The display beneath it was temporary. Source: Busan Tourism Organization, 2025, KOGL Type 1.",
     },
+    depiction:
+      "The 2025 photograph shows the interior span of the former factory. The display beneath it was temporary. Source: Busan Tourism Organization, 2025, KOGL Type 1. Resized for web and cropped responsively.",
   },
   {
     guideId: "busan-follow-the-suyeong-waterline-at-naru-park",
@@ -1437,26 +1440,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "istria-read-a-letter-between-roc-and-hum",
-    title:
-      "Carved Glagolitic inscriptions set into the wall of the outdoor lapidarium near Brnobići",
     src: "/images/guides/istria-read-a-letter-between-roc-and-hum.jpg",
-    alt: "Carved Glagolitic inscriptions set into the wall of the outdoor lapidarium near Brnobići.",
-    photographer: "Mkrueger69",
+    title: "The Table of Cyril and Methodius on Glagolitic Avenue",
+    alt: "A stone table with carved letters on its rim and the hill village of Roč beyond it.",
+    photographer: "Klaus-Dieter Keller",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Glagolitisches_Lapidarium.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://commons.wikimedia.org/wiki/File:Glago_Table_2006-08-26.jpg",
+    licenseName: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The public Lapidarium along the Roč to Hum road, including the wall where the museum copies are displayed. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The public Lapidarium along the Roč to Hum road, including the wall where the museum copies are displayed.",
+        "A stone table with carved letters on its rim and the hill village of Roč beyond it. The Table of Cyril and Methodius is a separate stop along the avenue, distinct from the pillar and the Lapidarium. Photographed in 2006.",
     },
+    depiction:
+      "The Table of Cyril and Methodius is a separate stop along the avenue, distinct from the pillar and the Lapidarium. Photographed in 2006. Resized for web and cropped responsively.",
   },
   {
     guideId: "istria-follow-a-herbal-brandy-through-buzet",
@@ -1896,25 +1898,27 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "tbilisi-try-khinkali-with-and-without-herbs",
-    title: "A tray of pleated kalakuri khinkali sits against a warm pink wall",
     src: "/images/guides/tbilisi-try-khinkali-with-and-without-herbs.jpg",
-    alt: "A tray of pleated kalakuri khinkali sits against a warm pink wall.",
-    photographer: "Café Daphna",
-    sourceUrl: "https://menu.ps.me/l2azNuLR4EQ",
+    title: "Kalakuri khinkali at Café Daphna on Atoneli Street",
+    alt: "Pleated kalakuri khinkali on a round plate against a warm pink background.",
+    photographer: "Café Daphna / Wolt. Individual photographer not named",
+    sourceUrl:
+      "https://wolt.com/en/geo/tbilisi/restaurant/cafe-daphna/items/filled-pastry-6",
     licenseName:
-      "Official source image. Reuse rights not independently cleared",
-    licenseUrl: "https://menu.ps.me/l2azNuLR4EQ",
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://wolt.com/en/geo/tbilisi/restaurant/cafe-daphna/items/filled-pastry-6",
     rightsBasis: "official_source",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The exact kalakuri khinkali served by Café Daphna, photographed for its Tbilisi menu. Reuse rights have not been independently cleared. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The exact kalakuri khinkali served by Café Daphna, photographed for its Tbilisi menu.",
+        "Pleated kalakuri khinkali on a round plate against a warm pink background. The Atoneli Street menu identifies the kalakuri version. The other filling is a separate order and the number served can vary.",
     },
+    depiction:
+      "The Atoneli Street menu identifies the kalakuri version. The other filling is a separate order and the number served can vary. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "kaohsiung-follow-the-port-tracks-across-hamasen",

@@ -139,24 +139,26 @@ export const mediaBatch38: readonly GuideMedia[] = [
   {
     guideId: "detva-podpolianske-fujara-museum",
     src: "/images/guides/detva-fujara-museum.jpg",
-    alt: "Folk flutes rest beside a blue interpretation panel and a bare tree inside the Podpolianske Museum in Detva.",
-    title: "Slovak folk instruments at the Podpolianske Museum",
-    photographer:
-      "Podpolianske Museum via Slovakia Travel. Individual photographer not named",
-    sourceUrl: "https://slovakia.travel/en/podpolianske-museum-detva",
+    title: "Folk instruments at the Podpolianske Museum",
+    alt: "Long carved wooden pipes projecting from a blue display wall at the Podpolianske Museum in Detva.",
+    photographer: "Milan Suja / City of Detva",
+    sourceUrl:
+      "https://www.detva.sk/stala-expozicia-predstavuje-slovenske-ludove-hudobne-nastroje-oznam/mid/522721/ma0/all/.html",
     licenseName:
-      "Official destination photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://slovakia.travel/en/podpolianske-museum-detva",
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.detva.sk/stala-expozicia-predstavuje-slovenske-ludove-hudobne-nastroje-oznam/mid/522721/ma0/all/.html",
     rightsBasis: "official_source",
-    rightsCheckedOn: "2026-09-19",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-09-19",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-19",
+      checkedOn: "2026-12-22",
       rationale:
-        "The pale wood, blue interpretation and branching installation form a spare editorial composition that is clearly a real instrument exhibition rather than folk-costume shorthand.",
+        "Long carved wooden pipes projecting from a blue display wall at the Podpolianske Museum in Detva. Milan Suja photographed the permanent exhibition for the city in 2020. The display illustrates the instruments without promising a live performance.",
     },
     depiction:
-      "The permanent Slovak folk-instrument exhibition at the Podpolianske Museum, published by Slovakia Travel. It does not show a live fujara player, lesson or maker meeting or prove an EA visit. Reuse rights have not been independently cleared.",
+      "Milan Suja photographed the permanent exhibition for the city in 2020. The display illustrates the instruments without promising a live performance. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "asuncion-club-walkers-terere",

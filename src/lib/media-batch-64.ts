@@ -491,25 +491,25 @@ export const mediaBatch64: readonly GuideMedia[] = [
   {
     guideId: "mexico-city-sona-listening",
     src: "/images/guides/mexico-city-sona-listening.jpg",
-    title: "The entrance and interlude area of Sona in Mexico City.",
-    alt: "The entrance and interlude area of Sona in Mexico City.",
-    photographer: "María Fernanda López and Erik López / Azure",
+    title: "Inside the listening room at Sona",
+    alt: "A listener seated below a narrow band of coloured light in the dark listening room at Sona in Mexico City.",
+    photographer: "Maria Fernanda López and Erik López / Azure",
     sourceUrl:
       "https://www.azuremagazine.com/article/sona-listening-room-mexico-city/",
     licenseName: "Source photograph. Reuse rights not independently cleared",
     licenseUrl:
       "https://www.azuremagazine.com/article/sona-listening-room-mexico-city/",
     rightsBasis: "official_source",
-    rightsCheckedOn: "2026-11-03",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-03",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-03",
+      checkedOn: "2026-12-22",
       rationale:
-        "The entrance and interlude area of Sona in Mexico City. Subject and framing checked against the source material.",
+        "A listener seated below a narrow band of coloured light in the dark listening room at Sona in Mexico City. The room is shown during a listening session. The colour of the lighting and the seating arrangement can vary.",
     },
     depiction:
-      "The entrance and interlude area of Sona in Mexico City. Source credit identifies the publisher where no individual author is listed. Resized and recompressed for web display.",
+      "The room is shown during a listening session. The colour of the lighting and the seating arrangement can vary. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "istanbul-nardis-jazz",

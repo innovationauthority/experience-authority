@@ -51,7 +51,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/chinchero-cttc-weaving-demonstration.jpg": "40cbb2b2b39f",
   // Revisions for additional local guides.
   "/images/guides/toronto-taste-peameal-at-the-south-market.jpg":
-    "2c9eef54fe04",
+    "99a13f1e19fe",
   "/images/guides/portland-rise-from-the-waterfront-in-a-tram.jpg":
     "f06371db72d5",
   "/images/guides/portland-slow-your-step-in-the-tea-garden.jpg":
@@ -93,7 +93,7 @@ export const imageRevisions: Record<string, string> = {
     "e66da5477138",
   "/images/guides/queenstown-watch-the-earnslaw-engines-turn.jpg":
     "a092802557d7",
-  "/images/guides/busan-read-the-wire-factory-at-f1963.jpg": "df23d0b4dfa8",
+  "/images/guides/busan-read-the-wire-factory-at-f1963.jpg": "fdbbfca8dec6",
   "/images/guides/busan-follow-the-suyeong-waterline-at-naru-park.jpg":
     "00130f84c93c",
   "/images/guides/queenstown-walk-the-shore-both-ways.jpg": "fea9eec1cf56",
@@ -150,7 +150,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/minneapolis-cross-with-the-falls-in-view.jpg": "4c019569d47e",
   "/images/guides/minneapolis-hear-the-next-band-at-the-entry.jpg":
     "22f9d55e8ea8",
-  "/images/guides/istria-read-a-letter-between-roc-and-hum.jpg": "bc4b58c066d8",
+  "/images/guides/istria-read-a-letter-between-roc-and-hum.jpg": "3c582eeadb3d",
   "/images/guides/istria-follow-a-herbal-brandy-through-buzet.jpg":
     "43c02b46670a",
   "/images/guides/fez-follow-the-wood-around-nejjarine.jpg": "c99ba30ce0da",
@@ -185,7 +185,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/adelaide-order-pasta-at-a-market-counter.jpg": "38d3a88175f6",
   "/images/guides/tbilisi-follow-silk-from-cocoon-to-cloth.jpg": "70f432c66ac6",
   "/images/guides/tbilisi-try-khinkali-with-and-without-herbs.jpg":
-    "d7393b85d583",
+    "8ae639256f8b",
   "/images/guides/kaohsiung-follow-the-port-tracks-across-hamasen.jpg":
     "4db755cf47b5",
   "/images/guides/kaohsiung-choose-a-seafood-lunch-on-cijin.jpg":
@@ -581,7 +581,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/sao-paulo-sesc-pompeia-evening.jpg": "ea3e7428d1c2",
   "/images/guides/seoul-seongsu-vinyl-listening.jpg": "516119dd7861",
   "/images/guides/istanbul-nardis-jazz.jpg": "85f02241e2de",
-  "/images/guides/mexico-city-sona-listening.jpg": "a83b2f32e9e9",
+  "/images/guides/mexico-city-sona-listening.jpg": "c3352b067f34",
   "/images/guides/london-ronnie-scotts-main-club.jpg": "3e1fb3bd0e49",
   "/images/guides/melbourne-sense-of-self.jpg": "9999a802aada",
   "/images/guides/kigali-nyandungu-wetland.jpg": "c1caad468300",
@@ -932,7 +932,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/beaune-fallot.jpg": "6d0acd6c4433",
   "/images/guides/york-chocolate.jpg": "937cb07f935e",
   "/images/guides/jamaica-appleton.jpg": "c09cf7184363",
-  "/images/guides/florence-leather.jpg": "9e840fcf9eb4",
+  "/images/guides/florence-leather.jpg": "9af90b689ac9",
   "/images/guides/puebla-talavera.jpg": "0b0d6fc5332a",
   "/images/guides/nara-gripped-ink.jpg": "b48968af8e48",
   "/images/guides/carcavelos-surf.jpg": "01e2bc31033f",
@@ -1030,7 +1030,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/kyrgyz-yurt-installation.jpg": "32703b737aa3",
   "/images/guides/dili-tais-workshop.jpg": "1daa52fdb0cf",
   "/images/guides/prague-sokol-house.jpg": "7418b926aa9b",
-  "/images/guides/detva-fujara-museum.jpg": "8b4b7931fd7e",
+  "/images/guides/detva-fujara-museum.jpg": "6eb3115850be",
   "/images/guides/asuncion-walkers.webp": "7b137a1ca187",
   "/images/guides/djibouti-whale-shark.jpg": "91d58e8095a9",
   "/images/guides/curacao-tambu-museum.webp": "084d0c1afcb1",
@@ -1212,7 +1212,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/follow-a-memphis-soul-session-through-the-reconstruction-of-studio-a.jpg":
     "d95cb09eb5b5",
   "/images/guides/follow-ajloun-olive-oil-to-the-soap-house-in-orjan.jpg":
-    "dc335f33d55d",
+    "0f084b490d3b",
   "/images/guides/follow-daily-life-through-a-1930s-rotterdam-house.jpg":
     "3fa5d438323b",
   "/images/guides/follow-helsinkis-reed-bed-boardwalk-to-a-birdwatching-tower.jpg":
@@ -1234,7 +1234,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/laguiole-jeune-montagne-cheesemaking-and-tasting.jpg":
     "f24e21aa3755",
   "/images/guides/lausanne-olympic-park-steps-from-the-lake.jpg":
-    "04028c42f009",
+    "0f0869d468cd",
   "/images/guides/learn-the-start-of-a-cape-breton-fiddle-phrase-in-judique.jpg":
     "38c75e897a22",
   "/images/guides/listen-for-the-exchange-of-melody-and-rhythm-at-mumbais-ncpa.jpg":
@@ -1280,7 +1280,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/see-what-hobart-artists-put-inside-a-sandstone-temple.jpg":
     "4c96ff3d659e",
   "/images/guides/spend-a-slow-morning-in-budapests-dandar-baths.jpg":
-    "d907fe63f551",
+    "8014eef75636",
   "/images/guides/step-into-one-of-seouls-former-oil-tanks.jpg": "755c3ebb6a3a",
   "/images/guides/stoke-gladstone-try-the-potters-wheel.jpg": "eb1c1acda9e8",
   "/images/guides/swim-beside-the-atlantic-at-sea-point-pavilion.jpg":
@@ -1313,12 +1313,12 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/try-blowing-glass-at-limmareds-working-glasshouse.jpg":
     "e2497fbdc4a4",
   "/images/guides/try-giving-tempo-to-a-recorded-viennese-orchestra.jpg":
-    "6ed28a304408",
+    "280bd51a699e",
   "/images/guides/turn-an-oaxacan-market-basket-into-lunch.jpg": "89701ce175e2",
   "/images/guides/visit-the-lisbon-rooms-where-fernando-pessoa-wrote-as-several-people.jpg":
     "0d7abff85c14",
   "/images/guides/walk-between-monumental-sculptures-in-the-middle-of-des-moines.jpg":
-    "e44833a9ab07",
+    "d69c10d46ab4",
   "/images/guides/walk-between-the-mineral-water-pavilions-in-sao-lourenco.jpg":
     "9cc4aef01589",
   "/images/guides/walk-into-kaohsiungs-restored-chouchai-wetland.jpg":
@@ -1337,7 +1337,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "8260e80b0ef0";
+export const imageEdition = "69c08bc90fe8";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

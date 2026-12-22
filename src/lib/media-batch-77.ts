@@ -247,24 +247,26 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "walk-between-monumental-sculptures-in-the-middle-of-des-moines",
     src: "/images/guides/walk-between-monumental-sculptures-in-the-middle-of-des-moines.jpg",
-    title: "Pappajohn Sculpture Park",
-    alt: "The Pappajohn Sculpture Park in its downtown setting. Archive view from 2011.",
-    photographer: "Dsmspence",
+    title: "John and Mary Pappajohn Sculpture Park in Des Moines",
+    alt: "Bright sculptures and the open lawn of Pappajohn Sculpture Park below the Des Moines skyline.",
+    photographer: "Catch Des Moines. Individual photographer not named",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:View_from_the_Pappajohn_Sculpture_Park.jpg",
-    licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+      "https://www.catchdesmoines.com/things-to-do/attractions/pappajohn-sculpture-park/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.catchdesmoines.com/things-to-do/attractions/pappajohn-sculpture-park/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "The Pappajohn Sculpture Park in its downtown setting. Archive view from 2011. Resized for web.",
+        "Bright sculptures and the open lawn of Pappajohn Sculpture Park below the Des Moines skyline. The city view places the works in relation to nearby buildings. Use the current park map to locate individual sculptures.",
     },
     depiction:
-      "The Pappajohn Sculpture Park in its downtown setting. Archive view from 2011. Resized for web.",
+      "The city view places the works in relation to nearby buildings. Use the current park map to locate individual sculptures. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "follow-a-material-through-quitos-pre-columbian-collection",
@@ -796,24 +798,25 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "follow-ajloun-olive-oil-to-the-soap-house-in-orjan",
     src: "/images/guides/follow-ajloun-olive-oil-to-the-soap-house-in-orjan.jpg",
-    title: "Soap House in Orjan",
-    alt: "Oak woodland and the surrounding landscape of Ajloun Forest Reserve, the starting area for the Soap House trail.",
-    photographer: "Krzysztof Ziarnek, Kenraiz",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Ajloun_Forest_Reserve_in_Jordan_kz07.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    title: "Orjan olive oil soap",
+    alt: "Stamped olive oil soap bars and thin curls of soap on a work surface at the Soap House in Orjan.",
+    photographer:
+      "Jordan Tourism Board / Visit Jordan. Individual photographer not named",
+    sourceUrl: "https://international.visitjordan.com/sustainabletourism/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://international.visitjordan.com/sustainabletourism/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "Oak woodland and the surrounding landscape of Ajloun Forest Reserve, the starting area for the Soap House trail. Resized for web.",
+        "Stamped olive oil soap bars and thin curls of soap on a work surface at the Soap House in Orjan. Visit Jordan identifies these as Orjan soaps. The finished bars show the surface marks without implying that visitors make or cut them.",
     },
     depiction:
-      "Oak woodland and the surrounding landscape of Ajloun Forest Reserve, the starting area for the Soap House trail. Resized for web.",
+      "Visit Jordan identifies these as Orjan soaps. The finished bars show the surface marks without implying that visitors make or cut them. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "draw-a-line-in-wax-at-yogyakartas-batik-museum",
@@ -948,24 +951,26 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "lausanne-olympic-park-steps-from-the-lake",
     src: "/images/guides/lausanne-olympic-park-steps-from-the-lake.jpg",
-    title: "Olympic Museum Lausanne interactive",
-    alt: "The Olympic Park stairs in Lausanne, with the years and hosts of past Games engraved on the risers.",
-    photographer: "Sailko",
+    title: "The garden steps at the Olympic Museum in Lausanne",
+    alt: "People climbing the garden steps to the Olympic Museum in Lausanne between planted terraces.",
+    photographer: "Lydie Nesvadba / CIO via Switzerland Tourism",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Losanna,_museo_olimpico,_scale_con_edizioni_delle_olimpiadi.JPG",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://www.myswitzerland.com/en-ch/experiences/the-olympic-museum/",
+    licenseName:
+      "Partner image for editorial and touristic use / CIO / Lydie Nesvadba",
+    licenseUrl:
+      "https://www.myswitzerland.com/en-ch/experiences/the-olympic-museum/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "The Olympic Park stairs in Lausanne, with the years and hosts of past Games engraved on the risers. Resized for web.",
+        "People climbing the garden steps to the Olympic Museum in Lausanne between planted terraces. The approach from below shows how the steps lead into the museum grounds. The planting and any displays can change.",
     },
     depiction:
-      "The Olympic Park stairs in Lausanne, with the years and hosts of past Games engraved on the risers. Resized for web.",
+      "The approach from below shows how the steps lead into the museum grounds. The planting and any displays can change. Resized for web and cropped responsively.",
   },
   {
     guideId: "doha-sports-museum-activation-zone",
@@ -1433,24 +1438,27 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "spend-a-slow-morning-in-budapests-dandar-baths",
     src: "/images/guides/spend-a-slow-morning-in-budapests-dandar-baths.jpg",
-    title: "Dandár Bath",
-    alt: "An indoor pool at Budapest’s Dandár Baths in 1975, from the Ferencváros local history collection.",
-    photographer: "Ferencvárosi Helytörténeti Gyűjtemény / Fortepan",
-    sourceUrl: "https://fortepan.hu/en/photos/?id=17179",
-    licenseName: "CC BY-SA 3.0",
+    title: "Inside Dandár Thermal Bath",
+    alt: "Daylight falling through tall windows onto the indoor pool at Dandár Thermal Bath.",
+    photographer:
+      "Dandár Thermal Bath / Budapest Spas. Individual photographer not named",
+    sourceUrl:
+      "https://www.dandarfurdo.hu/en/galleries/photos-of-dandar-thermal-bath",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
     licenseUrl:
-      "https://commons.wikimedia.org/wiki/File:Dand%C3%A1r_u._5-7._Dand%C3%A1r_Gy%C3%B3gyf%C3%BCrd%C5%91._Fortepan_17179.jpg#Licensing",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+      "https://www.dandarfurdo.hu/en/galleries/photos-of-dandar-thermal-bath",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "An indoor pool at Budapest’s Dandár Baths in 1975, from the Ferencváros local history collection. Resized for web.",
+        "Daylight falling through tall windows onto the indoor pool at Dandár Thermal Bath. The bath’s own gallery shows the pool hall. Check the current bathing schedule for access to each pool.",
     },
     depiction:
-      "An indoor pool at Budapest’s Dandár Baths in 1975, from the Ferencváros local history collection. Resized for web.",
+      "The bath’s own gallery shows the pool hall. Check the current bathing schedule for access to each pool. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "make-an-evening-walk-between-kinosakis-public-baths",
@@ -1830,22 +1838,22 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "try-giving-tempo-to-a-recorded-viennese-orchestra",
     src: "/images/guides/try-giving-tempo-to-a-recorded-viennese-orchestra.jpg",
-    title: "Haus der Musik",
-    alt: "Musical instruments exhibited inside Vienna’s Haus der Musik. The photograph shows the museum setting.",
-    photographer: "Joseolgon",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Haus_der_Musik_(1).jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    title: "Virtual Conductor in Vienna",
+    alt: "A visitor raising a baton in front of a projected orchestra at Haus der Musik in Vienna.",
+    photographer: "Hanna Pribitzer / Haus der Musik",
+    sourceUrl: "https://www.hdm.at/museum/",
+    licenseName: "Haus der Musik editorial use with source credit",
+    licenseUrl: "https://www.hdm.at/presse/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "Musical instruments exhibited inside Vienna’s Haus der Musik. The photograph shows the museum setting. Resized for web.",
+        "A visitor raising a baton in front of a projected orchestra at Haus der Musik in Vienna. The Virtual Conductor installation shows the visitor’s position relative to the orchestra on screen. The repertoire can change.",
     },
     depiction:
-      "Musical instruments exhibited inside Vienna’s Haus der Musik. The photograph shows the museum setting. Resized for web.",
+      "The Virtual Conductor installation shows the visitor’s position relative to the orchestra on screen. The repertoire can change. Resized for web and cropped responsively.",
   },
 ];
