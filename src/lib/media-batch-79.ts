@@ -3827,25 +3827,26 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "ashanti-stamp-an-adinkra-print-at-ntonso",
-    title:
-      "A maker places a carved stamp onto a patterned cloth at Ntonso in the Ashanti Region",
     src: "/images/guides/ashanti-stamp-an-adinkra-print-at-ntonso.jpg",
-    alt: "A maker places a carved stamp onto a patterned cloth at Ntonso in the Ashanti Region.",
-    photographer: "ZSM",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Adinkra_printing.jpg",
-    licenseName: "CC BY 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    title: "Printing adinkra on blue cloth in Ntonso",
+    alt: "A hand presses an adinkra stamp into blue cloth beside a freshly printed black motif.",
+    photographer:
+      "Boakye Family Adinkra Workshop. Individual photographer not named",
+    sourceUrl: "https://boakyefamilyadinkraworkshop.com/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://boakyefamilyadinkraworkshop.com/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "Traditional adinkra printing photographed in the Ntonso craft village. This is a working process, not a photograph of the advertised visitor session. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "Traditional adinkra printing photographed in the Ntonso craft village. This is a working process, not a photograph of the advertised visitor session.",
+        "A hand presses an adinkra stamp into blue cloth beside a freshly printed black motif. The Ntonso workshop documents the printing technique. The image does not identify a particular visitor session.",
     },
+    depiction:
+      "The Ntonso workshop documents the printing technique. The image does not identify a particular visitor session. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "ashanti-follow-a-royal-object-through-manhyia",

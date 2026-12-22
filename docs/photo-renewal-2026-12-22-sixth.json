@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-22",
+  "replacements": [
+    {
+      "id": "ashanti-stamp-an-adinkra-print-at-ntonso",
+      "source": "https://boakyefamilyadinkraworkshop.com/",
+      "asset": "https://img1.wsimg.com/isteam/ip/f07da692-f0d1-4917-9d5f-a6b16c53b4fe/WhatsApp%20Image%202022-10-13%20at%201.33.46%20PM.jpeg",
+      "credit": "Boakye Family Adinkra Workshop. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://boakyefamilyadinkraworkshop.com/",
+      "reason": "The Ntonso workshop documents the printing technique. The image does not identify a particular visitor session."
+    },
+    {
+      "id": "try-a-herbal-foot-bath-in-seouls-medicine-market-district",
+      "source": "https://kmedi.ddm.go.kr/experience/experience1.php",
+      "asset": "https://kmedi.ddm.go.kr/images/experience(21).png",
+      "credit": "Seoul K-Medi Center. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://kmedi.ddm.go.kr/experience/experience1.php",
+      "reason": "The centre shows this terrace on its herbal foot bath page. The arrangement can change with the season."
+    },
+    {
+      "id": "noto-sicilia-almond-granita",
+      "source": "https://www.caffesicilia.it/wp-content/uploads/2026/02/granita_di_mandorla_caffe_sicilia_noto.jpg.jpg",
+      "asset": "https://www.caffesicilia.it/wp-content/uploads/2026/02/granita_di_mandorla_caffe_sicilia_noto.jpg.jpg",
+      "credit": "Caffè Sicilia. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.caffesicilia.it/wp-content/uploads/2026/02/granita_di_mandorla_caffe_sicilia_noto.jpg.jpg",
+      "reason": "The café identifies the dish as almond granita in its own archive. The photograph does not establish a particular almond cultivar."
+    },
+    {
+      "id": "barbados-public-road-tennis",
+      "source": "https://ich.unesco.org/en/files-2026-under-process-01395?call=slideshow&id=02295&include=slideshow_inc.php&mode=scroll&width=620",
+      "asset": "https://ich.unesco.org/img/photo/src/18632.jpg",
+      "credit": "Division of Culture, Barbados, 2023 / UNESCO",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://ich.unesco.org/en/files-2026-under-process-01395?call=slideshow&id=02295&include=slideshow_inc.php&mode=scroll&width=620",
+      "reason": "The Barbados Division of Culture documented play at the Garrison in 2023. This is a local game, not a scheduled visitor lesson."
+    }
+  ]
+}

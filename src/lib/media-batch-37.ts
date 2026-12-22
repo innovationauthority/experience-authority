@@ -8,7 +8,8 @@ export const mediaBatch37: readonly GuideMedia[] = [
     title: "Sejnane pottery at Sidi Mechreg",
     photographer: "Eco-Rand Sidi Mechreg. Individual photographer not named",
     sourceUrl: "https://ecorandsidimechreg.com/activites/atelier-de-poterie/",
-    licenseName: "Official source photograph. Reuse rights not independently cleared",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
     licenseUrl: "https://ecorandsidimechreg.com/activites/atelier-de-poterie/",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
@@ -27,9 +28,12 @@ export const mediaBatch37: readonly GuideMedia[] = [
     alt: "A Tongan artisan works dark pigment into a repeated pattern across a large sheet of ngatu barkcloth.",
     title: "Patterning ngatu in Tonga",
     photographer: "Tonga Tourism. Individual photographer not named",
-    sourceUrl: "https://www.tongatourism.travel/discover/people-and-culture/authentic-handicrafts",
-    licenseName: "Official destination photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.tongatourism.travel/discover/people-and-culture/authentic-handicrafts",
+    sourceUrl:
+      "https://www.tongatourism.travel/discover/people-and-culture/authentic-handicrafts",
+    licenseName:
+      "Official destination photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.tongatourism.travel/discover/people-and-culture/authentic-handicrafts",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
     visualReview: {
@@ -48,7 +52,8 @@ export const mediaBatch37: readonly GuideMedia[] = [
     title: "Velike Daire, home of the Sevdah Art House",
     photographer: "Sarajevo Navigator. Individual photographer not named",
     sourceUrl: "https://www.sarajevonavigator.ba/en/place/1269",
-    licenseName: "Official local visitor source photograph. Reuse rights not independently cleared",
+    licenseName:
+      "Official local visitor source photograph. Reuse rights not independently cleared",
     licenseUrl: "https://www.sarajevonavigator.ba/en/place/1269",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
@@ -68,7 +73,8 @@ export const mediaBatch37: readonly GuideMedia[] = [
     title: "The filigree workbench in Prizren",
     photographer: "Autostrada Biennale. Individual photographer not named",
     sourceUrl: "https://autostradabiennale.org/venues/filigree-workshop/",
-    licenseName: "Official venue photograph. Reuse rights not independently cleared",
+    licenseName:
+      "Official venue photograph. Reuse rights not independently cleared",
     licenseUrl: "https://autostradabiennale.org/venues/filigree-workshop/",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
@@ -87,9 +93,12 @@ export const mediaBatch37: readonly GuideMedia[] = [
     alt: "A long line of adults and children hold hands during a Faroese chain dance inside a warm timber hall.",
     title: "A public Faroese chain dance",
     photographer: "Visit Faroe Islands. Individual photographer not named",
-    sourceUrl: "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance-for-beginners",
-    licenseName: "Official destination photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance-for-beginners",
+    sourceUrl:
+      "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance-for-beginners",
+    licenseName:
+      "Official destination photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance-for-beginners",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
     visualReview: {
@@ -107,9 +116,12 @@ export const mediaBatch37: readonly GuideMedia[] = [
     alt: "Moutya dancers move around a fire at Cap Lazare after dark as drummers sit at the edge of the circle.",
     title: "Moutya at Cap Lazare",
     photographer: "Petit Futé. Individual photographer not named",
-    sourceUrl: "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
-    licenseName: "Third-party source photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
+    sourceUrl:
+      "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
+    licenseName:
+      "Third-party source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
     visualReview: {
@@ -124,22 +136,26 @@ export const mediaBatch37: readonly GuideMedia[] = [
   {
     guideId: "barbados-public-road-tennis",
     src: "/images/guides/barbados-road-tennis.jpg",
-    alt: "A road-tennis player lunges low beside the painted court line with a wooden racket in Barbados.",
-    title: "Road tennis in Barbados",
-    photographer: "Visit Barbados. Individual photographer not named",
-    sourceUrl: "https://www.visitbarbados.org/the-bajan-game-of-road-tennis",
-    licenseName: "Official destination photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.visitbarbados.org/the-bajan-game-of-road-tennis",
+    title: "Road tennis at the Garrison Historic Road Tennis Academy and Club",
+    alt: "A road tennis player reaches low for the ball as his opponent waits across the short wooden divider in Bridgetown.",
+    photographer: "Division of Culture, Barbados, 2023 / UNESCO",
+    sourceUrl:
+      "https://ich.unesco.org/en/files-2026-under-process-01395?call=slideshow&id=02295&include=slideshow_inc.php&mode=scroll&width=620",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://ich.unesco.org/en/files-2026-under-process-01395?call=slideshow&id=02295&include=slideshow_inc.php&mode=scroll&width=620",
     rightsBasis: "official_source",
-    rightsCheckedOn: "2026-09-19",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-09-19",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-19",
+      checkedOn: "2026-12-22",
       rationale:
-        "The low stance, wooden racket and painted surface make the locally rebuilt game legible in a single portrait-oriented frame with real energy.",
+        "A road tennis player reaches low for the ball as his opponent waits across the short wooden divider in Bridgetown. The Barbados Division of Culture documented play at the Garrison in 2023. This is a local game, not a scheduled visitor lesson.",
     },
     depiction:
-      "Road tennis in Barbados in a photograph published by Visit Barbados. It does not identify the player or court, provide a current lesson or tournament listing, grant visitor court access or prove an EA visit. Reuse rights have not been independently cleared.",
+      "The Barbados Division of Culture documented play at the Garrison in 2023. This is a local game, not a scheduled visitor lesson. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "nassau-educulture-junkanoo",
@@ -148,7 +164,8 @@ export const mediaBatch37: readonly GuideMedia[] = [
     title: "Junkanoo in Nassau",
     photographer: "Educulture Bahamas. Individual photographer not named",
     sourceUrl: "https://educulturebahamas.com/",
-    licenseName: "Provider source photograph. Reuse rights not independently cleared",
+    licenseName:
+      "Provider source photograph. Reuse rights not independently cleared",
     licenseUrl: "https://educulturebahamas.com/",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
@@ -168,7 +185,8 @@ export const mediaBatch37: readonly GuideMedia[] = [
     title: "Community workday at Heʻeia Fishpond",
     photographer: "Paepae o Heʻeia. Individual photographer not named",
     sourceUrl: "https://paepaeoheeia.org/volunteer/",
-    licenseName: "Organisation source photograph. Reuse rights not independently cleared",
+    licenseName:
+      "Organisation source photograph. Reuse rights not independently cleared",
     licenseUrl: "https://paepaeoheeia.org/volunteer/",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",
@@ -188,7 +206,8 @@ export const mediaBatch37: readonly GuideMedia[] = [
     title: "A winery harvest event in Moldova",
     photographer: "Vadim Shtirbu for Moldova Travel",
     sourceUrl: "https://moldova.travel/en/why-visit-moldova-in-2024/",
-    licenseName: "Official destination source photograph. Reuse rights not independently cleared",
+    licenseName:
+      "Official destination source photograph. Reuse rights not independently cleared",
     licenseUrl: "https://moldova.travel/en/why-visit-moldova-in-2024/",
     rightsBasis: "official_source",
     rightsCheckedOn: "2026-09-19",

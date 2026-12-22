@@ -1485,24 +1485,24 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "try-a-herbal-foot-bath-in-seouls-medicine-market-district",
     src: "/images/guides/try-a-herbal-foot-bath-in-seouls-medicine-market-district.jpg",
-    title: "Seoul K-Medi Center",
-    alt: "The Seoul K-Medi Center visitor experience space as photographed in 2018. The image does not prove that a particular foot-bath format is currently operating.",
-    photographer: "Hyunejoon",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Experience_space_for_visitors_in_Seoul_K-Medi_Center.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    title: "The herbal foot bath terrace at Seoul K-Medi Center",
+    alt: "Low seats and woven baskets line the wooden foot baths on the open terrace of Seoul K-Medi Center.",
+    photographer: "Seoul K-Medi Center. Individual photographer not named",
+    sourceUrl: "https://kmedi.ddm.go.kr/experience/experience1.php",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://kmedi.ddm.go.kr/experience/experience1.php",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "The Seoul K-Medi Center visitor experience space as photographed in 2018. The image does not prove that a particular foot-bath format is currently operating. Resized for web.",
+        "Low seats and woven baskets line the wooden foot baths on the open terrace of Seoul K-Medi Center. The centre shows this terrace on its herbal foot bath page. The arrangement can change with the season.",
     },
     depiction:
-      "The Seoul K-Medi Center visitor experience space as photographed in 2018. The image does not prove that a particular foot-bath format is currently operating. Resized for web.",
+      "The centre shows this terrace on its herbal foot bath page. The arrangement can change with the season. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "swim-beside-the-atlantic-at-sea-point-pavilion",

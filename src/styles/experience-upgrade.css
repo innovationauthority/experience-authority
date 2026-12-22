@@ -507,6 +507,11 @@
   text-underline-offset: 0.2em;
 }
 
+/* Keep both players in frame at opposite ends of the court. */
+.experience-page .prototype-detail-photo:has(.photo-barbados-public-road-tennis) {
+  aspect-ratio: var(--ea-photo-card);
+}
+
 /* The maker and the painted panel occupy opposite ends of this portrait. */
 .experience-page
   .prototype-detail-photo:has(.photo-buenos-aires-fileteado-introduction) {

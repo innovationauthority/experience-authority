@@ -46,23 +46,26 @@ export const mediaBatch57: readonly GuideMedia[] = [
   {
     guideId: "noto-sicilia-almond-granita",
     src: "/images/guides/noto-sicilia-almond-granita.jpg",
-    title: "Almond granita at Caffè Sicilia",
-    alt: "A white bowl of almond granita on a pale stone table in Caffè Sicilia's official photograph",
-    photographer: "Caffè Sicilia",
-    sourceUrl: "https://www.caffesicilia.it/",
+    title: "Almond granita at Caffè Sicilia in Noto",
+    alt: "Soft ridges of almond granita rise above the rim of a white bowl at Caffè Sicilia.",
+    photographer: "Caffè Sicilia. Individual photographer not named",
+    sourceUrl:
+      "https://www.caffesicilia.it/wp-content/uploads/2026/02/granita_di_mandorla_caffe_sicilia_noto.jpg.jpg",
     licenseName:
       "Official source photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.caffesicilia.it/",
+    licenseUrl:
+      "https://www.caffesicilia.it/wp-content/uploads/2026/02/granita_di_mandorla_caffe_sicilia_noto.jpg.jpg",
     rightsBasis: "official_source",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "The official almond-granita photograph corresponds to the exact menu item and shows its texture without unrelated café scenery. The bowl remains clear in both wide and compact crops.",
+        "Soft ridges of almond granita rise above the rim of a white bowl at Caffè Sicilia. The café identifies the dish as almond granita in its own archive. The photograph does not establish a particular almond cultivar.",
     },
     depiction:
-      "Official product photograph of almond granita. The source does not identify an individual photographer, and the image does not establish current ingredients or serving size. Reuse rights have not been independently cleared. Attribution is not permission. No EA attendance, partnership or future conditions are implied.",
+      "The café identifies the dish as almond granita in its own archive. The photograph does not establish a particular almond cultivar. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "seoul-hwiho-mother-of-pearl",

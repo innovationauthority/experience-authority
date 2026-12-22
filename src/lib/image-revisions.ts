@@ -328,7 +328,7 @@ export const imageRevisions: Record<string, string> = {
     "1270fb8f2283",
   "/images/guides/reunion-watch-niagara-appear-beyond-the-cane.jpg":
     "56051d97ae49",
-  "/images/guides/ashanti-stamp-an-adinkra-print-at-ntonso.jpg": "c88b17b969b2",
+  "/images/guides/ashanti-stamp-an-adinkra-print-at-ntonso.jpg": "84abafd048f9",
   "/images/guides/ashanti-follow-a-royal-object-through-manhyia.jpg":
     "81802cfcf4ce",
   "/images/guides/vorumaa-read-the-town-in-the-schoolhouse.jpg": "a58f0c4bdf92",
@@ -697,7 +697,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/vienna-porgy-bess-listening.jpg": "de5740ce94d5",
   "/images/guides/berlin-konnopke-currywurst.jpg": "92c67bc6607f",
   "/images/guides/london-manze-pie-mash.jpg": "de4e85e00362",
-  "/images/guides/noto-sicilia-almond-granita.jpg": "264d989620d7",
+  "/images/guides/noto-sicilia-almond-granita.jpg": "f5ed9a0e8d3c",
   "/images/guides/seoul-hwiho-mother-of-pearl.jpg": "b0f50860f582",
   "/images/guides/hoi-an-taboo-bamboo.jpg": "35004899d9f5",
   "/images/guides/ravenna-koko-mosaic.jpg": "574a85bea49e",
@@ -1040,7 +1040,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/prizren-filigree-workbench.jpg": "5c16dce48d38",
   "/images/guides/faroe-chain-dance.jpg": "edfac11c20d5",
   "/images/guides/seychelles-moutya-night.png": "35e71db8b8a9",
-  "/images/guides/barbados-road-tennis.jpg": "b20629359074",
+  "/images/guides/barbados-road-tennis.jpg": "25a88d27996d",
   "/images/guides/nassau-educulture-junkanoo.jpg": "7308b3dd137b",
   "/images/guides/heeia-fishpond-workday.jpg": "5e65d51bf12c",
   "/images/guides/moldova-grape-harvest.jpg": "02e25aee4aeb",
@@ -1307,7 +1307,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/trace-the-old-path-of-iron-at-carrie-blast-furnaces.jpg":
     "926c6994c5a1",
   "/images/guides/try-a-herbal-foot-bath-in-seouls-medicine-market-district.jpg":
-    "a5efcb8a3171",
+    "b27e0278fb53",
   "/images/guides/try-a-jamaican-patty-in-the-courtyard-at-devon-house.jpg":
     "3d8d17db5f7b",
   "/images/guides/try-blowing-glass-at-limmareds-working-glasshouse.jpg":
@@ -1337,7 +1337,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "69c08bc90fe8";
+export const imageEdition = "c7bd974e0b04";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

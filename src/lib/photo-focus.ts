@@ -12,7 +12,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/mclaren-vale-ride-the-line-between-two-towns.jpg": "50% 56%",
   "/images/guides/alboraya-follow-the-carraixet-out-of-the-fields.jpg":
     "54% 44%",
-  "/images/guides/ashanti-stamp-an-adinkra-print-at-ntonso.jpg": "44% 34%",
+  "/images/guides/ashanti-stamp-an-adinkra-print-at-ntonso.jpg": "44% 47%",
   "/images/guides/vorumaa-follow-the-town-to-the-tamula-bridge.jpg": "52% 48%",
   "/images/guides/bizerte-read-the-reeds-from-ichkeul-trail.jpg": "50% 48%",
   "/images/guides/kingston-break-through-the-crust-of-a-patty.jpg": "50% 50%",
@@ -67,7 +67,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/melbourne-qvm-counter.jpg": "52% 52%",
   "/images/guides/london-parliament-hill-pool.jpg": "25% 46%",
   "/images/guides/charleston-sweetgrass.png": "60% 5%",
-  "/images/guides/barbados-road-tennis.jpg": "38% 27%",
+  "/images/guides/barbados-road-tennis.jpg": "47% 65%",
   "/images/guides/heeia-fishpond-workday.jpg": "8% 30%",
   "/images/guides/rome-pasta-faini.jpg": "43% 55%",
   "/images/guides/istria-truffle-handler.jpg": "52% 39%",
@@ -111,4 +111,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/mexico-city-sona-listening.jpg": "50% 65%",
   "/images/guides/florence-leather.jpg": "50% 50%",
   "/images/guides/detva-fujara-museum.jpg": "48% 42%",
+  "/images/guides/try-a-herbal-foot-bath-in-seouls-medicine-market-district.jpg":
+    "63% 53%",
+  "/images/guides/noto-sicilia-almond-granita.jpg": "50% 50%",
 };
