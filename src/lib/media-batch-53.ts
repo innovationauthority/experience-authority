@@ -66,22 +66,25 @@ export const mediaBatch53: readonly GuideMedia[] = [
   {
     guideId: "tokyo-ozu-washi-sheet",
     src: "/images/guides/tokyo-ozu-washi-sheet.jpg",
-    title: "The paper shop is the beginning",
-    alt: "Ozu Washi's street-facing paper-shop entrance and traditional crest in Tokyo's Nihonbashi district.",
-    photographer: "江戸村のとくぞう",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Ozu_washi-2.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+    title: "Japanese washi papermaking at Ozu Washi",
+    alt: "Hands drawing a wooden papermaking frame through water at Ozu Washi in Tokyo.",
+    photographer:
+      "GO TOKYO / Tokyo Convention & Visitors Bureau. Individual photographer not named",
+    sourceUrl: "https://www.gotokyo.org/en/workshop/sd037/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://www.gotokyo.org/en/workshop/sd037/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "The openly licensed image identifies the correct paper business and entrance with a clear wide composition. It preserves the distinction between the place and an unobserved class rather than substituting another maker's studio.",
+        "Hands drawing a wooden papermaking frame through water at Ozu Washi in Tokyo. The photograph shows the wet stage of forming a sheet in the Ozu Washi workshop.",
     },
     depiction:
-      "Ozu Washi's exterior photographed in 2018. Location context only, not the studio, a workshop in progress or a current access survey. GO TOKYO's separately permission-controlled stock photographs were not used. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "The photograph shows the wet stage of forming a sheet in the Ozu Washi workshop. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "ubud-widya-batik-cap",

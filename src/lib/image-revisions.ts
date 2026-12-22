@@ -252,7 +252,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/parma-read-the-boxes-at-teatro-regio.jpg": "d36fe006a484",
   "/images/guides/girona-follow-light-into-a-moving-picture.jpg":
     "3bb1bba58cd5",
-  "/images/guides/girona-follow-water-through-the-hortes.jpg": "b4cb2d98d2bb",
+  "/images/guides/girona-follow-water-through-the-hortes.jpg": "c7a783330104",
   "/images/guides/sinj-follow-a-clay-pipe-back-to-grad.jpg": "63f7591e23b2",
   "/images/guides/sinj-see-the-cetina-plain-from-grad.jpg": "7502172ef7b0",
   "/images/guides/asuncion-fit-an-old-house-into-a-changing-city.jpg":
@@ -365,7 +365,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/kingston-walk-a-green-place-on-old-hope-road.jpg":
     "790f71aafcbc",
   "/images/guides/kingston-break-through-the-crust-of-a-patty.jpg":
-    "09e87acd8d15",
+    "747d12fa2ab3",
   "/images/guides/sao-tome-read-a-defence-from-the-museum-court.jpg":
     "3490cd47df2e",
   "/images/guides/sao-tome-follow-the-bay-from-the-public-marginal.jpg":
@@ -756,7 +756,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/siem-reap-khmer-pottery-wheel.jpg": "19fb8401fbc3",
   "/images/guides/mae-rim-poopoopaper-craft.jpg": "5a5e9a57e00d",
   "/images/guides/nantes-grand-elephant-ride.jpg": "38fe7a1088f7",
-  "/images/guides/rotterdam-watertaxi-crossing.jpg": "d1db38a2653f",
+  "/images/guides/rotterdam-watertaxi-crossing.jpg": "0d40fcbcab78",
   "/images/guides/singapore-henderson-waves-walk.jpg": "40ad3a5f0635",
   "/images/guides/athens-kotsanas-mechanisms.jpg": "cda159eea4e6",
   "/images/guides/zagreb-broken-relationships.jpg": "1a409c2a4505",
@@ -770,7 +770,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/madrid-san-gines-churros.jpg": "571027a53fb0",
   "/images/guides/montreal-schwartz-smoked-meat.jpg": "cf755ab42fe0",
   "/images/guides/bangkok-thipsamai-padthai.jpg": "ef2c0de3c101",
-  "/images/guides/tokyo-ozu-washi-sheet.jpg": "d319b5b02d9c",
+  "/images/guides/tokyo-ozu-washi-sheet.jpg": "b049fb2caf58",
   "/images/guides/ubud-widya-batik-cap.jpg": "dba7c7760802",
   "/images/guides/seoul-bukchon-small-loom.jpg": "8e677a60ba8a",
   "/images/guides/sydney-manly-ferry.jpg": "ef5028427660",
@@ -793,7 +793,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/kyoto-adachi-kumihimo.jpg": "ffdf779610dc",
   "/images/guides/bilbao-artxanda-funicular.jpg": "93ca383c9830",
   "/images/guides/hamburg-hadag-62.jpg": "d52533469d49",
-  "/images/guides/seoul-yeouinaru-cycling.jpg": "e8cbd8f1db6a",
+  "/images/guides/seoul-yeouinaru-cycling.jpg": "52340c9fe6e4",
   "/images/guides/franeker-eisinga-planetarium.jpg": "e56706c0c03d",
   "/images/guides/london-dennis-severs-silent.jpg": "f16e5b9291c0",
   "/images/guides/mexico-city-map-materials.jpg": "f0b5f65a4525",
@@ -1337,7 +1337,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "c94f706fdb5f";
+export const imageEdition = "474f9ff22709";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

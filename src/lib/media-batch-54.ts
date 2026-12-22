@@ -149,14 +149,13 @@ export const mediaBatch54: readonly GuideMedia[] = [
   {
     guideId: "rotterdam-watertaxi-crossing",
     src: "/images/guides/rotterdam-watertaxi-crossing.jpg",
-    title:
-      "Rotterdam - 3072 - 2024.01.07 - Watertaxi et navire de croisière dans le centre-ville © Anthony Levrot",
-    alt: "A black and yellow water taxi passes in front of the much larger bow of Ambience on Rotterdam’s Nieuwe Maas.",
-    photographer: "Anthony Levrot",
+    title: "Rotterdam Watertaxi (16)",
+    alt: "A yellow and black water taxi leaving a white wake against Rotterdam’s industrial waterfront.",
+    photographer: "S.J. de Waard",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Rotterdam_-_3072_-_2024.01.07_-_Watertaxi_et_navire_de_croisi%C3%A8re_dans_le_centre-ville_%C2%A9_Anthony_Levrot.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://commons.wikimedia.org/wiki/File:Rotterdam_Watertaxi_%2816%29.JPG",
+    licenseName: "CC BY 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
     rightsBasis: "documented_license",
     rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-10-21",
@@ -164,10 +163,10 @@ export const mediaBatch54: readonly GuideMedia[] = [
       outcome: "approved",
       checkedOn: "2026-12-22",
       rationale:
-        "A black and yellow water taxi passes in front of the much larger bow of Ambience on Rotterdam’s Nieuwe Maas. The scale of two vessels on the river in January 2024. The cruise ship is incidental to the crossing.",
+        "A yellow and black water taxi leaving a white wake against Rotterdam’s industrial waterfront. Photographed in 2010. The boat and dockside show the harbour setting. Check the current stop map for your crossing.",
     },
     depiction:
-      "The scale of two vessels on the river in January 2024. The cruise ship is incidental to the crossing. Resized for web and cropped responsively.",
+      "Photographed in 2010. The boat and dockside show the harbour setting. Check the current stop map for your crossing. Resized for web and cropped responsively.",
   },
   {
     guideId: "singapore-henderson-waves-walk",

@@ -427,7 +427,7 @@ export const mediaBatch79: GuideMedia[] = [
         "A white egret bends forward over a branch among the trees of the Orquidário in Santos. Anderson Bianchi photographed the bird inside the park. Sightings vary along the walk.",
     },
     depiction:
-      "Anderson Bianchi photographed the bird inside the park. Sightings vary along the walk. Resized for web and cropped responsively. Reuse rights have not been independently cleared.",
+      "Anderson Bianchi photographed the bird inside the park. Sightings vary along the walk. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "new-plymouth-read-the-rock-at-puke-ariki",
@@ -2824,26 +2824,27 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "girona-follow-water-through-the-hortes",
-    title:
-      "A railing marks the path beside a narrow stretch of water at the Hortes de Santa Eugènia",
     src: "/images/guides/girona-follow-water-through-the-hortes.jpg",
-    alt: "A railing marks the path beside a narrow stretch of water at the Hortes de Santa Eugènia.",
-    photographer: "klimmanet",
+    title: "Hortes de Santa Eugènia de Ter",
+    alt: "A narrow path between cultivated plots and bare trees in the Hortes de Santa Eugènia in Girona.",
+    photographer: "Martí Artalejo / Barcelona Film Commission",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Hortes_de_Santa_Eug%C3%A8nia._Inici_Carril_bici_Girona-Olot_-_panoramio_%283%29.jpg",
-    licenseName: "CC BY 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+      "https://www.bcncatfilmcommission.com/en/locations/hortes-de-santa-eugenia-de-ter",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.bcncatfilmcommission.com/en/locations/hortes-de-santa-eugenia-de-ter",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The actual wetland edge photographed at the start of the Girona to Olot greenway. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The actual wetland edge photographed at the start of the Girona to Olot greenway.",
+        "A narrow path between cultivated plots and bare trees in the Hortes de Santa Eugènia in Girona. This winter view shows the layout of the allotments. Follow the signed public route and leave the growing plots to their gardeners.",
     },
+    depiction:
+      "This winter view shows the layout of the allotments. Follow the signed public route and leave the growing plots to their gardeners. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "sinj-follow-a-clay-pipe-back-to-grad",
@@ -3321,7 +3322,7 @@ export const mediaBatch79: GuideMedia[] = [
         "Three cyclists crest a gentle rise between rows of vines on the Shiraz Trail. The regional association shows the vineyard section. The colour of the vines changes through the year.",
     },
     depiction:
-      "The regional association shows the vineyard section. The colour of the vines changes through the year. Resized for web and cropped responsively. Reuse rights have not been independently cleared.",
+      "The regional association shows the vineyard section. The colour of the vines changes through the year. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "port-willunga-trace-the-jetty-to-the-sea",
@@ -4255,25 +4256,26 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "kingston-break-through-the-crust-of-a-patty",
-    title: "A triangular curry goat patty from Devon House Bakery in Kingston",
     src: "/images/guides/kingston-break-through-the-crust-of-a-patty.jpg",
-    alt: "A triangular curry goat patty from Devon House Bakery in Kingston.",
-    photographer: "Xaymacan",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Curry_goat_patty_from_Devon_House%2C_Jamaica..jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    title: "Devon House Bakery patties",
+    alt: "Golden folded patties on a board with spring onions, peppers and garlic at Devon House Bakery.",
+    photographer:
+      "Devon House Bakery / Mother’s Food Group. Individual photographer not named",
+    sourceUrl: "https://mothersjm.com/devon-bakery-house/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://mothersjm.com/devon-bakery-house/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "A real Devon House curry goat patty. Fillings and availability vary. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "A real Devon House curry goat patty. Fillings and availability vary.",
+        "Golden folded patties on a board with spring onions, peppers and garlic at Devon House Bakery. The bakery’s product photograph shows the folded pastry. Fillings and availability vary at the counter.",
     },
+    depiction:
+      "The bakery’s product photograph shows the folded pastry. Fillings and availability vary at the counter. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "sao-tome-read-a-defence-from-the-museum-court",

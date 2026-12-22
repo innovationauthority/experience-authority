@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-22",
+  "replacements": [
+    {
+      "id": "girona-follow-water-through-the-hortes",
+      "source": "https://www.bcncatfilmcommission.com/en/locations/hortes-de-santa-eugenia-de-ter",
+      "asset": "https://www.bcncatfilmcommission.com/sites/default/files/s3/locations/M.Artalejo%20-%20Hortes%20Sta%20Eugenia%20%285%29.jpg",
+      "credit": "Martí Artalejo / Barcelona Film Commission",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "This winter view shows the layout of the allotments. Follow the signed public route and leave the growing plots to their gardeners."
+    },
+    {
+      "id": "kingston-break-through-the-crust-of-a-patty",
+      "source": "https://mothersjm.com/devon-bakery-house/",
+      "asset": "https://mothersjm.com/wp-content/uploads/2024/04/Pattie-Devon-House.jpg",
+      "credit": "Devon House Bakery / Mother’s Food Group. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The bakery’s product photograph shows the folded pastry. Fillings and availability vary at the counter."
+    },
+    {
+      "id": "rotterdam-watertaxi-crossing",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_Watertaxi_%2816%29.JPG",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/85/Rotterdam_Watertaxi_%2816%29.JPG",
+      "credit": "S.J. de Waard",
+      "licence": "CC BY 3.0",
+      "reason": "Photographed in 2010. The boat and dockside show the harbour setting. Check the current stop map for your crossing."
+    },
+    {
+      "id": "tokyo-ozu-washi-sheet",
+      "source": "https://www.gotokyo.org/en/workshop/sd037/",
+      "asset": "https://www.gotokyo.org/en/workshop/sd037/images/main.webp",
+      "credit": "GO TOKYO / Tokyo Convention & Visitors Bureau. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The photograph shows the wet stage of forming a sheet in the Ozu Washi workshop."
+    },
+    {
+      "id": "seoul-yeouinaru-cycling",
+      "source": "https://commons.wikimedia.org/wiki/File:Bicycles_along_Han_River_at_night_20240430191634.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Bicycles_along_Han_River_at_night_20240430191634.jpg",
+      "credit": "TurnOnTheNight",
+      "licence": "CC BY-SA 4.0",
+      "reason": "A view of cycling along the Han River in Seoul. The photograph does not identify the Yeouinaru rental stand or establish evening rental hours."
+    }
+  ]
+}

@@ -101,7 +101,7 @@ test("all eighteen new photographs have subject-specific review and honest right
   assert.equal(new Set(photos.map((m) => m.sourceUrl)).size, 18);
   assert.equal(
     photos.filter((m) => m.rightsBasis === "documented_license").length,
-    16,
+    15,
   );
   for (const g of guideBatch53) {
     const m = guideMediaFor(g.id)!;
@@ -123,7 +123,10 @@ test("all eighteen new photographs have subject-specific review and honest right
     guideMediaFor("seoul-bukchon-small-loom")!.depiction,
     /not a weaving lesson/,
   );
-  assert.match(guideMediaFor("tokyo-ozu-washi-sheet")!.depiction, /exterior/);
+  const washi = guideMediaFor("tokyo-ozu-washi-sheet")!;
+  assert.equal(washi.rightsBasis, "official_source");
+  assert.equal(washi.sourceUrl, "https://www.gotokyo.org/en/workshop/sd037/");
+  assert.match(washi.depiction, /forming a sheet in the Ozu Washi workshop/);
   assert.match(
     guideMediaFor("nairobi-museum-human-origins")!.depiction,
     /not the human-origins/,

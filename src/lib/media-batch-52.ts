@@ -171,10 +171,11 @@ export const mediaBatch52: readonly GuideMedia[] = [
   {
     guideId: "seoul-yeouinaru-cycling",
     src: "/images/guides/seoul-yeouinaru-cycling.jpg",
-    title: "Yeouido, Seoul",
-    alt: "Yeouido’s towers and the dome of the National Assembly reflect in the Han River in Seoul.",
-    photographer: "Brit in Seoul",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Yeouido,_Seoul.jpg",
+    title: "Bicycles along Han River at night 20240430191634",
+    alt: "Two bicycles beside the Han River with bridge lights reflected in the water at dusk.",
+    photographer: "TurnOnTheNight",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Bicycles_along_Han_River_at_night_20240430191634.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
@@ -184,10 +185,10 @@ export const mediaBatch52: readonly GuideMedia[] = [
       outcome: "approved",
       checkedOn: "2026-12-22",
       rationale:
-        "Yeouido’s towers and the dome of the National Assembly reflect in the Han River in Seoul. A January 2021 view across the water shows the skyline along the ride, independently of the bicycle hire point.",
+        "Two bicycles beside the Han River with bridge lights reflected in the water at dusk. A view of cycling along the Han River in Seoul. The photograph does not identify the Yeouinaru rental stand or establish evening rental hours.",
     },
     depiction:
-      "A January 2021 view across the water shows the skyline along the ride, independently of the bicycle hire point. Resized for web and cropped responsively.",
+      "A view of cycling along the Han River in Seoul. The photograph does not identify the Yeouinaru rental stand or establish evening rental hours. Resized for web and cropped responsively.",
   },
   {
     guideId: "franeker-eisinga-planetarium",

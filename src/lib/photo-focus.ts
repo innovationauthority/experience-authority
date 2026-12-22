@@ -15,7 +15,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/ashanti-stamp-an-adinkra-print-at-ntonso.jpg": "44% 34%",
   "/images/guides/vorumaa-follow-the-town-to-the-tamula-bridge.jpg": "52% 48%",
   "/images/guides/bizerte-read-the-reeds-from-ichkeul-trail.jpg": "50% 48%",
-  "/images/guides/kingston-break-through-the-crust-of-a-patty.jpg": "50% 40%",
+  "/images/guides/kingston-break-through-the-crust-of-a-patty.jpg": "50% 50%",
   "/images/guides/kopavogur-follow-the-karsnes-shore.jpg": "50% 28%",
   "/images/guides/kopavogur-read-an-island-in-rock.jpg": "35% 48%",
   "/images/guides/mindelo-read-the-port-in-the-museum-of-the-sea.jpg":
@@ -56,9 +56,9 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/edinburgh-dr-neils-garden.jpg": "48% 55%",
   "/images/guides/lisbon-cinemateca-screening.jpg": "78% 52%",
   "/images/guides/singapore-ya-kun-kaya.jpg": "48% 55%",
-  "/images/guides/rotterdam-watertaxi-crossing.jpg": "56% 64%",
-  "/images/guides/tokyo-ozu-washi-sheet.jpg": "28% 50%",
-  "/images/guides/seoul-yeouinaru-cycling.jpg": "52% 50%",
+  "/images/guides/rotterdam-watertaxi-crossing.jpg": "50% 53%",
+  "/images/guides/tokyo-ozu-washi-sheet.jpg": "48% 50%",
+  "/images/guides/seoul-yeouinaru-cycling.jpg": "85% 70%",
   "/images/guides/oslo-frank-znort-sunday.jpg": "52% 0%",
   "/images/guides/athens-greek-kitchen.jpg": "49% 2%",
   "/images/guides/valencia-turia-cycle.jpg": "58% 50%",
@@ -74,4 +74,5 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/istanbul-hurrem-hammam-interior.jpg": "50% 48%",
   "/images/guides/catch-a-first-inland-wave-outside-bristol.jpg": "48% 60%",
   "/images/guides/tampere-kauppahalli-warm-mustamakkara.jpg": "50% 82%",
+  "/images/guides/girona-follow-water-through-the-hortes.jpg": "51% 50%",
 };
