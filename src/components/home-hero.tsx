@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ViewTransition } from "react";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { homeCovers } from "@/lib/home-covers";
@@ -24,15 +25,24 @@ export function HomeHero({ item }: { item?: PublicExperience }) {
   const cover = homeCovers.find((row) => row.slug === item.slug);
   const title = cover?.title ?? item.title;
   const href = "/experiences/" + item.slug + "?from=%2F%23home-title";
+  const destination = ["/places", item.countrySlug, item.regionSlug]
+    .filter(Boolean)
+    .join("/");
   const card = toCardExperience(item);
   const time = cover?.time ?? card.planning?.time;
   return (
-    <section className="front-cover" aria-labelledby="home-title">
+    <section
+      className="front-cover"
+      data-subject={cover && "subject" in cover ? cover.subject : undefined}
+      aria-labelledby="home-title"
+    >
       <div className="front-copy">
         <div className="front-meta-row">
           <div className="front-kicker">
             <strong>{card.category}</strong>
-            <span>{cover?.place ?? item.place}</span>
+            <span>
+              <Link href={destination}>{cover?.place ?? item.place}</Link>
+            </span>
           </div>
           <ExperienceActions
             compact
@@ -62,15 +72,21 @@ export function HomeHero({ item }: { item?: PublicExperience }) {
           href={href}
           aria-label={`Explore ${item.title}`}
         >
-          <Image
-            src={imageSource(media.src)}
-            alt={media.alt}
-            fill
-            fetchPriority="high"
-            loading="eager"
-            sizes={homeCoverPhotoSizes(media.src)}
-            style={{ objectPosition: cover?.position ?? "center" }}
-          />
+          <ViewTransition
+            name={"ea-guide-photo-" + item.slug}
+            default="none"
+            share="ea-guide-photo"
+          >
+            <Image
+              src={imageSource(media.src)}
+              alt={media.alt}
+              fill
+              fetchPriority="high"
+              loading="eager"
+              sizes={homeCoverPhotoSizes(media.src)}
+              style={{ objectPosition: cover?.position ?? "center" }}
+            />
+          </ViewTransition>
         </Link>
         <ImageCredit media={media} />
       </figure>

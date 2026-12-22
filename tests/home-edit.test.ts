@@ -1,4 +1,5 @@
 import test from "node:test";
+import { browseInterests } from "../src/lib/catalog";
 import assert from "node:assert/strict";
 import { selectHomeHero, heroGuideRotations } from "../src/lib/home-curation";
 import { toCardExperience } from "../src/lib/catalog-projections";
@@ -9,6 +10,7 @@ import { guideMediaFor } from "../src/lib/media";
 import {
   homeEditSlugs,
   homeInterestCoverSlugs,
+  homeInterestPicks,
   selectHomeEdit,
   selectFrontPicks,
   selectHomeDay,
@@ -125,4 +127,18 @@ test("each cover opens with four different reader interests and avoids repeating
         .some((item) => reserved.has(item.countrySlug + "/" + item.regionSlug)),
     );
   }
+});
+
+test("each homepage interest starts with matching labels and a mix of countries", () => {
+  for (const interest of browseInterests) {
+    const row = homeInterestPicks(publicGuides, interest);
+    assert.equal(row.length, 9, interest.slug);
+    assert.equal(
+      new Set(row.slice(0, 3).map((item) => item.countrySlug)).size,
+      3,
+    );
+    for (const entry of row)
+      assert.equal(toCardExperience(entry).category, interest.name);
+  }
+  assert.deepEqual(homeInterestPicks([], browseInterests[0]), []);
 });

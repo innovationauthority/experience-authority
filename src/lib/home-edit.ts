@@ -5,7 +5,7 @@ import {
 } from "./catalog";
 import type { resolveCityChapters } from "./city-chapters";
 
-/** Photographs reviewed at card size on 5 November 2026. This is an
+/** Photographs chosen for clear subjects at card size. This is an
  * editorial cover pool, not a ranking or a claim that the guides are new. */
 export const homeEditSlugs = [
   "follow-the-landscape-through-a-menu-in-tokyo",
@@ -22,6 +22,30 @@ export const homeEditSlugs = [
 /** Additional reviewed covers keep the first category rows as considered as
  * the opening edit. Publication gates and normal interest matching still apply. */
 export const homeInterestCoverSlugs = [
+  "a-bowl-of-attention",
+  "echizen-forge-santoku-knife",
+  "linz-ars-deep-space",
+  "sharjah-rain-room-slow-walk",
+  "stay-for-the-session",
+  "read-the-veld-with-a-san-guide",
+  "copenhagen-tivoli-garden-play",
+  "matsuyama-dogo-onsen-honkan",
+  "sainte-suzanne-follow-reunion-vanilla",
+  "find-the-handmade-work-behind-the-screen-in-wellington",
+  "quebec-strom-riverside-baths",
+  "humlebaek-louisiana-sculpture-coast",
+  "hear-seoul-change-tempo-on-a-saturday",
+  "queenstown-luge-gravity-track",
+  "compare-buildings-on-foot-at-the-vitra-campus",
+  "wales-bounce-below",
+  "seoul-seongsu-vinyl-listening",
+  "fit-a-silver-thread-into-portos-filigree",
+  "follow-the-agave-into-the-still",
+  "kobarid-walk-into-the-limestone-room-at-kozjak",
+  "kopavogur-sky-lagoon",
+  "london-cafe-oto-open-ears",
+  "give-a-venetian-mask-a-face-of-your-own",
+  "read-hong-kong-island-from-a-ding-ding",
   "new-york-artechouse-twilight-zone",
   "kyoto-biovortex-athletics-forest",
   "naoshima-chichu-daylight",
@@ -36,6 +60,30 @@ export const homeInterestCoverSlugs = [
   "give-a-green-mill-jazz-set-your-attention",
   "melbourne-urbnsurf-beginner",
 ] as const;
+
+/** These short lists should read exactly as labelled. Explore retains the
+ * broader cross-interest matches (e.g. a tea tasting with a hands-on part). */
+export function homeInterestPicks(
+  pool: PublicExperience[],
+  interest: (typeof browseInterests)[number],
+) {
+  const featured: PublicExperience[] = [];
+  const countries = new Set<string>();
+  const rest: PublicExperience[] = [];
+  for (const item of pool) {
+    if (
+      browseInterests.find((option) => matchesInterest(item, option))?.slug !==
+      interest.slug
+    )
+      continue;
+    if (featured.length < 3 && !countries.has(item.countrySlug)) {
+      featured.push(item);
+      countries.add(item.countrySlug);
+    } else rest.push(item);
+    if (featured.length === 3 && rest.length >= 6) break;
+  }
+  return [...featured, ...rest].slice(0, 9);
+}
 
 function dayNumber(date: string) {
   const day = Math.floor(Date.parse(`${date}T00:00:00Z`) / 86400000);
@@ -134,7 +182,7 @@ export function selectFrontPicks(
 const dayEdits = [
   {
     slug: "quebec-city",
-    photoSlug: "quebec-city-cross-the-st-lawrence-to-levis",
+    photoSlug: "quebec-strom-riverside-baths",
     title: "A day in Québec, both sides of the river.",
     labels: ["Lower Town museum", "The ferry to Lévis", "Warm riverside baths"],
   },
@@ -146,7 +194,7 @@ const dayEdits = [
   },
   {
     slug: "miami",
-    photoSlug: "miami-vizcaya-stone-barge-from-the-terrace",
+    photoSlug: "let-light-change-the-room-in-miami",
     title: "A day in Miami, from stone to light.",
     labels: [
       "Vizcaya’s stone ship",
@@ -156,7 +204,7 @@ const dayEdits = [
   },
   {
     slug: "bologna",
-    photoSlug: "bologna-read-how-a-musical-instrument-was-made",
+    photoSlug: "read-a-bologna-lecture-room-carved-in-wood",
     title: "A day in Bologna, from carved wood to strings.",
     labels: [
       "The anatomical theatre",
@@ -178,7 +226,7 @@ const dayEdits = [
   },
   {
     slug: "matsuyama",
-    photoSlug: "matsuyama-castle-follow-the-gates",
+    photoSlug: "matsuyama-dogo-onsen-honkan",
     title: "A day in Matsuyama, from castle gates to hot water.",
     labels: ["Matsuyama Castle", "The Botchan train", "Dōgo Onsen"],
   },
@@ -219,7 +267,17 @@ function canFeatureDay(slug: string, date: string) {
       !(date >= "2026-12-30" && date <= "2027-01-03")
     );
   }
-  if (slug === "bologna") return weekday > 1;
+  if (slug === "bologna") {
+    return (
+      weekday > 1 &&
+      !["12-24", "12-25", "12-31", "01-01"].includes(date.slice(5))
+    );
+  }
+  if (slug === "antwerp") {
+    return (
+      weekday !== 1 && !["12-25", "01-01", "01-02"].includes(date.slice(5))
+    );
+  }
   return true;
 }
 

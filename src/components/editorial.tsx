@@ -12,7 +12,7 @@ export function ImageCredit({
   media,
   className,
 }: {
-  media: GuideMedia;
+  media: Pick<GuideMedia, "sourceUrl" | "photographer">;
   className?: string;
 }) {
   return (

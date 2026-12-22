@@ -24,6 +24,7 @@ import "@/styles/home-polish.css";
 import "@/styles/compass.css";
 import "@/styles/visit.css";
 import "@/styles/front-page.css";
+import "@/styles/interactions.css";
 import { Header, Footer } from "@/components/chrome";
 import { PassportProvider } from "@/components/passport-provider";
 import { demoMode, getExperiences } from "@/lib/data";

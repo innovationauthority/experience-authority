@@ -1,6 +1,7 @@
-import { Suspense } from "react";
+import { connection } from "next/server";
 import { fitsHour } from "@/lib/visit-time";
 import Link from "next/link";
+import { portraitDestinations, type CityCard } from "@/lib/city-photography";
 import { ArrowRight } from "lucide-react";
 import { ImageCredit, Photo } from "@/components/editorial";
 import {
@@ -12,11 +13,9 @@ import { HomeHero } from "@/components/home-hero";
 import { PassportReturn } from "@/components/passport-return";
 import {
   browseInterests as interests,
-  matchesInterest,
   type PublicExperience,
 } from "@/lib/catalog";
 import { toCardExperience } from "@/lib/catalog-projections";
-import { featuredChapterSlugs } from "@/lib/chapter-starting-points";
 import {
   curateHome,
   orderExperienceDirectory,
@@ -37,8 +36,9 @@ import {
   selectFrontPicks,
   selectHomeDay,
   homeInterestCoverSlugs,
+  homeInterestPicks,
 } from "@/lib/home-edit";
-import { pageMetadata, SITE_DESCRIPTION } from "@/lib/seo";
+import { isDiscoverable, pageMetadata, SITE_DESCRIPTION } from "@/lib/seo";
 
 export const metadata = {
   ...pageMetadata(
@@ -66,7 +66,9 @@ function frontCard(item: PublicExperience): FrontCard {
   };
 }
 
-export default function Home() {
+export default async function Home() {
+  // Render the day and the chosen interest in the same response, before hydration.
+  await connection();
   const experiences = getExperiences();
   const today = new Date().toISOString().slice(0, 10);
   const chapters = resolveCityChapters(experiences);
@@ -89,52 +91,43 @@ export default function Home() {
   if (lead) reserve(lead);
   companions.forEach(reserve);
 
-  const preferred: Record<string, string> = {
-    london: "ask-the-market-where-london-came-from",
-    kyoto: "build-a-pattern-in-colour",
-    singapore: "look-closer-at-a-mountain-of-plants-in-singapore",
-  };
+  const portraits = portraitDestinations(experiences.filter(isDiscoverable));
   const offset =
-    Math.floor(Date.parse(today) / 86400000) % featuredChapterSlugs.length;
-  const order = [
-    ...featuredChapterSlugs.slice(offset),
-    ...featuredChapterSlugs.slice(0, offset),
-  ];
-  const cityCards = [];
+    Math.floor(Date.parse(today) / 86400000) % Math.max(1, portraits.length);
+  const order = [...portraits.slice(offset), ...portraits.slice(0, offset)];
+  const cityCards: CityCard[] = [];
   const bySlug = new Map(experiences.map((item) => [item.slug, item]));
   const frontPlaces = new Set(
     [lead, ...companions, day?.photoItem, discovery?.item].flatMap((item) =>
       item ? [item.countrySlug + "/" + item.regionSlug] : [],
     ),
   );
-  const orderedChapters = [
-    ...order.flatMap((slug) => chapters.find((c) => c.slug === slug) ?? []),
-    ...chapters.filter((c) => !order.includes(c.slug)),
-  ];
-  for (const chapter of orderedChapters) {
+  function placeIsFree(chapter: CityCard["chapter"]) {
+    return chapter.regions.every(
+      (region) => !frontPlaces.has(chapter.country + "/" + region),
+    );
+  }
+  function addCity(card: CityCard) {
+    cityCards.push(card);
+    for (const region of card.chapter.regions)
+      frontPlaces.add(card.chapter.country + "/" + region);
+  }
+  for (const city of order) {
     if (cityCards.length === 4) break;
-    if (
-      chapter.regions.some((region) =>
-        frontPlaces.has(chapter.country + "/" + region),
-      )
-    )
-      continue;
-    const local = bySlug.get(preferred[chapter.slug]);
-    const choices = chapter.stops.map((stop) => stop.item);
-    if (
-      local &&
-      local.countrySlug === chapter.country &&
-      local.regionSlug &&
-      chapter.regions.includes(local.regionSlug)
-    )
-      choices.unshift(local);
-    const item = choices.find(free);
+    if (placeIsFree(city.chapter)) addCity(city);
+  }
+  for (const chapter of chapters) {
+    if (cityCards.length === 4) break;
+    if (!placeIsFree(chapter)) continue;
+    const item = chapter.stops.map((stop) => stop.item).find(free);
     const media = item && guideMediaFor(item.id);
     if (!item || !media) continue;
     reserve(item);
-    cityCards.push({ chapter, media });
-    for (const region of chapter.regions)
-      frontPlaces.add(chapter.country + "/" + region);
+    addCity({
+      chapter,
+      media,
+      count: chapterDestinationCount(chapter, experiences),
+    });
   }
 
   const edit = selectHomeEdit(experiences, today, [], used);
@@ -160,8 +153,8 @@ export default function Home() {
   const pool: PublicExperience[] = [];
   const seen = new Set<string>();
   for (const item of [
-    ...picks,
     ...extraCovers,
+    ...picks,
     ...orderExperienceDirectory(experiences, today),
   ]) {
     if (
@@ -189,22 +182,17 @@ export default function Home() {
       slug: interest.slug,
       name: interest.name,
       href: "/explore?interest=" + interest.slug,
-      items: pool
-        .filter((item) => matchesInterest(item, interest))
-        .slice(0, 9)
-        .map(card),
+      items: homeInterestPicks(pool, interest).map(card),
     })),
   ].filter((group) => group.items.length > 0);
 
   return (
     <div className="front-page front-width">
       <HomeHero item={lead} />
-      <Suspense>
-        <HomeBrowse
-          groups={groups}
-          shortVisits={experiences.some((item) => fitsHour(item.slug))}
-        />
-      </Suspense>
+      <HomeBrowse
+        groups={groups}
+        shortVisits={experiences.some((item) => fitsHour(item.slug))}
+      />
       {day && dayPhoto && (
         <section
           className="front-day front-section"
@@ -219,7 +207,7 @@ export default function Home() {
               <Photo
                 src={dayPhoto.src}
                 alt={dayPhoto.alt}
-                sizes="(max-width:740px) 94vw, 45vw"
+                sizes="(max-width:740px) 100vw, 54vw"
               />
             </Link>
             <ImageCredit media={dayPhoto} />
@@ -237,6 +225,7 @@ export default function Home() {
               {day.chapter.stops.map((stop, index) => (
                 <li key={stop.slug}>
                   <Link href={"/experiences/" + stop.slug}>
+                    <span aria-hidden="true">0{index + 1}</span>{" "}
                     {day.labels[index]}
                     <ArrowRight size={17} aria-hidden="true" />
                   </Link>
@@ -264,9 +253,8 @@ export default function Home() {
             </Link>
           </div>
           <div className="front-city-grid">
-            {cityCards.map(({ chapter, media }) => {
+            {cityCards.map(({ chapter, media, count }) => {
               const href = chapterHref(chapter).split("#")[0];
-              const count = chapterDestinationCount(chapter, experiences);
               return (
                 <article key={chapter.slug}>
                   <figure className="front-visual">
@@ -277,8 +265,9 @@ export default function Home() {
                     >
                       <Photo
                         src={media.src}
+                        position={media.position}
                         alt={media.alt}
-                        sizes="(max-width:740px) 45vw, 23vw"
+                        sizes="(max-width:980px) 45vw, 23vw"
                       />
                     </Link>
                     <ImageCredit media={media} />
@@ -369,7 +358,7 @@ export default function Home() {
                       <Photo
                         src={media.src}
                         alt={media.alt}
-                        sizes="(max-width:740px) 36vw, 31vw"
+                        sizes="(max-width:740px) 40vw, 31vw"
                       />
                     </Link>
                     <ImageCredit media={media} />

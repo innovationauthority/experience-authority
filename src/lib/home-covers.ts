@@ -98,6 +98,83 @@ export const homeCovers = [
     ],
   },
   {
+    slug: "copenhagen-tivoli-garden-play",
+    title: "When Tivoli lights up.",
+    place: "Copenhagen",
+    position: "50% 48%",
+    description:
+      "Walk the gardens just before dusk. As the lamps come on, watch the swings draw circles against the evening sky.",
+    time: "A few hours",
+    related: [
+      {
+        slug: "sacred-valley-read-the-rings-at-moray",
+        title: "Trace the rings of Moray",
+      },
+      {
+        slug: "bangkok-jay-fai-crab-omelette-wok",
+        title: "Watch Jay Fai turn a crab omelette",
+      },
+    ],
+  },
+  {
+    slug: "sainte-suzanne-follow-reunion-vanilla",
+    title: "The slow work of vanilla.",
+    place: "Réunion",
+    position: "50% 29%",
+    description:
+      "A green pod barely hints at the scent to come. At Grand Hazier, follow it from the vine to a fragrant, wrinkled bean.",
+    time: "About an hour",
+    related: [
+      {
+        slug: "read-hong-kong-island-from-a-ding-ding",
+        title: "Ride upstairs on a Hong Kong tram",
+      },
+      {
+        slug: "linz-ars-deep-space",
+        title: "Step inside a projection in Linz",
+      },
+    ],
+  },
+  {
+    slug: "sharjah-rain-room-slow-walk",
+    title: "A gap in the rain.",
+    place: "Sharjah",
+    position: "44% 50%",
+    description:
+      "Step slowly into Random International’s Rain Room. Listen to the downpour and watch a small patch of dry space move with you.",
+    time: "A short visit",
+    related: [
+      {
+        slug: "oaxaca-follow-naturally-dyed-thread-to-a-loom",
+        title: "Follow a dyed thread to a loom in Oaxaca",
+      },
+      {
+        slug: "a-bowl-of-attention",
+        title: "Watch a tea host work in Kyoto",
+      },
+    ],
+  },
+  {
+    slug: "london-cafe-oto-open-ears",
+    title: "One room in Dalston.",
+    subject: "left",
+    place: "London",
+    position: "0% 40%",
+    description:
+      "Pick a set at Cafe OTO by a musician you’ve never heard. Close your eyes and try to place the first unfamiliar sound.",
+    time: "One evening",
+    related: [
+      {
+        slug: "kobarid-walk-into-the-limestone-room-at-kozjak",
+        title: "Walk into a limestone chamber at Kozjak",
+      },
+      {
+        slug: "beppu-tuck-the-last-strip-into-a-flower-basket",
+        title: "Weave the last strip into a bamboo basket",
+      },
+    ],
+  },
+  {
     slug: "sacred-valley-read-the-rings-at-moray",
     title: "The rings of Moray.",
     place: "Sacred Valley, Peru",
@@ -107,12 +184,12 @@ export const homeCovers = [
     time: "About 1 hour on site",
     related: [
       {
-        slug: "read-hong-kong-island-from-a-ding-ding",
-        title: "Ride upstairs on a Hong Kong tram",
+        slug: "stoke-gladstone-try-the-potters-wheel",
+        title: "Try a potter’s wheel in Stoke-on-Trent",
       },
       {
-        slug: "bangkok-jay-fai-crab-omelette-wok",
-        title: "Watch for the turn of a crab omelette",
+        slug: "new-plymouth-look-through-te-rewa-rewa",
+        title: "Frame a mountain with a footbridge",
       },
     ],
   },
@@ -196,7 +273,7 @@ export const homeCovers = [
     slug: "a-bowl-of-attention",
     title: "A bowl of tea in Kyoto.",
     place: "Higashiyama",
-    position: "50% 40%",
+    position: "50% 31%",
     description:
       "Watch your host prepare matcha at the Flower Teahouse. Then take the whisk and see how a small change of pace alters the foam.",
     time: "45 minutes",
@@ -424,7 +501,7 @@ export const homeCovers = [
     slug: "follow-the-mung-bean-to-the-hot-pan",
     title: "Seoul at the hot pan",
     place: "Seoul",
-    position: "50% 50%",
+    position: "50% 21%",
     description:
       "Watch a mung bean pancake crisp at the edge before it comes off the pan. Eat it while that edge still breaks cleanly.",
     time: null,

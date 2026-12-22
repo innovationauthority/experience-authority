@@ -3,6 +3,7 @@ import { cityChoices } from "@/lib/city-choices";
 import { resolveCityEdits } from "@/lib/city-edits";
 import { CityEdits } from "@/components/city-edits";
 import Link from "next/link";
+import { cityPhotography } from "@/lib/city-photography";
 import { notFound } from "next/navigation";
 import {
   EmptyState,
@@ -105,9 +106,11 @@ export default async function Place({ params }: Props) {
     ? []
     : [...distinctChapterDestinations.values()]
         .flatMap((chapter) => {
-          const media = chapter.stops
-            .map(({ item }) => guideMediaFor(item.id))
-            .find(Boolean);
+          const media =
+            cityPhotography[chapter.slug] ??
+            chapter.stops
+              .map(({ item }) => guideMediaFor(item.id))
+              .find(Boolean);
           return media
             ? [
                 {
@@ -287,7 +290,8 @@ export default async function Place({ params }: Props) {
                       <Link href={href} aria-label={`Explore ${chapter.name}`}>
                         <Photo
                           src={media.src}
-                          alt=""
+                          position={cityPhotography[chapter.slug]?.position}
+                          alt={media.alt}
                           sizes="(max-width: 700px) 45vw, 33vw"
                         />
                       </Link>

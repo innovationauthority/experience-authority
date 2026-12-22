@@ -157,7 +157,7 @@ export default async function Experience({ params, searchParams }: Props) {
       : undefined;
   const homeHref =
     typeof from === "string" &&
-    /^(?:\/(?:\?interest=[a-z0-9-]+(?:&shown=(?:6|9))?|\?shown=(?:6|9))?#find-experiences|\/#home-title)$/.test(
+    /^(?:\/(?:\?interest=[a-z0-9-]+(?:&shown=(?:6|9))?|\?shown=(?:6|9))?#find-experiences(?:-[1-9])?|\/#home-title)$/.test(
       from,
     )
       ? from

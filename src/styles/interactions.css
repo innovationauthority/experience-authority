@@ -1,0 +1,216 @@
+/* A photograph, its title and its directional arrow describe one action.
+   Keep credits and save controls independent of that action. */
+:is(
+  .front-photo,
+  .daily-photo-link,
+  .journey-place-photo,
+  .card-photo-link,
+  .journal-card-photo,
+  .chapter-stop-photo,
+  .trip-guide-photo
+) {
+  overflow: hidden;
+}
+
+:is(
+  .front-photo,
+  .journal-card-photo,
+  .daily-photo-link,
+  .experience-card .card-photo-link,
+  .collection-card .card-photo-link,
+  .place-city-photo a:first-child,
+  .archive-card-image a:first-child,
+  .place-card-image a:first-child,
+  .journey-place-photo a:first-child
+):focus-visible {
+  outline: 2px solid white;
+  outline-offset: -5px;
+  box-shadow: inset 0 0 0 7px var(--ea-night);
+}
+.front-photo:focus-visible::before,
+.card-photo-link:focus-visible::before,
+.journal-card-photo:focus-visible::before {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border: 2px solid var(--ea-night);
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .front-interests button::after {
+    transition: transform var(--ea-motion-base) var(--ea-ease);
+  }
+  .front-results,
+  .front-nav[data-open="true"],
+  .front-search[data-open="true"] #front-search-panel {
+    animation: ea-route-arrive 155ms var(--ea-ease);
+  }
+  /* A short reveal on new choices only. Existing items never leave the screen. */
+  .front-picks .front-card .front-caption {
+    animation: ea-route-arrive 200ms var(--ea-ease);
+  }
+  .front-link,
+  .front-choice,
+  .image-source-badge,
+  .save-button,
+  .front-nav a,
+  .front-passport,
+  .text-link,
+  .journal-card-copy h2 a,
+  .front-day li a {
+    transition:
+      color 165ms ease,
+      background-color 165ms ease,
+      border-color 165ms ease;
+  }
+  :is(
+    .front-link,
+    .front-nav a,
+    .front-passport,
+    .front-interests button,
+    .front-day li a,
+    .journal-card-copy h2 a,
+    .text-link
+  ):active {
+    translate: 0 1px;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    :is(
+        .front-photo,
+        .card-photo-link,
+        .journal-card-photo,
+        .archive-card-image,
+        .daily-photo-link,
+        .place-card-image,
+        .place-city-photo,
+        .chapter-preview-photo,
+        .chapter-stop-photo,
+        .trip-guide-photo,
+        .journey-place-photo,
+        .destination-opening-photo
+      )
+      img {
+      transition:
+        transform 480ms var(--ea-ease),
+        filter 340ms ease-out;
+    }
+    .front-picks .front-photo img,
+    .journal-card:not(.journal-card-featured) .journal-card-photo img {
+      filter: saturate(0.86);
+    }
+    :is(
+        .front-cover,
+        .front-card,
+        .front-city-grid article,
+        .front-today,
+        .front-day,
+        .journal-card,
+        .experience-card,
+        .collection-card,
+        .archive-card,
+        .place-card,
+        .journey-place-card,
+        article:has(.place-city-photo)
+      ):has(
+        :is(h1, h2, h3) a:is(:hover, :focus-visible),
+        .archive-card-copy:is(:hover, :focus-visible),
+        .front-photo:is(:hover, :focus-visible),
+        .journal-card-photo:is(:hover, :focus-visible),
+        .card-photo-link:is(:hover, :focus-visible),
+        :is(
+            .place-card-image,
+            .place-city-photo,
+            .journey-place-photo,
+            .archive-card-image
+          )
+          a:first-child:is(:hover, :focus-visible)
+      )
+      img,
+    :is(
+        .daily-photo-link,
+        .chapter-preview-photo a:first-child,
+        .chapter-stop-photo a:first-child,
+        .trip-guide-photo a:first-child,
+        .destination-opening-photo a:first-child
+      ):is(:hover, :focus-visible)
+      img {
+      transform: scale(1.032);
+      filter: none;
+    }
+    :is(
+        .front-page article,
+        .front-today,
+        .front-day,
+        .experience-card,
+        .place-card,
+        .collection-card,
+        .journey-place-card,
+        .archive-card
+      ):has(
+        :is(
+          .front-photo,
+          .card-photo-link,
+          .place-city-photo a:first-child,
+          .place-card-image a:first-child,
+          .journey-place-photo a:first-child,
+          .archive-card-image a:first-child
+        ):is(:hover, :focus-visible)
+      )
+      :is(h2, h3) {
+      text-decoration: underline;
+      text-decoration-thickness: 1.5px;
+      text-decoration-color: var(--ea-vermilion);
+      text-underline-offset: 0.16em;
+    }
+    .journal-card:has(.journal-card-photo:is(:hover, :focus-visible)) h2 a {
+      color: var(--ea-accent-text);
+    }
+    .journal-card-copy h2 svg,
+    .card-content h3 svg,
+    .text-link svg {
+      transition: transform var(--ea-motion-base) var(--ea-ease);
+    }
+    .journal-card:has(:is(.journal-card-photo, h2 a):is(:hover, :focus-visible))
+      h2
+      svg {
+      transform: translate(2px, -2px);
+    }
+    .experience-card:has(:is(.card-photo-link, h3 a):is(:hover, :focus-visible))
+      h3
+      svg,
+    .text-link:is(:hover, :focus-visible) svg {
+      transform: translateX(3px);
+    }
+    .front-day li a:is(:hover, :focus-visible) {
+      background: var(--ea-paper);
+    }
+    .front-day li a:is(:hover, :focus-visible) span {
+      color: var(--ea-accent-text);
+    }
+    .front-choice:hover {
+      border-color: var(--ea-night);
+    }
+  }
+}
+
+/* Hybrid touch laptops must not depend on simulated hover either. */
+@media (any-pointer: coarse) {
+  .front-picks .front-photo img,
+  .journal-card:not(.journal-card-featured) .journal-card-photo img {
+    filter: none;
+  }
+}
+
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .experience-card:hover .card-image img,
+  .journal-card:hover .journal-card-media img,
+  .collection-card:hover .collection-image img,
+  .place-card-image:hover img,
+  .chapter-stops li:hover .chapter-stop-photo img,
+  .archive-card:hover .archive-card-image img,
+  .journal-article-photo-link:hover img {
+    transform: none;
+  }
+}

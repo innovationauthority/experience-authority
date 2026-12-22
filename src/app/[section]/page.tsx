@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { publisher } from "@/lib/publisher";
 import Link from "next/link";
+import { cityPortraits } from "@/lib/city-photography";
 import { PageIntro } from "@/components/editorial";
 import { DraftForm } from "@/components/draft-form";
 import { CorrectionForm } from "@/components/correction-form";
@@ -138,6 +139,26 @@ export default async function Page({ params, searchParams }: Props) {
           <article className="prose">
             <section>
               <h2>Photography.</h2>
+              <h3>City photographs.</h3>
+              <p>
+                These views introduce a city. Individual experiences have their
+                own photographs below.
+              </p>
+              <ul>
+                {Object.entries(cityPortraits).map(([city, photo]) => (
+                  <li id={"city-" + city} key={city}>
+                    <a href={photo.sourceUrl} target="_blank" rel="noreferrer">
+                      {photo.photographer} / Wikimedia Commons, {photo.title}
+                    </a>{" "}
+                    (
+                    <a href={photo.licenseUrl} target="_blank" rel="noreferrer">
+                      {photo.licenseName}
+                    </a>
+                    ). {photo.alt} Source and rights checked{" "}
+                    {photo.rightsCheckedOn}.
+                  </li>
+                ))}
+              </ul>
               <h3>Compass guides.</h3>
               <ul>
                 {publicGuideMedia.map((media) => (
@@ -382,7 +403,24 @@ export default async function Page({ params, searchParams }: Props) {
             <section key={s.title} id={`section-${index + 1}`}>
               <h2>{s.title}</h2>
               {s.paragraphs.map((p) => (
-                <p key={p}>{p.includes(publisher.editorialResponsibility) ? p.split(publisher.editorialResponsibility).map((part, i) => i === 0 ? part : <span key={i}><a href="https://sasaspasic.com/">{publisher.editorialResponsibility}</a>{part}</span>) : p}</p>
+                <p key={p}>
+                  {p.includes(publisher.editorialResponsibility)
+                    ? p
+                        .split(publisher.editorialResponsibility)
+                        .map((part, i) =>
+                          i === 0 ? (
+                            part
+                          ) : (
+                            <span key={i}>
+                              <a href="https://sasaspasic.com/">
+                                {publisher.editorialResponsibility}
+                              </a>
+                              {part}
+                            </span>
+                          ),
+                        )
+                    : p}
+                </p>
               ))}
             </section>
           ))}

@@ -1,16 +1,12 @@
 import Link from "next/link";
+import { portraitDestinations } from "@/lib/city-photography";
 import { ArrowUpRight } from "lucide-react";
 import { ImageCredit, PageIntro, Photo } from "@/components/editorial";
 import { guideMediaFor } from "@/lib/media";
 import { demoMode, getTerritories, getExperiences } from "@/lib/data";
-import { pageMetadata } from "@/lib/seo";
+import { isDiscoverable, pageMetadata } from "@/lib/seo";
 import { PlaceDirectory } from "@/components/place-directory";
-import {
-  chapterHref,
-  chapterDestinationCount,
-  resolveCityChapters,
-} from "@/lib/city-chapters";
-import { featuredChapterSlugs } from "@/lib/chapter-starting-points";
+import { chapterHref } from "@/lib/city-chapters";
 export const metadata = pageMetadata(
   "Places",
   "Find a way into experiences through their relationship to place and local knowledge.",
@@ -18,18 +14,7 @@ export const metadata = pageMetadata(
 );
 export default function Places() {
   const items = getExperiences();
-  const cities = featuredChapterSlugs.flatMap((slug) => {
-    const chapter = resolveCityChapters(items).find(
-      (entry) => entry.slug === slug,
-    );
-    const lead =
-      (slug === "kyoto" &&
-        chapter?.stops.find((stop) => stop.slug === "build-a-pattern-in-colour")
-          ?.item) ||
-      chapter?.stops[0]?.item;
-    const media = lead && guideMediaFor(lead.id);
-    return chapter && media ? [{ chapter, media }] : [];
-  });
+  const cities = portraitDestinations(items.filter(isDiscoverable));
   const familiarFirst = [
     "Japan",
     "Italy",
@@ -89,10 +74,10 @@ export default function Places() {
   });
   return (
     <div className="wrap page-section">
-      <PageIntro eyebrow="Closer to place" title="Somewhere becomes here.">
+      <PageIntro eyebrow="Destinations" title="Where would you like to go?">
         <p>
-          Start with the places in our current guides. Each is a specific way
-          in, not a claim to cover an entire country.
+          Search for a place or start with a city. Save the experiences you like
+          and put them together in your Passport.
         </p>
       </PageIntro>
       <PlaceDirectory
@@ -103,10 +88,9 @@ export default function Places() {
               className="place-city-starts"
               aria-labelledby="city-starts-title"
             >
-              <p className="eyebrow">Begin with a city</p>
-              <h2 id="city-starts-title">Enough to shape a stay.</h2>
+              <h2 id="city-starts-title">Start with a city</h2>
               <div className="place-city-grid">
-                {cities.map(({ chapter, media }) => (
+                {cities.map(({ chapter, media, count }) => (
                   <article key={chapter.slug}>
                     <div className="place-city-photo">
                       <Link
@@ -115,10 +99,13 @@ export default function Places() {
                       >
                         <Photo
                           src={media.src}
-                          alt=""
-                          sizes="(max-width: 700px) 100vw, 25vw"
+                          position={media.position}
+                          alt={media.alt}
+                          sizes="(max-width: 700px) 100vw, (max-width: 1000px) 50vw, 33vw"
                         />
                       </Link>
+                    </div>
+                    <div className="country-city-credit">
                       <ImageCredit media={media} />
                     </div>
                     <h3>
@@ -126,7 +113,7 @@ export default function Places() {
                         {chapter.name} ↗
                       </Link>
                     </h3>
-                    <p>{chapterDestinationCount(chapter, items)} experiences</p>
+                    <p>{count} experiences</p>
                   </article>
                 ))}
               </div>

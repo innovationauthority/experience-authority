@@ -43,6 +43,7 @@ export function GuideArt({
 export function Photo({
   src,
   alt,
+  position,
   priority = false,
   fetchPriority,
   className = "",
@@ -50,6 +51,7 @@ export function Photo({
 }: {
   src: string;
   alt: string;
+  position?: string;
   priority?: boolean;
   fetchPriority?: "high" | "low";
   className?: string;
@@ -64,6 +66,7 @@ export function Photo({
       fetchPriority={fetchPriority}
       loading={fetchPriority === "high" && !priority ? "eager" : undefined}
       sizes={sizes}
+      style={position ? { objectPosition: position } : undefined}
       className={`editorial-photo ${className}`}
     />
   );

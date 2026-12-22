@@ -14,7 +14,7 @@ export function guidePhotoSizes(src: string) {
 export function homeCoverPhotoSizes(src: string) {
   const size = (dimensions as Record<string, number[]>)[src];
   const ratio = size ? size[0] / size[1] : 1.5;
-  const mobile = Math.ceil(92 * Math.max(1, ratio / 1.44));
-  const desktop = Math.ceil(53 * Math.max(1, ratio / 1.5));
-  return `(max-width: 740px) ${mobile}vw, (max-width: 1040px) max(51vw, ${Math.ceil(410 * ratio)}px), min(${desktop}vw, ${Math.ceil(16 * desktop)}px)`;
+  const mobile = Math.ceil(100 * Math.max(1, ratio / 1.45));
+  const desktop = Math.ceil(65 * Math.max(1, ratio / 1.82));
+  return `(max-width: 740px) ${mobile}vw, (max-width: 1040px) max(61vw, ${Math.ceil(410 * ratio)}px), min(${desktop}vw, ${Math.ceil(17.15 * desktop)}px)`;
 }
