@@ -320,23 +320,24 @@ export const mediaBatch56: readonly GuideMedia[] = [
   {
     guideId: "lisbon-cinemateca-screening",
     src: "/images/guides/lisbon-cinemateca-screening.jpg",
-    title: "Cinemateca Portuguesa entrance",
-    alt: "The cinema entrance and pale historic facade at Cinemateca Portuguesa in Lisbon",
+    title: "CinematecaPortuguesa 07",
+    alt: "A film projector stands beside the patterned pavement in the entrance hall of Cinemateca Portuguesa in Lisbon.",
     photographer: "69joehawkins",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:CinematecaPortuguesa_05.JPG",
+      "https://commons.wikimedia.org/wiki/File:CinematecaPortuguesa_07.JPG",
     licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "The licensed exterior identifies the actual public screening venue. It avoids reusing interior imagery where the institution explicitly restricts visitor photography and requests permission for supplied images.",
+        "A film projector stands beside the patterned pavement in the entrance hall of Cinemateca Portuguesa in Lisbon. An entrance hall view from 2014. Displays and the programme change independently.",
     },
     depiction:
-      "The public exterior of Cinemateca Portuguesa. A screening programme and interior access must be checked separately. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "An entrance hall view from 2014. Displays and the programme change independently. Resized for web and cropped responsively.",
   },
   {
     guideId: "dublin-national-concert-hall-evening",

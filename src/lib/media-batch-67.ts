@@ -69,24 +69,24 @@ export const mediaBatch67: readonly GuideMedia[] = [
   {
     guideId: "teshima-art-museum-water",
     src: "/images/guides/teshima-art-museum-water.jpg",
-    title:
-      "The low concrete shell of Teshima Art Museum from outside, photographed in 2010.",
-    alt: "The low concrete shell of Teshima Art Museum from outside, photographed in 2010.",
-    photographer: "Koubusan",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Teshima_Art_Museum.jpg",
-    licenseName: "CC0 1.0",
-    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    title: "Teshima Art Museum 06",
+    alt: "A pale path curves towards the white concrete shell of Teshima Art Museum above the sea.",
+    photographer: "Kentaro Ohno",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Teshima_Art_Museum_06.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-04",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The frame was checked against the linked source for the exact place, subject or programme shown. The low concrete shell of Teshima Art Museum from outside, photographed in 2010.",
+        "A pale path curves towards the white concrete shell of Teshima Art Museum above the sea. An exterior view of the approach in 2013. Follow the museum’s rules for photography inside the artwork.",
     },
     depiction:
-      "The low concrete shell of Teshima Art Museum from outside, photographed in 2010. Resized for web display.",
+      "An exterior view of the approach in 2013. Follow the museum’s rules for photography inside the artwork. Resized for web and cropped responsively.",
   },
   {
     guideId: "new-york-artechouse-twilight-zone",

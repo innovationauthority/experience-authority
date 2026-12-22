@@ -11,6 +11,9 @@ import { ImageCredit } from "./editorial-ui";
 export function PhotoViewer({ media }: { media: GuideMedia }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
+  // Show the zoom control only once the page can handle the first tap.
+  const [ready, setReady] = useState(false);
+  useEffect(() => setReady(true), []);
   const [open, setOpen] = useState(false);
   const id = useId();
 
@@ -33,6 +36,7 @@ export function PhotoViewer({ media }: { media: GuideMedia }) {
         ref={trigger}
         type="button"
         className="photo-expand"
+        disabled={!ready}
         aria-label={`Enlarge photograph: ${media.alt}`}
         aria-haspopup="dialog"
         onClick={() => {

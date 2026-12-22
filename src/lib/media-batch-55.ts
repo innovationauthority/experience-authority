@@ -45,23 +45,24 @@ export const mediaBatch55: readonly GuideMedia[] = [
   {
     guideId: "singapore-ya-kun-kaya",
     src: "/images/guides/singapore-ya-kun-kaya.jpg",
-    title: "Kaya toast at Ya Kun in Singapore",
-    alt: "Crisp slices of kaya toast served on a red plate at a Ya Kun outlet in Singapore",
-    photographer: "Jacklee",
+    title: "Singaporean breakfast set (kaya toast, eggs, and kopi)",
+    alt: "Thick slices of kaya toast sit between glasses of kopi and bowls of soft eggs in Singapore.",
+    photographer: "Zheng Zhou",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Kaya_toast_from_Ya_Kun_Kaya_Toast,_Singapore_-_20160813.jpg",
+      "https://commons.wikimedia.org/wiki/File:Singaporean_breakfast_set_(kaya_toast,_eggs,_and_kopi).jpg",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "The licensed photograph identifies the exact food at the Singapore business. Attractive breakfast-set photographs from Indonesian and Malaysian branches were excluded.",
+        "Thick slices of kaya toast sit between glasses of kopi and bowls of soft eggs in Singapore. An example of the Singapore breakfast combination. The source does not identify an individual Ya Kun outlet.",
     },
     depiction:
-      "A past serving of the named toast, not today's portion, branch menu or an included breakfast set. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "An example of the Singapore breakfast combination. The source does not identify an individual Ya Kun outlet. Resized for web and cropped responsively.",
   },
   {
     guideId: "meissen-underglaze-painting",

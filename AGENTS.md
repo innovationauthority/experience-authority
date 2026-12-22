@@ -10,6 +10,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Photograph publication standard
 
-Every homepage photograph and thumbnail must fill its image area edge to edge. Use clean originals with no embedded frames, blank bands, or transparent edges. Look at the actual crops on mobile and desktop before publishing every new or replacement image.
+Every catalogue photograph, cover and thumbnail must fill its image area edge to edge. Use clean originals with no embedded frames, blank bands, or transparent edges. Look at the actual crops on mobile and desktop before publishing every new or replacement image.
 
-If an edge defect is visible, use a crop permitted by the licence or choose another photograph before publication. Keep the subject legible and preserve the photo credit and source link. When homepage photographs rotate, keep the current frame visible until the incoming photographs have loaded.
+If an edge defect is visible, use a crop permitted by the licence or choose another photograph before publication. Keep the subject legible and preserve the photo credit and source link. Use the shared ratios in src/styles/tokens.css for new surfaces. Cards use 3:2, small side thumbnails 1:1, guide covers 5:4 and wide editorial leads 16:9. Preserve the full photograph in the viewer. Keep art-directed homepage covers, split features and documented portrait exceptions intentional. Record subject positions by image path in src/lib/photo-focus.ts. Link the credit separately from the photograph, allow the full name to wrap and keep the source accessible on touch and keyboard.
+
+Run `EA_TEST_URL=http://127.0.0.1:3100 node scripts/photo-layout-audit.mjs` against the local production build to check image frames, credits and overflow at phone, tablet and desktop widths. This complements visual inspection.
+
+When homepage photographs rotate, keep the current frame visible until the incoming photographs have loaded.

@@ -367,46 +367,46 @@ export const mediaBatch68: readonly GuideMedia[] = [
   {
     guideId: "panama-city-metropolitan-park-cedro",
     src: "/images/guides/panama-city-metropolitan-park-cedro.jpg",
-    title: "Panama City seen through the canopy from the Cerro Cedro lookout.",
-    alt: "Panama City seen through the canopy from the Cerro Cedro lookout.",
-    photographer: "Parque Natural Metropolitano",
-    sourceUrl: "https://parquemetropolitano.org/miradores/",
-    licenseName: "Source photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://parquemetropolitano.org/miradores/",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-11-04",
+    title: "Panamá 20230320 113339",
+    alt: "Panama City’s towers rise above the canopy of the Metropolitan Natural Park.",
+    photographer: "Josefito123",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Panam%C3%A1_20230320_113339.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-04",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The frame depicts the documented subject or its named venue. Panama City seen through the canopy from the Cerro Cedro lookout.",
+        "Panama City’s towers rise above the canopy of the Metropolitan Natural Park. A city view from the park in March 2023. The source does not establish which individual lookout was used.",
     },
     depiction:
-      "Panama City seen through the canopy from the Cerro Cedro lookout. Resized for web display.",
+      "A city view from the park in March 2023. The source does not establish which individual lookout was used. Resized for web and cropped responsively.",
   },
   {
     guideId: "buenos-aires-costanera-sur-wetland",
     src: "/images/guides/buenos-aires-costanera-sur-wetland.jpg",
-    title:
-      "A wide walking trail through the Costanera Sur Ecological Reserve in Buenos Aires.",
-    alt: "A wide walking trail through the Costanera Sur Ecological Reserve in Buenos Aires.",
-    photographer: "Constanza Verón (WMAR)",
+    title: "Puerto Madero desde la Reserva Ecológica Sur 01",
+    alt: "Puerto Madero towers reflect in Laguna de los Coipos at the edge of Buenos Aires’ Costanera Sur reserve.",
+    photographer: "Roberto Fiadone",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Reserva_Ecol%C3%B3gica_Costanera_Sur_1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Puerto_Madero_desde_la_Reserva_Ecol%C3%B3gica_Sur_01.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-04",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The frame depicts the documented subject or its named venue. A wide walking trail through the Costanera Sur Ecological Reserve in Buenos Aires.",
+        "Puerto Madero towers reflect in Laguna de los Coipos at the edge of Buenos Aires’ Costanera Sur reserve. The skyline meets the wetland in this 2018 view. The reserve’s water levels vary.",
     },
     depiction:
-      "A wide walking trail through the Costanera Sur Ecological Reserve in Buenos Aires. Resized for web display.",
+      "The skyline meets the wetland in this 2018 view. The reserve’s water levels vary. Resized for web and cropped responsively.",
   },
   {
     guideId: "medellin-botanical-garden-orquideorama",
@@ -566,24 +566,24 @@ export const mediaBatch68: readonly GuideMedia[] = [
   {
     guideId: "minneapolis-mill-city-flour-tower",
     src: "/images/guides/minneapolis-mill-city-flour-tower.jpg",
-    title:
-      "Mill City Museum and the former mill buildings on the Mississippi riverfront.",
-    alt: "Mill City Museum and the former mill buildings on the Mississippi riverfront.",
-    photographer: "John Cross / Minnesota Historical Society",
-    sourceUrl: "https://www.mnhs.org/media/kits/millcity",
-    licenseName: "Source photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.mnhs.org/media/kits/millcity",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-11-04",
+    title: "Mill Ruins Park - Minneaoplis, MN - panoramio (28)",
+    alt: "Sunlight breaks through the ruined mill walls beside the Gold Medal Flour sign in Minneapolis.",
+    photographer: "Gabriel Vanslette",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Mill_Ruins_Park_-_Minneaoplis,_MN_-_panoramio_(28).jpg",
+    licenseName: "CC BY 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-04",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The frame depicts the documented subject or its named venue. Mill City Museum and the former mill buildings on the Mississippi riverfront.",
+        "Sunlight breaks through the ruined mill walls beside the Gold Medal Flour sign in Minneapolis. A view from the mill district shows the old masonry and grain elevators. The indoor Flour Tower ride is outside the frame.",
     },
     depiction:
-      "Mill City Museum and the former mill buildings on the Mississippi riverfront. Resized for web display.",
+      "A view from the mill district shows the old masonry and grain elevators. The indoor Flour Tower ride is outside the frame. Resized for web and cropped responsively.",
   },
   {
     guideId: "aarhus-godsbanen-open-ceramics-workshop",

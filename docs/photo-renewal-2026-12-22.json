@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-22",
+  "replacements": [
+    {
+      "id": "portland-rise-from-the-waterfront-in-a-tram",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_Tram_in_front_of_Mt._Hood.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Aerial_Tram_in_front_of_Mt._Hood.jpg",
+      "credit": "xflickrx",
+      "licence": "CC BY-SA 2.0",
+      "reason": "The mountain and the suspended cabin share the skyline. Visibility changes with the weather."
+    },
+    {
+      "id": "santos-notice-the-forest-beside-the-beach",
+      "source": "https://turismosantos.com.br/pt-br/content/orquidario",
+      "asset": "https://turismosantos.com.br/sites/default/files/files_turismosantos/2025-09/Garca-ANDERSON-BIANCHI_6959.jpg",
+      "credit": "Anderson Bianchi / Turismo Santos",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "Anderson Bianchi photographed the bird inside the park. Sightings vary along the walk."
+    },
+    {
+      "id": "sharjah-read-the-waterline-from-a-wasit-hide",
+      "source": "https://commons.wikimedia.org/wiki/File:Fulvous_Whistling_Ducks.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Fulvous_Whistling_Ducks.jpg",
+      "credit": "Alexandermcnabb",
+      "licence": "CC BY-SA 4.0",
+      "reason": "A close look at two birds recorded at the centre in 2017. Visitors watch from the public viewing areas."
+    },
+    {
+      "id": "brasilia-follow-the-cerrado-out-of-the-open",
+      "source": "https://commons.wikimedia.org/wiki/File:Flor_do_Cerrado_JBB.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Flor_do_Cerrado_JBB.jpg",
+      "credit": "Accf2312",
+      "licence": "CC BY-SA 4.0",
+      "reason": "A plant detail from near the garden’s picnic area. Flowering varies across the trails and seasons."
+    },
+    {
+      "id": "accra-read-a-courtyard-at-osu-castle",
+      "source": "https://commons.wikimedia.org/wiki/File:Fort_Christiansborg_Castle_9.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Fort_Christiansborg_Castle_9.jpg",
+      "credit": "Esthee2010",
+      "licence": "CC BY-SA 4.0",
+      "reason": "A courtyard view of the fort. Which rooms visitors enter depends on the guided route."
+    },
+    {
+      "id": "xochimilco-find-the-birds-at-the-reed-edge",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuemanco_patitos.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Cuemanco_patitos.jpg",
+      "credit": "Gatito bigotes",
+      "licence": "CC0 1.0",
+      "reason": "The birds are visible against their reed habitat. The waterline and species vary with the season."
+    },
+    {
+      "id": "biarritz-watch-the-coast-change-from-the-light",
+      "source": "https://commons.wikimedia.org/wiki/File:Biarritz-Pointe_Saint-Martin-2012_04_13.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/09/Biarritz-Pointe_Saint-Martin-2012_04_13.jpg",
+      "credit": "Daniel Villafruela",
+      "licence": "CC BY-SA 3.0",
+      "reason": "The rocks show the abrupt change at the headland. This view does not establish access to the lighthouse tower."
+    },
+    {
+      "id": "alboraya-follow-the-carraixet-out-of-the-fields",
+      "source": "https://commons.wikimedia.org/wiki/File:Ermita_del_Miracle_dels_Peixets_d%27Alboraia.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ermita_del_Miracle_dels_Peixets_d%27Alboraia.jpg",
+      "credit": "Joanbanjo",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The chapel marks the coastal end of the watercourse. Water levels change along the route."
+    },
+    {
+      "id": "vorumaa-follow-the-town-to-the-tamula-bridge",
+      "source": "https://commons.wikimedia.org/wiki/File:Tamula_j%C3%A4rv_2023_04_01.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Tamula_j%C3%A4rv_2023_04_01.jpg",
+      "credit": "Vaido Otsar",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The aerial photograph records high water in April 2023. It shows the relation of shore to town from above."
+    },
+    {
+      "id": "bizerte-read-the-reeds-from-ichkeul-trail",
+      "source": "https://commons.wikimedia.org/wiki/File:Fromme4.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Fromme4.jpg",
+      "credit": "Ahmed Krid",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The bands of water and plants show the wetland habitat. Access and water levels change seasonally."
+    },
+    {
+      "id": "kopavogur-read-an-island-in-rock",
+      "source": "https://commons.wikimedia.org/wiki/File:Fossvogur.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Fossvogur.jpg",
+      "credit": "Ahjartar",
+      "licence": "CC BY-SA 3.0",
+      "reason": "An outdoor example of the geology around Kópavogur, photographed away from the museum displays."
+    },
+    {
+      "id": "mindelo-read-the-port-in-the-museum-of-the-sea",
+      "source": "https://commons.wikimedia.org/wiki/File:Torre_de_Bel%C3%A9m_%28of_Mindelo%29.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Torre_de_Bel%C3%A9m_%28of_Mindelo%29.jpg",
+      "credit": "Mariom-foto",
+      "licence": "CC BY-SA 3.0",
+      "reason": "The Torre de Belém, home to the maritime museum, photographed in 2013. The frame shows the building from outside."
+    },
+    {
+      "id": "miami-calle-ocho-cafecito-and-cubano",
+      "source": "https://commons.wikimedia.org/wiki/File:Versailles_Restaurant_-_Calle_Ocho_Miami.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/01/Versailles_Restaurant_-_Calle_Ocho_Miami.jpg",
+      "credit": "Phillip Pessar",
+      "licence": "CC BY 2.0",
+      "reason": "A street view on colour film identifies the stop where the walk-up coffee window and dining room meet."
+    },
+    {
+      "id": "paddle-bilbaos-river-through-the-former-industrial-city",
+      "source": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Mercado_de_la_Ribera_10.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bilbao_-_Mercado_de_la_Ribera_10.jpg",
+      "credit": "Zarateman",
+      "licence": "CC0 1.0",
+      "reason": "The frame shows how the market faces the river. Actual paddle routes depend on the session."
+    },
+    {
+      "id": "watch-a-rotterdam-bus-become-a-boat-on-the-maas",
+      "source": "https://commons.wikimedia.org/wiki/File:Splashtours_I_(ship,_2009)_006.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Splashtours_I_%28ship%2C_2009%29_006.jpg",
+      "credit": "bertknot",
+      "licence": "CC BY-SA 2.0",
+      "reason": "Splashtours I photographed afloat in 2014. The vehicle and operating route can change."
+    },
+    {
+      "id": "walk-into-kaohsiungs-restored-chouchai-wetland",
+      "source": "https://commons.wikimedia.org/wiki/File:Lanius_cristatus_lucionensis_at_Zhouzai_Wetland_Park,_Kaohsiung_2020-02-27.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lanius_cristatus_lucionensis_at_Zhouzai_Wetland_Park%2C_Kaohsiung_2020-02-27.jpg",
+      "credit": "LiCheng Shih",
+      "licence": "CC BY 2.0",
+      "reason": "A bird photographed near the wetland education centre in February 2020. A particular sighting cannot be promised."
+    },
+    {
+      "id": "follow-a-memphis-soul-session-through-the-reconstruction-of-studio-a",
+      "source": "https://commons.wikimedia.org/wiki/File:Stax_Records,_Memphis,_TN,_US_(16).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Stax_Records%2C_Memphis%2C_TN%2C_US_%2816%29.jpg",
+      "credit": "Bubba73",
+      "licence": "CC BY-SA 3.0",
+      "reason": "This two-track recorder was photographed at Stax in 2022. The exhibit illustrates recording practice without identifying any particular session."
+    },
+    {
+      "id": "saint-nazaire-airbus-atlantic-fuselage",
+      "source": "https://commons.wikimedia.org/wiki/File:Airbus_Beluga_XL_n%C2%B0_F-WBXL.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/de/Airbus_Beluga_XL_n%C2%B0_F-WBXL.jpg",
+      "credit": "Nuiteux731",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The distinctive cargo aircraft places the factory in its transport network. The public tour does not guarantee a sighting."
+    },
+    {
+      "id": "lima-pantanos-de-villa-laguna-mayor",
+      "source": "https://commons.wikimedia.org/wiki/File:Aves_en_Pantanos.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Aves_en_Pantanos.jpg",
+      "credit": "Techylm",
+      "licence": "CC BY-SA 4.0",
+      "reason": "An early morning in the reserve in February 2019. The flock and the vantage point are specific to the photograph."
+    },
+    {
+      "id": "reykjavik-vesturbaejarlaug-neighbourhood-pool",
+      "source": "https://reykjavik.is/vesturbaejarlaug",
+      "asset": "https://reykjavik.is/sites/default/files/2025-10/vesturbaejarlaug.jpg",
+      "credit": "Róbert Reynisson / City of Reykjavík",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "An overhead view of the municipal pool in Reykjavík shows the layout of the water and deck. Check current pool access with the city."
+    },
+    {
+      "id": "panama-city-metropolitan-park-cedro",
+      "source": "https://commons.wikimedia.org/wiki/File:Panam%C3%A1_20230320_113339.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Panam%C3%A1_20230320_113339.jpg",
+      "credit": "Josefito123",
+      "licence": "CC BY-SA 4.0",
+      "reason": "A city view from the park in March 2023. The source does not establish which individual lookout was used."
+    },
+    {
+      "id": "buenos-aires-costanera-sur-wetland",
+      "source": "https://commons.wikimedia.org/wiki/File:Puerto_Madero_desde_la_Reserva_Ecol%C3%B3gica_Sur_01.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Puerto_Madero_desde_la_Reserva_Ecol%C3%B3gica_Sur_01.jpg",
+      "credit": "Roberto Fiadone",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The skyline meets the wetland in this 2018 view. The reserve’s water levels vary."
+    },
+    {
+      "id": "minneapolis-mill-city-flour-tower",
+      "source": "https://commons.wikimedia.org/wiki/File:Mill_Ruins_Park_-_Minneaoplis,_MN_-_panoramio_(28).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Mill_Ruins_Park_-_Minneaoplis%2C_MN_-_panoramio_%2828%29.jpg",
+      "credit": "Gabriel Vanslette",
+      "licence": "CC BY 3.0",
+      "reason": "A view from the mill district shows the old masonry and grain elevators. The indoor Flour Tower ride is outside the frame."
+    },
+    {
+      "id": "teshima-art-museum-water",
+      "source": "https://commons.wikimedia.org/wiki/File:Teshima_Art_Museum_06.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/00/Teshima_Art_Museum_06.jpg",
+      "credit": "Kentaro Ohno",
+      "licence": "CC BY 2.0",
+      "reason": "An exterior view of the approach in 2013. Follow the museum’s rules for photography inside the artwork."
+    },
+    {
+      "id": "singapore-bukit-timah-rail-corridor",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Bukit_Timah_Railway_Station,_Singapore.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/22/Old_Bukit_Timah_Railway_Station%2C_Singapore.jpg",
+      "credit": "Sgconlaw",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The preserved station and vehicle photographed in 2024 show the former railway along the walking route."
+    },
+    {
+      "id": "poitiers-futuroscope-motion-images",
+      "source": "https://commons.wikimedia.org/wiki/File:GyroTYEL.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a8/GyroTYEL.jpg",
+      "credit": "Yelles",
+      "licence": "CC BY-SA 3.0",
+      "reason": "A view from the GyroTour in 2009 shows the park’s architecture. The attraction programme has changed since then."
+    },
+    {
+      "id": "salford-rhs-bridgewater",
+      "source": "https://commons.wikimedia.org/wiki/File:Allium_bed_in_the_walled_garden_at_RHS_Bridgewater_-_geograph.org.uk_-_8320677.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/04/Allium_bed_in_the_walled_garden_at_RHS_Bridgewater_-_geograph.org.uk_-_8320677.jpg",
+      "credit": "Anthony Parkes",
+      "licence": "CC BY-SA 2.0",
+      "reason": "A flowering display in the walled garden in Salford. Planting and bloom times vary during the year."
+    },
+    {
+      "id": "medellin-arvi-cable",
+      "source": "https://commons.wikimedia.org/wiki/File:De_la_mano_modernidad_y_ecolog%C3%ADa.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/37/De_la_mano_modernidad_y_ecolog%C3%ADa.jpg",
+      "credit": "Betogoico58",
+      "licence": "CC BY-SA 3.0",
+      "reason": "The cabin above the forest was photographed in 2012. Weather and operating conditions vary."
+    },
+    {
+      "id": "budapest-zugliget-chairlift",
+      "source": "https://commons.wikimedia.org/wiki/File:Budapest_chairlift,_fall_2014_1.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Budapest_chairlift%2C_fall_2014_1.jpg",
+      "credit": "Trogain",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The slope and the suspended seats show the descent in October 2014. Check current operations before setting out."
+    },
+    {
+      "id": "oslo-hovedoya-ferry-walk",
+      "source": "https://commons.wikimedia.org/wiki/File:Hovedoya_strand.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hovedoya_strand.jpg",
+      "credit": "Kjetil Bjørnsrud",
+      "licence": "CC BY 2.5",
+      "reason": "An island shore in 2005. The frame illustrates the public walk and does not identify a ferry landing."
+    },
+    {
+      "id": "london-manze-pie-mash",
+      "source": "https://commons.wikimedia.org/wiki/File:Manze_Pie_%26_Mash%2C_Tower_Bridge_Road.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Manze_Pie_%26_Mash%2C_Tower_Bridge_Road.jpg",
+      "credit": "Simon",
+      "licence": "CC BY 2.0",
+      "reason": "The shop at number 87 photographed in December 2021. The evening light does not indicate current opening hours."
+    },
+    {
+      "id": "edinburgh-dr-neils-garden",
+      "source": "https://commons.wikimedia.org/wiki/File:Dr_Neil%27s_Garden_-_geograph.org.uk_-_7785869.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dr_Neil%27s_Garden_-_geograph.org.uk_-_7785869.jpg",
+      "credit": "Richard Webb",
+      "licence": "CC BY-SA 2.0",
+      "reason": "The planting photographed in May 2024 shows one moment in the garden’s annual cycle."
+    },
+    {
+      "id": "lisbon-cinemateca-screening",
+      "source": "https://commons.wikimedia.org/wiki/File:CinematecaPortuguesa_07.JPG",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f9/CinematecaPortuguesa_07.JPG",
+      "credit": "69joehawkins",
+      "licence": "CC BY-SA 3.0",
+      "reason": "An entrance hall view from 2014. Displays and the programme change independently."
+    },
+    {
+      "id": "singapore-ya-kun-kaya",
+      "source": "https://commons.wikimedia.org/wiki/File:Singaporean_breakfast_set_(kaya_toast,_eggs,_and_kopi).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/42/Singaporean_breakfast_set_%28kaya_toast%2C_eggs%2C_and_kopi%29.jpg",
+      "credit": "Zheng Zhou",
+      "licence": "CC BY-SA 4.0",
+      "reason": "An example of the Singapore breakfast combination. The source does not identify an individual Ya Kun outlet."
+    },
+    {
+      "id": "rotterdam-watertaxi-crossing",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_-_3072_-_2024.01.07_-_Watertaxi_et_navire_de_croisi%C3%A8re_dans_le_centre-ville_%C2%A9_Anthony_Levrot.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Rotterdam_-_3072_-_2024.01.07_-_Watertaxi_et_navire_de_croisi%C3%A8re_dans_le_centre-ville_%C2%A9_Anthony_Levrot.jpg",
+      "credit": "Anthony Levrot",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The scale of two vessels on the river in January 2024. The cruise ship is incidental to the crossing."
+    },
+    {
+      "id": "seoul-yeouinaru-cycling",
+      "source": "https://commons.wikimedia.org/wiki/File:Yeouido,_Seoul.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/71/Yeouido%2C_Seoul.jpg",
+      "credit": "Brit in Seoul",
+      "licence": "CC BY-SA 4.0",
+      "reason": "A January 2021 view across the water shows the skyline along the ride, independently of the bicycle hire point."
+    },
+    {
+      "id": "oslo-frank-znort-sunday",
+      "source": "https://commons.wikimedia.org/wiki/File:J%C3%B8rund_V%C3%A5landsmyr_Bl%C3%A5_2018_(233201).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/50/J%C3%B8rund_V%C3%A5landsmyr_Bl%C3%A5_2018_%28233201%29.jpg",
+      "credit": "Tore Sætre",
+      "licence": "CC BY-SA 4.0",
+      "reason": "Tore Sætre photographed this performance on 25 November 2018. It documents one Sunday and makes no promise about the next line-up."
+    },
+    {
+      "id": "berlin-tempelhofer-cycle",
+      "source": "https://commons.wikimedia.org/wiki/File:Runway_Tempelhofer_Feld_2024-05-05_01.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/96/Runway_Tempelhofer_Feld_2024-05-05_01.jpg",
+      "credit": "Leonhard Lenz",
+      "licence": "CC0 1.0",
+      "reason": "The runway surface and its markings show how much of the airfield remains in the park. Follow current cycling signs."
+    },
+    {
+      "id": "melbourne-qvm-foodie-tour",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_Market_Daily_Product_Hall_201708.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/10/Queen_Victoria_Market_Daily_Product_Hall_201708.jpg",
+      "credit": "Wpcpey",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The market hall in 2017 shows the setting for a food walk. Individual stalls and tastings may change."
+    },
+    {
+      "id": "istanbul-hurrem-hammam",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Ayasofya_Hurrem_Sultan_Hamami_14110057786.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bf/The_Ayasofya_Hurrem_Sultan_Hamami_14110057786.jpg",
+      "credit": "Navjot Singh",
+      "licence": "CC BY-SA 2.0",
+      "reason": "The entrance hall photographed in 2012 shows the architecture while protecting the privacy of bathers."
+    }
+  ]
+}

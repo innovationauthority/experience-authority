@@ -1,0 +1,102 @@
+import assert from "node:assert/strict";
+import { chromium } from "@playwright/test";
+
+// Run against a production build. Check rendered sizes, including late CSS overrides.
+const base = process.env.EA_TEST_URL || "http://127.0.0.1:3100";
+const browser = await chromium.launch({
+  executablePath: process.env.EA_CHROME_PATH || undefined,
+});
+try {
+  for (const width of [390, 768, 1440]) {
+    const page = await browser.newPage({
+      viewport: { width, height: 900 },
+      reducedMotion: "reduce",
+      hasTouch: width < 900,
+      isMobile: width < 600,
+    });
+    let count = 0;
+    for (const [path, selector, ratio = 1.5] of [
+      ["/", ".front-picks .front-card:first-child .front-photo"],
+      ["/", ".front-city-grid .front-photo", width <= 740 ? 1 : 1.5],
+      ["/explore", ".experience-card .card-image"],
+      ["/explore?view=list", ".list-view .card-image", width === 768 ? 1 : 1.5],
+      ["/places", ".place-city-photo"],
+      [
+        "/places/japan",
+        ".country-city-starts .place-city-photo",
+        width <= 700 ? 1 : 1.5,
+      ],
+      ["/fields", ".place-card-image"],
+      ["/today", ".archive-card-image"],
+      ["/collections", ".collection-image"],
+      [
+        "/journal",
+        ".journal-card:not(.journal-card-featured) .journal-card-media",
+      ],
+      ["/plan", ".journey-place-photo", width <= 700 ? 1 : 1.5],
+      ["/plan?chapter=miami", ".trip-proposal-choice .trip-guide-photo"],
+      [
+        "/experiences/portland-rise-from-the-waterfront-in-a-tram",
+        ".prototype-detail-photo",
+        1.25,
+      ],
+    ]) {
+      const url = new URL(path, base).href;
+      if (page.url() !== url) {
+        const response = await page.goto(url, {
+          waitUntil: "domcontentloaded",
+        });
+        assert.equal(response.status(), 200, url);
+      }
+      const frames = page.locator(selector + ":visible");
+      await frames.first().waitFor();
+      await page.evaluate(() => document.fonts.ready);
+      const issues = await frames.evaluateAll(async (nodes, expected) => {
+        const errors = [];
+        for (const frame of nodes) {
+          const image = frame.querySelector("img");
+          if (!image) {
+            errors.push("Missing photograph");
+            continue;
+          }
+          image.loading = "eager";
+          await image.decode();
+          const rect = frame.getBoundingClientRect();
+          const label = image.getAttribute("src");
+          if (
+            Math.abs(rect.width - rect.height * expected) > 1 ||
+            Math.abs(image.clientWidth - frame.clientWidth) > 1 ||
+            Math.abs(image.clientHeight - frame.clientHeight) > 1 ||
+            getComputedStyle(image).objectFit !== "cover"
+          )
+            errors.push(label + " crop");
+          const credit = (
+            frame.closest("article, figure") || frame
+          ).querySelector("a.image-source-badge");
+          if (
+            !credit ||
+            credit.target !== "_blank" ||
+            !credit.href.startsWith("https://") ||
+            !credit.innerText.startsWith("Image: ") ||
+            !credit.clientHeight ||
+            credit.scrollWidth > credit.clientWidth + 1
+          )
+            errors.push(label + " credit");
+        }
+        if (document.documentElement.scrollWidth > innerWidth)
+          errors.push("Horizontal overflow");
+        return errors;
+      }, ratio);
+      assert.deepEqual(
+        issues,
+        [],
+        [width, path, selector, ...issues].join(" "),
+      );
+      count += await frames.count();
+    }
+    console.log(width, count, "photo frames passed");
+    await page.close();
+  }
+} finally {
+  await browser.close();
+}

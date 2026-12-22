@@ -205,7 +205,7 @@ export default async function PlanPage({
                   <div className="journey-place-copy">
                     <p className="eyebrow">{item.country}</p>
                     <h3>
-                      <Link href={href}>{chapter?.name || name} ↗</Link>
+                      <Link href={href}>{chapter?.name || name}&nbsp;↗</Link>
                     </h3>
                   </div>
                 </article>

@@ -440,10 +440,6 @@ h3,
   background: var(--ea-line);
 }
 
-.experience-card .card-image {
-  aspect-ratio: 1.22;
-}
-
 .card-content h3 {
   font-size: 24px;
   font-weight: 700;
@@ -750,7 +746,9 @@ h3,
 
 .collection-detail-cover {
   position: relative;
-  min-height: 520px;
+  align-self: start;
+  width: 100%;
+  aspect-ratio: var(--ea-photo-feature);
   margin: 0;
   overflow: hidden;
   background: var(--ea-line);
@@ -1142,11 +1140,6 @@ h3,
     padding-bottom: 32px;
   }
 
-  .collection-detail-cover {
-    min-height: 0;
-    height: min(68vw, 520px);
-  }
-
   .experience-page .fact-panel {
     position: static;
   }
@@ -1341,11 +1334,6 @@ h3,
     font-size: clamp(49px, 14vw, 66px);
   }
 
-  .collection-detail-cover {
-    height: 78vw;
-    max-height: 430px;
-  }
-
   .collection-editorial-intro > p {
     font-size: 15px;
   }
@@ -1507,10 +1495,6 @@ h3,
 
   .home-destination-grid h3 {
     font-size: 34px;
-  }
-
-  .experience-card .card-image {
-    aspect-ratio: 1.32;
   }
 
   .card-content h3 {
@@ -2154,7 +2138,9 @@ h3,
 }
 .destination-opening-photo {
   position: relative;
-  min-height: 380px;
+  align-self: start;
+  width: 100%;
+  aspect-ratio: var(--ea-photo-card);
   margin: 0;
   overflow: hidden;
   background: var(--ea-night);
@@ -2200,7 +2186,7 @@ h3,
 .chapter-preview-photo,
 .place-city-photo {
   position: relative;
-  aspect-ratio: 1.5;
+  aspect-ratio: var(--ea-photo-card);
   overflow: hidden;
   background: var(--ea-night);
 }
@@ -2258,21 +2244,30 @@ h3,
 }
 .trip-proposal-choices {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: clamp(16px, 2vw, 24px);
 }
 .trip-proposal-choice {
-  display: grid;
-  grid-template-columns: minmax(130px, 0.7fr) minmax(0, 1fr);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.trip-proposal-choice .trip-guide-photo {
+  aspect-ratio: var(--ea-photo-card);
+  width: 100%;
 }
 .trip-guide-photo {
   position: relative;
-  min-height: 200px;
+  align-self: start;
+  width: 100%;
   background: var(--ea-night);
   overflow: hidden;
 }
 .trip-choice-body {
-  padding: 22px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 18px;
   min-width: 0;
 }
 .trip-choice-body :is(h3, h4) {
@@ -2292,7 +2287,8 @@ h3,
   align-items: flex-start;
   gap: 10px;
   font-size: 14px;
-  margin-top: 18px;
+  margin-top: auto;
+  padding-top: 12px;
   cursor: pointer;
   font-weight: 400;
 }
@@ -2333,8 +2329,8 @@ h3,
   text-align: left;
 }
 .trip-entry-photo {
-  height: 220px;
-  width: min(100%, 440px);
+  height: auto;
+  width: 100%;
   margin-bottom: 24px;
 }
 .trip-share-preview {
@@ -2367,18 +2363,9 @@ h3,
   .home-collections .collection-card:first-child {
     grid-row: auto;
   }
-  .trip-proposal-choices {
-    grid-template-columns: 1fr;
-  }
-  .trip-proposal-choice {
-    grid-template-columns: minmax(150px, 0.55fr) minmax(0, 1fr);
-  }
   .destination-opening {
     grid-template-columns: 1fr 1fr;
     gap: 28px;
-  }
-  .destination-opening-photo {
-    min-height: 340px;
   }
   .place-city-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2440,9 +2427,6 @@ h3,
   .destination-opening .page-intro-copy p {
     font-size: 16px;
   }
-  .destination-opening-photo {
-    min-height: 300px;
-  }
   .chapter-preview-heading {
     align-items: flex-start;
     flex-direction: column;
@@ -2457,12 +2441,6 @@ h3,
   }
   .trip-proposal-heading :is(h2, h3) {
     font-size: 27px;
-  }
-  .trip-proposal-choice {
-    grid-template-columns: 1fr;
-  }
-  .trip-proposal-choice .trip-guide-photo {
-    height: 220px;
   }
   .trip-entry {
     padding: 18px;

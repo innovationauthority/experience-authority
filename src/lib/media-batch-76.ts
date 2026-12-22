@@ -89,18 +89,28 @@ export const mediaBatch76: readonly GuideMedia[] = [
     depiction:
       "A lit photograph of part of Vigeland’s fresco. The chamber is substantially darker during a normal visit. Resized for web with responsive crops.",
   }),
-  photograph({
+  {
     guideId: "saint-nazaire-airbus-atlantic-fuselage",
-    title: "The Airbus industrial site at Saint-Nazaire Montoir",
-    alt: "The former control tower stands beside industrial buildings on the Montoir airfield.",
+    src: "/images/guides/saint-nazaire-airbus-atlantic-fuselage.jpg",
+    title: "Airbus Beluga XL n° F-WBXL",
+    alt: "An Airbus Beluga XL sits beside a hangar at Saint-Nazaire under a break in the clouds.",
     photographer: "Nuiteux731",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Ancienne_tour_de_contr%C3%B4le_de_l%27a%C3%A9roport_de_Saint-Nazaire_(site_Airbus_Industrie).jpg",
+      "https://commons.wikimedia.org/wiki/File:Airbus_Beluga_XL_n%C2%B0_F-WBXL.jpg",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-11-20",
+    visualReview: {
+      outcome: "approved",
+      checkedOn: "2026-12-22",
+      rationale:
+        "An Airbus Beluga XL sits beside a hangar at Saint-Nazaire under a break in the clouds. The distinctive cargo aircraft places the factory in its transport network. The public tour does not guarantee a sighting.",
+    },
     depiction:
-      "The Airbus site at Montoir seen from outside. Interior photography and the route are governed by the tour rules. Resized for web with responsive crops.",
-  }),
+      "The distinctive cargo aircraft places the factory in its transport network. The public tour does not guarantee a sighting. Resized for web and cropped responsively.",
+  },
   photograph({
     guideId: "muharraq-pearling-path-houses",
     title: "The Siyadi complex on Muharraq’s Pearling Path",
@@ -172,18 +182,27 @@ export const mediaBatch76: readonly GuideMedia[] = [
     depiction:
       "A takahē photographed on the island. This is a documented sighting rather than a promise of what the guided group will see. Resized for web with responsive crops.",
   }),
-  photograph({
+  {
     guideId: "lima-pantanos-de-villa-laguna-mayor",
-    title: "The view from a Pantanos de Villa lookout",
-    alt: "A stretch of open water lies between the reed beds of the Chorrillos wetland.",
-    photographer: "Immalittlepea2.0",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Laguna_de_los_Pantanos_de_Villa_desde_un_mirador.jpg",
+    src: "/images/guides/lima-pantanos-de-villa-laguna-mayor.jpg",
+    title: "Aves en Pantanos",
+    alt: "A flock rises over the crowded shallows of Pantanos de Villa in the early light in Lima.",
+    photographer: "Techylm",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Aves_en_Pantanos.jpg",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-11-20",
+    visualReview: {
+      outcome: "approved",
+      checkedOn: "2026-12-22",
+      rationale:
+        "A flock rises over the crowded shallows of Pantanos de Villa in the early light in Lima. An early morning in the reserve in February 2019. The flock and the vantage point are specific to the photograph.",
+    },
     depiction:
-      "View from a lookout at Pantanos de Villa. Resized for web with responsive crops.",
-  }),
+      "An early morning in the reserve in February 2019. The flock and the vantage point are specific to the photograph. Resized for web and cropped responsively.",
+  },
   photograph({
     guideId: "beppu-takegawara-hot-sand-bath",
     title: "Takegawara Onsen in Beppu",
@@ -196,19 +215,28 @@ export const mediaBatch76: readonly GuideMedia[] = [
     depiction:
       "The public bathhouse from outside, where visitors enter for ordinary and sand baths. Resized for web with responsive crops.",
   }),
-  photograph({
+  {
     guideId: "reykjavik-vesturbaejarlaug-neighbourhood-pool",
-    title: "Vesturbæjarlaug at Hofsvallagata",
-    alt: "The low municipal pool building and an Icelandic flag stand beyond the parking area.",
-    photographer: "Jabbi",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Ice_Vesturbaejarlaug_20-09-08.JPG",
-    licenseName: "Public domain",
-    licenseUrl:
-      "https://commons.wikimedia.org/wiki/File:Ice_Vesturbaejarlaug_20-09-08.JPG",
+    src: "/images/guides/reykjavik-vesturbaejarlaug-neighbourhood-pool.jpg",
+    title: "Vesturbæjarlaug",
+    alt: "From above, the blue lanes at Vesturbæjarlaug curve into a shallow section beside the smaller outdoor pools.",
+    photographer: "Róbert Reynisson / City of Reykjavík",
+    sourceUrl: "https://reykjavik.is/vesturbaejarlaug",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://reykjavik.is/vesturbaejarlaug",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-11-20",
+    visualReview: {
+      outcome: "approved",
+      checkedOn: "2026-12-22",
+      rationale:
+        "From above, the blue lanes at Vesturbæjarlaug curve into a shallow section beside the smaller outdoor pools. An overhead view of the municipal pool in Reykjavík shows the layout of the water and deck. Check current pool access with the city.",
+    },
     depiction:
-      "Historical exterior of the exact neighbourhood pool. The photograph shows the arrival side. Exposure adjusted and resized for web.",
-  }),
+      "An overhead view of the municipal pool in Reykjavík shows the layout of the water and deck. Check current pool access with the city. Resized for web and cropped responsively. Reuse rights have not been independently cleared.",
+  },
   photograph({
     guideId: "brussels-mim-listen-to-instruments",
     title: "Brass instruments at the Musical Instruments Museum in Brussels",

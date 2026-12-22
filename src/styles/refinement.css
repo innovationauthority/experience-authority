@@ -136,7 +136,7 @@
   align-items: center;
 }
 .home-journal-feature .place-card-image {
-  aspect-ratio: 1.6;
+  aspect-ratio: var(--ea-photo-card);
   margin: 0;
 }
 .home-journal-feature h2 {

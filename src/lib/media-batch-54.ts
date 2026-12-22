@@ -149,23 +149,25 @@ export const mediaBatch54: readonly GuideMedia[] = [
   {
     guideId: "rotterdam-watertaxi-crossing",
     src: "/images/guides/rotterdam-watertaxi-crossing.jpg",
-    title: "A Rotterdam Watertaxi on the river",
-    alt: "A yellow Rotterdam Watertaxi crosses the river in front of waterfront buildings and a landing",
-    photographer: "Sneeuwvlakte",
+    title:
+      "Rotterdam - 3072 - 2024.01.07 - Watertaxi et navire de croisière dans le centre-ville © Anthony Levrot",
+    alt: "A black and yellow water taxi passes in front of the much larger bow of Ambience on Rotterdam’s Nieuwe Maas.",
+    photographer: "Anthony Levrot",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Watertaxi_Rotterdam_(2025).jpg",
+      "https://commons.wikimedia.org/wiki/File:Rotterdam_-_3072_-_2024.01.07_-_Watertaxi_et_navire_de_croisi%C3%A8re_dans_le_centre-ville_%C2%A9_Anthony_Levrot.jpg",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "The actual yellow transport boat is visible within Rotterdam's river setting. It communicates the point-to-point journey more accurately than an empty pier or a dominant cruise ship.",
+        "A black and yellow water taxi passes in front of the much larger bow of Ambience on Rotterdam’s Nieuwe Maas. The scale of two vessels on the river in January 2024. The cruise ship is incidental to the crossing.",
     },
     depiction:
-      "A 2025 Watertaxi photograph. The wake is not a promise of speed, weather, vessel assignment or a specific route. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "The scale of two vessels on the river in January 2024. The cruise ship is incidental to the crossing. Resized for web and cropped responsively.",
   },
   {
     guideId: "singapore-henderson-waves-walk",

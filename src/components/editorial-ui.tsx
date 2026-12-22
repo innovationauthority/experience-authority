@@ -2,6 +2,7 @@ import Image from "next/image";
 import { ArrowUpRight, MoveUpRight } from "lucide-react";
 import { statusLabels, type PublicExperience } from "@/lib/catalog";
 import type { ImageCreditData } from "@/lib/catalog-projections";
+import { photoFocus } from "@/lib/photo-focus";
 import { imageSource } from "@/lib/image-revisions";
 import { imageCreditText } from "@/lib/image-credit";
 
@@ -43,7 +44,7 @@ export function GuideArt({
 export function Photo({
   src,
   alt,
-  position,
+  position = photoFocus[src],
   priority = false,
   fetchPriority,
   className = "",

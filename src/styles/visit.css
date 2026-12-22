@@ -126,7 +126,7 @@
 .partner-cover > div {
   position: relative;
   background: var(--ea-night);
-  aspect-ratio: 1.22;
+  aspect-ratio: var(--ea-photo-feature);
   overflow: hidden;
 }
 .partner-cover > div > a:first-child {
@@ -190,9 +190,6 @@
   }
   .partner-intro .text-link {
     margin-block: 6px 14px;
-  }
-  .partner-cover > div {
-    aspect-ratio: 1.38;
   }
   .guest-page .partner-cover > div {
     aspect-ratio: 2.5;

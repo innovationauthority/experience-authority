@@ -1,4 +1,9 @@
 :root {
+  /* Use the same window for the same editorial role on every surface. */
+  --ea-photo-card: 3 / 2;
+  --ea-photo-thumb: 1 / 1;
+  --ea-photo-feature: 5 / 4;
+  --ea-photo-wide: 16 / 9;
   --ea-vermilion: #ff4f1f;
   --ea-vermilion-hover: #ed4417;
   --ea-field-surface: #e9e5dc;

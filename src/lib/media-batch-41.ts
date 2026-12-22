@@ -26,16 +26,28 @@ const official = (
 });
 
 export const mediaBatch41: readonly GuideMedia[] = [
-  official(
-    "melbourne-qvm-foodie-tour",
-    "melbourne-qvm-counter",
-    "Across a Queen Victoria Market counter",
-    "A market trader leans behind a glass counter surrounded by bread, pastries and labelled jars at Queen Victoria Market.",
-    "Queen Victoria Market. Individual photographer not named",
-    "https://qvm.com.au/tours/",
-    "The real trader and dense counter make place and exchange legible. The clean 760-pixel source works at the bounded detail-column size without promotional overlays.",
-    "A market trader photograph published for the food tour. The stall, staff member and products are illustrative, not guaranteed tour stops or tastings.",
-  ),
+  {
+    guideId: "melbourne-qvm-foodie-tour",
+    src: "/images/guides/melbourne-qvm-counter.jpg",
+    title: "Queen Victoria Market Daily Product Hall 201708",
+    alt: "Counters and lights converge along a covered aisle at Queen Victoria Market in Melbourne.",
+    photographer: "Wpcpey",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Queen_Victoria_Market_Daily_Product_Hall_201708.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-09-24",
+    visualReview: {
+      outcome: "approved",
+      checkedOn: "2026-12-22",
+      rationale:
+        "Counters and lights converge along a covered aisle at Queen Victoria Market in Melbourne. The market hall in 2017 shows the setting for a food walk. Individual stalls and tastings may change.",
+    },
+    depiction:
+      "The market hall in 2017 shows the setting for a food walk. Individual stalls and tastings may change. Resized for web and cropped responsively.",
+  },
   official(
     "taipei-wangtea-lab",
     "taipei-wangtea-draft",

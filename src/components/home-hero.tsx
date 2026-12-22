@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ViewTransition } from "react";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import { photoFocus } from "@/lib/photo-focus";
 import { homeCovers } from "@/lib/home-covers";
 import { guideMediaFor } from "@/lib/media";
 import { imageSource } from "@/lib/image-revisions";
@@ -84,7 +85,10 @@ export function HomeHero({ item }: { item?: PublicExperience }) {
               fetchPriority="high"
               loading="eager"
               sizes={homeCoverPhotoSizes(media.src)}
-              style={{ objectPosition: cover?.position ?? "center" }}
+              style={{
+                objectPosition:
+                  cover?.position ?? photoFocus[media.src] ?? "center",
+              }}
             />
           </ViewTransition>
         </Link>

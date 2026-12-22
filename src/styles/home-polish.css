@@ -83,7 +83,7 @@ html:has(.analytics-consent) {
 }
 
 .shared-stop-photo > a:first-child {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: var(--ea-photo-thumb);
   display: block;
   position: relative;
   overflow: hidden;

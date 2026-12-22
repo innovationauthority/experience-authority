@@ -232,19 +232,7 @@
   min-width: 0;
 }
 .experience-card .card-image {
-  aspect-ratio: 3 / 2;
-}
-.experience-card .card-image .image-source-badge {
-  right: 0;
-  bottom: 0;
-  max-width: min(94%, 330px);
-  background: var(--ea-night);
-  font-size: 11px;
-  white-space: normal;
-}
-.experience-card .card-image .image-source-badge > span:first-child {
-  white-space: normal;
-  overflow: visible;
+  aspect-ratio: var(--ea-photo-card);
 }
 .experience-card .card-content {
   display: flex;
@@ -340,12 +328,6 @@
   }
   .compass-results-frame .experience-grid {
     gap: 20px;
-  }
-  .compass-results-frame .list-view .card-image {
-    aspect-ratio: 1;
-  }
-  .compass-results-frame .list-view .card-image .image-source-badge {
-    font-size: 10px;
   }
 }
 .compass-title h1,

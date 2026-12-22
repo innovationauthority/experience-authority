@@ -31,11 +31,6 @@ body {
   font-family: var(--ea-font-sans);
   font-size: 20px;
 }
-.image-source-badge > span:first-child {
-  white-space: normal;
-  overflow: visible;
-  text-overflow: clip;
-}
 .finder-starting-directions {
   display: flex;
   flex-wrap: wrap;
@@ -111,7 +106,8 @@ body {
 }
 .journey-place-photo {
   position: relative;
-  aspect-ratio: 1.2;
+  overflow: hidden;
+  aspect-ratio: var(--ea-photo-card);
 }
 .journey-place-photo > a:first-child {
   position: absolute;
@@ -261,15 +257,20 @@ body {
     align-items: center;
   }
   .journey-place-photo {
-    aspect-ratio: 1;
+    aspect-ratio: var(--ea-photo-thumb);
   }
   .journey-place-photo .image-source-badge {
     max-width: calc(100% - 12px);
     right: 6px;
     bottom: 6px;
   }
+  .journey-place-copy {
+    padding: 12px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
   .journey-place-copy h3 {
-    font-size: 27px;
+    font-size: clamp(18px, 5.2vw, 27px);
   }
   .journey-steps {
     grid-template-columns: 1fr;
@@ -322,9 +323,26 @@ body {
   gap: 0;
   padding-bottom: 0;
 }
+@media (min-width: 601px) {
+  .list-view .experience-card {
+    padding: 14px 0 14px 14px;
+  }
+  .list-view .experience-card .card-content {
+    padding-block: 4px;
+    justify-content: center;
+  }
+}
 .list-view .experience-card .card-image {
-  height: 100%;
-  min-height: 220px;
+  align-self: center;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: var(--ea-photo-card);
+}
+@media (min-width: 601px) and (max-width: 980px) {
+  .list-view .experience-card .card-image {
+    aspect-ratio: var(--ea-photo-thumb);
+  }
 }
 .surprise-card .experience-card {
   border: 1px solid color-mix(in srgb, var(--ea-ink) 20%, var(--ea-paper));
@@ -335,11 +353,6 @@ body {
   }
   .list-view .experience-card {
     grid-template-columns: minmax(0, 1fr);
-  }
-  .list-view .experience-card .card-image {
-    height: auto;
-    min-height: 0;
-    aspect-ratio: 1.65;
   }
   .list-view .experience-card .card-meta {
     display: flex;

@@ -95,24 +95,24 @@ export const mediaBatch64: readonly GuideMedia[] = [
     guideId: "salford-rhs-bridgewater",
     src: "/images/guides/salford-rhs-bridgewater.jpg",
     title:
-      "Pond and planting in the Chinese Streamside Garden at RHS Bridgewater.",
-    alt: "Pond and planting in the Chinese Streamside Garden at RHS Bridgewater.",
-    photographer: "Michael Garlick",
+      "Allium bed in the walled garden at RHS Bridgewater - geograph.org.uk - 8320677",
+    alt: "Purple alliums fill a long bed beside the brick wall of the Walled Garden at RHS Bridgewater.",
+    photographer: "Anthony Parkes",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:RHS_Bridgewater,_The_Chinese_Streamside_Garden_-_geograph.org.uk_-_7018312.jpg",
+      "https://commons.wikimedia.org/wiki/File:Allium_bed_in_the_walled_garden_at_RHS_Bridgewater_-_geograph.org.uk_-_8320677.jpg",
     licenseName: "CC BY-SA 2.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-03",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-03",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-03",
+      checkedOn: "2026-12-22",
       rationale:
-        "Original preview checked. The subject is distinct and recognisable in a landscape frame.",
+        "Purple alliums fill a long bed beside the brick wall of the Walled Garden at RHS Bridgewater. A flowering display in the walled garden in Salford. Planting and bloom times vary during the year.",
     },
     depiction:
-      "Pond and planting in the Chinese Streamside Garden at RHS Bridgewater. Resized for web display under the source licence.",
+      "A flowering display in the walled garden in Salford. Planting and bloom times vary during the year. Resized for web and cropped responsively.",
   },
   {
     guideId: "copenhagen-tivoli-garden-play",

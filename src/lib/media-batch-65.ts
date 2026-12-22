@@ -273,24 +273,23 @@ export const mediaBatch65: readonly GuideMedia[] = [
   {
     guideId: "poitiers-futuroscope-motion-images",
     src: "/images/guides/poitiers-futuroscope-motion-images.jpg",
-    title:
-      "The Kinémax pavilion and surrounding Futuroscope park, photographed in 2011.",
-    alt: "The Kinémax pavilion and surrounding Futuroscope park, photographed in 2011.",
-    photographer: "World3000",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Kinemax.JPG",
+    title: "GyroTYEL",
+    alt: "Autumn trees surround the angular mirrored pavilions of Futuroscope near Poitiers.",
+    photographer: "Yelles",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:GyroTYEL.jpg",
     licenseName: "CC BY-SA 3.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-03",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-03",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-03",
+      checkedOn: "2026-12-22",
       rationale:
-        "Licensed archival park photograph. Describes the setting, with no claim that photographed programming is current.",
+        "Autumn trees surround the angular mirrored pavilions of Futuroscope near Poitiers. A view from the GyroTour in 2009 shows the park’s architecture. The attraction programme has changed since then.",
     },
     depiction:
-      "The Kinémax pavilion and surrounding Futuroscope park, photographed in 2011. Resized and recompressed. The source licence and attribution remain attached.",
+      "A view from the GyroTour in 2009 shows the park’s architecture. The attraction programme has changed since then. Resized for web and cropped responsively.",
   },
   {
     guideId: "queenstown-luge-gravity-track",

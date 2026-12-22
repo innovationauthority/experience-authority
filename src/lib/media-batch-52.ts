@@ -171,23 +171,23 @@ export const mediaBatch52: readonly GuideMedia[] = [
   {
     guideId: "seoul-yeouinaru-cycling",
     src: "/images/guides/seoul-yeouinaru-cycling.jpg",
-    title: "Seoul at river level",
-    alt: "Yeouido Hangang Park's riverside paths, open spaces and skyline seen from Mapo Bridge in Seoul.",
-    photographer: "kallerna",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Yeouido_Hangang_Park_from_Mapo_Bridge_1.jpg",
+    title: "Yeouido, Seoul",
+    alt: "Yeouido’s towers and the dome of the National Assembly reflect in the Han River in Seoul.",
+    photographer: "Brit in Seoul",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Yeouido,_Seoul.jpg",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "This licensed wide view establishes the correct riverbank and available spatial scale. An inland Yeouido Park bicycle photo and a different bike-share station were rejected to avoid confusing location and rental systems.",
+        "Yeouido’s towers and the dome of the National Assembly reflect in the Han River in Seoul. A January 2021 view across the water shows the skyline along the ride, independently of the bicycle hire point.",
     },
     depiction:
-      "A view of the actual Yeouido riverside park from Mapo Bridge. Landscape context, not a photograph of the Yeouinaru rental counter, a guaranteed cycle route or a current season preview. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "A January 2021 view across the water shows the skyline along the ride, independently of the bicycle hire point. Resized for web and cropped responsively.",
   },
   {
     guideId: "franeker-eisinga-planetarium",
@@ -360,22 +360,23 @@ export const mediaBatch52: readonly GuideMedia[] = [
   {
     guideId: "oslo-frank-znort-sunday",
     src: "/images/guides/oslo-frank-znort-sunday.jpg",
-    title: "Sunday has another set",
-    alt: "Musician Hans Erik Wagner performs at Blå in Oslo in a black-and-white concert photograph.",
+    title: "Jørund Vålandsmyr Blå 2018 (233201)",
+    alt: "Jørund Vålandsmyr holds a microphone during a Frank Znort Quartet concert at Blå in Oslo.",
     photographer: "Tore Sætre",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Hans_Erik_Wagner_Bl%C3%A5_2019_(234611).jpg",
+      "https://commons.wikimedia.org/wiki/File:J%C3%B8rund_V%C3%A5landsmyr_Bl%C3%A5_2018_(233201).jpg",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "This sharply documented licensed performance image identifies a musician at the relevant venue. The tiny band thumbnail was rejected, and the historical date is retained rather than presented as a current concert.",
+        "Jørund Vålandsmyr holds a microphone during a Frank Znort Quartet concert at Blå in Oslo. Tore Sætre photographed this performance on 25 November 2018. It documents one Sunday and makes no promise about the next line-up.",
     },
     depiction:
-      "Hans Erik Wagner at Blå in 2019, photographed by Tore Sætre in the Frank Znort Quartet context. Historical performance evidence, not a promised future lineup, instrument or set time. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "Tore Sætre photographed this performance on 25 November 2018. It documents one Sunday and makes no promise about the next line-up. Resized for web and cropped responsively.",
   },
 ];

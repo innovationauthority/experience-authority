@@ -66,7 +66,7 @@
 .experience-page .prototype-detail-photo {
   min-height: 0;
   height: auto;
-  aspect-ratio: 1.16;
+  aspect-ratio: var(--ea-photo-feature);
   align-self: start;
 }
 .experience-page .prototype-detail-copy {
@@ -186,7 +186,7 @@
 }
 .trip-suggestion .trip-guide-photo {
   position: relative;
-  aspect-ratio: 1;
+  aspect-ratio: var(--ea-photo-thumb);
   min-width: 0;
 }
 .trip-suggestion h3 {
@@ -249,7 +249,7 @@
 .trip-entry .trip-entry-photo {
   grid-column: 1;
   grid-row: 1 / span 4;
-  aspect-ratio: 1.2;
+  aspect-ratio: var(--ea-photo-thumb);
 }
 .trip-entry-body > .eyebrow,
 .trip-entry-body > h3,
@@ -301,7 +301,7 @@
 }
 .journey-next-grid .trip-guide-photo {
   position: relative;
-  aspect-ratio: 1.5;
+  aspect-ratio: var(--ea-photo-card);
 }
 .journey-next-grid h3 {
   font-size: 23px;
@@ -327,9 +327,6 @@
   }
   .experience-page .prototype-detail-copy h1 {
     font-size: 36px;
-  }
-  .experience-page .prototype-detail-photo {
-    aspect-ratio: 0.85;
   }
   .city-edit-intro {
     align-items: flex-start;
@@ -400,11 +397,6 @@
     line-height: 1.45;
     margin-bottom: 20px;
   }
-  .experience-page .prototype-detail-photo {
-    height: auto;
-    min-height: 0;
-    aspect-ratio: 1.3;
-  }
   .experience-page .prototype-detail-facts {
     margin: 20px var(--ea-page-inset) 0;
   }
@@ -433,13 +425,13 @@
     gap: 16px;
   }
   .trip-suggestion .trip-guide-photo {
-    aspect-ratio: 1.8;
+    aspect-ratio: var(--ea-photo-card);
   }
   .trip-entry .trip-entry-body {
     display: block;
   }
   .trip-entry .trip-entry-photo {
-    aspect-ratio: 1.65;
+    aspect-ratio: var(--ea-photo-card);
   }
   .trip-entry-body > h3 {
     font-size: 23px;
@@ -515,10 +507,17 @@
   text-underline-offset: 0.2em;
 }
 
-.prototype-detail-photo .photo-watch-raptors-pass-a-working-migration-count-at-cape-may {
+/* The maker and the painted panel occupy opposite ends of this portrait. */
+.experience-page
+  .prototype-detail-photo:has(.photo-buenos-aires-fileteado-introduction) {
+  aspect-ratio: 0.87;
+}
+.prototype-detail-photo
+  .photo-watch-raptors-pass-a-working-migration-count-at-cape-may {
   object-position: 50% 16%;
 }
 
-.prototype-detail-photo .photo-listen-to-how-taiwanese-pop-crossed-a-generation-in-taipei {
+.prototype-detail-photo
+  .photo-listen-to-how-taiwanese-pop-crossed-a-generation-in-taipei {
   object-position: 10% 50%;
 }

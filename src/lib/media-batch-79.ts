@@ -26,26 +26,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "portland-rise-from-the-waterfront-in-a-tram",
-    title:
-      "Portland’s downtown towers seen above the trees from the aerial tram",
     src: "/images/guides/portland-rise-from-the-waterfront-in-a-tram.jpg",
-    alt: "Portland’s downtown towers seen above the trees from the aerial tram.",
-    photographer: "EngineerScotty at English Wikipedia",
+    title: "Aerial Tram in front of Mt. Hood",
+    alt: "A Portland Aerial Tram cabin hangs against Mount Hood and a violet sky above the city.",
+    photographer: "xflickrx",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:DowntownPortlandFromTram.jpg",
-    licenseName: "Public domain",
-    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Aerial_Tram_in_front_of_Mt._Hood.jpg",
+    licenseName: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "Downtown Portland photographed from the tram. The image shows the view and does not imply a particular departure or visibility. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "Downtown Portland photographed from the tram. The image shows the view and does not imply a particular departure or visibility.",
+        "A Portland Aerial Tram cabin hangs against Mount Hood and a violet sky above the city. The mountain and the suspended cabin share the skyline. Visibility changes with the weather.",
     },
+    depiction:
+      "The mountain and the suspended cabin share the skyline. Visibility changes with the weather. Resized for web and cropped responsively.",
   },
   {
     guideId: "portland-slow-your-step-in-the-tea-garden",
@@ -410,26 +409,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "santos-notice-the-forest-beside-the-beach",
-    title:
-      "Birds rest on perches beside a pond surrounded by foliage at Santos’s Orquidário",
     src: "/images/guides/santos-notice-the-forest-beside-the-beach.jpg",
-    alt: "Birds rest on perches beside a pond surrounded by foliage at Santos’s Orquidário.",
-    photographer: "Sasha India",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Orquid%C3%A1rio_Municipal_de_Santos_%2836704737395%29.jpg",
-    licenseName: "CC BY 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    title: "Garça at the Orquidário Municipal de Santos",
+    alt: "A white egret bends forward over a branch among the trees of the Orquidário in Santos.",
+    photographer: "Anderson Bianchi / Turismo Santos",
+    sourceUrl: "https://turismosantos.com.br/pt-br/content/orquidario",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://turismosantos.com.br/pt-br/content/orquidario",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "A real Orquidário pond and its vegetation. The presence of birds is specific to the photograph. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "A real Orquidário pond and its vegetation. The presence of birds is specific to the photograph.",
+        "A white egret bends forward over a branch among the trees of the Orquidário in Santos. Anderson Bianchi photographed the bird inside the park. Sightings vary along the walk.",
     },
+    depiction:
+      "Anderson Bianchi photographed the bird inside the park. Sightings vary along the walk. Resized for web and cropped responsively. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "new-plymouth-read-the-rock-at-puke-ariki",
@@ -1005,26 +1003,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "sharjah-read-the-waterline-from-a-wasit-hide",
-    title:
-      "Shallow ponds reflect a clouded sky among low vegetation at Wasit Wetland",
     src: "/images/guides/sharjah-read-the-waterline-from-a-wasit-hide.jpg",
-    alt: "Shallow ponds reflect a clouded sky among low vegetation at Wasit Wetland.",
-    photographer: "Naseembinusman",
+    title: "Fulvous Whistling Ducks",
+    alt: "Two fulvous whistling ducks stand together in the grass at Wasit Wetland Centre in Sharjah.",
+    photographer: "Alexandermcnabb",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Wasit_Wetland%2C_Sharjah.jpg",
+      "https://commons.wikimedia.org/wiki/File:Fulvous_Whistling_Ducks.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The protected wetland in Sharjah, photographed across its open water. The guide focuses on observing habitat rather than close animal contact. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The protected wetland in Sharjah, photographed across its open water. The guide focuses on observing habitat rather than close animal contact.",
+        "Two fulvous whistling ducks stand together in the grass at Wasit Wetland Centre in Sharjah. A close look at two birds recorded at the centre in 2017. Visitors watch from the public viewing areas.",
     },
+    depiction:
+      "A close look at two birds recorded at the centre in 2017. Visitors watch from the public viewing areas. Resized for web and cropped responsively.",
   },
   {
     guideId: "bordeaux-taste-the-basin-at-the-capucins",
@@ -1164,26 +1161,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "brasilia-follow-the-cerrado-out-of-the-open",
-    title:
-      "Vegetation along the Trilha Ecológica in Brasília’s botanical garden",
     src: "/images/guides/brasilia-follow-the-cerrado-out-of-the-open.jpg",
-    alt: "Vegetation along the Trilha Ecológica in Brasília’s botanical garden.",
-    photographer: "Tk",
+    title: "Flor do Cerrado JBB",
+    alt: "A scarlet Cerrado flower opens among narrow leaves at Brasília’s botanical garden.",
+    photographer: "Accf2312",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Jardim_Bot%C3%A2nico_de_Bras%C3%ADlia.JPG",
+      "https://commons.wikimedia.org/wiki/File:Flor_do_Cerrado_JBB.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "Documentary photograph on the named trail in the Jardim Botânico. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "Documentary photograph on the named trail in the Jardim Botânico.",
+        "A scarlet Cerrado flower opens among narrow leaves at Brasília’s botanical garden. A plant detail from near the garden’s picnic area. Flowering varies across the trails and seasons.",
     },
+    depiction:
+      "A plant detail from near the garden’s picnic area. Flowering varies across the trails and seasons. Resized for web and cropped responsively.",
   },
   {
     guideId: "brasilia-compare-the-two-houses-under-the-domes",
@@ -2259,26 +2255,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "accra-read-a-courtyard-at-osu-castle",
-    title:
-      "The white stone buildings of Osu Castle sit low behind palms along the coast of Accra",
     src: "/images/guides/accra-read-a-courtyard-at-osu-castle.jpg",
-    alt: "The white stone buildings of Osu Castle sit low behind palms along the coast of Accra.",
-    photographer: "Owula kpakpo",
+    title: "Fort Christiansborg Castle 9",
+    alt: "White courtyard walls and a staircase rise towards the red roofs at Osu Castle in Accra.",
+    photographer: "Esthee2010",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Christiansborg_Castle_%28also_known_as_Osu_Castle%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Fort_Christiansborg_Castle_9.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "Christiansborg Castle seen from across the coastal grounds in Accra. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "Christiansborg Castle seen from across the coastal grounds in Accra.",
+        "White courtyard walls and a staircase rise towards the red roofs at Osu Castle in Accra. A courtyard view of the fort. Which rooms visitors enter depends on the guided route.",
     },
+    depiction:
+      "A courtyard view of the fort. Which rooms visitors enter depends on the guided route. Resized for web and cropped responsively.",
   },
   {
     guideId: "brumadinho-compare-two-minas-bean-dishes-at-lunch",
@@ -2602,25 +2597,24 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "xochimilco-find-the-birds-at-the-reed-edge",
-    title: "Reeds border still water in the Parque Ecológico de Xochimilco",
     src: "/images/guides/xochimilco-find-the-birds-at-the-reed-edge.jpg",
-    alt: "Reeds border still water in the Parque Ecológico de Xochimilco.",
-    photographer: "Svein Meinguer",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Paisaje_de_lago_en_Parque_Ecol%C3%B3gico_de_Xochimilco.JPG",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    title: "Cuemanco patitos",
+    alt: "Ducks paddle past reeds and low palms at the ecological park in Cuemanco, Xochimilco.",
+    photographer: "Gatito bigotes",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Cuemanco_patitos.jpg",
+    licenseName: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The actual park shows the point where shoreline vegetation meets open water. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The actual park shows the point where shoreline vegetation meets open water.",
+        "Ducks paddle past reeds and low palms at the ecological park in Cuemanco, Xochimilco. The birds are visible against their reed habitat. The waterline and species vary with the season.",
     },
+    depiction:
+      "The birds are visible against their reed habitat. The waterline and species vary with the season. Resized for web and cropped responsively.",
   },
   {
     guideId: "xochimilco-ask-what-grows-in-the-shade",
@@ -3240,26 +3234,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "biarritz-watch-the-coast-change-from-the-light",
-    title:
-      "The beach, waterfront buildings and offshore rocks of Biarritz seen from Pointe Saint-Martin",
     src: "/images/guides/biarritz-watch-the-coast-change-from-the-light.jpg",
-    alt: "The beach, waterfront buildings and offshore rocks of Biarritz seen from Pointe Saint-Martin.",
-    photographer: "Jörg Braukmann",
+    title: "Biarritz-Pointe Saint-Martin-2012 04 13",
+    alt: "Turquoise water breaks against the rocks below Pointe Saint-Martin in Biarritz.",
+    photographer: "Daniel Villafruela",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Biarritz_%28View_from_the_Lighthouse%29.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://commons.wikimedia.org/wiki/File:Biarritz-Pointe_Saint-Martin-2012_04_13.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The actual view from Biarritz lighthouse, looking along the town’s waterfront. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The actual view from Biarritz lighthouse, looking along the town’s waterfront.",
+        "Turquoise water breaks against the rocks below Pointe Saint-Martin in Biarritz. The rocks show the abrupt change at the headland. This view does not establish access to the lighthouse tower.",
     },
+    depiction:
+      "The rocks show the abrupt change at the headland. This view does not establish access to the lighthouse tower. Resized for web and cropped responsively.",
   },
   {
     guideId: "lausanne-follow-a-repeat-in-the-art-brut-collection",
@@ -3399,26 +3392,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "alboraya-follow-the-carraixet-out-of-the-fields",
-    title:
-      "A narrow stretch of water runs through the broad vegetated Carraixet channel in Alboraya",
     src: "/images/guides/alboraya-follow-the-carraixet-out-of-the-fields.jpg",
-    alt: "A narrow stretch of water runs through the broad vegetated Carraixet channel in Alboraya.",
-    photographer: "JaGa9480",
+    title: "Ermita del Miracle dels Peixets d'Alboraia",
+    alt: "The white chapel of the Miracle dels Peixets reflects in the Carraixet beside palm trees in Alboraia.",
+    photographer: "Joanbanjo",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Barranco_del_Carraixet_Alboraya.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ermita_del_Miracle_dels_Peixets_d%27Alboraia.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The actual Carraixet in Alboraya, photographed from above the bank. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The actual Carraixet in Alboraya, photographed from above the bank.",
+        "The white chapel of the Miracle dels Peixets reflects in the Carraixet beside palm trees in Alboraia. The chapel marks the coastal end of the watercourse. Water levels change along the route.",
     },
+    depiction:
+      "The chapel marks the coastal end of the watercourse. Water levels change along the route. Resized for web and cropped responsively.",
   },
   {
     guideId: "alboraya-see-where-the-port-joins-the-square",
@@ -3901,25 +3893,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "vorumaa-follow-the-town-to-the-tamula-bridge",
-    title:
-      "The sandy town shore of Lake Tamula with the water and clouds beyond",
     src: "/images/guides/vorumaa-follow-the-town-to-the-tamula-bridge.jpg",
-    alt: "The sandy town shore of Lake Tamula with the water and clouds beyond.",
-    photographer: "Ivo Kruusamägi",
+    title: "Tamula järv 2023 04 01",
+    alt: "Lake Tamula reaches into the trees along the edge of Võru, with the town beyond.",
+    photographer: "Vaido Otsar",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Kevadine_Tamula_rand_01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Tamula_j%C3%A4rv_2023_04_01.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "Võru’s lakeside, seen in spring from the promenade area. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
-      rationale: "Võru’s lakeside, seen in spring from the promenade area.",
+      checkedOn: "2026-12-22",
+      rationale:
+        "Lake Tamula reaches into the trees along the edge of Võru, with the town beyond. The aerial photograph records high water in April 2023. It shows the relation of shore to town from above.",
     },
+    depiction:
+      "The aerial photograph records high water in April 2023. It shows the relation of shore to town from above. Resized for web and cropped responsively.",
   },
   {
     guideId: "lofoten-see-why-a-church-needed-so-many-seats",
@@ -4128,25 +4120,24 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "bizerte-read-the-reeds-from-ichkeul-trail",
-    title:
-      "The water and reed banks of Lake Ichkeul beneath its hills in northern Tunisia",
     src: "/images/guides/bizerte-read-the-reeds-from-ichkeul-trail.jpg",
-    alt: "The water and reed banks of Lake Ichkeul beneath its hills in northern Tunisia.",
-    photographer: "Kritzolina",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Ichkeul_Lake_03.jpg",
+    title: "Fromme4",
+    alt: "Water winds through low vegetation beneath the hills of Ichkeul National Park in Tunisia.",
+    photographer: "Ahmed Krid",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Fromme4.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "Lake Ichkeul. The waterline and wildlife seen on a visitor walk vary with the season. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "Lake Ichkeul. The waterline and wildlife seen on a visitor walk vary with the season.",
+        "Water winds through low vegetation beneath the hills of Ichkeul National Park in Tunisia. The bands of water and plants show the wetland habitat. Access and water levels change seasonally.",
     },
+    depiction:
+      "The bands of water and plants show the wetland habitat. Access and water levels change seasonally. Resized for web and cropped responsively.",
   },
   {
     guideId: "molinos-read-the-thick-walls-at-san-pedro",
@@ -4445,26 +4436,24 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "kopavogur-read-an-island-in-rock",
-    title:
-      "Exposed rocks and layers at Fossvogur in the Reykjavík capital area",
     src: "/images/guides/kopavogur-read-an-island-in-rock.jpg",
-    alt: "Exposed rocks and layers at Fossvogur in the Reykjavík capital area.",
-    photographer: "Hornstrandir1",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Fossvogur_in_June_2024_37.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    title: "Fossvogur",
+    alt: "Layered rock projects above the tidal shore at Fossvogur in the Reykjavík capital area.",
+    photographer: "Ahjartar",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Fossvogur.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "Visible layers at Fossvogur. The geological site is across the inlet from the museum. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "Visible layers at Fossvogur. The geological site is across the inlet from the museum.",
+        "Layered rock projects above the tidal shore at Fossvogur in the Reykjavík capital area. An outdoor example of the geology around Kópavogur, photographed away from the museum displays.",
     },
+    depiction:
+      "An outdoor example of the geology around Kópavogur, photographed away from the museum displays. Resized for web and cropped responsively.",
   },
   {
     guideId: "conaripe-follow-calafquen-from-the-town-shore",
@@ -4537,25 +4526,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "mindelo-read-the-port-in-the-museum-of-the-sea",
-    title: "Model boats in a gallery of the Museu do Mar in Mindelo",
     src: "/images/guides/mindelo-read-the-port-in-the-museum-of-the-sea.jpg",
-    alt: "Model boats in a gallery of the Museu do Mar in Mindelo.",
-    photographer: "Instituto do Património Cultural",
-    sourceUrl: "https://ipc.cv/en/museus/museu-do-mar/",
-    licenseName:
-      "Official source image. Reuse rights not independently cleared",
-    licenseUrl: "https://ipc.cv/en/museus/museu-do-mar/",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-12-04",
+    title: "Torre de Belém (of Mindelo)",
+    alt: "The white tower of Mindelo’s Museu do Mar rises over a row of arched openings by the street.",
+    photographer: "Mariom-foto",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Torre_de_Bel%C3%A9m_%28of_Mindelo%29.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The museum’s own photograph of its maritime display. Ask which rooms are open. Reuse rights have not been independently cleared. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The museum’s own photograph of its maritime display. Ask which rooms are open.",
+        "The white tower of Mindelo’s Museu do Mar rises over a row of arched openings by the street. The Torre de Belém, home to the maritime museum, photographed in 2013. The frame shows the building from outside.",
     },
+    depiction:
+      "The Torre de Belém, home to the maritime museum, photographed in 2013. The frame shows the building from outside. White edges trimmed. Resized for web and cropped responsively.",
   },
   {
     guideId: "barbados-read-a-prison-yard-at-the-garrison",

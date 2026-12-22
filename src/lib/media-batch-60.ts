@@ -157,24 +157,24 @@ export const mediaBatch60: readonly GuideMedia[] = [
   {
     guideId: "medellin-arvi-cable",
     src: "/images/guides/medellin-arvi-cable.jpg",
-    title:
-      "A Metrocable cabin travelling above the forest canopy on the route to Parque Arví outside Medellín",
-    alt: "A Metrocable cabin travelling above the forest canopy on the route to Parque Arví outside Medellín",
-    photographer: "Alejandro Rojas (SajoR)",
+    title: "De la mano modernidad y ecología",
+    alt: "A Metrocable cabin hangs between dark clouds and the treetops on the route to Parque Arví.",
+    photographer: "Betogoico58",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Metrocable_del_Parque_Arv%C3%AD_-_Medell%C3%ADn.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:De_la_mano_modernidad_y_ecolog%C3%ADa.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-28",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-28",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-28",
+      checkedOn: "2026-12-22",
       rationale:
-        "The licensed image depicts the actual Arví cable above trees, precisely matching the city-to-forest premise and avoiding residential close-ups or imagery of a different cable line.",
+        "A Metrocable cabin hangs between dark clouds and the treetops on the route to Parque Arví. The cabin above the forest was photographed in 2012. Weather and operating conditions vary.",
     },
     depiction:
-      "Documentary Arví cable view. It is not a live service or weather report and does not imply that a ticket includes park activities. Resized and JPEG-encoded for delivery. No EA attendance or partnership is implied.",
+      "The cabin above the forest was photographed in 2012. Weather and operating conditions vary. Resized for web and cropped responsively.",
   },
   {
     guideId: "zurich-polybahn-ascent",

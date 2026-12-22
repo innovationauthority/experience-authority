@@ -25,7 +25,7 @@ function photograph({ rationale, ...photo }: Photograph): GuideMedia {
   };
 }
 
-export const mediaBatch78 = [
+export const mediaBatch78: readonly GuideMedia[] = [
   photograph({
     guideId: "miami-vizcaya-stone-barge-from-the-terrace",
     title: "Stone Barge at Vizcaya Museum and Gardens",
@@ -40,20 +40,28 @@ export const mediaBatch78 = [
     depiction:
       "Archive photograph from March 2017, taken from the shore at Vizcaya. Resized for web with responsive crops.",
   }),
-  photograph({
+  {
     guideId: "miami-calle-ocho-cafecito-and-cubano",
-    title: "Cuban sandwich served at Versailles on Calle Ocho",
-    alt: "A pressed Cuban sandwich with visible roast meat and a crisp toasted crust fills an oval plate at Versailles.",
-    photographer: "Todd Van Hoosear",
+    src: "/images/guides/miami-calle-ocho-cafecito-and-cubano.jpg",
+    title: "Versailles Restaurant - Calle Ocho Miami",
+    alt: "Palm trees flank the freestanding Versailles sign on Calle Ocho in Miami.",
+    photographer: "Phillip Pessar",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Versailles,_Calle_Ocho,_Miami_-_Cuban_Sandwich.jpg",
-    licenseName: "CC BY-SA 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
-    rationale:
-      "The sandwich pictured comes from the specific restaurant. The low angle shows the toasted bread and filling together.",
+      "https://commons.wikimedia.org/wiki/File:Versailles_Restaurant_-_Calle_Ocho_Miami.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-12-04",
+    visualReview: {
+      outcome: "approved",
+      checkedOn: "2026-12-22",
+      rationale:
+        "Palm trees flank the freestanding Versailles sign on Calle Ocho in Miami. A street view on colour film identifies the stop where the walk-up coffee window and dining room meet.",
+    },
     depiction:
-      "The Cubano at Versailles, photographed in August 2019. It illustrates the dining-room order. Resized for web and responsively cropped under CC BY-SA 2.0.",
-  }),
+      "A street view on colour film identifies the stop where the walk-up coffee window and dining room meet. Resized for web and cropped responsively.",
+  },
   photograph({
     guideId: "bologna-mercato-delle-erbe-from-stall-to-lunch",
     title: "Inside Bologna’s Mercato delle Erbe",

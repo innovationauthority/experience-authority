@@ -936,23 +936,24 @@ export const publicGuideMedia: readonly GuideMedia[] = [
   {
     guideId: "istanbul-hurrem-hammam",
     src: "/images/guides/istanbul-hurrem-hammam-interior.jpg",
-    alt: "White marble bathing room beneath a high domed ceiling inside Istanbul's Hürrem Sultan Hamam.",
-    title: "Hurrem Sultan Hamam, Roxelana Bath Interior",
-    photographer: "Satayman",
+    title: "The Ayasofya Hurrem Sultan Hamami 14110057786",
+    alt: "A chandelier lights twin timber staircases beneath a blue-lit dome inside Istanbul’s Hürrem Sultan Hamam.",
+    photographer: "Navjot Singh",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Hurrem_Sultan_Hamam,_Roxelana_Bath_Interior.jpg",
-    licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      "https://commons.wikimedia.org/wiki/File:The_Ayasofya_Hurrem_Sultan_Hamami_14110057786.jpg",
+    licenseName: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-09-12",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-09-12",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-12",
+      checkedOn: "2026-12-22",
       rationale:
-        "Architectural precision, restrained palette and strong vertical composition.",
+        "A chandelier lights twin timber staircases beneath a blue-lit dome inside Istanbul’s Hürrem Sultan Hamam. The entrance hall photographed in 2012 shows the architecture while protecting the privacy of bathers.",
     },
     depiction:
-      "The restored interior of the actual Hürrem Sultan Hamam, photographed in 2011. It does not document a current bathing session or an EA visit.",
+      "The entrance hall photographed in 2012 shows the architecture while protecting the privacy of bathers. Resized for web and cropped responsively.",
   },
   {
     guideId: "xochimilco-kalmekak-chinampa",

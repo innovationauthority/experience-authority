@@ -359,25 +359,24 @@ export const mediaBatch66: readonly GuideMedia[] = [
   {
     guideId: "singapore-bukit-timah-rail-corridor",
     src: "/images/guides/singapore-bukit-timah-rail-corridor.jpg",
-    title:
-      "Visitors beside preserved tracks at Bukit Timah Railway Station in August 2025.",
-    alt: "Visitors beside preserved tracks at Bukit Timah Railway Station in August 2025.",
-    photographer: "LN9267",
+    title: "Old Bukit Timah Railway Station, Singapore",
+    alt: "A yellow rail vehicle stands beside the tiled roof and platform at Singapore’s former Bukit Timah station.",
+    photographer: "Sgconlaw",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Rail_Corridor_-_Bukit_Timah_Railway_Station_08-08-2025(8).jpg",
+      "https://commons.wikimedia.org/wiki/File:Old_Bukit_Timah_Railway_Station,_Singapore.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-03",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-03",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-03",
+      checkedOn: "2026-12-22",
       rationale:
-        "Subject and framing checked against the selected visitor experience and source page.",
+        "A yellow rail vehicle stands beside the tiled roof and platform at Singapore’s former Bukit Timah station. The preserved station and vehicle photographed in 2024 show the former railway along the walking route.",
     },
     depiction:
-      "Visitors beside preserved tracks at Bukit Timah Railway Station in August 2025. Resized for web display.",
+      "The preserved station and vehicle photographed in 2024 show the former railway along the walking route. Resized for web and cropped responsively.",
   },
   {
     guideId: "penang-habitat-langur-way",

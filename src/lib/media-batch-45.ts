@@ -108,17 +108,28 @@ export const mediaBatch45: readonly GuideMedia[] = [
     "The 2451-pixel documentary studio photograph makes tools and supervised bench work visible without substituting casting or a temple silversmithing practice.",
     "Visitors at fabrication benches, not a promise of stone setting or a particular finished ring.",
   ),
-  licensed(
-    "berlin-tempelhofer-cycle",
-    "A runway becomes shared ground",
-    "People walk along a broad paved route beside Tempelhofer Feld's grass, with kites above and Berlin buildings along the horizon.",
-    "Leonhard Lenz",
-    "https://commons.wikimedia.org/wiki/File:Tempelhofer_Feld_2021-10-09_01.jpg",
-    "CC0 1.0",
-    "https://creativecommons.org/publicdomain/zero/1.0/",
-    "The sharp high-resolution October 2021 documentary photograph makes the public path, scale and shared users legible. Competitive cycling photographs and empty grass views were rejected.",
-    "An ordinary public-park view, not a guided cycle tour, rental service or future weather report.",
-  ),
+  {
+    guideId: "berlin-tempelhofer-cycle",
+    src: "/images/guides/berlin-tempelhofer-cycle.jpg",
+    title: "Runway Tempelhofer Feld 2024-05-05 01",
+    alt: "A white runway stripe leads across the open expanse of Berlin’s Tempelhofer Feld beneath a bank of cloud.",
+    photographer: "Leonhard Lenz",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Runway_Tempelhofer_Feld_2024-05-05_01.jpg",
+    licenseName: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-14",
+    visualReview: {
+      outcome: "approved",
+      checkedOn: "2026-12-22",
+      rationale:
+        "A white runway stripe leads across the open expanse of Berlin’s Tempelhofer Feld beneath a bank of cloud. The runway surface and its markings show how much of the airfield remains in the park. Follow current cycling signs.",
+    },
+    depiction:
+      "The runway surface and its markings show how much of the airfield remains in the park. Follow current cycling signs. Resized for web and cropped responsively.",
+  },
   official(
     "auckland-cup-sailing",
     "A working role on the harbour",

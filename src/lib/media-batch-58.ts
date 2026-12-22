@@ -137,46 +137,45 @@ export const mediaBatch58: readonly GuideMedia[] = [
   {
     guideId: "budapest-zugliget-chairlift",
     src: "/images/guides/budapest-zugliget-chairlift.jpg",
-    title:
-      "Open chairlift seats descending through woodland towards the city of Budapest",
-    alt: "Open chairlift seats descending through woodland towards the city of Budapest",
-    photographer: "kallerna",
+    title: "Budapest chairlift, fall 2014 1",
+    alt: "Open chairs descend through early autumn woodland on Budapest’s Zugliget chairlift.",
+    photographer: "Trogain",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Budapest_Chairlift_1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Budapest_chairlift,_fall_2014_1.jpg",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-27",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-27",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-27",
+      checkedOn: "2026-12-22",
       rationale:
-        "The open seats, wooded slope and city in the distance explain the route. Selected for clear documentary detail rather than generic Budapest skyline imagery.",
+        "Open chairs descend through early autumn woodland on Budapest’s Zugliget chairlift. The slope and the suspended seats show the descent in October 2014. Check current operations before setting out.",
     },
     depiction:
-      "A historical view in a particular season. Current weather, foliage and service are not guaranteed. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "The slope and the suspended seats show the descent in October 2014. Check current operations before setting out. Resized for web and cropped responsively.",
   },
   {
     guideId: "oslo-hovedoya-ferry-walk",
     src: "/images/guides/oslo-hovedoya-ferry-walk.jpg",
-    title:
-      "The wooded island of Hovedøya and its waterfront seen from Oslofjorden",
-    alt: "The wooded island of Hovedøya and its waterfront seen from Oslofjorden",
-    photographer: "Leonhard Lenz",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Hoved%C3%B8ya_seen_from_Oslofjorden_2022-08-17_07.jpg",
-    licenseName: "CC0",
-    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    title: "Hovedoya strand",
+    alt: "A sailboat and a shaded stretch of shoreline appear beneath overhanging branches on Hovedøya in Oslo.",
+    photographer: "Kjetil Bjørnsrud",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Hovedoya_strand.jpg",
+    licenseName: "CC BY 2.5",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.5/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-27",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-27",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-27",
+      checkedOn: "2026-12-22",
       rationale:
-        "The identified island is seen from the fjord, matching the approach and landscape. A photograph of neighbouring Gressholmen was rejected as a location mismatch.",
+        "A sailboat and a shaded stretch of shoreline appear beneath overhanging branches on Hovedøya in Oslo. An island shore in 2005. The frame illustrates the public walk and does not identify a ferry landing.",
     },
     depiction:
-      "A 2022 view of Hovedøya. This is not evidence of a current ferry vessel, sailing time or weather. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "An island shore in 2005. The frame illustrates the public walk and does not identify a ferry landing. Resized for web and cropped responsively.",
   },
   {
     guideId: "dubrovnik-city-walls-walk",

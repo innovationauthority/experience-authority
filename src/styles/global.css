@@ -748,34 +748,35 @@ button {
 }
 .image-source-badge {
   position: absolute;
-  bottom: 12px;
-  right: 13px;
+  bottom: 8px;
+  right: 8px;
   z-index: 2;
-  max-width: 78%;
+  max-width: calc(100% - 16px);
   display: inline-flex;
   align-items: center;
   gap: 4px;
   min-height: 24px;
   min-width: 24px;
-  font-size: 9px;
-  letter-spacing: 0.2px;
-  color: white;
-  background: rgba(8, 27, 42, 0.78);
-  padding: 3px 7px;
+  font-size: 11px;
+  letter-spacing: 0;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  color: var(--ea-white);
+  background: color-mix(in srgb, var(--ea-night) 86%, transparent);
+  padding: 5px 8px;
   transition: background 0.2s var(--ea-ease);
 }
 .image-source-badge > span:first-child {
   min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  white-space: normal;
 }
 .image-source-badge > svg {
   flex: 0 0 auto;
 }
 .image-source-badge:hover,
 .image-source-badge:focus-visible {
-  background: var(--ea-vermilion);
+  text-decoration: underline;
+  background: var(--ea-night);
 }
 .card-actions {
   position: absolute;
@@ -1204,7 +1205,7 @@ button {
   gap: 29px;
 }
 .collection-image {
-  height: 350px;
+  aspect-ratio: var(--ea-photo-card);
   position: relative;
   overflow: hidden;
 }
@@ -2152,9 +2153,6 @@ button {
   .hero-bottom {
     padding-bottom: 20px;
   }
-  .collection-image {
-    height: 410px;
-  }
 }
 @media (max-width: 1150px) {
   .wrap,
@@ -2255,9 +2253,6 @@ button {
     gap: 45px;
     grid-template-columns: minmax(0, 1fr) 280px;
   }
-  .collection-image {
-    height: 290px;
-  }
   .prose-layout {
     gap: 55px;
   }
@@ -2351,9 +2346,6 @@ button {
   }
   .collection-grid {
     gap: 20px;
-  }
-  .collection-image {
-    height: 250px;
   }
   .collection-card h3 {
     font-size: 22px;
@@ -2659,9 +2651,6 @@ button {
   }
   .field-cloud svg {
     width: 19px;
-  }
-  .collection-image {
-    height: 340px;
   }
   .collection-card h3 {
     font-size: 30px;

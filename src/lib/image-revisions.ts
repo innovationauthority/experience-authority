@@ -53,7 +53,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/toronto-taste-peameal-at-the-south-market.jpg":
     "2c9eef54fe04",
   "/images/guides/portland-rise-from-the-waterfront-in-a-tram.jpg":
-    "88f763c29398",
+    "f06371db72d5",
   "/images/guides/portland-slow-your-step-in-the-tea-garden.jpg":
     "8a3d2cbf9d8b",
   "/images/guides/nagoya-watch-a-loom-at-toyotas-old-mill.jpg": "28cfd7467af7",
@@ -78,7 +78,7 @@ export const imageRevisions: Record<string, string> = {
     "14989e8274f2",
   "/images/guides/santos-read-a-tool-at-the-port-museum.jpg": "9dc0f37818db",
   "/images/guides/santos-notice-the-forest-beside-the-beach.jpg":
-    "a6192d19adc7",
+    "c0a8b61d8f9f",
   "/images/guides/new-plymouth-read-the-rock-at-puke-ariki.jpg": "8c428aabdd3c",
   "/images/guides/new-plymouth-look-through-te-rewa-rewa.jpg": "617188b593d8",
   "/images/guides/kobarid-follow-the-valley-across-a-museum-map.jpg":
@@ -120,7 +120,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/sharjah-follow-the-sky-from-astrolabe-to-dome.jpg":
     "423f83fd261b",
   "/images/guides/sharjah-read-the-waterline-from-a-wasit-hide.jpg":
-    "d2a976a0092f",
+    "c94d4eae8d1a",
   "/images/guides/bordeaux-taste-the-basin-at-the-capucins.jpg": "2531a700253d",
   "/images/guides/bordeaux-read-the-concrete-behind-the-projection.jpg":
     "8771b7d57e35",
@@ -131,7 +131,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/johannesburg-hear-a-live-voice-in-newtown.jpg":
     "adb7c222582f",
   "/images/guides/brasilia-follow-the-cerrado-out-of-the-open.jpg":
-    "b6bdb1c3c9b2",
+    "4371568a1c33",
   "/images/guides/brasilia-compare-the-two-houses-under-the-domes.jpg":
     "ac6778f80f6f",
   "/images/guides/dubrovnik-find-the-grain-holes-at-rupe.jpg": "a84a367c0d94",
@@ -214,7 +214,7 @@ export const imageRevisions: Record<string, string> = {
     "7d0d1b1f6485",
   "/images/guides/accra-taste-waakye-before-mixing-the-sides.jpg":
     "36886a0f45c1",
-  "/images/guides/accra-read-a-courtyard-at-osu-castle.jpg": "33f5e050ba1a",
+  "/images/guides/accra-read-a-courtyard-at-osu-castle.jpg": "a99ea5fcba1f",
   "/images/guides/brumadinho-compare-two-minas-bean-dishes-at-lunch.jpg":
     "03914fb24631",
   "/images/guides/brumadinho-count-the-ridges-from-serra-da-moeda.jpg":
@@ -239,7 +239,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/sacred-valley-follow-brine-into-the-maras-pans.jpg":
     "18cd58a1888f",
   "/images/guides/xochimilco-find-the-birds-at-the-reed-edge.jpg":
-    "2c2f610f1289",
+    "7aeaae025986",
   "/images/guides/xochimilco-ask-what-grows-in-the-shade.jpg": "3dee82f9cf20",
   "/images/guides/xochimilco-open-a-tlapique-at-the-market.jpg": "20b2ed482a2e",
   "/images/guides/swakopmund-trace-the-wagon-out-of-the-port.jpg":
@@ -280,7 +280,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/biarritz-taste-what-the-fish-hall-has-today.jpg":
     "52c748e6c56e",
   "/images/guides/biarritz-watch-the-coast-change-from-the-light.jpg":
-    "f237ca5c6869",
+    "05b3ac264943",
   "/images/guides/lausanne-follow-a-repeat-in-the-art-brut-collection.jpg":
     "2fdd2fb4a551",
   "/images/guides/lausanne-follow-the-two-spirals-at-sauvabelin.jpg":
@@ -293,7 +293,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/tirana-watch-the-grid-fall-away-on-the-dajti-lift.jpg":
     "30661097f3c1",
   "/images/guides/alboraya-follow-the-carraixet-out-of-the-fields.jpg":
-    "bdd4c3f2922c",
+    "182109bb3141",
   "/images/guides/alboraya-see-where-the-port-joins-the-square.jpg":
     "5a425d924c30",
   "/images/guides/santa-fe-follow-the-shadow-into-an-adobe-courtyard.jpg":
@@ -333,7 +333,7 @@ export const imageRevisions: Record<string, string> = {
     "81802cfcf4ce",
   "/images/guides/vorumaa-read-the-town-in-the-schoolhouse.jpg": "a58f0c4bdf92",
   "/images/guides/vorumaa-follow-the-town-to-the-tamula-bridge.jpg":
-    "9b3229562ed2",
+    "fdfd51656e7a",
   "/images/guides/lofoten-see-why-a-church-needed-so-many-seats.jpg":
     "39e9a9f0c4c9",
   "/images/guides/lofoten-follow-a-harbour-built-between-islands.jpg":
@@ -353,7 +353,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/bizerte-read-the-vieux-port-from-the-bridge.jpg":
     "d5d57676b3fd",
   "/images/guides/bizerte-read-the-reeds-from-ichkeul-trail.jpg":
-    "d2521f1da9cb",
+    "2ebcc5a02b7e",
   "/images/guides/molinos-read-the-thick-walls-at-san-pedro.jpg":
     "f800a0dd77eb",
   "/images/guides/molinos-try-a-saltena-pastry-from-an-earthen-oven.jpg":
@@ -377,7 +377,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/baku-follow-a-carpet-to-its-edges.jpg": "eb6a2af1f4c4",
   "/images/guides/baku-ride-the-grade-above-the-boulevard.jpg": "0ac6d2da494b",
   "/images/guides/kopavogur-follow-the-karsnes-shore.jpg": "bcf138801dc1",
-  "/images/guides/kopavogur-read-an-island-in-rock.jpg": "c817771aaa26",
+  "/images/guides/kopavogur-read-an-island-in-rock.jpg": "fe5bbdf426c8",
   "/images/guides/conaripe-follow-calafquen-from-the-town-shore.jpg":
     "784bcdb70cee",
   "/images/guides/conaripe-hear-the-hosts-tell-pucuras-story.jpg":
@@ -385,7 +385,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/mindelo-read-the-island-by-the-market-counter.jpg":
     "5615a4b5b672",
   "/images/guides/mindelo-read-the-port-in-the-museum-of-the-sea.jpg":
-    "c0ab4fb2d5b8",
+    "dfab5b22c390",
   "/images/guides/barbados-read-a-prison-yard-at-the-garrison.jpg":
     "bec3f7db9b29",
   "/images/guides/barbados-follow-the-south-coast-at-hastings.jpg":
@@ -408,7 +408,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/fukuoka-eat-ramen-at-an-akasaka-yatai.jpg": "3f6a4a706935",
   "/images/guides/miami-vizcaya-stone-barge-from-the-terrace.jpg":
     "474407454fbf",
-  "/images/guides/miami-calle-ocho-cafecito-and-cubano.jpg": "639806c4acfa",
+  "/images/guides/miami-calle-ocho-cafecito-and-cubano.jpg": "62a8dc0c1684",
   "/images/guides/bologna-mercato-delle-erbe-from-stall-to-lunch.jpg":
     "6ca5175dd515",
   "/images/guides/bologna-read-how-a-musical-instrument-was-made.jpg":
@@ -417,7 +417,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/kotohira-knead-sanuki-udon.jpg": "878b79c10f52",
   "/images/guides/kanazawa-dt-suzuki-water-mirror.jpg": "16a2545f079c",
   "/images/guides/oslo-emanuel-vigeland-dark-museum.jpg": "ae6d55d1a7c3",
-  "/images/guides/saint-nazaire-airbus-atlantic-fuselage.jpg": "a52eaef0d00b",
+  "/images/guides/saint-nazaire-airbus-atlantic-fuselage.jpg": "d2dd6a3129d4",
   "/images/guides/muharraq-pearling-path-houses.jpg": "d341684c265a",
   "/images/guides/echizen-lift-washi-papyrus-house.jpg": "c3e5d492178a",
   "/images/guides/corning-shape-glass-at-the-museum.jpg": "6ec60a6016e1",
@@ -425,10 +425,10 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/lahti-ski-jump-simulator.jpg": "347dbb911be3",
   "/images/guides/tiritiri-matangi-listen-on-replanted-island.jpg":
     "ae1d81d4b506",
-  "/images/guides/lima-pantanos-de-villa-laguna-mayor.jpg": "1e33ab051591",
+  "/images/guides/lima-pantanos-de-villa-laguna-mayor.jpg": "1fdbf79f2e1e",
   "/images/guides/beppu-takegawara-hot-sand-bath.jpg": "79039aecb4de",
   "/images/guides/reykjavik-vesturbaejarlaug-neighbourhood-pool.jpg":
-    "2672eb592f77",
+    "09e63c9ed81e",
   "/images/guides/brussels-mim-listen-to-instruments.jpg": "e34598a10d58",
   "/images/guides/sao-paulo-sunday-matinal-station-concert.jpg": "6a6cf7662dbe",
   "/images/guides/antwerp-red-star-line-follow-a-passenger.jpg": "9ee8efba1b6d",
@@ -495,8 +495,8 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/tokyo-spo-dori-batting-cages.jpg": "af13f544cf29",
   "/images/guides/barcelona-port-olimpic-light-sailing.jpg": "9cdf6f231691",
   "/images/guides/stockholm-radhuset-underground-boule.jpg": "c7a379d6056d",
-  "/images/guides/panama-city-metropolitan-park-cedro.jpg": "4509586ea1cd",
-  "/images/guides/buenos-aires-costanera-sur-wetland.jpg": "6eaa1377ba71",
+  "/images/guides/panama-city-metropolitan-park-cedro.jpg": "7f3291491cee",
+  "/images/guides/buenos-aires-costanera-sur-wetland.jpg": "6d8f5504c7f3",
   "/images/guides/medellin-botanical-garden-orquideorama.jpg": "304a76d571ee",
   "/images/guides/karuizawa-tombo-no-yu-forest-bath.jpg": "7fa46f941378",
   "/images/guides/fingal-peninsula-bath-house.jpg": "28687902e0e4",
@@ -504,14 +504,14 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/ho-chi-minh-city-ao-show-bamboo.jpg": "eae0e605c620",
   "/images/guides/oslo-bla-frank-znort-sunday.jpg": "bf3f53f603bf",
   "/images/guides/cacheuta-termas-mendoza-spa.jpg": "c77fabf8981b",
-  "/images/guides/minneapolis-mill-city-flour-tower.jpg": "f51f6f4f2aeb",
+  "/images/guides/minneapolis-mill-city-flour-tower.jpg": "a5ce47f13bb4",
   "/images/guides/aarhus-godsbanen-open-ceramics-workshop.jpg": "bc638f8218c8",
   "/images/guides/oslo-toyenbadet-public-pool.jpg": "72c58f8c7019",
   "/images/guides/london-f1-arcade-first-simulator-race.jpg": "f5c90686b3c6",
   "/images/guides/bordeaux-cite-du-vin-tasting.jpg": "d50be8928705",
   "/images/guides/healesville-four-pillars-distillery-tour.jpg": "9b6fa20411aa",
   "/images/guides/pringy-gruyere-dairy.jpg": "303cd379ccfd",
-  "/images/guides/teshima-art-museum-water.jpg": "880337010382",
+  "/images/guides/teshima-art-museum-water.jpg": "e7b4744ad18b",
   "/images/guides/new-york-artechouse-twilight-zone.jpg": "57ff6545df98",
   "/images/guides/buenos-aires-malba-art.jpg": "cd4a610fc1f4",
   "/images/guides/osaka-maishima-waste-plant-tour.jpg": "0f040425bc6c",
@@ -548,7 +548,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/seoul-lotte-world-indoor-outdoor.jpg": "2bb5538c62c7",
   "/images/guides/singapore-altitudex-first-flight.jpg": "901c0ac21662",
   "/images/guides/oslo-ekeberg-woodland.jpg": "9f6479530557",
-  "/images/guides/singapore-bukit-timah-rail-corridor.jpg": "3d1e4e92621a",
+  "/images/guides/singapore-bukit-timah-rail-corridor.jpg": "48cebc370195",
   "/images/guides/penang-habitat-langur-way.jpg": "750d421ad59f",
   "/images/guides/montreal-bota-bota-ferry.jpg": "1902c69cf2e5",
   "/images/guides/berlin-liquidrom-underwater-sound.jpg": "532dd16aceb3",
@@ -568,7 +568,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/tilcajete-paint-wooden-nahual.jpg": "874fe15b6ce1",
   "/images/guides/echizen-forge-santoku-knife.jpg": "feb7bd12007d",
   "/images/guides/ilhavo-vista-alegre-porcelain-painting.jpg": "459488bc8933",
-  "/images/guides/poitiers-futuroscope-motion-images.jpg": "950d67b2f083",
+  "/images/guides/poitiers-futuroscope-motion-images.jpg": "d80698766aeb",
   "/images/guides/queenstown-luge-gravity-track.jpg": "148150ced0e9",
   "/images/guides/seoul-hikr-kpop-playground.jpg": "62491d43490b",
   "/images/guides/vezac-marqueyssac-boxwood-walk.jpg": "e62b713fb57f",
@@ -599,7 +599,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/kopavogur-sky-lagoon.jpg": "6b10ab77ef2b",
   "/images/guides/bucharest-therme-palm.jpg": "a99cb8f95860",
   "/images/guides/copenhagen-tivoli-garden-play.jpg": "a38f3294562c",
-  "/images/guides/salford-rhs-bridgewater.jpg": "c34730e69ee3",
+  "/images/guides/salford-rhs-bridgewater.jpg": "14e63c157c6a",
   "/images/guides/otake-simose-movable-galleries.jpg": "c62494849d48",
   "/images/guides/shimamoto-yamazaki-monozukuri.jpg": "8f39f53db983",
   "/images/guides/toulouse-airbus-a350.jpg": "eadd6a0368a7",
@@ -651,7 +651,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/antwerp-momu-silhouettes.jpg": "72d223337334",
   "/images/guides/turin-mauto-car-design.jpg": "32d78aa1e1fa",
   "/images/guides/zurich-polybahn-ascent.jpg": "8dc35a7210cd",
-  "/images/guides/medellin-arvi-cable.jpg": "7bbd7e7a401e",
+  "/images/guides/medellin-arvi-cable.jpg": "d4d1cbfb373f",
   "/images/guides/bilbao-bizkaia-gondola.jpg": "e0b000b5cd93",
   "/images/guides/london-gather-glass-bauble.jpg": "0e5b25228fc2",
   "/images/guides/kyoto-shibori-itajime.jpg": "f256bb6841d3",
@@ -683,8 +683,8 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/porto-house-filigree-workshop.jpg": "2c81683cfb7d",
   "/images/guides/seoul-yhlayuen-seal.jpg": "df898f7b0ddb",
   "/images/guides/kuala-lumpur-batik-boutique.jpg": "c279b89fc4ee",
-  "/images/guides/budapest-zugliget-chairlift.jpg": "afef96081fb2",
-  "/images/guides/oslo-hovedoya-ferry-walk.jpg": "2b5387e2195f",
+  "/images/guides/budapest-zugliget-chairlift.jpg": "0c3eabfad9aa",
+  "/images/guides/oslo-hovedoya-ferry-walk.jpg": "9ccd617fa21c",
   "/images/guides/dubrovnik-city-walls-walk.jpg": "8f7a45f172aa",
   "/images/guides/bologna-archiginnasio-theatre.jpg": "c9446505ed10",
   "/images/guides/osaka-housing-living-street.jpg": "78e354d5ee47",
@@ -696,7 +696,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/hanoi-binh-minh-jazz.jpg": "517710af6bbe",
   "/images/guides/vienna-porgy-bess-listening.jpg": "de5740ce94d5",
   "/images/guides/berlin-konnopke-currywurst.jpg": "92c67bc6607f",
-  "/images/guides/london-manze-pie-mash.jpg": "bf4febd182f8",
+  "/images/guides/london-manze-pie-mash.jpg": "de4e85e00362",
   "/images/guides/noto-sicilia-almond-granita.jpg": "264d989620d7",
   "/images/guides/seoul-hwiho-mother-of-pearl.jpg": "b0f50860f582",
   "/images/guides/hoi-an-taboo-bamboo.jpg": "35004899d9f5",
@@ -708,7 +708,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/florence-opificio-stone-pictures.jpg": "8ca9ce88c9c5",
   "/images/guides/valencia-llotja-stone-columns.jpg": "b33b9934ea1d",
   "/images/guides/chicago-garfield-glasshouse-pause.jpg": "fe3f46662266",
-  "/images/guides/edinburgh-dr-neils-garden.jpg": "9f7306c91e32",
+  "/images/guides/edinburgh-dr-neils-garden.jpg": "24e532234025",
   "/images/guides/kyoto-shunkoin-kissako.jpg": "3d023d64d5e4",
   "/images/guides/tokyo-national-noh-performance.jpg": "d5ed631441bf",
   "/images/guides/melbourne-fitzroy-barefoot-bowls.jpg": "173493ea2c3a",
@@ -728,12 +728,12 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/rio-real-gabinete-pause.jpg": "56d6c303924c",
   "/images/guides/seoul-seonyudo-garden-pause.jpg": "ba553e4a7887",
   "/images/guides/marrakech-anima-garden-pause.jpg": "5de3bf8268ea",
-  "/images/guides/lisbon-cinemateca-screening.jpg": "2302df9f528f",
+  "/images/guides/lisbon-cinemateca-screening.jpg": "bbb1e18381d7",
   "/images/guides/dublin-national-concert-hall-evening.jpg": "9f3f0be16199",
   "/images/guides/prague-czech-philharmonic-rudolfinum.jpg": "4eb6f07b7c8f",
   "/images/guides/istanbul-vefa-boza.jpg": "9b34a777fa8c",
   "/images/guides/stockholm-ostermalm-counter-lunch.jpg": "4d293f9fbd49",
-  "/images/guides/singapore-ya-kun-kaya.jpg": "6d08fa5f5f3f",
+  "/images/guides/singapore-ya-kun-kaya.jpg": "1bc1c1948890",
   "/images/guides/meissen-underglaze-painting.jpg": "b156b452048b",
   "/images/guides/tokyo-ameshin-candy-shaping.jpg": "90fd0956fb5a",
   "/images/guides/ljubljana-umbrella-mending.jpg": "4de70a89f943",
@@ -756,7 +756,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/siem-reap-khmer-pottery-wheel.jpg": "19fb8401fbc3",
   "/images/guides/mae-rim-poopoopaper-craft.jpg": "5a5e9a57e00d",
   "/images/guides/nantes-grand-elephant-ride.jpg": "38fe7a1088f7",
-  "/images/guides/rotterdam-watertaxi-crossing.jpg": "6ea4148ad5fb",
+  "/images/guides/rotterdam-watertaxi-crossing.jpg": "d1db38a2653f",
   "/images/guides/singapore-henderson-waves-walk.jpg": "40ad3a5f0635",
   "/images/guides/athens-kotsanas-mechanisms.jpg": "cda159eea4e6",
   "/images/guides/zagreb-broken-relationships.jpg": "1a409c2a4505",
@@ -793,7 +793,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/kyoto-adachi-kumihimo.jpg": "ffdf779610dc",
   "/images/guides/bilbao-artxanda-funicular.jpg": "93ca383c9830",
   "/images/guides/hamburg-hadag-62.jpg": "d52533469d49",
-  "/images/guides/seoul-yeouinaru-cycling.jpg": "5593cefaf3c1",
+  "/images/guides/seoul-yeouinaru-cycling.jpg": "e8cbd8f1db6a",
   "/images/guides/franeker-eisinga-planetarium.jpg": "e56706c0c03d",
   "/images/guides/london-dennis-severs-silent.jpg": "f16e5b9291c0",
   "/images/guides/mexico-city-map-materials.jpg": "f0b5f65a4525",
@@ -802,7 +802,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/melbourne-city-baths-swim.jpg": "cb5857b54cfe",
   "/images/guides/london-wiltons-performance.jpg": "cc2543d75f7a",
   "/images/guides/hamburg-elbphilharmonie-concert.jpg": "77e5cadba815",
-  "/images/guides/oslo-frank-znort-sunday.jpg": "24b937d348c0",
+  "/images/guides/oslo-frank-znort-sunday.jpg": "d53b7e0fa88b",
   "/images/guides/brussels-dandoy-waffles.jpg": "278703dcbc2e",
   "/images/guides/buenos-aires-las-violetas-merienda.jpg": "8bbf19e64933",
   "/images/guides/bangkok-nang-loeng-lunch.jpg": "6c70a7431ce8",
@@ -917,7 +917,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/takaoka-nousaku.jpg": "0301d744c1d2",
   "/images/guides/hoi-an-thanh-truc-lantern.jpg": "842952da2585",
   "/images/guides/chiang-mai-silver-ring.jpg": "157354fb24e5",
-  "/images/guides/berlin-tempelhofer-cycle.jpg": "feaa64fb36b0",
+  "/images/guides/berlin-tempelhofer-cycle.jpg": "855690c811aa",
   "/images/guides/auckland-cup-sailing.jpg": "d736491d78f5",
   "/images/guides/new-york-governors-cycle.jpg": "1e447def19cc",
   "/images/guides/madrid-beti-jai.jpg": "05a228a9e150",
@@ -983,7 +983,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/glasgow-sloans-ceilidh.jpg": "bab8eb897978",
   "/images/guides/amsterdam-lunchtime-concert.jpg": "5ffc445da4d4",
   "/images/guides/tokyo-kabukiza-single-act.jpg": "56c1a8a88bb2",
-  "/images/guides/melbourne-qvm-counter.jpg": "88a35618b5f7",
+  "/images/guides/melbourne-qvm-counter.jpg": "812e042d0907",
   "/images/guides/taipei-wangtea-draft.jpg": "8d28294ebbb0",
   "/images/guides/mexico-city-mucho-room.jpg": "58d6b3bee1bd",
   "/images/guides/lisbon-handbuilt-clay.jpg": "5825da70d6c8",
@@ -1135,7 +1135,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/gaia-taylors-cellars.jpg": "e8183adacb26",
   "/images/guides/hanoi-water-puppetry.jpg": "887b531dcc26",
   "/images/guides/istanbul-ebru-workshop.jpg": "a32602090321",
-  "/images/guides/istanbul-hurrem-hammam-interior.jpg": "30d2ea25b0bb",
+  "/images/guides/istanbul-hurrem-hammam-interior.jpg": "2b4fbc56e176",
   "/images/guides/istanbul-city-ferry.jpg": "43839902d755",
   "/images/guides/istria-truffle-handler.jpg": "3b50e788093c",
   "/images/guides/koyasan-temple-stay.jpg": "70f04fd32ede",
@@ -1210,7 +1210,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/follow-a-material-through-quitos-pre-columbian-collection.jpg":
     "66aed82e24ae",
   "/images/guides/follow-a-memphis-soul-session-through-the-reconstruction-of-studio-a.jpg":
-    "29638af71cc8",
+    "d95cb09eb5b5",
   "/images/guides/follow-ajloun-olive-oil-to-the-soap-house-in-orjan.jpg":
     "dc335f33d55d",
   "/images/guides/follow-daily-life-through-a-1930s-rotterdam-house.jpg":
@@ -1262,7 +1262,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/order-kebab-and-pistachio-baklava-at-a-gaziantep-family-table.jpg":
     "86bb9c8d964d",
   "/images/guides/paddle-bilbaos-river-through-the-former-industrial-city.jpg":
-    "80e7ad0c84d0",
+    "165e64f3083f",
   "/images/guides/put-a-painted-motif-on-a-ceramic-piece-in-deruta.jpg":
     "9dcb69efb6f7",
   "/images/guides/read-a-pre-columbian-textile-by-following-one-thread-in-lima.jpg":
@@ -1322,9 +1322,9 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/walk-between-the-mineral-water-pavilions-in-sao-lourenco.jpg":
     "9cc4aef01589",
   "/images/guides/walk-into-kaohsiungs-restored-chouchai-wetland.jpg":
-    "2acecb9ed19c",
+    "d5f5d19ad607",
   "/images/guides/watch-a-rotterdam-bus-become-a-boat-on-the-maas.jpg":
-    "bf75f49b326d",
+    "f856f517fcef",
   "/images/guides/watch-a-wetland-do-part-of-the-work-of-an-urban-water-system.jpg":
     "f88d43e4446f",
   "/images/guides/watch-kinetic-sculpture-find-its-pace-in-new-plymouth.jpg":
@@ -1337,7 +1337,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "946e5ccadeca";
+export const imageEdition = "8cb86dc68411";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

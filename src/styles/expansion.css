@@ -183,7 +183,7 @@
 }
 .place-card-image {
   position: relative;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: var(--ea-photo-card);
   overflow: hidden;
   background: var(--ea-paper);
 }
@@ -297,7 +297,7 @@
   gap: 28px;
 }
 .home-journal-card .place-card-image {
-  aspect-ratio: 3 / 2;
+  aspect-ratio: var(--ea-photo-card);
 }
 .home-journal-card h3 {
   margin: 15px 0 12px;

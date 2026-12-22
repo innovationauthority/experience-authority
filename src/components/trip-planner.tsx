@@ -388,7 +388,7 @@ export function TripPlanner({
                           <Photo
                             src={item.photo.src}
                             alt=""
-                            sizes="(max-width: 700px) 100vw, 25vw"
+                            sizes="(max-width: 700px) 100vw, (max-width: 1000px) 42vw, 33vw"
                           />
                         </Link>
                         <ImageCredit media={item.photo} />
@@ -472,13 +472,26 @@ export function TripPlanner({
           <div className="trip-suggestion">
             {suggested.photo && (
               <div className="trip-guide-photo">
-                <Photo src={suggested.photo.src} alt="" sizes="240px" />
+                <Link
+                  href={`/experiences/${suggested.slug}`}
+                  aria-label={`Read ${suggested.title}`}
+                >
+                  <Photo
+                    src={suggested.photo.src}
+                    alt=""
+                    sizes="(max-width: 700px) 100vw, 220px"
+                  />
+                </Link>
                 <ImageCredit media={suggested.photo} />
               </div>
             )}
             <div>
               <p className="eyebrow">Start with this experience</p>
-              <h3>{suggested.title}</h3>
+              <h3>
+                <Link href={`/experiences/${suggested.slug}`}>
+                  {suggested.title} ↗
+                </Link>
+              </h3>
               <p>
                 {suggested.place}, {suggested.country}
               </p>

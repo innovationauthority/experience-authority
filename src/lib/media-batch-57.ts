@@ -24,23 +24,24 @@ export const mediaBatch57: readonly GuideMedia[] = [
   {
     guideId: "london-manze-pie-mash",
     src: "/images/guides/london-manze-pie-mash.jpg",
-    title: "Pie, mash and parsley liquor at M. Manze",
-    alt: "A pie beside mashed potato and green parsley liquor at M. Manze in Bermondsey, London",
-    photographer: "Secretlondon",
+    title: "Manze Pie & Mash, Tower Bridge Road",
+    alt: "The illuminated counter of M. Manze glows beneath a green awning on Tower Bridge Road in London.",
+    photographer: "Simon",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Pie_mash_and_liquor_Manze_Bermondsey.jpg",
-    licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+      "https://commons.wikimedia.org/wiki/File:Manze_Pie_%26_Mash%2C_Tower_Bridge_Road.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "The file identifies the correct Tower Bridge Road business and shows all three components of the meal. Selected over advertising graphics and photographs of unrelated Manze businesses.",
+        "The illuminated counter of M. Manze glows beneath a green awning on Tower Bridge Road in London. The shop at number 87 photographed in December 2021. The evening light does not indicate current opening hours.",
     },
     depiction:
-      "A documentary meal at the Bermondsey shop. Current recipes, portions and dietary suitability require direct confirmation. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "The shop at number 87 photographed in December 2021. The evening light does not indicate current opening hours. Resized for web and cropped responsively.",
   },
   {
     guideId: "noto-sicilia-almond-granita",
@@ -280,23 +281,24 @@ export const mediaBatch57: readonly GuideMedia[] = [
   {
     guideId: "edinburgh-dr-neils-garden",
     src: "/images/guides/edinburgh-dr-neils-garden.jpg",
-    title: "A pause beside Duddingston Loch",
-    alt: "A narrow garden path and bench beside a stone wall overlooking Duddingston Loch from Dr Neil's Garden",
+    title: "Dr Neil's Garden - geograph.org.uk - 7785869",
+    alt: "A pink flowering shrub stands out among layers of greenery in Dr Neil’s Garden in Edinburgh.",
     photographer: "Richard Webb",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Dr_Neil%27s_Garden_-_geograph.org.uk_-_7785878.jpg",
+      "https://commons.wikimedia.org/wiki/File:Dr_Neil%27s_Garden_-_geograph.org.uk_-_7785869.jpg",
     licenseName: "CC BY-SA 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "The identified garden frame shows the path, resting place and loch relationship described in the visit. It also avoids representing the sloped garden as uniformly level or fully step-free.",
+        "A pink flowering shrub stands out among layers of greenery in Dr Neil’s Garden in Edinburgh. The planting photographed in May 2024 shows one moment in the garden’s annual cycle.",
     },
     depiction:
-      "A particular season in Dr Neil's Garden. Current planting, daylight and path conditions may differ. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "The planting photographed in May 2024 shows one moment in the garden’s annual cycle. Resized for web and cropped responsively.",
   },
   {
     guideId: "kyoto-shunkoin-kissako",

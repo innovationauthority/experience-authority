@@ -1056,46 +1056,46 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "paddle-bilbaos-river-through-the-former-industrial-city",
     src: "/images/guides/paddle-bilbaos-river-through-the-former-industrial-city.jpg",
-    title: "Bilbobentura",
-    alt: "The Nervión from La Salve Bridge. This image shows the river setting independently of the kayak operator’s departure and route.",
-    photographer: "kallerna",
+    title: "Bilbao - Mercado de la Ribera 10",
+    alt: "Bilbao’s Ribera market and a bridge line the bend of the river below the old town.",
+    photographer: "Zarateman",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Nervi%C3%B3n_river_Puente_de_la_Salve_Bilbao_1.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:Bilbao_-_Mercado_de_la_Ribera_10.jpg",
+    licenseName: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "The Nervión from La Salve Bridge. This image shows the river setting independently of the kayak operator’s departure and route. Resized for web.",
+        "Bilbao’s Ribera market and a bridge line the bend of the river below the old town. The frame shows how the market faces the river. Actual paddle routes depend on the session.",
     },
     depiction:
-      "The Nervión from La Salve Bridge. This image shows the river setting independently of the kayak operator’s departure and route. Resized for web.",
+      "The frame shows how the market faces the river. Actual paddle routes depend on the session. Resized for web and cropped responsively.",
   },
   {
     guideId: "watch-a-rotterdam-bus-become-a-boat-on-the-maas",
     src: "/images/guides/watch-a-rotterdam-bus-become-a-boat-on-the-maas.jpg",
-    title: "Splashtours Rotterdam",
-    alt: "The amphibious Splashtours vehicle on the Nieuwe Maas.",
-    photographer: "AgainErick",
+    title: "Splashtours I (ship, 2009) 006",
+    alt: "A yellow amphibious bus pushes a wake ahead of its windscreen in Rotterdam.",
+    photographer: "bertknot",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Splashtours_I_(ship,_2009)_-_Nieuwe_Maas_-_Rotterdam_-_front_view.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:Splashtours_I_(ship,_2009)_006.jpg",
+    licenseName: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "The amphibious Splashtours vehicle on the Nieuwe Maas. Resized for web.",
+        "A yellow amphibious bus pushes a wake ahead of its windscreen in Rotterdam. Splashtours I photographed afloat in 2014. The vehicle and operating route can change.",
     },
     depiction:
-      "The amphibious Splashtours vehicle on the Nieuwe Maas. Resized for web.",
+      "Splashtours I photographed afloat in 2014. The vehicle and operating route can change. Resized for web and cropped responsively.",
   },
   {
     guideId: "antwerp-sint-annatunnel-wooden-escalators",
@@ -1209,24 +1209,25 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "walk-into-kaohsiungs-restored-chouchai-wetland",
     src: "/images/guides/walk-into-kaohsiungs-restored-chouchai-wetland.jpg",
-    title: "Chouchai Wetland Park",
-    alt: "The water and shoreline habitat of Chouchai Wetland Park in Kaohsiung.",
-    photographer: "lienyuan lee",
+    title:
+      "Lanius cristatus lucionensis at Zhouzai Wetland Park, Kaohsiung 2020-02-27",
+    alt: "A brown shrike perches on a thin stem beside the Zhouzai wetland in Kaohsiung.",
+    photographer: "LiCheng Shih",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:%E6%B4%B2%E4%BB%94%E6%BA%BC%E5%9C%B0%E5%85%AC%E5%9C%92_Zhouzai_Wetland_Park_-_panoramio.jpg",
-    licenseName: "CC BY 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/3.0",
+      "https://commons.wikimedia.org/wiki/File:Lanius_cristatus_lucionensis_at_Zhouzai_Wetland_Park,_Kaohsiung_2020-02-27.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "The water and shoreline habitat of Chouchai Wetland Park in Kaohsiung. Resized for web.",
+        "A brown shrike perches on a thin stem beside the Zhouzai wetland in Kaohsiung. A bird photographed near the wetland education centre in February 2020. A particular sighting cannot be promised.",
     },
     depiction:
-      "The water and shoreline habitat of Chouchai Wetland Park in Kaohsiung. Resized for web.",
+      "A bird photographed near the wetland education centre in February 2020. A particular sighting cannot be promised. Resized for web and cropped responsively.",
   },
   {
     guideId: "listen-for-wetland-birds-at-colombos-diyasaru-park",
@@ -1625,24 +1626,24 @@ export const mediaBatch77: GuideMedia[] = [
     guideId:
       "follow-a-memphis-soul-session-through-the-reconstruction-of-studio-a",
     src: "/images/guides/follow-a-memphis-soul-session-through-the-reconstruction-of-studio-a.jpg",
-    title: "Stax Museum of American Soul Music",
-    alt: "The Stax Museum frontage on McLemore Avenue. The photograph shows the museum rather than its reconstructed studio.",
-    photographer: "Thomas R Machnitzki",
+    title: "Stax Records, Memphis, TN, US (16)",
+    alt: "Two reels sit above the controls of a tape recorder on display at Stax in Memphis.",
+    photographer: "Bubba73",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Stax_Museum_Memphis_TN_03.jpg",
+      "https://commons.wikimedia.org/wiki/File:Stax_Records,_Memphis,_TN,_US_(16).jpg",
     licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "The Stax Museum frontage on McLemore Avenue. The photograph shows the museum rather than its reconstructed studio. Resized for web.",
+        "Two reels sit above the controls of a tape recorder on display at Stax in Memphis. This two-track recorder was photographed at Stax in 2022. The exhibit illustrates recording practice without identifying any particular session.",
     },
     depiction:
-      "The Stax Museum frontage on McLemore Avenue. The photograph shows the museum rather than its reconstructed studio. Resized for web.",
+      "This two-track recorder was photographed at Stax in 2022. The exhibit illustrates recording practice without identifying any particular session. Resized for web and cropped responsively.",
   },
   {
     guideId: "montevideo-sala-zitarrosa-coltrane-quintet",

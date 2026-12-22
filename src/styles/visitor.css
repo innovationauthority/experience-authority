@@ -13,6 +13,9 @@
   align-items: flex-start;
   justify-content: flex-end;
 }
+.photo-expand:disabled {
+  visibility: hidden;
+}
 .photo-expand > span {
   display: inline-flex;
   align-items: center;
@@ -22,6 +25,18 @@
   border: 1px solid #ffffff66;
   border-radius: 24px;
   font-size: 14px;
+}
+/* Let portraits keep the upper right corner free at narrow widths. */
+.prototype-detail-photo:has(
+    .photo-portland-rise-from-the-waterfront-in-a-tram,
+    .photo-isle-of-palms-sweetgrass-class,
+    .photo-oslo-frank-znort-sunday,
+    .photo-bali-john-hardy-customisation,
+    .photo-sainte-suzanne-follow-reunion-vanilla,
+    .photo-istria-karlic-truffle-hunt
+  )
+  .photo-expand {
+  justify-content: flex-start;
 }
 .photo-expand:focus-visible {
   outline: 3px solid var(--ea-vermilion);
@@ -100,9 +115,6 @@
 
 .photo-trinidad-steelpan-making-tour {
   object-position: 72% center;
-}
-.photo-rotterdam-watertaxi-crossing {
-  object-position: 20% center;
 }
 .photo-mae-rim-poopoopaper-craft {
   object-position: 50% 30%;

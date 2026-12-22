@@ -130,7 +130,7 @@
 }
 .chapter-stop-photo {
   position: relative;
-  aspect-ratio: 1.5;
+  aspect-ratio: var(--ea-photo-card);
   margin: 0 0 22px;
   overflow: hidden;
   background: var(--ea-line);
@@ -293,7 +293,7 @@
 }
 .archive-card-image {
   position: relative;
-  aspect-ratio: 1.38;
+  aspect-ratio: var(--ea-photo-card);
   overflow: hidden;
   background: var(--ea-line);
 }
@@ -343,7 +343,7 @@
   }
   .daily-photo {
     min-height: 0;
-    aspect-ratio: 1.5;
+    aspect-ratio: var(--ea-photo-feature);
   }
   .chapter-footer {
     flex-direction: column;
@@ -385,9 +385,6 @@
     white-space: normal;
     text-align: left;
   }
-  .daily-photo {
-    aspect-ratio: 1.05;
-  }
   .daily-question {
     margin: 44px 0;
   }
@@ -410,6 +407,9 @@
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
     gap: 16px;
     align-items: start;
+  }
+  .country-city-starts .place-city-photo {
+    aspect-ratio: var(--ea-photo-thumb);
   }
   .country-city-starts .place-city-grid h3 {
     margin-top: 0;

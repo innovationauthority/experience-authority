@@ -495,11 +495,11 @@ body:has(.front-header) {
   /* Protect the entire subject, even when the credit crosses two lines. */
   .front-grid .front-photo {
     position: relative;
-    aspect-ratio: 1.46;
+    aspect-ratio: var(--ea-photo-card);
   }
   .front-city-grid .front-photo {
     position: relative;
-    aspect-ratio: 1.32;
+    aspect-ratio: var(--ea-photo-card);
   }
   :is(.front-grid, .front-city-grid) .front-visual .image-source-badge {
     position: static;
@@ -612,7 +612,7 @@ body:has(.front-header) {
   gap: clamp(22px, 3vw, 60px);
 }
 .front-today .front-visual {
-  aspect-ratio: 1.65;
+  aspect-ratio: var(--ea-photo-card);
 }
 .front-today h2 {
   margin-block: 12px 8px;
@@ -803,9 +803,6 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
   .front-grid .front-visual .image-source-badge {
     min-height: 36px;
   }
-  .front-grid .front-photo {
-    aspect-ratio: 1.27;
-  }
   .front-meta,
   .front-kicker {
     font-size: 10.5px;
@@ -817,7 +814,12 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
     margin-right: 7px;
   }
   .front-day {
-    grid-template-columns: 40% 1fr;
+    grid-template-columns: 43% 1fr;
+  }
+  .front-day .front-visual {
+    align-self: center;
+    width: 100%;
+    aspect-ratio: var(--ea-photo-thumb);
   }
   .front-city-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -828,8 +830,9 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
   }
   .front-today .front-visual {
     grid-row: span 2;
-    aspect-ratio: auto;
-    align-self: stretch;
+    width: 100%;
+    aspect-ratio: var(--ea-photo-thumb);
+    align-self: center;
   }
 }
 @media (max-width: 740px) {
@@ -966,7 +969,7 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
   .front-grid .front-photo,
   .front-city-grid .front-photo {
     position: relative;
-    aspect-ratio: 1.29;
+    aspect-ratio: var(--ea-photo-card);
   }
   .front-visual .image-source-badge {
     right: 6px;
@@ -980,8 +983,8 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
     margin-left: auto;
     color: var(--ea-stone);
     background: transparent;
-    font-size: 10.5px;
-    line-height: 1.22;
+    font-size: 11px;
+    line-height: 1.25;
     letter-spacing: 0;
     gap: 1px;
     text-align: right;
@@ -1041,7 +1044,7 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
   }
   .front-day .front-visual,
   .front-today .front-visual {
-    aspect-ratio: 1.5;
+    aspect-ratio: var(--ea-photo-card);
   }
   .front-day-copy h2 {
     margin: 12px 0;
@@ -1163,9 +1166,6 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
     border: 0;
     padding-top: 0;
   }
-  .front-picks .front-card:first-child .front-photo {
-    aspect-ratio: 1.53;
-  }
   .front-picks .front-card:first-child .front-meta-row {
     margin: 6px 0 2px;
   }
@@ -1186,7 +1186,7 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
       .front-picks .front-card:not(:first-child)
     )
     .front-photo {
-    aspect-ratio: 1.06;
+    aspect-ratio: var(--ea-photo-thumb);
   }
   :is(
       .front-collections .front-card,
@@ -1213,7 +1213,7 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
     text-wrap: balance;
   }
   .front-city-grid .front-photo {
-    aspect-ratio: 1.04;
+    aspect-ratio: var(--ea-photo-thumb);
   }
   .front-city-copy {
     margin-top: 5px;
