@@ -332,7 +332,7 @@ export default async function Experience({ params, searchParams }: Props) {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Visit official website <span aria-hidden="true">↗</span>
+              Visitor information <span aria-hidden="true">↗</span>
               <span className="sr-only"> (opens a new tab)</span>
             </a>
           )}
@@ -453,7 +453,7 @@ export default async function Experience({ params, searchParams }: Props) {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Visit official website <span aria-hidden="true">↗</span>
+                  Visitor information <span aria-hidden="true">↗</span>
                   <span className="sr-only"> (opens a new tab)</span>
                 </a>
                 <Link

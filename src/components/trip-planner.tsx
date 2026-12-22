@@ -692,7 +692,7 @@ export function TripPlanner({
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          Visit official website ↗
+                          Visitor information ↗
                         </a>
                       )}
                       <a

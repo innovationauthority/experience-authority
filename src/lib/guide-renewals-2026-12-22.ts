@@ -1,6 +1,6 @@
 import type { PublicExperience } from "./catalog";
 
-export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperience, "guideReview" | "access" | "evidence" | "duration" | "rootedness">>>> = {
+export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperience, "guideReview" | "access" | "evidence" | "duration" | "rootedness" | "summary" | "responsibility">>>> = {
   "hear-the-drum-after-sunset": {
     "guideReview": {
       "basis": "public_sources",
@@ -112,14 +112,14 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "note": "City rules for the Sunday ride and the weekly route notice."
         },
         {
-          "title": "Mexico City government: Sunday ride participation record",
-          "url": "https://www.jefaturadegobierno.cdmx.gob.mx/comunicacion/nota/paseo-dominical-muevete-en-bici-logra-record-de-asistencia-con-144-mil-486-visitantes-que-promueven-la-movilidad-sustentable",
-          "note": "Official city context for the scale and public-space purpose of the Sunday ride. It is historical context, not a current route or attendance guarantee."
-        },
-        {
           "title": "Mexico City: 2026 Sunday ride calendar",
           "url": "https://concursodigital.finanzas.cdmx.gob.mx/storage/oportunidades/BaseAnexo_6420/anexo_tecnico.pdf#page=2",
           "note": "The official 2026 calendar distinguishes the December Sunday rides from the night ride."
+        },
+        {
+          "title": "Chilango: a Sunday route in July",
+          "url": "https://www.chilango.com/que-hacer/cual-es-la-ruta-del-paseo-dominical-muevete-en-bici-calles-cerradas-domingo-19-de-julio/",
+          "note": "A dated example of street closures and activity stops. Check SEMOVI for the next ride."
         }
       ]
     },
@@ -169,12 +169,13 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "note": "Published visitor information for the access described in this guide."
         },
         {
-          "title": "Source for Carrie Blast Furnaces",
+          "title": "Pittsburgh Labor History Trail: Carrie Furnaces",
           "url": "https://pittsburghlaborhistorytrail.org/carrie-furnaces/",
           "note": "Provides background, itinerary or practical details for the visit described here."
         }
       ]
-    }
+    },
+    "access": "Choose Industrial Tour on the Rivers of Steel tours page. Check the season, meeting point and walking conditions before booking. Restoration work can limit access to parts of the site."
   },
   "try-a-herbal-foot-bath-in-seouls-medicine-market-district": {
     "guideReview": {
@@ -386,12 +387,17 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-03",
-      "accessUrl": "https://castellscat.cat/public/ca",
+      "accessUrl": "https://castellscat.cat/en/schedule",
       "sources": [
         {
-          "title": "Coordinadora de Colles Castelleres de Catalunya: public schedule",
-          "url": "https://castellscat.cat/public/ca",
-          "note": "The Coordinadora lists upcoming performances by town, time and participating colles. Check the live listing for changes."
+          "title": "Coordinadora de Colles Castelleres de Catalunya: performance calendar",
+          "url": "https://castellscat.cat/en/schedule",
+          "note": "Select the month and Barcelona to find public performances and participating groups."
+        },
+        {
+          "title": "Barcelona City Council: Castellers de Barcelona",
+          "url": "https://guia.barcelona.cat/detall/castellers-de-barcelona_92086011216.html",
+          "note": "Contact details for the Barcelona group. Rehearsals and public performances have separate schedules."
         },
         {
           "title": "UNESCO: Human towers",
@@ -399,7 +405,8 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "note": "Practice-level context on castells as living intangible heritage transmitted through local groups. It does not validate a particular event or visitor access."
         }
       ]
-    }
+    },
+    "access": "Choose Barcelona and the month of your visit in the performance calendar. Check the square and time with the listed group before setting out. A rehearsal listing is not an invitation to join."
   },
   "meet-tokyo-in-a-cup-of-dashi": {
     "guideReview": {
@@ -579,24 +586,25 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
   "lausanne-follow-the-two-spirals-at-sauvabelin": {
     "guideReview": {
       "scope": "public_admission",
-      "accessUrl": "https://www.lausanne-tourisme.ch/fr/decouvrir/tour-de-sauvabelin/",
+      "accessUrl": "https://www.myswitzerland.com/en-ch/experiences/parc-de-sauvabelin-sauvabelin-park/",
       "sources": [
+        {
+          "title": "Switzerland Tourism: Sauvabelin Park",
+          "url": "https://www.myswitzerland.com/en-ch/experiences/parc-de-sauvabelin-sauvabelin-park/",
+          "note": "Park access, visitor contact and the climb to the viewing platform."
+        },
         {
           "title": "Lausanne Tourisme: Tour de Sauvabelin",
           "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/tour-de-sauvabelin/",
           "note": "Public tower, opening information, timber and ascent."
-        },
-        {
-          "title": "City of Lausanne: park lighting",
-          "url": "https://www-vali.lausanne.ch/vie-pratique/energies-et-eau/services-industriels/a-propos-sil/nos-activites/eclairage-public/eclairage-parcs.html",
-          "note": "Confirms after-dark lighting limits around Sauvabelin."
         }
       ],
       "reviewBy": "2027-02-21",
       "basis": "public_sources",
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22"
-    }
+    },
+    "evidence": "Lausanne Tourism describes the timber tower and its opening conditions. Switzerland Tourism places it within the park. The photograph shows one of the stair flights. EA has not checked the stairs on site."
   },
   "lofoten-see-why-a-church-needed-so-many-seats": {
     "guideReview": {
@@ -645,12 +653,12 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
   "molinos-try-a-saltena-pastry-from-an-earthen-oven": {
     "guideReview": {
       "scope": "public_programme",
-      "accessUrl": "https://www.haciendademolinos.com.ar.vcct2603.avnam.net/restaurante",
+      "accessUrl": "https://linktr.ee/haciendamolinos",
       "sources": [
         {
-          "title": "Hacienda de Molinos: restaurant and hours",
-          "url": "https://www.haciendademolinos.com.ar.vcct2603.avnam.net/restaurante",
-          "note": "First-party description of the oven, dish and public lunch hours."
+          "title": "Hacienda de Molinos: guest enquiries",
+          "url": "https://linktr.ee/haciendamolinos",
+          "note": "The hotel lists its direct contact channels here. Ask about lunch service and the day’s menu."
         },
         {
           "title": "Visit Argentina: Molinos",
@@ -662,7 +670,9 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "basis": "public_sources",
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22"
-    }
+    },
+    "access": "Ask Hacienda de Molinos on Abraham Cornejo whether the dining room is serving lunch to visitors on your date. The hotel lists WhatsApp at +54 9 387 684 8090. Confirm the empanadas before making a special trip.",
+    "evidence": "The hotel describes baking its empanadas and bread in a clay oven. EA could not reconfirm lunch hours or the day’s menu. The photograph shows Salta-style empanadas from a separate source."
   },
   "sao-lourenco-order-cheese-bread-with-the-coffee": {
     "guideReview": {
@@ -746,6 +756,11 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "note": "Confirms the downtown address and published hours."
         },
         {
+          "title": "Downtown Lafayette: breakfast district",
+          "url": "https://www.downtownlafayette.org/articles/downtown-food-district",
+          "note": "Identifies the restaurant across from Parc Sans Souci. Check the restaurant for current dishes."
+        },
+        {
           "title": "Louisiana Endowment for the Humanities: Boudin",
           "url": "https://64parishes.org/entry/boudin",
           "note": "Historical and regional context for rice-filled boudin."
@@ -755,7 +770,8 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "basis": "public_sources",
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22"
-    }
+    },
+    "access": "Choose the downtown French Press on East Vermilion Street, across from Parc Sans Souci. Check the breakfast menu for boudin biscuit sliders and confirm Sunday service before going."
   },
   "mindelo-read-the-island-by-the-market-counter": {
     "guideReview": {
@@ -1168,8 +1184,13 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-26",
-      "accessUrl": "https://garfieldconservatory.org/visit/",
+      "accessUrl": "https://www.chicagoparkdistrict.com/parks-facilities/garfield-park-conservatory",
       "sources": [
+        {
+          "title": "Chicago Park District: Garfield Park Conservatory",
+          "url": "https://www.chicagoparkdistrict.com/parks-facilities/garfield-park-conservatory",
+          "note": "The district lists the entrance, phone and timed entry reservation link."
+        },
         {
           "title": "Garfield Park Conservatory: plan your visit",
           "url": "https://garfieldconservatory.org/visit/",
@@ -1181,7 +1202,8 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "note": "Primary context for the living indoor collection. Room access must be checked for the visit."
         }
       ]
-    }
+    },
+    "access": "Follow the reservation link on the Chicago Park District page for 300 N. Central Park Avenue. If the calendar is unavailable, call 773 638 1766. The EMG Children’s Garden requires a separate timed reservation."
   },
   "pause-by-the-loch-in-dr-neils-garden": {
     "guideReview": {
@@ -1264,12 +1286,18 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "note": "Distinguishes Kemankeş Caddesi 67 from the old car-park shop and supplies the source photograph."
         },
         {
+          "title": "Culinary Backstreets: baklava in Istanbul and Gaziantep",
+          "url": "https://www.culinarybackstreets.com/stories/istanbul/baklava-istanbul-gaziantep",
+          "note": "Independent address check for the Karaköy counter and directions to the shop."
+        },
+        {
           "title": "Karaköy Güllüoğlu: history",
           "url": "https://www.karakoygulluoglu.com/en/about-us",
           "note": "Primary family history. Invention and ranking claims are not treated as independent evidence."
         }
       ]
-    }
+    },
+    "access": "Go to Kemankeş Caddesi 67 in Karaköy. Look for the Nadir Güllü name on the shop and order at the counter. Culinary Backstreets lists directions under Karaköy Güllüoğlu."
   },
   "build-a-seoul-lunch-with-tongin-markets-tokens": {
     "guideReview": {
@@ -2197,12 +2225,18 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "note": "Current 1h45 format, five attempts, next-evening collection and no included transfers."
         },
         {
+          "title": "SiemReap.net: pottery workshop on River Road",
+          "url": "https://www.siemreap.net/attractions/tours-activities/top-10-activities-for-children-in-siem-reap/",
+          "note": "Item eight identifies the studio, wheel work and carving. Use the studio for class terms and collection."
+        },
+        {
           "title": "Khmer Ceramics: booking-information hub",
           "url": "https://www.khmerceramics.com/homepage/customers-care/help-center-pottery-classes-activities/booking-information-activities/",
           "note": "Operator enquiry context. Detailed inclusion claims come from the current product page, not unanswered FAQ headings."
         }
       ]
-    }
+    },
+    "access": "Book the Pottery Wheel Class at 0207 River Road, Treang Village, Siem Reap. If the booking page is unavailable, call the studio on 017 843 014. Confirm when you can collect your fired piece before choosing a date."
   },
   "follow-a-fibre-into-paper-in-mae-rim": {
     "guideReview": {
@@ -2588,8 +2622,13 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-19",
-      "accessUrl": "https://www.ozuwashi.net/en/workshop.html",
+      "accessUrl": "https://www.gotokyo.org/en/workshop/sd037/index.html",
       "sources": [
+        {
+          "title": "GO TOKYO: Ozu papermaking experience",
+          "url": "https://www.gotokyo.org/en/workshop/sd037/index.html",
+          "note": "Tokyo's official tourism listing, updated January 2026, corroborates the 45-minute course and four-person capacity. Its photographs are not reused."
+        },
         {
           "title": "Ozu Washi: public workshop",
           "url": "https://www.ozuwashi.net/en/workshop.html",
@@ -2599,14 +2638,10 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "title": "Ozu Washi: reservation conditions",
           "url": "https://www.ozuwashi.net/en/reservation/papermaking2/index.php",
           "note": "Advance confirmation, companion and guardian conditions. Direct fetch intermittent."
-        },
-        {
-          "title": "GO TOKYO: Ozu papermaking experience",
-          "url": "https://www.gotokyo.org/en/workshop/sd037/index.html",
-          "note": "Tokyo's official tourism listing, updated January 2026, corroborates the 45-minute course and four-person capacity. Its photographs are not reused."
         }
       ]
-    }
+    },
+    "access": "Use the Ozu Washi website linked by GO TOKYO to request a workshop in Nihonbashi. Wait for the studio to confirm after the automated receipt. Ask about collection and language support before travelling."
   },
   "repeat-a-copper-stamp-across-batik-in-ubud": {
     "guideReview": {
@@ -2637,21 +2672,22 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-01-29",
-      "accessUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?reSvc=Y&rsv_svc_id=S240122144020674558",
+      "accessUrl": "https://hanok.seoul.go.kr/front/kor/exp/expPlaceView.do?searchGubun=P300&spmSeq=128",
       "sources": [
-        {
-          "title": "Seoul: current craft programme and reservations",
-          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?reSvc=Y&rsv_svc_id=S240122144020674558",
-          "note": "2026–27 programme image names Saturday Jigmulnori weaving, 90 minutes. Fees supersede older tourism summary."
-        },
         {
           "url": "https://hanok.seoul.go.kr/front/kor/exp/expPlaceView.do?searchGubun=P300&spmSeq=128",
           "title": "Seoul Hanok Portal: Bukchon Traditional Crafts Experience Centre",
           "note": "Municipal profile of the centre and its craft programme."
+        },
+        {
+          "title": "Seoul: current craft programme and reservations",
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?reSvc=Y&rsv_svc_id=S240122144020674558",
+          "note": "2026–27 programme image names Saturday Jigmulnori weaving, 90 minutes. Fees supersede older tourism summary."
         }
       ]
     },
-    "evidence": "The municipal booking page lists the programme through April 2027. The Hanok Portal identifies the centre. Check the dated schedule for the loom session, teaching language and available places. EA has not taken the class."
+    "evidence": "Seoul’s municipal booking service lists the ninety-minute Saturday session. The Seoul Hanok Portal confirms the address, phone and seasonal opening times. EA has not attended or confirmed a teacher for your date.",
+    "access": "Call the centre on 02 741 2148 or use Seoul’s reservation service. Ask for Jigmulnori’s Saturday loom session at 24-5 Bukchon-ro 12-gil. The centre admits walk-ins, but a place at the loom depends on availability."
   },
   "let-the-manly-ferry-open-sydney-harbour": {
     "guideReview": {
@@ -2682,20 +2718,24 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-01-26",
-      "accessUrl": "https://www.rj.gov.br/bondesdesantateresa/",
+      "accessUrl": "https://www.riotur.rio/o-que-fazer/bondinho-de-santa-teresa",
       "sources": [
+        {
+          "title": "Riotur: Santa Teresa trams",
+          "url": "https://www.riotur.rio/o-que-fazer/bondinho-de-santa-teresa",
+          "note": "The city identifies the departure point near Carioca station and describes the route over the Arcos da Lapa."
+        },
         {
           "title": "Bondes de Santa Teresa: operator",
           "url": "https://www.rj.gov.br/bondesdesantateresa/",
           "note": "Indexed public-service information. Direct retrieval intermittent, so timetable and fare are not fixed in this guide."
-        },
-        {
-          "title": "Trilhos do Rio: 21 October service suspension",
-          "url": "https://trilhosdorio.org/bonde-de-santa-teresa-tera-circulacao-suspensa-em-21-de-outubro-por-motivo-de-obras-da-light/",
-          "note": "16 October report relaying CENTRAL's full-day electrical-maintenance closure on 21 October. Reopening is not independently confirmed."
         }
       ]
-    }
+    },
+    "summary": "Ride a yellow tram across the Arcos da Lapa and watch the streets narrow as the line climbs towards Santa Teresa.",
+    "access": "Start on Rua Lélio Gama near Carioca metro station. Ask at the terminal which branch is running, where to board for the return and which ticket you need. Check the last departure before riding uphill.",
+    "responsibility": "Check service changes and boarding conditions with the operator. Steps may limit access. Stay where the crew directs you, keep limbs inside and never ride on exterior steps.",
+    "evidence": "Riotur describes the departure point and route. The operator publishes service notices. EA has not ridden the line or verified today’s departures, fare or branch availability."
   },
   "read-hong-kong-island-from-a-ding-ding": {
     "guideReview": {
@@ -2847,20 +2887,21 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-23",
-      "accessUrl": "https://www.travel.taipei/en/attraction/details/538",
+      "accessUrl": "https://english.tpml.gov.taipei/News_Content.aspx?n=4D5B5A5C2E0042F1&s=5BF9910B9136BF37&sms=AC06B30FE2E0C59F",
       "sources": [
-        {
-          "title": "Taipei Travel: Beitou Library",
-          "url": "https://www.travel.taipei/en/attraction/details/538",
-          "note": "Official indexed branch description and address. Direct fetch returned 403."
-        },
         {
           "title": "Taipei Public Library: branch directory",
           "url": "https://english.tpml.gov.taipei/News_Content.aspx?n=4D5B5A5C2E0042F1&s=5BF9910B9136BF37&sms=AC06B30FE2E0C59F",
           "note": "Institutional branch contact directory for current opening and visitor questions."
+        },
+        {
+          "title": "Taipei Travel: Beitou Library",
+          "url": "https://www.travel.taipei/en/attraction/details/538",
+          "note": "Official indexed branch description and address. Direct fetch returned 403."
         }
       ]
-    }
+    },
+    "access": "Look under Beitou in the library directory for 251 Guangming Road. Call 02 2897 7682 to check branch hours or ask about accessible seating. Events and special rooms may require separate arrangements."
   },
   "become-one-note-in-bandungs-angklung-audience": {
     "guideReview": {
@@ -2979,20 +3020,21 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-03-03",
-      "accessUrl": "https://kuromon.com/en/official-store-map/",
+      "accessUrl": "https://osaka-info.jp/en/spot/kuromon-market/",
       "sources": [
-        {
-          "title": "Kuromon Market: official store map",
-          "url": "https://kuromon.com/en/official-store-map/",
-          "note": "Association directory and the market's public food offer."
-        },
         {
           "title": "Osaka Convention and Tourism Bureau: Kuromon",
           "url": "https://osaka-info.jp/en/spot/kuromon-market/",
           "note": "Location and market context."
+        },
+        {
+          "title": "Kuromon Market: official store map",
+          "url": "https://kuromon.com/en/official-store-map/",
+          "note": "Association directory and the market's public food offer."
         }
       ]
-    }
+    },
+    "access": "Use the Osaka visitor guide for directions to Nipponbashi. Open the market association’s store map under Sources to choose stalls. Each shop sets its own hours."
   },
   "paint-a-small-marzipan-character-in-tallinn": {
     "guideReview": {
@@ -3182,8 +3224,13 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-14",
-      "accessUrl": "https://www.cultura.cdmx.gob.mx/recintos/museos/map",
+      "accessUrl": "https://sic.cultura.gob.mx/ficha.php?estado_id=9&table=museo&table_id=1092",
       "sources": [
+        {
+          "title": "Secretaría de Cultura: Museo de Arte Popular",
+          "url": "https://sic.cultura.gob.mx/ficha.php?estado_id=9&table=museo&table_id=1092",
+          "note": "National museum directory with entrance, opening hours, admission and contact details."
+        },
         {
           "title": "Mexico City Culture: Museo de Arte Popular",
           "url": "https://www.cultura.cdmx.gob.mx/recintos/museos/map",
@@ -3195,7 +3242,8 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "note": "2026 municipal confirmation of museum programming and access."
         }
       ]
-    }
+    },
+    "access": "Enter at Revillagigedo 11, on the corner of Independencia. The national directory lists Tuesday to Sunday, 10:00 to 18:00. Check holiday changes and admission before going."
   },
   "borrow-an-hour-not-a-book-in-oslo": {
     "guideReview": {
@@ -3248,17 +3296,17 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-18",
-      "accessUrl": "https://www.melbourne.vic.gov.au/swim-melbourne-city-baths",
+      "accessUrl": "https://whatson.melbourne.vic.gov.au/things-to-do/melbourne-city-baths",
       "sources": [
-        {
-          "title": "City of Melbourne: swimming at City Baths",
-          "url": "https://www.melbourne.vic.gov.au/swim-melbourne-city-baths",
-          "note": "Operator source for current casual swimming arrangements. Check directly before travel."
-        },
         {
           "title": "What's On Melbourne: Melbourne City Baths",
           "url": "https://whatson.melbourne.vic.gov.au/things-to-do/melbourne-city-baths",
           "note": "Municipal visitor record, pool, address and building history."
+        },
+        {
+          "title": "City of Melbourne: swimming at City Baths",
+          "url": "https://www.melbourne.vic.gov.au/swim-melbourne-city-baths",
+          "note": "Operator source for current casual swimming arrangements. Check directly before travel."
         },
         {
           "title": "What's On Melbourne: the city's pools",
@@ -3266,7 +3314,8 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "note": "Additional municipal confirmation of casual swimming at City Baths."
         }
       ]
-    }
+    },
+    "access": "Check the city listing for 420 Swanston Street. Confirm casual swimming and lane availability with the baths at mcb@melbourne.vic.gov.au. Arrange lessons or assisted access separately."
   },
   "let-a-live-show-fill-wiltons-music-hall": {
     "guideReview": {
@@ -3523,17 +3572,17 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-03-01",
-      "accessUrl": "https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008",
+      "accessUrl": "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000302008001000&uc_seq=1753",
       "sources": [
-        {
-          "title": "Shinsegae Centum City: Spa Land",
-          "url": "https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008",
-          "note": "Shinsegae’s Korean visitor page gives the hours, four-hour admission window, extra charges and rules for children."
-        },
         {
           "title": "Visit Busan: Spa Land Centum City",
           "url": "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000302008001000&uc_seq=1753",
           "note": "Official destination listing with location, transport, public access and accessibility information. It is not an independent quality or safety review."
+        },
+        {
+          "title": "Shinsegae Centum City: Spa Land",
+          "url": "https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008",
+          "note": "Shinsegae’s Korean visitor page gives the hours, four-hour admission window, extra charges and rules for children."
         }
       ]
     }
@@ -3595,12 +3644,12 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
   "seattle-ballard-locks-watch-a-lockage": {
     "guideReview": {
       "scope": "public_observation",
-      "accessUrl": "https://www.nws.usace.army.mil/Missions/Civil-Works/Locks-and-Dams/Chittenden-Locks/Fish-Ladder/",
+      "accessUrl": "https://www.visitballard.com/ballard-locks-botanical-garden/",
       "sources": [
         {
-          "title": "U.S. Army Corps of Engineers: visitor information",
-          "url": "https://www.nws.usace.army.mil/Missions/Civil-Works/Locks-and-Dams/Chittenden-Locks/Fish-Ladder/",
-          "note": "Grounds hours, entrance, two lock chambers and fish passage."
+          "title": "Visit Ballard: locks and botanical garden",
+          "url": "https://www.visitballard.com/ballard-locks-botanical-garden/",
+          "note": "Local visitor information for watching the working locks from shore."
         },
         {
           "title": "U.S. Army Corps of Engineers: lock operations",
@@ -3617,7 +3666,9 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-03"
-    }
+    },
+    "access": "Approach from 3015 NW 54th Street in Ballard. Check the Army Corps operations notice and posted pedestrian routes on arrival. Use an open viewing point beside the working chamber.",
+    "evidence": "Visit Ballard describes public viewing. The Army Corps scheduled maintenance on the small chamber from 7 December 2026 to 18 January 2027. Check for changes. EA has not verified current boat traffic or path conditions."
   },
   "seattle-fishermens-terminal-fish-counter": {
     "guideReview": {
@@ -3826,17 +3877,17 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-21",
-      "accessUrl": "https://jardins.valencia.es/es/jardin/jardin-del-turia-tramos-1-2-3",
+      "accessUrl": "https://www.visitvalencia.com/en/green-routes",
       "sources": [
-        {
-          "title": "Jardins de València: Turia Garden sections 1–3",
-          "url": "https://jardins.valencia.es/es/jardin/jardin-del-turia-tramos-1-2-3",
-          "note": "The city describes access and the cycle lane in section 2."
-        },
         {
           "title": "Visit València: Green River route",
           "url": "https://www.visitvalencia.com/en/green-routes",
           "note": "The tourist board's public walking and cycling itinerary and access information, not an EA surface inspection."
+        },
+        {
+          "title": "Jardins de València: Turia Garden sections 1–3",
+          "url": "https://jardins.valencia.es/es/jardin/jardin-del-turia-tramos-1-2-3",
+          "note": "The city describes access and the cycle lane in section 2."
         }
       ]
     }
@@ -3848,8 +3899,13 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-28",
-      "accessUrl": "https://bibliotecavasconcelos.gob.mx/prestamo-en-sala.php",
+      "accessUrl": "https://mexicocity.cdmx.gob.mx/venues/vasconcelos-library/",
       "sources": [
+        {
+          "title": "Mexico City: Biblioteca Vasconcelos",
+          "url": "https://mexicocity.cdmx.gob.mx/venues/vasconcelos-library/",
+          "note": "Location by Buenavista, public contact details and the library’s architecture."
+        },
         {
           "title": "Biblioteca Vasconcelos: in-room consultation",
           "url": "https://bibliotecavasconcelos.gob.mx/prestamo-en-sala.php",
@@ -3861,7 +3917,8 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "note": "Official public-library and architectural history. No permission for intrusive reader photography is inferred."
         }
       ]
-    }
+    },
+    "access": "Head for Biblioteca Vasconcelos beside Buenavista. Check the library’s posted hours before travelling and ask staff about reading-room access or help finding a particular volume."
   },
   "watch-valencia-settle-water-in-public": {
     "guideReview": {
@@ -3914,8 +3971,13 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-03-04",
-      "accessUrl": "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua/informa%C3%A7%C3%B5es-%C3%BAteis/contactos-hor%C3%A1rios",
+      "accessUrl": "https://www.visitlisboa.com/en/places/water-museum-aguas-livres-aqueduct",
       "sources": [
+        {
+          "title": "Visit Lisboa: Water Museum aqueduct",
+          "url": "https://www.visitlisboa.com/en/places/water-museum-aguas-livres-aqueduct",
+          "note": "Official destination corroboration and actual aqueduct photograph. Its closing time differs from EPAL."
+        },
         {
           "title": "EPAL: Water Museum contacts and opening hours",
           "url": "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua/informa%C3%A7%C3%B5es-%C3%BAteis/contactos-hor%C3%A1rios",
@@ -3925,14 +3987,10 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "title": "EPAL: Águas Livres Aqueduct",
           "url": "https://www.epal.pt/EPAL/en/menu/water-museum/permanent-collection-and-associated-heritage/%C3%A1guas-livres-aqueduct",
           "note": "Primary heritage account of the gravity-fed system and the bounded public crossing."
-        },
-        {
-          "title": "Visit Lisboa: Water Museum aqueduct",
-          "url": "https://www.visitlisboa.com/en/places/water-museum-aguas-livres-aqueduct",
-          "note": "Official destination corroboration and actual aqueduct photograph. Its closing time differs from EPAL."
         }
       ]
-    }
+    },
+    "access": "Use the aqueduct entrance at Calçada da Quintinha 6 in Campolide. Call +351 218 100 215 to confirm opening and weather restrictions. The Amoreiras reservoir has a separate entrance and admission."
   },
   "move-the-stone-that-holds-the-water": {
     "guideReview": {
