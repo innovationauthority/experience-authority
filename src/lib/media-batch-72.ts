@@ -8,24 +8,26 @@ export const destinationDayMedia: GuideMedia[] = [
   {
     guideId: "zagreb-esplanade-baked-strukli",
     src: "/images/guides/zagreb-esplanade-baked-strukli.jpg",
-    title: "Baked Esplanade štrukli at Le Bistro",
-    alt: "A spoon breaks the browned cream on baked štrukli served in an oval dish at Le Bistro in Zagreb.",
-    photographer: "Bruno Fantulin / Esplanade Zagreb Hotel archive",
-    sourceUrl: strukliPress,
+    title: "Baked štrukli at Le Bistro",
+    alt: "A fork breaking into the browned surface of baked štrukli at Le Bistro in Zagreb.",
+    photographer: "Bruno Fantulin / Esplanade Zagreb Hotel",
+    sourceUrl:
+      "https://esplanade.hr/esplanade-strukli-days-return-to-le-bistro-the-beloved-winter-gastro-tradition-of-hotel-esplanade-zagreb/",
     licenseName:
-      "Official media release photograph. Reuse rights not independently cleared",
-    licenseUrl: strukliPress,
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://esplanade.hr/esplanade-strukli-days-return-to-le-bistro-the-beloved-winter-gastro-tradition-of-hotel-esplanade-zagreb/",
     rightsBasis: "official_source",
-    rightsCheckedOn: "2026-11-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-04",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The close-up shows the named preparation at the exact restaurant, with the browned crust and serving dish clear in narrow crops.",
+        "A fork breaking into the browned surface of baked štrukli at Le Bistro in Zagreb. The hotel photograph shows the surface of the baked dish. Check the current menu for serving options.",
     },
     depiction:
-      "The hotel published this Bruno Fantulin photograph with its January 2026 media release. It illustrates the standing dish, independent of that dated offer. Resized for web and responsively cropped.",
+      "The hotel photograph shows the surface of the baked dish. Check the current menu for serving options. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "zagreb-tesla-demonstration-lab",

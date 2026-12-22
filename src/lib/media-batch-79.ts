@@ -544,24 +544,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "puebla-compare-moles-in-three-bites",
-    title: "Dark mole dotted with sesame next to rice on a plate in Puebla",
     src: "/images/guides/puebla-compare-moles-in-three-bites.jpg",
-    alt: "Dark mole dotted with sesame next to rice on a plate in Puebla.",
-    photographer: "Elelicht",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Mole_in_Puebla.JPG",
-    licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    title: "Mole Poblano i.e the city of Puebla's mole",
+    alt: "Onion rings and sesame seeds over dark mole poblano on a patterned plate.",
+    photographer: "jay galvin",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Mole_Poblano_i.e_the_city_of_Puebla%27s_mole.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "A mole pictured in Puebla. It illustrates the texture of one preparation and does not show the restaurant’s trio. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "A mole pictured in Puebla. It illustrates the texture of one preparation and does not show the restaurant’s trio.",
+        "Onion rings and sesame seeds over dark mole poblano on a patterned plate. This is one preparation of mole poblano. It illustrates the sauce rather than the three-mole plate at El Mural de los Poblanos.",
     },
+    depiction:
+      "This is one preparation of mole poblano. It illustrates the sauce rather than the three-mole plate at El Mural de los Poblanos. Resized for web and cropped responsively.",
   },
   {
     guideId: "lucerne-follow-a-mountain-railway-without-leaving-the-room",
@@ -611,26 +612,27 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "queenstown-watch-the-earnslaw-engines-turn",
-    title:
-      "The steam machinery below the public engine-room opening on the TSS Earnslaw",
     src: "/images/guides/queenstown-watch-the-earnslaw-engines-turn.jpg",
-    alt: "The steam machinery below the public engine-room opening on the TSS Earnslaw.",
-    photographer: "Bluedawe",
+    title: "TSS Earnslaw on Lake Wakatipu",
+    alt: "The steamship TSS Earnslaw crossing Lake Wakatipu in low light below the mountains.",
+    photographer: "RealNZ / TSS Earnslaw. Individual photographer not named",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Engine_Room_View_TSS_Earnslaw.jpg",
-    licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+      "https://www.realnz.com/en/experiences/day-cruises/tss-earnslaw-lake-cruises/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.realnz.com/en/experiences/day-cruises/tss-earnslaw-lake-cruises/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The engine-room well of the actual vessel. Its moving parts are visible from public viewing positions. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The engine-room well of the actual vessel. Its moving parts are visible from public viewing positions.",
+        "The steamship TSS Earnslaw crossing Lake Wakatipu in low light below the mountains. The ship is seen from the lake. Check the named vessel on the departure before planning to see the engines.",
     },
+    depiction:
+      "The ship is seen from the lake. Check the named vessel on the departure before planning to see the engines. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "busan-read-the-wire-factory-at-f1963",
@@ -798,26 +800,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "aswan-look-for-the-cut-that-stopped-an-obelisk",
-    title:
-      "Granite channels and quarried faces beside the unfinished obelisk in Aswan",
     src: "/images/guides/aswan-look-for-the-cut-that-stopped-an-obelisk.jpg",
-    alt: "Granite channels and quarried faces beside the unfinished obelisk in Aswan.",
-    photographer: "Diego Delso",
+    title: "Obelisco inacabado, Asuán, Egipto, 2022-04-01, DD 167",
+    alt: "Long channels cut alongside the unfinished granite obelisk in the Aswan quarry.",
+    photographer: "Diego Delso, delso.photo, CC BY-SA 4.0",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Obelisco_inacabado%2C_Asu%C3%A1n%2C_Egipto%2C_2022-04-01%2C_DD_152.jpg",
+      "https://commons.wikimedia.org/wiki/File:Obelisco_inacabado,_Asu%C3%A1n,_Egipto,_2022-04-01,_DD_167.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The original quarry and the unfinished shaft, photographed by Diego Delso in 2022. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The original quarry and the unfinished shaft, photographed by Diego Delso in 2022.",
+        "Long channels cut alongside the unfinished granite obelisk in the Aswan quarry. Diego Delso photographed the shaft in 2022. The cut is visible from above. Keep to the marked visitor areas.",
     },
+    depiction:
+      "Diego Delso photographed the shaft in 2022. The cut is visible from above. Keep to the marked visitor areas. Resized for web and cropped responsively.",
   },
   {
     guideId: "aswan-follow-the-shade-across-botanical-island",
@@ -2391,26 +2392,24 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "yogyakarta-taste-the-sweet-heat-of-gudeg",
-    title:
-      "Gudeg is served with chicken, krecek and rice on a plate in Wijilan",
     src: "/images/guides/yogyakarta-taste-the-sweet-heat-of-gudeg.jpg",
-    alt: "Gudeg is served with chicken, krecek and rice on a plate in Wijilan.",
-    photographer: "Midori",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Gudeg_Wijilan_Yogyakarta_Ayam.JPG",
-    licenseName: "CC BY 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+    title: "Gudeg Ayam",
+    alt: "Gudeg with chicken and rice served on a banana leaf in a woven tray.",
+    photographer: "Indonesiagood",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Gudeg_Ayam.jpg",
+    licenseName: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "A serving of gudeg in Wijilan, Yogyakarta. The photo source does not name a counter. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "A serving of gudeg in Wijilan, Yogyakarta. The photo source does not name a counter.",
+        "Gudeg with chicken and rice served on a banana leaf in a woven tray. The photograph shows how the jackfruit sits alongside the other elements of the dish. It does not document a specific order at Yu Djum.",
     },
+    depiction:
+      "The photograph shows how the jackfruit sits alongside the other elements of the dish. It does not document a specific order at Yu Djum. Resized for web and cropped responsively.",
   },
   {
     guideId: "hoi-an-follow-the-light-through-tan-ky",
@@ -3099,26 +3098,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "clare-read-the-burren-between-the-cracks",
-    title:
-      "Limestone pavement opens towards Lough Gealáin and the hill of Mullaghmore",
     src: "/images/guides/clare-read-the-burren-between-the-cracks.jpg",
-    alt: "Limestone pavement opens towards Lough Gealáin and the hill of Mullaghmore.",
-    photographer: "Limnoporus",
+    title: "Burren National Park 05",
+    alt: "Grass growing in the gaps between pale limestone slabs in Burren National Park.",
+    photographer: "Gunther Tschuch",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Limestone_pavement_in_the_East_Burren_complex_with_Lough_Gealain_below_Mullach_Mor.jpg",
+      "https://commons.wikimedia.org/wiki/File:Burren_National_Park_05.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The same landscape that the White Route overlooks, photographed inside the national park. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The same landscape that the White Route overlooks, photographed inside the national park.",
+        "Grass growing in the gaps between pale limestone slabs in Burren National Park. The photograph shows the limestone pavement within the park. It does not identify a waypoint on the White Route.",
     },
+    depiction:
+      "The photograph shows the limestone pavement within the park. It does not identify a waypoint on the White Route. Resized for web and cropped responsively.",
   },
   {
     guideId: "jerez-watch-the-city-move-in-a-dark-room",
@@ -3711,26 +3709,25 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "samarkand-order-plov-before-the-pot-empties",
-    title:
-      "A floral plate of Samarkand plov with the meat, carrots and rice still visible in layers",
     src: "/images/guides/samarkand-order-plov-before-the-pot-empties.jpg",
-    alt: "A floral plate of Samarkand plov with the meat, carrots and rice still visible in layers.",
-    photographer: "Jean Housen",
+    title: "Samarkand flax pilaf",
+    alt: "Rice, yellow carrots and meat layered on a green patterned plate of Samarkand plov.",
+    photographer: "Miss Kamola",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:20230615_Samarkand181.jpg",
+      "https://commons.wikimedia.org/wiki/File:Samarkand_flax_pilaf.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "Plov pictured at Osh Markazi No. 1. The local visitor directory identifies the same photograph and restaurant. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "Plov pictured at Osh Markazi No. 1. The local visitor directory identifies the same photograph and restaurant.",
+        "Rice, yellow carrots and meat layered on a green patterned plate of Samarkand plov. This photograph shows the regional style of plov. It does not identify the restaurant or establish what will be served on a particular visit.",
     },
+    depiction:
+      "This photograph shows the regional style of plov. It does not identify the restaurant or establish what will be served on a particular visit. Resized for web and cropped responsively.",
   },
   {
     guideId: "garden-route-find-a-flower-built-for-visitors",
@@ -4392,26 +4389,24 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "baku-ride-the-grade-above-the-boulevard",
-    title:
-      "A cabin on the tracks of Baku’s public funicular above the Caspian boulevard",
     src: "/images/guides/baku-ride-the-grade-above-the-boulevard.jpg",
-    alt: "A cabin on the tracks of Baku’s public funicular above the Caspian boulevard.",
+    title: "Baku Funicular",
+    alt: "Two Baku funicular cars passing on the slope between trees above the waterfront.",
     photographer: "AlixSaz",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:The_car_of_the_Baku_funicular_station.jpg",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Baku_Funicular.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "The actual Baku funicular cabin. Consult the operating timetable on arrival. Resized for web and cropped where needed.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "The actual Baku funicular cabin. Consult the operating timetable on arrival.",
+        "Two Baku funicular cars passing on the slope between trees above the waterfront. The passing loop shows how the two cars share the hillside. The photograph dates from 2017 and does not indicate current service.",
     },
+    depiction:
+      "The passing loop shows how the two cars share the hillside. The photograph dates from 2017 and does not indicate current service. Resized for web and cropped responsively.",
   },
   {
     guideId: "kopavogur-follow-the-karsnes-shore",

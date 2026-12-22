@@ -75,4 +75,26 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/catch-a-first-inland-wave-outside-bristol.jpg": "48% 60%",
   "/images/guides/tampere-kauppahalli-warm-mustamakkara.jpg": "50% 82%",
   "/images/guides/girona-follow-water-through-the-hortes.jpg": "51% 50%",
+  "/images/guides/bandung-try-batagor-with-the-sauce-on-the-side.jpg":
+    "50% 50%",
+  "/images/guides/kuopio-cut-into-a-kalakukko-crust.jpg": "50% 53%",
+  "/images/guides/puebla-compare-moles-in-three-bites.jpg": "50% 50%",
+  "/images/guides/queenstown-watch-the-earnslaw-engines-turn.jpg": "46% 51%",
+  "/images/guides/aswan-look-for-the-cut-that-stopped-an-obelisk.jpg":
+    "57% 52%",
+  "/images/guides/yogyakarta-taste-the-sweet-heat-of-gudeg.jpg": "51% 50%",
+  "/images/guides/clare-read-the-burren-between-the-cracks.jpg": "50% 54%",
+  "/images/guides/baku-ride-the-grade-above-the-boulevard.jpg": "50% 84%",
+  "/images/guides/laguiole-jeune-montagne-cheesemaking-and-tasting.jpg":
+    "37% 52%",
+  "/images/guides/compare-the-outline-of-steam-and-maglev-in-nagoya.jpg":
+    "53% 72%",
+  "/images/guides/cut-a-simple-carved-motif-in-kamakura.jpg": "46% 48%",
+  "/images/guides/zagreb-esplanade-baked-strukli.jpg": "50% 77%",
+  "/images/guides/naples-scaturchio-sfogliatelle.jpg": "52% 48%",
+  "/images/guides/ljubljana-tiporenesansa-letterpress.jpg": "50% 46%",
+  "/images/guides/wadden-mudflat-walk.jpg": "51% 50%",
+  "/images/guides/venetian-standing-rowing.jpg": "61% 50%",
+  "/images/guides/samarkand-order-plov-before-the-pot-empties.jpg": "50% 50%",
+  "/images/guides/melbourne-fitzroy-barefoot-bowls.jpg": "39% 57%",
 };

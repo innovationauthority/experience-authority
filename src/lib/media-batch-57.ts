@@ -345,23 +345,24 @@ export const mediaBatch57: readonly GuideMedia[] = [
   {
     guideId: "melbourne-fitzroy-barefoot-bowls",
     src: "/images/guides/melbourne-fitzroy-barefoot-bowls.jpg",
-    title: "Delivering a bowl at Fitzroy Victoria",
-    alt: "A barefoot player releasing a blue bowl along the green at Fitzroy Victoria Bowling and Sports Club",
-    photographer: "Fitzroy Victoria Bowling & Sports Club",
-    sourceUrl: "https://www.barefootbowling.com.au/",
+    title: "Bowls at Fitzroy Victoria",
+    alt: "A player in white follows through on the green as spectators watch at Fitzroy Victoria Bowling and Sports Club.",
+    photographer: "Lucy Foster / Fitzroy Victoria Bowling & Sports Club",
+    sourceUrl: "https://www.barefootbowling.com.au/barefoot-bowls",
     licenseName:
       "Official source photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.barefootbowling.com.au/",
+    licenseUrl: "https://www.barefootbowling.com.au/barefoot-bowls",
     rightsBasis: "official_source",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "The club's own photograph makes the delivery action, bowl and playing surface clear. Selected over drinks, event portraits and empty greens because the visitor activity is the subject.",
+        "A player in white follows through on the green as spectators watch at Fitzroy Victoria Bowling and Sports Club. The club shows a festive gathering on its green. The size of the crowd and format of a booked session vary.",
     },
     depiction:
-      "Official club photograph of social bowling. The photographer is not individually identified. It does not promise a free event, particular equipment colour or participation in a members' match. Reuse rights have not been independently cleared. Attribution is not permission. No EA attendance, partnership or future conditions are implied.",
+      "The club shows a festive gathering on its green. The size of the crowd and format of a booked session vary. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "chicago-green-mill-jazz",

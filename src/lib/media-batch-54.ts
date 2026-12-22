@@ -24,23 +24,23 @@ export const mediaBatch54: readonly GuideMedia[] = [
   {
     guideId: "naples-scaturchio-sfogliatelle",
     src: "/images/guides/naples-scaturchio-sfogliatelle.jpg",
-    title: "Scaturchio's sfogliatella riccia",
-    alt: "A single ridged sfogliatella riccia dusted with sugar on a white plate at Scaturchio",
-    photographer: "Scaturchio",
-    sourceUrl: "https://scaturchio.it/prodotti/sfogliatella-riccia/",
-    licenseName:
-      "Official source photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://scaturchio.it/prodotti/sfogliatella-riccia/",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-10-21",
+    title: "Sfogliatelle",
+    alt: "Several ridged sfogliatelle ricce with crisp layers on a blue patterned platter.",
+    photographer: "orchidgalore",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Sfogliatelle.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "The operator identifies this exact product photograph as sfogliatella riccia. The visible ridges directly explain the guide's subject and avoid substituting a different cream-topped pastry from the same gallery.",
+        "Several ridged sfogliatelle ricce with crisp layers on a blue patterned platter. The folds distinguish the riccia from the smoother frolla. This photograph illustrates the pastry style and does not identify a baker.",
     },
     depiction:
-      "Official product photograph of the riccia, not both compared pastries or a guaranteed serving on the day. Photographer not individually identified by the source. Reuse rights have not been independently cleared. Attribution is not permission. No EA attendance, partnership or future conditions are implied.",
+      "The folds distinguish the riccia from the smoother frolla. This photograph illustrates the pastry style and does not identify a baker. Resized for web and cropped responsively.",
   },
   {
     guideId: "athens-stani-yoghurt",
@@ -66,23 +66,26 @@ export const mediaBatch54: readonly GuideMedia[] = [
   {
     guideId: "ljubljana-tiporenesansa-letterpress",
     src: "/images/guides/ljubljana-tiporenesansa-letterpress.jpg",
-    title: "tipoRenesansa in Ljubljana",
-    alt: "A small printing press outside the stone-fronted tipoRenesansa studio entrance in Ljubljana",
-    photographer: "Bex Walton from London, England",
+    title: "Preparing wooden letters for printing",
+    alt: "Hands arranging wooden type together at the Tiporenesansa printing workshop in Ljubljana.",
+    photographer: "Primož Lukežič / Visit Ljubljana",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:TipoRenesansa_%E2%80%94_awesome_letterpress_studio_(48701623971).jpg",
-    licenseName: "CC BY 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+      "https://www.visitljubljana.com/en/visitors/tours-and-trips/print-your-own-poster-in-an-old-print-shop",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.visitljubljana.com/en/visitors/tours-and-trips/print-your-own-poster-in-an-old-print-shop",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-22",
       rationale:
-        "Identifiable studio lettering and a physical press connect the image to the actual workshop address. The photograph is used as premises context, not falsely described as a participant printing a poster.",
+        "Hands arranging wooden type together at the Tiporenesansa printing workshop in Ljubljana. The workshop photograph shows the letters being set before printing. Participants work with the printer’s guidance.",
     },
     depiction:
-      "The studio exterior and displayed press, not a workshop in progress or a promise that the outdoor display remains unchanged. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "The workshop photograph shows the letters being set before printing. Participants work with the printer’s guidance. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "siem-reap-khmer-pottery-wheel",

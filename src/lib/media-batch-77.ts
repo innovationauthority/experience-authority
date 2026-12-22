@@ -48,23 +48,25 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "laguiole-jeune-montagne-cheesemaking-and-tasting",
     src: "/images/guides/laguiole-jeune-montagne-cheesemaking-and-tasting.jpg",
-    title: "Laguiole AOP at Coopérative Jeune Montagne",
-    alt: "A cut wedge of Laguiole AOP cheese with its rind, photographed in 2025.",
-    photographer: "Mikette.fr",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Fromage_Laguiole.jpg",
-    licenseName: "CC0",
-    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    title: "Laguiole AOP at Jeune Montagne",
+    alt: "A marked wheel of Laguiole cheese on a shelf at the Jeune Montagne cooperative.",
+    photographer: "Théo Carlier / Jeune Montagne",
+    sourceUrl: "https://www.jeune-montagne-aubrac.fr/visite/visite-fromagerie/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl:
+      "https://www.jeune-montagne-aubrac.fr/visite/visite-fromagerie/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "A cut wedge of Laguiole AOP cheese with its rind, photographed in 2025. Resized for web.",
+        "A marked wheel of Laguiole cheese on a shelf at the Jeune Montagne cooperative. The cooperative shows the rind as the cheese matures. The photograph does not establish access to the ageing room.",
     },
     depiction:
-      "A cut wedge of Laguiole AOP cheese with its rind, photographed in 2025. Resized for web.",
+      "The cooperative shows the rind as the cheese matures. The photograph does not establish access to the ageing room. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "order-kebab-and-pistachio-baklava-at-a-gaziantep-family-table",
@@ -574,24 +576,25 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "compare-the-outline-of-steam-and-maglev-in-nagoya",
     src: "/images/guides/compare-the-outline-of-steam-and-maglev-in-nagoya.jpg",
-    title: "SCMAGLEV and Railway Park",
-    alt: "A Series N700 Shinkansen displayed at Nagoya’s SCMAGLEV and Railway Park. The Shinkansen is a third point of comparison alongside the steam and maglev exhibits.",
-    photographer: "Minoru Umesako",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Series_N700_unit_X0_at_SCMAGLEV_and_Railway_Park.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    title: "High-speed trains in Nagoya",
+    alt: "White and blue train noses lined up beneath the roof of the SCMAGLEV and Railway Park in Nagoya.",
+    photographer:
+      "SCMAGLEV and Railway Park / JR Central. Individual photographer not named",
+    sourceUrl: "https://museum.jr-central.co.jp/en/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://museum.jr-central.co.jp/en/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "A Series N700 Shinkansen displayed at Nagoya’s SCMAGLEV and Railway Park. The Shinkansen is a third point of comparison alongside the steam and maglev exhibits. Resized for web.",
+        "White and blue train noses lined up beneath the roof of the SCMAGLEV and Railway Park in Nagoya. The museum photograph shows the changing profiles of high-speed trains. The steam locomotive and maglev are separate exhibits.",
     },
     depiction:
-      "A Series N700 Shinkansen displayed at Nagoya’s SCMAGLEV and Railway Park. The Shinkansen is a third point of comparison alongside the steam and maglev exhibits. Resized for web.",
+      "The museum photograph shows the changing profiles of high-speed trains. The steam locomotive and maglev are separate exhibits. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "trace-the-old-path-of-iron-at-carrie-blast-furnaces",
@@ -727,24 +730,24 @@ export const mediaBatch77: GuideMedia[] = [
   {
     guideId: "cut-a-simple-carved-motif-in-kamakura",
     src: "/images/guides/cut-a-simple-carved-motif-in-kamakura.jpg",
-    title: "Kamakurabori Museum",
-    alt: "The Kamakurabori craft hall. Use a different photograph if the guide uses the separate museum course.",
-    photographer: "Suikotei",
+    title: "KamakuraBori-enlargement",
+    alt: "A raised leaf and curved incisions in a dark red piece of Kamakura-bori lacquerware.",
+    photographer: "Pqks758",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Kamakurabori_Kougeikan.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:KamakuraBori-enlargement.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-22",
       rationale:
-        "The Kamakurabori craft hall. Use a different photograph if the guide uses the separate museum course. Resized for web.",
+        "A raised leaf and curved incisions in a dark red piece of Kamakura-bori lacquerware. The close view shows the carving on a finished example. The introductory session concentrates on simpler cuts.",
     },
     depiction:
-      "The Kamakurabori craft hall. Use a different photograph if the guide uses the separate museum course. Resized for web.",
+      "The close view shows the carving on a finished example. The introductory session concentrates on simpler cuts. Resized for web and cropped responsively.",
   },
   {
     guideId: "follow-a-cartoon-into-an-aubusson-tapestry",

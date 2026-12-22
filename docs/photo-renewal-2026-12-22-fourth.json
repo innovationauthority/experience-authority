@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-22",
+  "replacements": [
+    {
+      "id": "bandung-try-batagor-with-the-sauce-on-the-side",
+      "source": "https://commons.wikimedia.org/wiki/File:Batagor_dan_Bumbu_Kacang.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Batagor_dan_Bumbu_Kacang.jpg",
+      "credit": "Ignatiaadela",
+      "licence": "CC BY-SA 4.0",
+      "reason": "This example of the Sundanese dish shows the contrast between crisp folds and sauce. The source does not identify a particular Bandung stall."
+    },
+    {
+      "id": "kuopio-cut-into-a-kalakukko-crust",
+      "source": "https://hannapartanen.com/",
+      "asset": "https://hannapartanen.com/wp-content/uploads/2024/02/20200124_091615.jpg",
+      "credit": "Hanna Partanen / Kalakukkoleipomo. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The bakery shows the crust before the loaf is opened. Its appearance alone does not identify the filling."
+    },
+    {
+      "id": "puebla-compare-moles-in-three-bites",
+      "source": "https://commons.wikimedia.org/wiki/File:Mole_Poblano_i.e_the_city_of_Puebla%27s_mole.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Mole_Poblano_i.e_the_city_of_Puebla%27s_mole.jpg",
+      "credit": "jay galvin",
+      "licence": "CC BY 2.0",
+      "reason": "This is one preparation of mole poblano. It illustrates the sauce rather than the three-mole plate at El Mural de los Poblanos."
+    },
+    {
+      "id": "queenstown-watch-the-earnslaw-engines-turn",
+      "source": "https://www.realnz.com/en/experiences/day-cruises/tss-earnslaw-lake-cruises/",
+      "asset": "https://www.realnz.com/media/701218/tsslakecruise-experience-pathwaypod.jpeg",
+      "credit": "RealNZ / TSS Earnslaw. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The ship is seen from the lake. Check the named vessel on the departure before planning to see the engines."
+    },
+    {
+      "id": "aswan-look-for-the-cut-that-stopped-an-obelisk",
+      "source": "https://commons.wikimedia.org/wiki/File:Obelisco_inacabado,_Asu%C3%A1n,_Egipto,_2022-04-01,_DD_167.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/10/Obelisco_inacabado%2C_Asu%C3%A1n%2C_Egipto%2C_2022-04-01%2C_DD_167.jpg",
+      "credit": "Diego Delso, delso.photo, CC BY-SA 4.0",
+      "licence": "CC BY-SA 4.0",
+      "reason": "Diego Delso photographed the shaft in 2022. The cut is visible from above. Keep to the marked visitor areas."
+    },
+    {
+      "id": "yogyakarta-taste-the-sweet-heat-of-gudeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gudeg_Ayam.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Gudeg_Ayam.jpg",
+      "credit": "Indonesiagood",
+      "licence": "CC BY 4.0",
+      "reason": "The photograph shows how the jackfruit sits alongside the other elements of the dish. It does not document a specific order at Yu Djum."
+    },
+    {
+      "id": "clare-read-the-burren-between-the-cracks",
+      "source": "https://commons.wikimedia.org/wiki/File:Burren_National_Park_05.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Burren_National_Park_05.jpg",
+      "credit": "Gunther Tschuch",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The photograph shows the limestone pavement within the park. It does not identify a waypoint on the White Route."
+    },
+    {
+      "id": "baku-ride-the-grade-above-the-boulevard",
+      "source": "https://commons.wikimedia.org/wiki/File:Baku_Funicular.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Baku_Funicular.jpg",
+      "credit": "AlixSaz",
+      "licence": "CC BY-SA 4.0",
+      "reason": "The passing loop shows how the two cars share the hillside. The photograph dates from 2017 and does not indicate current service."
+    },
+    {
+      "id": "laguiole-jeune-montagne-cheesemaking-and-tasting",
+      "source": "https://www.jeune-montagne-aubrac.fr/visite/visite-fromagerie/",
+      "asset": "https://www.jeune-montagne-aubrac.fr/uploads/2023/04/affinage-laguiole-aop-jeune-montagne-photo-theo-carlier.jpg",
+      "credit": "Théo Carlier / Jeune Montagne",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The cooperative shows the rind as the cheese matures. The photograph does not establish access to the ageing room."
+    },
+    {
+      "id": "compare-the-outline-of-steam-and-maglev-in-nagoya",
+      "source": "https://museum.jr-central.co.jp/en/",
+      "asset": "https://museum.jr-central.co.jp/en/_img/kv_01.jpg",
+      "credit": "SCMAGLEV and Railway Park / JR Central. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The museum photograph shows the changing profiles of high-speed trains. The steam locomotive and maglev are separate exhibits."
+    },
+    {
+      "id": "cut-a-simple-carved-motif-in-kamakura",
+      "source": "https://commons.wikimedia.org/wiki/File:KamakuraBori-enlargement.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/ea/KamakuraBori-enlargement.jpg",
+      "credit": "Pqks758",
+      "licence": "CC BY-SA 3.0",
+      "reason": "The close view shows the carving on a finished example. The introductory session concentrates on simpler cuts."
+    },
+    {
+      "id": "zagreb-esplanade-baked-strukli",
+      "source": "https://esplanade.hr/esplanade-strukli-days-return-to-le-bistro-the-beloved-winter-gastro-tradition-of-hotel-esplanade-zagreb/",
+      "asset": "https://esplanade.hr/wp-content/uploads/2026/01/Esplanade-strukli-Bruno-Fantulin-5.webp",
+      "credit": "Bruno Fantulin / Esplanade Zagreb Hotel",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The hotel photograph shows the surface of the baked dish. Check the current menu for serving options."
+    },
+    {
+      "id": "naples-scaturchio-sfogliatelle",
+      "source": "https://commons.wikimedia.org/wiki/File:Sfogliatelle.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sfogliatelle.jpg",
+      "credit": "orchidgalore",
+      "licence": "CC BY 2.0",
+      "reason": "The folds distinguish the riccia from the smoother frolla. This photograph illustrates the pastry style and does not identify a baker."
+    },
+    {
+      "id": "ljubljana-tiporenesansa-letterpress",
+      "source": "https://www.visitljubljana.com/en/visitors/tours-and-trips/print-your-own-poster-in-an-old-print-shop",
+      "asset": "https://www.visitljubljana.com/assets/gallery/postavitev-crk-pred-tiskanjem.jpg",
+      "credit": "Primož Lukežič / Visit Ljubljana",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The workshop photograph shows the letters being set before printing. Participants work with the printer’s guidance."
+    },
+    {
+      "id": "wadden-guided-mudflat-walk",
+      "source": "https://www.visitwadden.nl/en/visit/wadlopen",
+      "asset": "https://assets.plaece.nl/odp-friesland/image/dijkstra-wadloop-1_3367495002.jpg",
+      "credit": "Dijkstra Wadlooptochten / Visit Wadden. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "Visit Wadden illustrates a Dijkstra mudflat walk. Conditions change with every tide. Join an organised crossing with a guide."
+    },
+    {
+      "id": "venice-voga",
+      "source": "https://rowvenice.org/venetian-rowing-lessons/",
+      "asset": "https://rowvenice.org/wp-content/uploads/2014/09/row-venice-122.jpg",
+      "credit": "Row Venice. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "Row Venice shows the standing position and the reach of the oars. The canal and boat on a particular lesson can vary."
+    },
+    {
+      "id": "samarkand-order-plov-before-the-pot-empties",
+      "source": "https://commons.wikimedia.org/wiki/File:Samarkand_flax_pilaf.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/61/Samarkand_flax_pilaf.jpg",
+      "credit": "Miss Kamola",
+      "licence": "CC BY-SA 4.0",
+      "reason": "This photograph shows the regional style of plov. It does not identify the restaurant or establish what will be served on a particular visit."
+    },
+    {
+      "id": "melbourne-fitzroy-barefoot-bowls",
+      "source": "https://www.barefootbowling.com.au/barefoot-bowls",
+      "asset": "https://uploads.prod01.sydney.platformos.com/instances/662/assets/images/Fitzroy%20Bowls_festive%20season%2019-4620.jpg?updated=1793320790",
+      "credit": "Lucy Foster / Fitzroy Victoria Bowling & Sports Club",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "reason": "The club shows a festive gathering on its green. The size of the crowd and format of a booked session vary."
+    }
+  ]
+}

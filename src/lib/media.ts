@@ -829,23 +829,25 @@ export const publicGuideMedia: readonly GuideMedia[] = [
   {
     guideId: "wadden-guided-mudflat-walk",
     src: "/images/guides/wadden-mudflat-walk.jpg",
-    alt: "Small groups cross the reflective seabed of the Dutch Wadden Sea at low tide beneath a wide horizon.",
-    title: "Mudflat walking on the Wadden Sea",
-    photographer: "Visit Wadden, source credit CTOALA_20190827_071",
+    title: "Walking the Dutch tidal flats",
+    alt: "Walkers and their reflections stretching across the wet sand of the Dutch Wadden Sea.",
+    photographer:
+      "Dijkstra Wadlooptochten / Visit Wadden. Individual photographer not named",
     sourceUrl: "https://www.visitwadden.nl/en/visit/wadlopen",
     licenseName:
-      "Official source image. Reuse rights not independently cleared",
+      "Official source photograph. Reuse rights not independently cleared",
     licenseUrl: "https://www.visitwadden.nl/en/visit/wadlopen",
     rightsBasis: "official_source",
-    rightsCheckedOn: "2026-09-12",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-09-12",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-12",
+      checkedOn: "2026-12-22",
       rationale:
-        "The high viewpoint, open horizon and human scale make the temporary seabed legible without turning the walkers into spectacle.",
+        "Walkers and their reflections stretching across the wet sand of the Dutch Wadden Sea. Visit Wadden illustrates a Dijkstra mudflat walk. Conditions change with every tide. Join an organised crossing with a guide.",
     },
     depiction:
-      "Mudflat walkers on the exposed Dutch Wadden seabed, published by Visit Wadden with the source credit CTOALA_20190827_071. The page does not identify a named photographer. It is regional context, not an EA visit or evidence of a specific excursion. Reuse rights have not been independently cleared.",
+      "Visit Wadden illustrates a Dijkstra mudflat walk. Conditions change with every tide. Join an organised crossing with a guide. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "lofoten-skrei-museum",
@@ -1020,22 +1022,24 @@ export const publicGuideMedia: readonly GuideMedia[] = [
   {
     guideId: "venice-voga",
     src: "/images/guides/venetian-standing-rowing.jpg",
-    alt: "Four standing rowers practising Venetian rowing on the lagoon in evening light.",
-    title: "Evening row 2",
-    photographer: "Tony Hisgett",
-    sourceUrl: "https://www.flickr.com/photos/hisgett/7263217180/",
-    licenseName: "CC BY 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-09-12",
+    title: "Standing rowers on a Venetian canal",
+    alt: "Two people standing with long oars in a wooden rowing boat on a narrow Venetian canal.",
+    photographer: "Row Venice. Individual photographer not named",
+    sourceUrl: "https://rowvenice.org/venetian-rowing-lessons/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://rowvenice.org/venetian-rowing-lessons/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
+    firstPublishedOn: "2026-09-12",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-12",
+      checkedOn: "2026-12-22",
       rationale:
-        "Quiet evening light, a clean horizon and the rowing movement held at human scale.",
+        "Two people standing with long oars in a wooden rowing boat on a narrow Venetian canal. Row Venice shows the standing position and the reach of the oars. The canal and boat on a particular lesson can vary.",
     },
     depiction:
-      "Venetian standing rowing, photographed in Venice in 2012. Activity context, not a Row Venice lesson or an EA visit.",
+      "Row Venice shows the standing position and the reach of the oars. The canal and boat on a particular lesson can vary. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "luang-prabang-natural-dye",

@@ -295,24 +295,25 @@ export const mediaBatch80: GuideMedia[] = [
   },
   {
     guideId: "bandung-try-batagor-with-the-sauce-on-the-side",
-    title: "Pieces of Bandung-style fried batagor served with sauce",
     src: "/images/guides/bandung-try-batagor-with-the-sauce-on-the-side.jpg",
-    alt: "Pieces of Bandung-style fried batagor served with sauce.",
-    photographer: "Wiwik P",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Batagor.jpg",
+    title: "Batagor dan Bumbu Kacang",
+    alt: "Fried batagor beside a separate bowl of peanut sauce on a blue and yellow plate.",
+    photographer: "Ignatiaadela",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Batagor_dan_Bumbu_Kacang.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "A documentary image of batagor as a preparation. The precise portion and restaurant in the guide may differ. Resized for web. Display framing varies with screen size.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "A documentary image of batagor as a preparation. The precise portion and restaurant in the guide may differ.",
+        "Fried batagor beside a separate bowl of peanut sauce on a blue and yellow plate. This example of the Sundanese dish shows the contrast between crisp folds and sauce. The source does not identify a particular Bandung stall.",
     },
+    depiction:
+      "This example of the Sundanese dish shows the contrast between crisp folds and sauce. The source does not identify a particular Bandung stall. Resized for web and cropped responsively.",
   },
   {
     guideId: "kuopio-read-the-shoreline-from-puijo",
@@ -339,26 +340,26 @@ export const mediaBatch80: GuideMedia[] = [
   },
   {
     guideId: "kuopio-cut-into-a-kalakukko-crust",
-    title:
-      "An opened Savonian kalakukko shows its fish filling inside a thick rye crust",
     src: "/images/guides/kuopio-cut-into-a-kalakukko-crust.jpg",
-    alt: "An opened Savonian kalakukko shows its fish filling inside a thick rye crust.",
-    photographer: "JIP",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Slice_of_kalakukko_and_glass_of_beer.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    title: "Kalakukko at Hanna Partanen",
+    alt: "Golden rye loaves cooling on metal racks at Hanna Partanen in Kuopio.",
+    photographer:
+      "Hanna Partanen / Kalakukkoleipomo. Individual photographer not named",
+    sourceUrl: "https://hannapartanen.com/",
+    licenseName:
+      "Official source photograph. Reuse rights not independently cleared",
+    licenseUrl: "https://hannapartanen.com/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-22",
     firstPublishedOn: "2026-12-04",
-    depiction:
-      "A real Savonian kalakukko. Portions and fillings can vary at the bakery. Resized for web. Display framing varies with screen size.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-22",
       rationale:
-        "A real Savonian kalakukko. Portions and fillings can vary at the bakery.",
+        "Golden rye loaves cooling on metal racks at Hanna Partanen in Kuopio. The bakery shows the crust before the loaf is opened. Its appearance alone does not identify the filling.",
     },
+    depiction:
+      "The bakery shows the crust before the loaf is opened. Its appearance alone does not identify the filling. Resized for web and cropped responsively. Attribution is not permission. Reuse rights have not been independently cleared.",
   },
   {
     guideId: "norrkoping-follow-the-water-between-the-mills",
