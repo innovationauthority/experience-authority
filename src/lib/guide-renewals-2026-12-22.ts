@@ -104,8 +104,13 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-01-25",
-      "accessUrl": "https://www.semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
+      "accessUrl": "https://redcra.org/ciclovias/muevete-en-bici-cdmx/",
       "sources": [
+        {
+          "title": "Ciclovías Recreativas de las Américas: Muévete en Bici",
+          "url": "https://redcra.org/ciclovias/muevete-en-bici-cdmx/",
+          "note": "Sunday hours, types of access and links to the city’s route announcements."
+        },
         {
           "title": "Mexico City Mobility Secretariat: Muévete en Bici",
           "url": "https://www.semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
@@ -115,15 +120,10 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "title": "Mexico City: 2026 Sunday ride calendar",
           "url": "https://concursodigital.finanzas.cdmx.gob.mx/storage/oportunidades/BaseAnexo_6420/anexo_tecnico.pdf#page=2",
           "note": "The official 2026 calendar distinguishes the December Sunday rides from the night ride."
-        },
-        {
-          "title": "Chilango: a Sunday route in July",
-          "url": "https://www.chilango.com/que-hacer/cual-es-la-ruta-del-paseo-dominical-muevete-en-bici-calles-cerradas-domingo-19-de-julio/",
-          "note": "A dated example of street closures and activity stops. Check SEMOVI for the next ride."
         }
       ]
     },
-    "access": "Look for a dated Muévete en Bici route on the city’s mobility page. The final regular ride in the 2026 calendar was 20 December. Wait for a new Sunday route before hiring a bicycle. Night rides have their own schedule.",
+    "access": "Open Muévete en Bici in the network directory and follow the programme’s Facebook or city link for a map dated for your Sunday. The last regular ride listed for 2026 was 20 December. Wait for a new route before hiring a bike. Night rides use a separate calendar.",
     "evidence": "SEMOVI describes a free recurring Sunday programme. The 2026 calendar and the photograph from March 2022 do not establish which streets will open next. EA has not ridden the route."
   },
   "bath-herschel-garden-uranus": {
@@ -387,8 +387,13 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-03",
-      "accessUrl": "https://castellscat.cat/en/schedule",
+      "accessUrl": "https://www.barcelona.cat/culturapopular/en/festivals/human-constructions/castells",
       "sources": [
+        {
+          "title": "Barcelona City Council: castells in the city",
+          "url": "https://www.barcelona.cat/culturapopular/en/festivals/human-constructions/castells",
+          "note": "Public squares, local festivals and profiles of the groups that build the towers."
+        },
         {
           "title": "Coordinadora de Colles Castelleres de Catalunya: performance calendar",
           "url": "https://castellscat.cat/en/schedule",
@@ -406,7 +411,7 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
         }
       ]
     },
-    "access": "Choose Barcelona and the month of your visit in the performance calendar. Check the square and time with the listed group before setting out. A rehearsal listing is not an invitation to join."
+    "access": "Look for a diada castellera in the festival programme. The city guide lists local groups and explains where to watch during La Mercè. For other dates, select Barcelona in the Coordinadora calendar under Sources. Confirm the square and time with the group. Rehearsals are separate."
   },
   "meet-tokyo-in-a-cup-of-dashi": {
     "guideReview": {
@@ -743,8 +748,13 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
   "lafayette-break-a-boudin-biscuit-downtown": {
     "guideReview": {
       "scope": "public_hospitality",
-      "accessUrl": "https://thefrenchpresslafayette.com/menu/",
+      "accessUrl": "https://www.bayoustatem.com/post/the-french-press-a-culinary-gem-in-lafayette-la",
       "sources": [
+        {
+          "title": "Bayou State Media: The French Press in downtown Lafayette",
+          "url": "https://www.bayoustatem.com/post/the-french-press-a-culinary-gem-in-lafayette-la",
+          "note": "Identifies the biscuit sliders and the downtown dining room on East Vermilion Street."
+        },
         {
           "title": "The French Press: breakfast menu",
           "url": "https://thefrenchpresslafayette.com/menu/",
@@ -754,11 +764,6 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "title": "The French Press: downtown location",
           "url": "https://thefrenchpresslafayette.com/downtown/",
           "note": "Confirms the downtown address and published hours."
-        },
-        {
-          "title": "Downtown Lafayette: breakfast district",
-          "url": "https://www.downtownlafayette.org/articles/downtown-food-district",
-          "note": "Identifies the restaurant across from Parc Sans Souci. Check the restaurant for current dishes."
         },
         {
           "title": "Louisiana Endowment for the Humanities: Boudin",
@@ -771,7 +776,8 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22"
     },
-    "access": "Choose the downtown French Press on East Vermilion Street, across from Parc Sans Souci. Check the breakfast menu for boudin biscuit sliders and confirm Sunday service before going."
+    "access": "Go to 214 East Vermilion Street, across from Parc Sans Souci. Ask for the boudin biscuit sliders with cane syrup. Check Sunday hours and the day’s menu with the downtown branch before setting out.",
+    "evidence": "Local reporting places the boudin biscuits at the downtown restaurant. The restaurant’s published menu describes the filling. EA has not visited or confirmed today’s availability. Tom Head’s photograph shows a French Press breakfast in Lafayette."
   },
   "mindelo-read-the-island-by-the-market-counter": {
     "guideReview": {
@@ -1278,17 +1284,17 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-20",
-      "accessUrl": "https://www.karakoygulluoglu.com/blog/icerik/karakoy-gulluoglu-nereye-gitti",
+      "accessUrl": "https://www.culinarybackstreets.com/stories/istanbul/baklava-istanbul-gaziantep",
       "sources": [
+        {
+          "title": "Culinary Backstreets: baklava in Istanbul and Gaziantep",
+          "url": "https://www.culinarybackstreets.com/stories/istanbul/baklava-istanbul-gaziantep",
+          "note": "The Karaköy Güllüoğlu listing gives the street address, directions and shop phone number."
+        },
         {
           "title": "Karaköy Güllüoğlu: relocation and current address",
           "url": "https://www.karakoygulluoglu.com/blog/icerik/karakoy-gulluoglu-nereye-gitti",
           "note": "Distinguishes Kemankeş Caddesi 67 from the old car-park shop and supplies the source photograph."
-        },
-        {
-          "title": "Culinary Backstreets: baklava in Istanbul and Gaziantep",
-          "url": "https://www.culinarybackstreets.com/stories/istanbul/baklava-istanbul-gaziantep",
-          "note": "Independent address check for the Karaköy counter and directions to the shop."
         },
         {
           "title": "Karaköy Güllüoğlu: history",
@@ -1297,7 +1303,7 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
         }
       ]
     },
-    "access": "Go to Kemankeş Caddesi 67 in Karaköy. Look for the Nadir Güllü name on the shop and order at the counter. Culinary Backstreets lists directions under Karaköy Güllüoğlu."
+    "access": "Find Karaköy Güllüoğlu in the Istanbul listings and use the directions to Kemankeş Caddesi 67. Look for the Nadir Güllü name on the shop. Order at the counter."
   },
   "build-a-seoul-lunch-with-tongin-markets-tokens": {
     "guideReview": {
@@ -2217,8 +2223,13 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
       "requiresSpecialPermission": false,
       "checkedOn": "2026-12-22",
       "reviewBy": "2027-02-19",
-      "accessUrl": "https://www.khmerceramics.com/shop/pottery-wheel-class-siem-reap/",
+      "accessUrl": "https://cambodialifestyle.com/khmer-ceramics-and-fine-arts-center/",
       "sources": [
+        {
+          "title": "Cambodia Lifestyle: Khmer Ceramics in Siem Reap",
+          "url": "https://cambodialifestyle.com/khmer-ceramics-and-fine-arts-center/",
+          "note": "The contact section lists the River Road studio, phone and booking email. Check current class terms directly with the studio."
+        },
         {
           "title": "Khmer Ceramics: Siem Reap pottery-wheel class",
           "url": "https://www.khmerceramics.com/shop/pottery-wheel-class-siem-reap/",
@@ -2228,15 +2239,11 @@ export const winterReviews: Readonly<Record<string, Partial<Pick<PublicExperienc
           "title": "SiemReap.net: pottery workshop on River Road",
           "url": "https://www.siemreap.net/attractions/tours-activities/top-10-activities-for-children-in-siem-reap/",
           "note": "Item eight identifies the studio, wheel work and carving. Use the studio for class terms and collection."
-        },
-        {
-          "title": "Khmer Ceramics: booking-information hub",
-          "url": "https://www.khmerceramics.com/homepage/customers-care/help-center-pottery-classes-activities/booking-information-activities/",
-          "note": "Operator enquiry context. Detailed inclusion claims come from the current product page, not unanswered FAQ headings."
         }
       ]
     },
-    "access": "Book the Pottery Wheel Class at 0207 River Road, Treang Village, Siem Reap. If the booking page is unavailable, call the studio on 017 843 014. Confirm when you can collect your fired piece before choosing a date."
+    "access": "Ask for the Pottery Wheel Class at 0207 River Road, Treang Village. Email booking@khmerceramics.com or call +855 17 843 014. Confirm the class time and when you can collect your fired piece before booking your onward journey.",
+    "evidence": "The studio describes the wheel class and firing timetable. Cambodia Lifestyle lists the contact details and SiemReap.net describes the carving stage. EA has not attended or confirmed a place on your date."
   },
   "follow-a-fibre-into-paper-in-mae-rim": {
     "guideReview": {

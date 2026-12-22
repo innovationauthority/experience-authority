@@ -82,9 +82,15 @@ test("December checks preserve history, uncover complete days and cannot extend 
     assert.equal(canPublishGuide(guide, next), false, guide.slug);
   }
   const tower = items.find((g) => g.slug === "the-weight-of-the-tower")!;
-  assert.ok(
-    tower.guideReview?.accessUrl.startsWith("https://castellscat.cat/"),
+  const review = tower.guideReview!;
+  assert.equal(
+    review.accessUrl,
+    "https://www.barcelona.cat/culturapopular/en/festivals/human-constructions/castells",
   );
-  assert.doesNotMatch(tower.guideReview!.accessUrl, /m=09/);
+  assert.equal(review.sources[0].url, review.accessUrl);
+  assert.ok(
+    review.sources.some((source) => source.url === "https://castellscat.cat/en/schedule"),
+    "Keep the live calendar available without a fixed month",
+  );
   assert.equal(canPublishGuide(tower, "2026-12-15"), false);
 });
