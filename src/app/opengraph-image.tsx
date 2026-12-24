@@ -1,3 +1,4 @@
+import { Horizon } from "@/components/horizon";
 import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -19,33 +20,24 @@ export default async function Image() {
         flexDirection: "column",
         width: "100%",
         height: "100%",
-        background: "#081b2a",
-        color: "#f4f1ea",
+        background: "#232323",
+        color: "#fdfcf9",
         padding: "54px 66px",
         fontFamily: "Source Sans 3",
       }}
     >
-      <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-        <div
-          style={{
-            width: 12,
-            height: 55,
-            background: "#ff4f1f",
-            transform: "skew(-18deg)",
-          }}
-        />
-        <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            fontSize: 28,
-            fontWeight: 600,
-            lineHeight: 0.95,
-          }}
-        >
-          <span>Experience</span>
-          <span>Authority</span>
-        </div>
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          fontSize: 48,
+          letterSpacing: -2,
+          gap: 10,
+        }}
+      >
+        <Horizon size={54} />
+        <span style={{ fontWeight: 600 }}>Experience</span>
+        <span>Authority</span>
       </div>
       <div
         style={{
@@ -58,9 +50,7 @@ export default async function Image() {
         }}
       >
         <span>Experience the world</span>
-        <div style={{ display: "flex" }}>
-          from within<span style={{ color: "#ff4f1f" }}>.</span>
-        </div>
+        <div style={{ display: "flex" }}>from within.</div>
       </div>
       <div
         style={{

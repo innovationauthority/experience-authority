@@ -4,7 +4,7 @@
   --ea-photo-thumb: 1 / 1;
   --ea-photo-feature: 5 / 4;
   --ea-photo-wide: 16 / 9;
-  --ea-vermilion: #ff4f1f;
+  --ea-vermilion: #fa4b1a;
   --ea-vermilion-hover: #ed4417;
   --ea-field-surface: #e9e5dc;
   --ea-radius-status: 2px;
@@ -22,14 +22,14 @@
   --ea-method-y: 86px;
   --ea-vermilion-deep: #d83a00;
   --ea-accent-text: #b83210;
-  --ea-night: #081b2a;
-  --ea-night-2: #102c3d;
-  --ea-paper: #f4f1ea;
+  --ea-night: #232323;
+  --ea-night-2: #303030;
+  --ea-paper: #f6f5f1;
   --ea-white: #ffffff;
   --ea-tint: #ffe6de;
-  --ea-ink: #16242c;
-  --ea-stone: #58636a;
-  --ea-line: #e7eaeb;
+  --ea-ink: #232323;
+  --ea-stone: #585854;
+  --ea-line: #d7d7d2;
   --ea-status-open: #0e735d;
   --ea-status-open-bg: #ddeee4;
   --ea-status-context: #8a5a00;
@@ -37,7 +37,7 @@
   --ea-status-protected: #7a2435;
   --ea-status-protected-bg: #f6d9d6;
   --ea-status-paused: #566066;
-  --ea-status-paused-bg: #e7eaeb;
+  --ea-status-paused-bg: #d7d7d2;
   --ea-font-sans: var(--font-aeonik), "Aeonik Pro", Arial, sans-serif;
   /*
    * EA type scale — deliberately compact, with one readable minimum for
@@ -78,5 +78,5 @@
   --ea-text: var(--ea-night);
   --ea-button-fill: var(--ea-vermilion);
   --ea-button-text: var(--ea-night);
-  --ea-shadow-card: 0 12px 40px rgba(8, 27, 42, 0.08);
+  --ea-shadow-card: 0 12px 40px rgba(35, 35, 35, 0.08);
 }

@@ -6,7 +6,7 @@ export const homeCovers = [
     slug: "mexico-city-grown-on-water",
     title: "Mexico City, grown on water.",
     place: "Xochimilco",
-    position: "50% 67%",
+    position: "50% 62%",
     description:
       "Take a boat to breakfast in Xochimilco. Then walk the chinampas, the narrow plots where the city still grows its food.",
     time: "About 5 hours",

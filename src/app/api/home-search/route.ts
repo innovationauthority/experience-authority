@@ -1,3 +1,5 @@
+import { imageSource } from "@/lib/image-revisions";
+import { photoFocus } from "@/lib/photo-focus";
 import { getExperiences } from "@/lib/data";
 import { regionDisplayName } from "@/lib/catalog";
 import { discoveryProfiles } from "@/lib/discovery-profiles";
@@ -16,12 +18,16 @@ export function GET() {
       regionSlug,
       field,
       summary,
+      image,
     }) => ({
       slug,
       title,
       place,
       country,
       field,
+      photo: image
+        ? { src: imageSource(image), focus: photoFocus[image] }
+        : undefined,
       keywords: [summary, ...(discoveryProfiles[slug]?.keywords ?? [])].join(
         " ",
       ),

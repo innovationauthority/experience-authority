@@ -21,7 +21,7 @@ export default function Explore() {
   return (
     <div className="wrap compass-page">
       <header className="compass-title">
-        <h1>Compass.</h1>
+        <h1>Compass</h1>
         <p>Find an experience by place, interest or time.</p>
       </header>
       <Suspense fallback={<p role="status">Loading experiences…</p>}>

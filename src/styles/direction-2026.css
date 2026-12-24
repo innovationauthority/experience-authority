@@ -6,25 +6,12 @@
  * be evaluated without erasing the mature content and interaction system.
  */
 :root {
-  /* Keep the redesign on the locked EA production palette. */
-  --ea-paper: #f4f1ea;
-  --ea-night: #081b2a;
-  --ea-night-2: #102c3d;
-  --ea-ink: #16242c;
-  --ea-stone: #58636a;
-  --ea-line: #e7eaeb;
-  --ea-field-surface: #e9e5dc;
-  --ea-white: #ffffff;
-  --ea-tint: #ffe6de;
+  /* Shared colours live in tokens.css. */
   --ea-cover-night: var(--ea-night);
   --ea-surface-white: var(--ea-white);
-  --ea-vermilion: #ff4f1f;
-  --ea-vermilion-hover: #ed4417;
-  --ea-vermilion-deep: #d83a00;
-  --ea-accent-text: #b83210;
   /* Legacy display-token alias retained for the existing component system. */
   --ea-font-serif: var(--ea-font-sans);
-  --ea-page-inset: clamp(24px, 3.4vw, 64px);
+  --ea-page-inset: clamp(24px, 4.5vw, 72px);
   --ea-header-height: 108px;
   --ea-shadow-card: 0 18px 55px rgba(8, 27, 42, 0.09);
 }

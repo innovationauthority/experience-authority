@@ -280,7 +280,7 @@
     background: var(--ea-paper);
     color: var(--ea-night);
     border: 1px solid var(--ea-night);
-    box-shadow: 0 2px 12px #081b2a22;
+    box-shadow: 0 2px 12px #23232322;
   }
 }
 @media (max-width: 700px) {

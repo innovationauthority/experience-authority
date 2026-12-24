@@ -14,8 +14,12 @@ export type SearchEntry = {
   keywords: string;
   area?: string;
   href?: string;
+  photo?: { src: string; focus?: string };
 };
-type Suggestion = Pick<SearchEntry, "slug" | "title" | "place" | "country"> & {
+type Suggestion = Pick<
+  SearchEntry,
+  "slug" | "title" | "place" | "country" | "photo"
+> & {
   destination?: string;
 };
 

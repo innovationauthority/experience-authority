@@ -1,7 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, MapPin, Search, X } from "lucide-react";
+import { ArrowRight, MapPin, Search } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   searchIndex,
@@ -19,11 +20,19 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
   const [active, setActive] = useState(-1);
   const [startingPoints, setStartingPoints] = useState<SearchEntry[]>([]);
   const input = useRef<HTMLInputElement>(null);
-  const trigger = useRef<HTMLButtonElement>(null);
+
+  // Keep the first query if the visitor starts typing before hydration.
+  useEffect(() => {
+    const field = input.current;
+    if (field && field === document.activeElement) {
+      setQuery(field.value);
+      setOpen(true);
+    }
+  }, []);
   const root = useRef<HTMLDivElement>(null);
   const index = useMemo(() => searchIndex(entries ?? []), [entries]);
   const matches = useMemo<
-    (Pick<SearchEntry, "slug" | "title" | "place" | "country"> & {
+    (Pick<SearchEntry, "slug" | "title" | "place" | "country" | "photo"> & {
       destination?: string;
     })[]
   >(
@@ -74,7 +83,6 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
   function close() {
     setActive(-1);
     setOpen(false);
-    if (trigger.current?.getClientRects().length) trigger.current.focus();
   }
   return (
     <div
@@ -91,28 +99,6 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
         if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false);
       }}
     >
-      <button
-        type="button"
-        className="front-search-trigger"
-        aria-controls="front-search-panel"
-        aria-expanded={open}
-        aria-label={open ? "Close search" : "Search Experience Authority"}
-        ref={trigger}
-        onClick={() => {
-          if (open) close();
-          else {
-            show();
-            requestAnimationFrame(() => input.current?.focus());
-          }
-        }}
-      >
-        {open ? (
-          <X size={20} aria-hidden="true" />
-        ) : (
-          <Search size={19} aria-hidden="true" />
-        )}
-        <span>Search</span>
-      </button>
       <div id="front-search-panel">
         <form
           role="search"
@@ -123,6 +109,7 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
           <label htmlFor="home-search" className="sr-only">
             Search by place or experience
           </label>
+          <Search size={20} aria-hidden="true" />
           <input
             id="home-search"
             name="q"
@@ -131,7 +118,7 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
             value={query}
             autoComplete="off"
             maxLength={200}
-            placeholder="Search places or activities"
+            placeholder="Search a city or activity"
             role="combobox"
             aria-expanded={open}
             aria-controls={open ? "home-search-results" : undefined}
@@ -147,6 +134,7 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
               setActive(-1);
             }}
             onKeyDown={(e) => {
+              if (e.nativeEvent.isComposing) return;
               if (e.key === "ArrowUp" || e.key === "ArrowDown") {
                 e.preventDefault();
                 show();
@@ -174,7 +162,8 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
             }}
           />
           <button type="submit" aria-label="Search all experiences">
-            <Search size={19} aria-hidden="true" />
+            <span>Search</span>
+            <ArrowRight size={20} aria-hidden="true" />
           </button>
         </form>
         {open && (
@@ -204,16 +193,30 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
                     prefetch={false}
                     role="option"
                     aria-selected={active === i}
-                    onMouseEnter={() => setActive(i)}
                     onClick={() => setOpen(false)}
                   >
-                    <MapPin size={16} aria-hidden="true" />
+                    {item.photo ? (
+                      <Image
+                        className="suggestion-photo"
+                        loading="eager"
+                        src={item.photo.src}
+                        alt=""
+                        width={56}
+                        height={56}
+                        style={{ objectPosition: item.photo.focus }}
+                      />
+                    ) : (
+                      <MapPin size={20} aria-hidden="true" />
+                    )}
                     <span>
                       <strong>
-                        {item.place}
-                        {!item.destination && ", " + item.country}
+                        {item.destination ? item.place : item.title}
                       </strong>
-                      <small>{item.title}</small>
+                      <small>
+                        {item.destination
+                          ? item.title
+                          : [item.place, item.country].join(", ")}
+                      </small>
                     </span>
                     <ArrowRight size={16} aria-hidden="true" />
                   </Link>
@@ -233,6 +236,15 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
                 </div>
               )}
             </div>
+            {matches.some((entry) => entry.photo) && (
+              <Link
+                className="front-results-credits"
+                href="/credits"
+                prefetch={false}
+              >
+                Photo credits
+              </Link>
+            )}
           </div>
         )}
       </div>

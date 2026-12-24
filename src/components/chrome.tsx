@@ -3,14 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Bookmark,
-  Menu,
-  Search,
-  X,
-} from "lucide-react";
+import { ArrowRight, ArrowUpRight, Bookmark, Menu, X } from "lucide-react";
+import { Horizon } from "./horizon";
 import { HomeDiscovery } from "./home-discovery";
 import { usePassport } from "./passport-provider";
 import { AnalyticsPreferencesButton } from "./analytics-consent";
@@ -18,16 +12,13 @@ export function Wordmark({ light = false }: { light?: boolean }) {
   return (
     <Link
       href="/"
-      className={`wordmark ${light ? "wordmark-light" : ""}`}
+      className={light ? "ea-signature inverse" : "ea-signature"}
       aria-label="Experience Authority home"
     >
-      <span className="wordmark-words">
-        Experience
-        <br />
-        Authority
+      <Horizon />
+      <span>
+        <b>Experience</b> Authority
       </span>
-      <span className="brand-slash" aria-hidden="true" />
-      <small className="wordmark-tagline">The world from within</small>
     </Link>
   );
 }
@@ -76,37 +67,9 @@ export function Header() {
     <header className="front-header">
       <div className="front-width front-bar">
         <Wordmark />
-        <nav
-          ref={nav}
-          className="front-nav"
-          aria-label="Main navigation"
-          id="main-navigation"
-          data-open={open}
-        >
-          {[
-            ...links,
-            ["/today", "Today"],
-            ["/new", "New guides"],
-            ["/plan", "Plan a journey"],
-          ].map(([href, label]) => (
-            <Link
-              key={href}
-              href={href}
-              aria-current={
-                pathname === href || pathname.startsWith(href + "/")
-                  ? "page"
-                  : undefined
-              }
-              className={
-                href === "/new" || href === "/plan" ? "front-mobile" : undefined
-              }
-              onClick={() => setOpen(false)}
-            >
-              {label}
-            </Link>
-          ))}
-        </nav>
-        <HomeDiscovery key={pathname} closeMenu={() => setOpen(false)} />
+        {pathname !== "/explore" && (
+          <HomeDiscovery key={pathname} closeMenu={() => setOpen(false)} />
+        )}
         <Link
           href="/passport"
           className="front-passport"
@@ -141,6 +104,39 @@ export function Header() {
             <Menu size={22} aria-hidden="true" />
           )}
         </button>
+        <nav
+          ref={nav}
+          className="front-nav"
+          aria-label="Main navigation"
+          id="main-navigation"
+          data-open={open}
+        >
+          {[
+            ...links,
+            ["/today", "Today"],
+            ["/new", "New guides"],
+            ["/plan", "Plan a journey"],
+          ].map(([href, label]) => (
+            <Link
+              key={href}
+              href={href}
+              aria-current={
+                pathname === href || pathname.startsWith(href + "/")
+                  ? "page"
+                  : undefined
+              }
+              className={
+                href === "/new" || href === "/plan" ? "front-mobile" : undefined
+              }
+              onClick={() => setOpen(false)}
+            >
+              {label}
+            </Link>
+          ))}
+        </nav>
+        <a href="https://innovationauthority.com/" className="ea-imprint">
+          A publication by <b>Innovation Authority</b>
+        </a>
       </div>
     </header>
   );

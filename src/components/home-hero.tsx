@@ -32,11 +32,7 @@ export function HomeHero({ item }: { item?: PublicExperience }) {
   const card = toCardExperience(item);
   const time = cover?.time ?? card.planning?.time;
   return (
-    <section
-      className="front-cover"
-      data-subject={cover && "subject" in cover ? cover.subject : undefined}
-      aria-labelledby="home-title"
-    >
+    <section className="front-cover" aria-labelledby="home-title">
       <div className="front-copy">
         <div className="front-meta-row">
           <div className="front-kicker">
@@ -50,15 +46,21 @@ export function HomeHero({ item }: { item?: PublicExperience }) {
             item={{ id: item.id, title: item.title }}
           />
         </div>
-        <h1
-          id="home-title"
-          data-length={
-            title.length > 34 ? "long" : title.length > 28 ? "medium" : "short"
-          }
-        >
-          <Link href={href}>{title}</Link>
-        </h1>
-        <p>{cover?.description ?? item.summary}</p>
+        <div className="lead-text">
+          <h1
+            id="home-title"
+            data-length={
+              title.length > 34
+                ? "long"
+                : title.length > 28
+                  ? "medium"
+                  : "short"
+            }
+          >
+            <Link href={href}>{title}</Link>
+          </h1>
+          <p>{cover?.description ?? item.summary}</p>
+        </div>
         <div className="front-open">
           <Link className="front-link" href={href}>
             Open the guide{" "}

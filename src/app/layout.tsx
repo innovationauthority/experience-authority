@@ -26,6 +26,7 @@ import "@/styles/visit.css";
 import "@/styles/front-page.css";
 import "@/styles/interactions.css";
 import "@/styles/reading.css";
+import "@/styles/horizon.css";
 import { Header, Footer } from "@/components/chrome";
 import { PassportProvider } from "@/components/passport-provider";
 import { demoMode, getExperiences } from "@/lib/data";

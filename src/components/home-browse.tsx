@@ -29,7 +29,6 @@ export type HomeBrowseGroup = {
 
 // These faces and hands sit outside a centre crop on the source frame.
 const pickPositions: Readonly<Record<string, string>> = {
-  "a-bowl-of-attention": "50% 32%",
   "coil-the-lowcountry-one-stitch-at-a-time": "56% 0%",
   "london-cafe-oto-open-ears": "28% 22%",
   "sainte-suzanne-follow-reunion-vanilla": "50% 28%",
