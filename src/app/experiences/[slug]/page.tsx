@@ -173,6 +173,10 @@ export default async function Experience({ params, searchParams }: Props) {
     chapter.stops.some((stop) => stop.slug === item.slug),
   );
   const structuredData = guideStructuredData(item);
+  const localSection =
+    item.regionSlug && connections.every((c) => c.scope === "same_area")
+      ? connections[0]
+      : undefined;
   const localPair = connections.find(
     (connection) =>
       connection.scope === "same_area" || connection.scope === "connected_area",
@@ -265,7 +269,7 @@ export default async function Experience({ params, searchParams }: Props) {
               </dd>
             </div>
             <div>
-              <dt>{accessFact ? "Entry" : "EA edition"}</dt>
+              <dt>{accessFact || item.guideReview ? "Entry" : "EA edition"}</dt>
               <dd>
                 {accessFact ? (
                   <a
@@ -279,6 +283,16 @@ export default async function Experience({ params, searchParams }: Props) {
                       {" "}
                       (opens source in a new tab)
                     </span>
+                  </a>
+                ) : item.guideReview ? (
+                  <a
+                    className="visit-source"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href={item.guideReview.accessUrl}
+                  >
+                    Visitor information ↗
+                    <span className="sr-only"> (opens in a new tab)</span>
                   </a>
                 ) : (
                   <StatusBadge status={item.status} demo={item.demo} />
@@ -323,42 +337,31 @@ export default async function Experience({ params, searchParams }: Props) {
         ) : null}
         <nav className="guide-section-nav" aria-label="In this guide">
           <a href="#the-experience">The experience</a>
-          <a href="#why-here">Why here</a>
           <a href="#before-you-go">Before you go</a>
-          {item.guideReview && (
-            <a
-              className="guide-official text-link"
-              href={item.guideReview.accessUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Visitor information <span aria-hidden="true">↗</span>
-              <span className="sr-only"> (opens a new tab)</span>
-            </a>
-          )}
+          <a href="#why-here">Why here</a>
+          {accessFact &&
+            item.guideReview &&
+            accessFact.source !== item.guideReview.accessUrl && (
+              <a
+                className="guide-official text-link"
+                href={item.guideReview.accessUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visitor information ↗
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            )}
         </nav>
         <div className="detail-layout">
           <article>
             <section className="story-section" id="the-experience">
-              <p className="eyebrow">01 / The experience</p>
-              <h2>What happens here.</h2>
+              <h2>The experience</h2>
               <p>{item.kernel}</p>
             </section>
-            <section className="story-section" id="why-here">
-              <p className="eyebrow">02 / Rootedness</p>
-              <h2>What makes it belong here.</h2>
-              <p>{item.rootedness}</p>
-            </section>
-            <details className="story-section">
-              <summary>What might stay with you</summary>
-              <p>{item.shift}</p>
-              <p>{item.humanReturn}</p>
-            </details>
-            <section className="story-section">
-              <p className="eyebrow" id="before-you-go">
-                03 / Responsible presence
-              </p>
-              <h2>Before you go.</h2>
+            <section className="story-section" id="before-you-go">
+              <h2>Before you go</h2>
+              <p>{item.responsibility}</p>
               {item.guideReview && (
                 <div className="detail-decision-band" id="practical-fit">
                   <div>
@@ -371,10 +374,18 @@ export default async function Experience({ params, searchParams }: Props) {
                   </div>
                 </div>
               )}
-              <p>{item.responsibility}</p>
             </section>
+            <section className="story-section" id="why-here">
+              <h2>Why here</h2>
+              <p>{item.rootedness}</p>
+            </section>
+            <details className="story-section">
+              <summary>What might stay with you</summary>
+              <p>{item.shift}</p>
+              <p>{item.humanReturn}</p>
+            </details>
+
             <section className="story-section">
-              <p className="eyebrow">04 / Evidence boundary</p>
               <h2>What we know. What we don’t.</h2>
               <p>{item.evidence}</p>
               {item.demo && (
@@ -387,8 +398,7 @@ export default async function Experience({ params, searchParams }: Props) {
             </section>
             {item.guideReview && (
               <section className="story-section source-section" id="sources">
-                <p className="eyebrow">05 / Source notes</p>
-                <h2>Read what this guide rests on.</h2>
+                <h2>Sources and checks</h2>
                 <p>
                   Public sources checked{" "}
                   <time dateTime={item.guideReview.checkedOn}>
@@ -470,21 +480,18 @@ export default async function Experience({ params, searchParams }: Props) {
         </div>
         <section className="section">
           <SectionHeading
-            eyebrow="Continue from here"
-            title="Let one experience lead to the next."
-            href="/explore"
-          />{" "}
-          <p className="connected-intro">
-            We start with the same city or area and a contrasting way to
-            experience it. Wider suggestions follow an editorial thread and are
-            labelled so proximity is never implied.
-          </p>
+            title={localSection?.label ?? "Where next?"}
+            href={localSection?.href ?? "/explore"}
+            link={localSection ? "All local guides" : "Explore all"}
+          />
           <div className="experience-grid connected-experience-grid">
             {connections.map(({ item: entry, label, href }, index) => (
               <div className="connected-experience" key={entry.id}>
-                <Link className="connection-label" href={href}>
-                  {label} <span aria-hidden="true">↗</span>
-                </Link>
+                {!localSection && (
+                  <Link className="connection-label" href={href}>
+                    {label} <span aria-hidden="true">↗</span>
+                  </Link>
+                )}
                 <ExperienceCard item={entry} index={index} />
                 {chapter?.stops.find((stop) => stop.slug === entry.slug)
                   ?.why && (

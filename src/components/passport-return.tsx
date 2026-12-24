@@ -37,13 +37,37 @@ function useStoredTrip() {
   return trip;
 }
 
-export function FrontShortcuts({ today }: { today?: string }) {
+export function FrontShortcuts({
+  today,
+  title,
+  date,
+}: {
+  today?: string;
+  title?: string;
+  date?: string;
+}) {
   const trip = useStoredTrip();
   return (
     <div className="front-shortcuts">
       {today && (
         <Link href="/today">
-          Today in {today} <ArrowRight size={16} aria-hidden="true" />
+          Today
+          {date && (
+            <time dateTime={date}>
+              {new Intl.DateTimeFormat("en-GB", {
+                day: "numeric",
+                month: "short",
+                timeZone: "UTC",
+              }).format(new Date(date + "T12:00:00Z"))}
+            </time>
+          )}{" "}
+          · {today} {title && <span className="daily-brief">/ {title}</span>}{" "}
+          <ArrowRight size={16} aria-hidden="true" />
+        </Link>
+      )}
+      {today && !(trip && hasTripDraft(trip)) && (
+        <Link className="past-days" href="/today#past-days">
+          Past days
         </Link>
       )}
       {trip && hasTripDraft(trip) && (

@@ -15,7 +15,7 @@ import { CityChapterSection } from "@/components/city-chapter";
 import { getExperiences } from "@/lib/data";
 import { availableDiscoveries, editionDate } from "@/lib/daily-discovery";
 import { resolveCityChapters } from "@/lib/city-chapters";
-import { connectedExperiences, regionDisplayName } from "@/lib/catalog";
+import { connectedExperiences } from "@/lib/catalog";
 import { guideMediaFor } from "@/lib/media";
 import { pageMetadata, SITE_ORIGIN, canonicalUrl } from "@/lib/seo";
 
@@ -80,10 +80,21 @@ export default async function Today({ searchParams }: Props) {
         eyebrow={`${current.date === today ? "Daily discovery" : "From the discovery archive"} / ${editionDate(current.date)}`}
         title={current.title}
       >
-        <p>
-          {regionDisplayName(item.countrySlug, item.regionSlug, item.place)} ·{" "}
-          {item.title}
-        </p>
+        <nav className="edition-nav" aria-label="Daily discoveries">
+          {editions[editions.indexOf(current) - 1] && (
+            <Link
+              href={
+                "/today?date=" + editions[editions.indexOf(current) - 1].date
+              }
+            >
+              ← Previous day
+            </Link>
+          )}
+          {current !== editions.at(-1) && (
+            <Link href="/today">Latest discovery</Link>
+          )}
+          {previous.length > 0 && <a href="#past-days">Past days ↓</a>}
+        </nav>
       </PageIntro>
       <article className="daily-feature">
         <div className="daily-photo">
@@ -147,7 +158,11 @@ export default async function Today({ searchParams }: Props) {
           </div>
         </section>
       )}
-      <section className="discovery-archive" aria-labelledby="archive-title">
+      <section
+        id="past-days"
+        className="discovery-archive"
+        aria-labelledby="archive-title"
+      >
         <SectionHeading
           eyebrow="Keep the thread"
           title="The discoveries so far."

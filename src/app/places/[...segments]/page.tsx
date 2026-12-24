@@ -140,8 +140,21 @@ export default async function Place({ params }: Props) {
     region || (place.regions.length === 1 ? place.regions[0].slug : undefined);
   const planForArea =
     !demoMode && planRegion && !chapters.length && items.length > 0;
+  // A city portrait links to the destination, never to an unrelated guide.
+  const portrait =
+    region && openingChapter && openingChapter.slug === region
+      ? cityPhotography[region]
+      : undefined;
   const openingMedia =
-    (region || planForArea) && openingItem && guideMediaFor(openingItem.id);
+    portrait ??
+    ((region || planForArea) && openingItem && guideMediaFor(openingItem.id));
+  const cards =
+    !portrait &&
+    openingMedia &&
+    items.length > 1 &&
+    items[0].id === openingItem.id
+      ? [...items.slice(1), items[0]]
+      : items;
   const singleGuide = items.length === 1 ? items[0] : undefined;
   return (
     <div className="wrap page-section destination-page">
@@ -196,12 +209,19 @@ export default async function Place({ params }: Props) {
         {openingMedia && (
           <figure className="destination-opening-photo">
             <Link
-              href={`/experiences/${openingItem.slug}`}
-              aria-label={`Read ${openingItem.title}`}
+              href={
+                portrait
+                  ? "#destination-guides"
+                  : `/experiences/${openingItem.slug}`
+              }
+              aria-label={
+                portrait ? `Explore ${placeName}` : `Read ${openingItem.title}`
+              }
             >
               <Photo
                 src={openingMedia.src}
                 alt={openingMedia.alt}
+                position={portrait?.position}
                 priority
                 sizes="(max-width: 700px) 100vw, 50vw"
               />
@@ -364,7 +384,7 @@ export default async function Place({ params }: Props) {
       </div>
       {items.length ? (
         <DestinationBrowser
-          items={items.map(toCardExperience)}
+          items={cards.map(toCardExperience)}
           categories={categories}
           basePath={`/places/${segments.join("/")}`}
         />

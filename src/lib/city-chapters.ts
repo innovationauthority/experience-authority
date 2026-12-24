@@ -14,6 +14,8 @@ export type CityChapter = {
   pace: string;
   planning: string;
   stops: ChapterStop[];
+  /** All stops can form a single day under the stated access conditions. */
+  singleDay?: boolean;
   publishedOn?: string;
 };
 

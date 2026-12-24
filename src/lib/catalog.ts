@@ -347,6 +347,19 @@ export function matchesInterest(
     Boolean(interest.guideSlugs?.includes(item.slug))
   );
 }
+// Shared by Compass and the header. Only broaden topical language, never
+// access requirements or claims such as "free", "vegan" or "wheelchair".
+export function discoveryTerms(item: { slug: string; field: Field }) {
+  const words: string[] = [];
+  if (matchesInterest(item, interests[0]))
+    words.push("food eat gastronomy culinary");
+  if (designGuideSlugs.some((slug) => slug === item.slug))
+    words.push("design innovation");
+  if (item.field === "nature") words.push("outdoors nature");
+  if (item.field === "restore") words.push("wellbeing reset");
+  return words.join(" ");
+}
+
 export type PublicStatus =
   | "public_guide"
   | "selected_open"

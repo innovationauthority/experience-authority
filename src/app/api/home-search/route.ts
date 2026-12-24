@@ -1,7 +1,7 @@
 import { imageSource } from "@/lib/image-revisions";
 import { photoFocus } from "@/lib/photo-focus";
 import { getExperiences } from "@/lib/data";
-import { regionDisplayName } from "@/lib/catalog";
+import { discoveryTerms, regionDisplayName } from "@/lib/catalog";
 import { discoveryProfiles } from "@/lib/discovery-profiles";
 import type { SearchEntry } from "@/lib/home-search";
 
@@ -28,9 +28,11 @@ export function GET() {
       photo: image
         ? { src: imageSource(image), focus: photoFocus[image] }
         : undefined,
-      keywords: [summary, ...(discoveryProfiles[slug]?.keywords ?? [])].join(
-        " ",
-      ),
+      keywords: [
+        summary,
+        discoveryTerms({ slug, field }),
+        ...(discoveryProfiles[slug]?.keywords ?? []),
+      ].join(" "),
       ...(regionSlug && countrySlug
         ? {
             area: regionDisplayName(countrySlug, regionSlug, place),

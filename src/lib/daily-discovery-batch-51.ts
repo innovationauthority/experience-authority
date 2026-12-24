@@ -60,7 +60,7 @@ export const discoveryEdition51: readonly Discovery[] = [
   {
     date: "2026-12-24",
     slug: "let-a-san-francisco-garden-change-your-pace",
-    title: "A bridge to look at in San Francisco’s Japanese Tea Garden",
+    title: "The moon bridge from the water’s edge",
     angle:
       "A recognisable garden feature can quietly turn into a task: reach it, cross it, photograph yourself on it. San Francisco's Japanese Tea Garden allows another approach. Stay with a view from a comfortable path and watch how water, planting and the bridge change one another. The visit can be complete without every structure becoming something to climb. A slower encounter is not a reduced version of an adventurous one. Sometimes it gives the shape of a place enough time to become memorable.",
     notice:

@@ -20,6 +20,8 @@ import {
   matchesInterest,
 } from "@/lib/catalog";
 import {
+  nearbySearchArea,
+  topicAndArea,
   matchesFinder,
   orderFinderMatches,
   finderUrl,
@@ -125,8 +127,10 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
     () => orderFinderMatches(items, query),
     [items, query],
   );
+  const nearby = matches.length ? undefined : nearbySearchArea(items, query);
   const limit = finderLimit(shown);
   const visible = matches.slice(0, limit);
+  const parts = useMemo(() => topicAndArea(items, query), [items, query]);
   const active = [
     { key: "q", label: q ? `“${q}”` : "" },
     {
@@ -392,20 +396,36 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
       )}
       {active.length > 0 && (
         <div className="compass-active" aria-label="Active filters">
-          {active.map(({ key, label }) => (
-            <button
-              key={key}
-              type="button"
-              aria-label={`Remove ${label}`}
-              onClick={() => {
-                change({ [key]: "", ...(key === "place" && { region: "" }) });
-                results.current?.focus({ preventScroll: true });
-              }}
-            >
-              {label}
-              <X size={14} aria-hidden="true" />
-            </button>
-          ))}
+          {parts &&
+            [parts.name, parts.topic].map((label, i) => (
+              <button
+                type="button"
+                key={label}
+                aria-label={`Remove ${label}`}
+                onClick={() => {
+                  change({ q: i === 0 ? parts.topic : parts.name });
+                  results.current?.focus({ preventScroll: true });
+                }}
+              >
+                {label} <X size={14} aria-hidden="true" />
+              </button>
+            ))}
+          {active
+            .filter(({ key }) => !parts || key !== "q")
+            .map(({ key, label }) => (
+              <button
+                key={key}
+                type="button"
+                aria-label={`Remove ${label}`}
+                onClick={() => {
+                  change({ [key]: "", ...(key === "place" && { region: "" }) });
+                  results.current?.focus({ preventScroll: true });
+                }}
+              >
+                {label}
+                <X size={14} aria-hidden="true" />
+              </button>
+            ))}
           <button
             type="button"
             className="compass-clear"
@@ -475,7 +495,15 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
       {!matches.length ? (
         <div className="finder-empty">
           <h3>No guide matches these filters.</h3>
-          {alternative ? (
+          {nearby ? (
+            <Link
+              className="button button-dark"
+              href={`/places/${nearby.place}/${nearby.region}`}
+            >
+              Browse all guides in {nearby.name}{" "}
+              <ArrowRight size={17} aria-hidden="true" />
+            </Link>
+          ) : alternative ? (
             <button
               className="button button-dark"
               type="button"

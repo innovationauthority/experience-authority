@@ -1,4 +1,5 @@
 import {
+  discoveryTerms,
   interestForSlug,
   matchesInterest,
   normalizeSearch,
@@ -60,6 +61,66 @@ export function finderLimit(value?: string) {
     : 18;
 }
 
+// Only suggest an explicit change of scope. Never silently drop other terms.
+export function nearbySearchArea(items: FinderItem[], query: FinderQuery) {
+  const terms = searchTerms(query.q ?? "");
+  if (terms.length < 2) return;
+  const phrase = " " + terms.join(" ") + " ";
+  const candidates = new Map<
+    string,
+    { name: string; place: string; region: string }
+  >();
+  for (const item of items) {
+    if (
+      !item.regionSlug ||
+      (query.place && query.place !== item.countrySlug) ||
+      (query.region && query.region !== item.regionSlug)
+    )
+      continue;
+    const name = regionDisplayName(
+      item.countrySlug,
+      item.regionSlug,
+      item.place,
+    );
+    const token = searchTerms(name).join(" ");
+    if (
+      token.length >= 3 &&
+      phrase.includes(" " + token + " ") &&
+      token !== terms.join(" ")
+    )
+      candidates.set(item.countrySlug + "/" + item.regionSlug, {
+        name,
+        place: item.countrySlug,
+        region: item.regionSlug,
+      });
+  }
+  if (candidates.size === 1) return candidates.values().next().value;
+}
+
+// Split only exact two-part searches. Free text and qualifiers stay intact.
+export function topicAndArea(items: FinderItem[], query: FinderQuery) {
+  const words = searchTerms(query.q ?? "");
+  if (words.length < 2) return;
+  const topics = [
+    "food",
+    "eat",
+    "culinary",
+    "gastronomy",
+    "design",
+    "nature",
+    "outdoors",
+    "wellbeing",
+  ];
+  const topic = words.find((word) => topics.includes(word));
+  if (!topic) return;
+  const area = nearbySearchArea(items, query);
+  if (!area) return;
+  const place = searchTerms(area.name).join(" ");
+  const phrase = words.join(" ");
+  if (phrase !== topic + " " + place && phrase !== place + " " + topic) return;
+  return { topic, name: area.name };
+}
+
 export function matchesFinder(item: FinderItem, query: FinderQuery) {
   const search = (query.q ?? "").trim();
   const isNewYorkCityAlias = search.toLowerCase() === "nyc";
@@ -75,6 +136,7 @@ export function matchesFinder(item: FinderItem, query: FinderQuery) {
         : "",
       item.country,
       item.field,
+      discoveryTerms(item),
       activityVocabulary[item.slug] ?? "",
       ...(profile?.keywords ?? []),
     ].join(" "),

@@ -668,6 +668,7 @@ export const destinationDepthChapters: readonly CityChapter[] = [
   },
   {
     slug: "sharjah",
+    singleDay: true,
     name: "Sharjah",
     country: "united-arab-emirates",
     regions: ["sharjah"],

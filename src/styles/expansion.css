@@ -540,13 +540,7 @@
   justify-self: start;
   padding-block: 8px;
 }
-.connected-intro {
-  max-width: 680px;
-  margin: -28px 0 30px;
-  color: var(--ea-stone);
-  font-size: var(--ea-type-body-small);
-  line-height: 1.6;
-}
+
 .connected-experience {
   min-width: 0;
 }

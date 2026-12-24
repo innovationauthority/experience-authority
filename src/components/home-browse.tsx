@@ -34,21 +34,19 @@ const pickPositions: Readonly<Record<string, string>> = {
   "sainte-suzanne-follow-reunion-vanilla": "50% 28%",
 };
 
-function photoSizes(index: number) {
-  return index === 0
-    ? "(max-width:740px) 94vw, 31vw"
-    : "(max-width:740px) 40vw, 31vw";
+function photoSizes() {
+  return "(max-width:740px) 40vw, 31vw";
 }
 
 // Use the same responsive candidate the card will request. Keep the current
 // selection on screen during a cold load, without preloading unused interests.
-async function warmPicture(item: FrontCard, index: number) {
+async function warmPicture(item: FrontCard) {
   if (!item.image) return;
   const { props } = getImageProps({
     src: imageSource(item.image),
     fill: true,
     alt: "",
-    sizes: photoSizes(index),
+    sizes: photoSizes(),
   });
   const image = new Image();
   image.sizes = props.sizes ?? "";
@@ -93,7 +91,7 @@ function Pick({
               <Photo
                 src={item.image}
                 alt=""
-                sizes={photoSizes(index)}
+                sizes={photoSizes()}
                 position={pickPositions[item.slug]}
               />
             </ViewTransition>

@@ -34,12 +34,14 @@ export type JourneyProposal = {
   choices: { id: string; role: string; note: string; access?: string }[];
 };
 export function TripPlanner({
+  requestedDay,
   initialItems,
   catalogueIncluded = false,
   startingPlaces,
   suggestedItemId,
   proposal,
 }: {
+  requestedDay?: number;
   initialItems: PlanExperience[];
   catalogueIncluded?: boolean;
   startingPlaces?: ReactNode;
@@ -100,7 +102,11 @@ export function TripPlanner({
         JSON.parse(localStorage.getItem(TRIP_STORAGE_KEY) || "null"),
       );
       setTrip(stored);
-      setActiveDay(stored.entries[0]?.day || 1);
+      setActiveDay(
+        stored.entries.find((entry) => entry.day === requestedDay)?.day ??
+          stored.entries[0]?.day ??
+          1,
+      );
     } catch {
       setMessage(
         "Storage is unavailable. Your plan can only last for this session. Download a copy before leaving.",
@@ -117,7 +123,7 @@ export function TripPlanner({
     }
     window.addEventListener("storage", sync);
     return () => window.removeEventListener("storage", sync);
-  }, []);
+  }, [requestedDay]);
   function update(next: Trip) {
     setTrip(next);
     try {
@@ -486,7 +492,7 @@ export function TripPlanner({
               </div>
             )}
             <div>
-              <p className="eyebrow">Start with this experience</p>
+              <p className="eyebrow">Choose a day for this experience</p>
               <h3>
                 <Link href={`/experiences/${suggested.slug}`}>
                   {suggested.title} ↗
@@ -520,14 +526,21 @@ export function TripPlanner({
           </div>
         )}
       {hasDraft && (
-        <label className="trip-name">
-          Journey name
-          <input
-            maxLength={80}
-            value={trip.name}
-            onChange={(event) => update({ ...trip, name: event.target.value })}
-          />
-        </label>
+        <details className="trip-rename">
+          <summary>
+            {trip.name || "My next journey"} <span>Rename</span>
+          </summary>
+          <label className="trip-name">
+            Journey name
+            <input
+              maxLength={80}
+              value={trip.name}
+              onChange={(event) =>
+                update({ ...trip, name: event.target.value })
+              }
+            />
+          </label>
+        </details>
       )}
       {available.length > 0 ? (
         <label className="trip-add">
@@ -568,7 +581,9 @@ export function TripPlanner({
               Day {day}{" "}
               <span>
                 {trip.entries.filter((entry) => entry.day === day).length}{" "}
-                experiences
+                {trip.entries.filter((entry) => entry.day === day).length === 1
+                  ? "experience"
+                  : "experiences"}
               </span>
             </button>
           ))}
@@ -584,14 +599,11 @@ export function TripPlanner({
       )}
       {trip.entries.length > 0 && (
         <div className="journey-day-heading">
-          <h2>Day {activeDay}</h2>
+          <h2 className="sr-only">Day {activeDay}</h2>
           <p>
-            {trip.entries.filter((entry) => entry.day === activeDay).length}{" "}
-            {trip.entries.filter((entry) => entry.day === activeDay).length ===
-            1
-              ? "experience"
-              : "experiences"}
-            . Check each reservation separately.
+            {trip.entries.some((entry) => entry.day === activeDay)
+              ? "Check each reservation separately."
+              : "Choose an experience for this day."}
           </p>
           {journeyDayWarnings(trip, items, activeDay).map((note) => (
             <p className="trip-caution" key={note}>
@@ -623,7 +635,7 @@ export function TripPlanner({
                 data-active={entry.day === activeDay}
               >
                 <label className="trip-day">
-                  Day
+                  Move to day
                   <input
                     type="number"
                     min={1}

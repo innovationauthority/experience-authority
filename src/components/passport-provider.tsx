@@ -7,6 +7,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import { AddToDay } from "./add-to-day";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Bookmark, Check, Columns3, X } from "lucide-react";
@@ -206,12 +207,13 @@ export function ExperienceActions({
           {compared ? "In comparison" : "Compare"}
         </button>
       )}
-      {!compact && (guidePrimary || saved) && (
+      {!compact && guidePrimary && <AddToDay key={item.id} id={item.id} />}
+      {!compact && !guidePrimary && saved && (
         <Link
           className="text-link"
           href={`/plan?add=${encodeURIComponent(item.id)}`}
         >
-          {guidePrimary ? "Add to a day →" : "Plan this experience →"}
+          Plan this experience →
         </Link>
       )}
     </div>

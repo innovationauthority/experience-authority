@@ -80,3 +80,43 @@ test("a guide can return to the exact Compass search using a safe local result l
   assert.equal(compassReturnHref("/explore#another-anchor"), undefined);
   assert.equal(compassReturnHref([from, from]), undefined);
 });
+
+import { discoveryTerms } from "../src/lib/catalog";
+import { nearbySearchArea, topicAndArea } from "../src/lib/experience-finder";
+import { searchIndex, searchSuggestions } from "../src/lib/home-search";
+
+test("the header and Compass recognise food in London without dropping qualifications", () => {
+  const pie = {
+    slug: "pie-shop",
+    field: "taste" as const,
+    place: "London",
+    title: "A pie shop",
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "london",
+    summary: "Choose your pie",
+  };
+  const index = searchIndex([{ ...pie, keywords: discoveryTerms(pie) }]);
+  for (const q of ["food in London", "London food", "culinary London"]) {
+    assert.equal(topicAndArea([pie], { q })?.name, "London");
+    assert.equal(matchesFinder(pie, { q }), true);
+    assert.equal(searchSuggestions(index, q)[0]?.slug, pie.slug);
+  }
+  for (const q of [
+    "vegan food in London",
+    "wheelchair food London",
+    "food in Paris",
+  ]) {
+    assert.equal(topicAndArea([pie], { q }), undefined);
+    assert.equal(matchesFinder(pie, { q }), false);
+    assert.deepEqual(searchSuggestions(index, q), []);
+  }
+  assert.equal(
+    nearbySearchArea([pie], { q: "vegan food in London" })?.region,
+    "london",
+  );
+  assert.equal(
+    nearbySearchArea([pie], { q: "vegan food in London", place: "japan" }),
+    undefined,
+  );
+});

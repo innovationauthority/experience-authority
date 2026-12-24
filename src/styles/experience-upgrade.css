@@ -1,7 +1,7 @@
 /* Visitor-first editorial and planning surfaces, November 2026. */
 .analytics-consent {
-  position: fixed;
-  inset: auto 20px 16px auto;
+  position: static;
+  margin: 24px auto;
   transform: none;
   width: min(620px, calc(100vw - 40px));
   display: grid;
@@ -10,7 +10,7 @@
   gap: 6px 16px;
   padding: 14px 18px;
   border: 1px solid var(--ea-line);
-  box-shadow: 0 6px 24px #0002;
+  box-shadow: none;
   background: var(--ea-paper);
   color: var(--ea-ink);
 }
@@ -355,8 +355,7 @@
     margin-bottom: 12px;
   }
   .analytics-consent {
-    inset: auto 10px 10px;
-    width: auto;
+    width: calc(100% - 32px);
     padding: 10px 12px;
     gap: 4px 12px;
   }

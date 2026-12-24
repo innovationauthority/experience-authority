@@ -8,11 +8,17 @@ import { guideMediaFor } from "@/lib/media";
 import { imageSource } from "@/lib/image-revisions";
 import { homeCoverPhotoSizes } from "@/lib/image-sizing";
 import { toCardExperience } from "@/lib/catalog-projections";
-import type { PublicExperience } from "@/lib/catalog";
+import { regionDisplayName, type PublicExperience } from "@/lib/catalog";
 import { ImageCredit } from "./editorial";
 import { ExperienceActions } from "./passport-provider";
 
-export function HomeHero({ item }: { item?: PublicExperience }) {
+export function HomeHero({
+  item,
+  planHref,
+}: {
+  item?: PublicExperience;
+  planHref?: string;
+}) {
   const media = item && guideMediaFor(item.id);
   if (!item || !media)
     return (
@@ -30,6 +36,7 @@ export function HomeHero({ item }: { item?: PublicExperience }) {
     .filter(Boolean)
     .join("/");
   const card = toCardExperience(item);
+  const area = regionDisplayName(item.countrySlug, item.regionSlug, item.place);
   const time = cover?.time ?? card.planning?.time;
   return (
     <section className="front-cover" aria-labelledby="home-title">
@@ -66,7 +73,13 @@ export function HomeHero({ item }: { item?: PublicExperience }) {
             Open the guide{" "}
             <ArrowRight size={29} strokeWidth={1.5} aria-hidden="true" />
           </Link>
-          {time && <span>{time}</span>}
+          {planHref ? (
+            <Link className="lead-plan" href={planHref}>
+              Plan a day in {area}&nbsp;↗
+            </Link>
+          ) : (
+            time && <span>{time}</span>
+          )}
         </div>
       </div>
       <figure className="front-visual">

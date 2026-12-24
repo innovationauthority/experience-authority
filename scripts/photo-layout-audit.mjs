@@ -16,7 +16,7 @@ try {
     });
     let count = 0;
     for (const [path, selector, ratio = 1.5] of [
-      ["/", ".front-picks .front-card:first-child .front-photo"],
+      ["/", ".front-picks .front-card .front-photo", width <= 740 ? 1 : 1.5],
       ["/", ".front-city-grid .front-photo", width <= 740 ? 1 : 1.5],
       ["/explore", ".experience-card .card-image"],
       ["/explore?view=list", ".list-view .card-image", width === 768 ? 1 : 1.5],

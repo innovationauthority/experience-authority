@@ -28,6 +28,7 @@ export default async function PlanPage({
   searchParams,
 }: {
   searchParams: Promise<{
+    day?: string | string[];
     add?: string | string[];
     chapter?: string | string[];
     edit?: string | string[];
@@ -36,6 +37,7 @@ export default async function PlanPage({
 }) {
   const items = getExperiences();
   const {
+    day,
     add,
     chapter: chapterSlug,
     edit: editSlug,
@@ -98,9 +100,10 @@ export default async function PlanPage({
       ? {
           slug: selectedChapter.slug,
           name: selectedChapter.name,
-          dayTitle: cityChoices(selectedChapter)
-            ? `One day in ${selectedChapter.name}`
-            : undefined,
+          dayTitle:
+            selectedChapter.singleDay || cityChoices(selectedChapter)
+              ? `One day in ${selectedChapter.name}`
+              : undefined,
           pace: selectedChapter.pace,
           choices: selectedChapter.stops.map((stop) => {
             const starter = chapterStartingPoints(selectedChapter).find(
@@ -170,6 +173,7 @@ export default async function PlanPage({
         initialItems={items
           .filter((item) => initialIds.has(item.id))
           .map(toPlanExperience)}
+        requestedDay={typeof day === "string" ? Number(day) : undefined}
         suggestedItemId={suggestedItemId}
         proposal={proposal || undefined}
         startingPlaces={

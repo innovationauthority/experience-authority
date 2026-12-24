@@ -186,10 +186,22 @@ export default async function Home() {
     })),
   ].filter((group) => group.items.length > 0);
 
+  const sameDay =
+    lead &&
+    chapters.find((c) => c.stops.some((stop) => stop.item.id === lead.id));
+  const localPlan =
+    lead?.countrySlug && lead.regionSlug && lead.guideReview
+      ? sameDay
+        ? "/plan?chapter=" + encodeURIComponent(sameDay.slug)
+        : "/plan?destination=" +
+          encodeURIComponent(lead.countrySlug + "/" + lead.regionSlug)
+      : undefined;
   return (
     <div className="front-page front-width">
-      <HomeHero item={lead} />
+      <HomeHero item={lead} planHref={localPlan} />
       <FrontShortcuts
+        title={discovery?.title}
+        date={discovery?.date}
         today={
           discovery?.date === today
             ? discovery.item.place.split(",")[0]
@@ -331,6 +343,9 @@ export default async function Home() {
           <div className="front-today-actions">
             <Link href="/today" className="front-link">
               Read the story <ArrowRight size={21} aria-hidden="true" />
+            </Link>
+            <Link href="/today#past-days" className="front-link">
+              Past days <ArrowRight size={17} aria-hidden="true" />
             </Link>
             <Link href="/new" className="front-link">
               New guides <ArrowRight size={17} aria-hidden="true" />
