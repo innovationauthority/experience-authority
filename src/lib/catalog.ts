@@ -148,7 +148,9 @@ const edition81Design = [
   "copenhagen-take-the-four-storey-slide-through-copenhagens-architecture-centre",
   "rotterdam-descend-through-rotterdams-past-beneath-the-markthal",
 ];
+const edition82Design = ["kobe-follow-a-temple-model-between-two-floors"];
 const designGuideSlugs = [
+  ...edition82Design,
   ...edition81Design,
   "st-louis-take-a-route-through-a-reused-warehouse",
   "dundee-find-the-waterline-in-a-design-museum",

@@ -1,3 +1,4 @@
+import { guideBatch82 } from "../src/lib/guide-batch-82";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { guideBatch81 } from "../src/lib/guide-batch-81";
@@ -7,13 +8,13 @@ import { guideReleases } from "../src/lib/releases";
 import { matchesInterest, browseInterests } from "../src/lib/catalog";
 import { discoveryProfiles } from "../src/lib/discovery-profiles";
 
-test("December 24 adds 54 public guides across all eight interests in one release", () => {
+test("December 24 retains the first 54 public guides across all eight interests in one release", () => {
   const releases = guideReleases.filter((r) => r.date === "2026-12-24");
   assert.equal(releases.length, 1);
   assert.equal(guideBatch81.length, 54);
   assert.deepEqual(
     new Set(releases[0].slugs),
-    new Set(guideBatch81.map((g) => g.slug)),
+    new Set([...guideBatch81, ...guideBatch82].map((g) => g.slug)),
   );
   for (const interest of browseInterests)
     assert.ok(

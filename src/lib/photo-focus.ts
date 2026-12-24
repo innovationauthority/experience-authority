@@ -1,5 +1,28 @@
 /** Percentage anchors keep the subject inside both a tall guide and a wide card. */
 export const photoFocus: Readonly<Record<string, string>> = {
+  "/images/guides/cairo-find-the-two-children-behind-ramesses-ii.jpg":
+    "22% 50%",
+  "/images/guides/miami-cycle-from-the-canal-to-the-shark-valley-tower.jpg":
+    "22% 50%",
+  "/images/guides/quebec-city-try-quebec-meat-pie-with-fruit-ketchup.jpg":
+    "50% 50%",
+  "/images/guides/kobe-follow-a-temple-model-between-two-floors.jpg": "50% 50%",
+  "/images/guides/glasgow-see-a-stained-glass-window-from-the-glaziers-side.jpg":
+    "50% 50%",
+  "/images/guides/sydney-watch-the-swell-from-inside-wylies-baths.jpg":
+    "50% 50%",
+  "/images/guides/cape-town-taste-a-cape-wine-twice-with-one-bite-of-chocolate.jpg":
+    "50% 50%",
+  "/images/guides/tbilisi-watch-a-marionette-decide-where-to-look.jpg":
+    "50% 50%",
+  "/images/guides/durban-find-where-one-banyan-ends.jpg": "50% 50%",
+  "/images/guides/adelaide-look-for-the-lines-ice-left-above-hallett-cove.jpg":
+    "50% 50%",
+  "/images/guides/taipei-leave-the-last-hour-in-beitou-for-tea.jpg": "50% 50%",
+  "/images/guides/kobe-follow-the-rice-to-a-cedar-vat.jpg": "50% 50%",
+  "/images/guides/san-francisco-step-from-a-tropical-pool-into-cool-mountain-air.jpg":
+    "50% 50%",
+
   "/images/guides/wellington-make-three-different-chocolate-bars-on-eva-street.jpg":
     "50% 50%",
   "/images/guides/seattle-press-a-glass-paperweight.jpg": "50% 50%",

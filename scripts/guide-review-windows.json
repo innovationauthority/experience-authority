@@ -1,4 +1,82 @@
 {
+  "/experiences/cairo-find-the-two-children-behind-ramesses-ii": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "egypt",
+    "regionSlug": "cairo"
+  },
+  "/experiences/miami-cycle-from-the-canal-to-the-shark-valley-tower": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-states",
+    "regionSlug": "miami"
+  },
+  "/experiences/quebec-city-try-quebec-meat-pie-with-fruit-ketchup": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "canada",
+    "regionSlug": "quebec-city"
+  },
+  "/experiences/kobe-follow-a-temple-model-between-two-floors": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "kobe"
+  },
+  "/experiences/glasgow-see-a-stained-glass-window-from-the-glaziers-side": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "glasgow"
+  },
+  "/experiences/sydney-watch-the-swell-from-inside-wylies-baths": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "australia",
+    "regionSlug": "sydney"
+  },
+  "/experiences/cape-town-taste-a-cape-wine-twice-with-one-bite-of-chocolate": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "south-africa",
+    "regionSlug": "cape-town"
+  },
+  "/experiences/tbilisi-watch-a-marionette-decide-where-to-look": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "georgia",
+    "regionSlug": "tbilisi"
+  },
+  "/experiences/durban-find-where-one-banyan-ends": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "south-africa",
+    "regionSlug": "durban"
+  },
+  "/experiences/adelaide-look-for-the-lines-ice-left-above-hallett-cove": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "australia",
+    "regionSlug": "adelaide"
+  },
+  "/experiences/taipei-leave-the-last-hour-in-beitou-for-tea": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "taiwan",
+    "regionSlug": "taipei"
+  },
+  "/experiences/kobe-follow-the-rice-to-a-cedar-vat": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "kobe"
+  },
+  "/experiences/san-francisco-step-from-a-tropical-pool-into-cool-mountain-air": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-states",
+    "regionSlug": "san-francisco"
+  },
   "/experiences/cairo-read-the-nile-on-a-marble-column": {
     "availableFrom": "2026-12-24",
     "reviewBy": "2027-02-20",

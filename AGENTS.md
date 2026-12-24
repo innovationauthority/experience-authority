@@ -17,3 +17,7 @@ If an edge defect is visible, use a crop permitted by the licence or choose anot
 Run `EA_TEST_URL=http://127.0.0.1:3100 node scripts/photo-layout-audit.mjs` against the local production build to check image frames, credits and overflow at phone, tablet and desktop widths. This complements visual inspection.
 
 When homepage photographs rotate, keep the current frame visible until the incoming photographs have loaded.
+
+## Before commissioning guides
+
+Follow [the EA preselection process](docs/ea-preselection.md) before writing. Count only candidates with a verified visitor action, distinct sources, duplicate review and a visually approved photograph. Carry holds forward with the specific missing evidence. Keep publication separate from preselection.

@@ -337,6 +337,8 @@ export const editorialPathways = [
       "munich-swim-a-31-metre-length-beside-the-isar",
       "hiroshima-cross-a-miniature-valley-at-hiroshimas-shukkeien",
       "milan-slip-behind-the-brera-galleries-into-a-botanical-garden",
+      "durban-find-where-one-banyan-ends",
+      "taipei-leave-the-last-hour-in-beitou-for-tea",
     ],
     visitorUse:
       "Choose the format that genuinely fits your day or night. Read bathing rules, dietary and lodging details, current opening times and the scope of any tour before making arrangements.",
@@ -461,6 +463,7 @@ export const editorialPathways = [
       "pick-the-leaf-before-the-cup",
       "singapore-taste-the-coconut-rice-first-on-beach-road",
       "gothenburg-order-the-days-shellfish-under-gothenburgs-fish-church-roof",
+      "quebec-city-try-quebec-meat-pie-with-fruit-ketchup",
     ],
     visitorUse:
       "Choose one guide near a route you already have, then compare access, timing and participation before adding it to your journey.",
@@ -510,6 +513,8 @@ export const editorialPathways = [
       "meet-the-largest-fish-on-its-terms",
       "abu-dhabi-watch-the-tide-between-the-roots-at-jubail",
       "toronto-walk-a-new-shoreline-at-torontos-leslie-street-spit",
+      "sydney-watch-the-swell-from-inside-wylies-baths",
+      "adelaide-look-for-the-lines-ice-left-above-hallett-cove",
     ],
     visitorUse:
       "Use this pathway to compare weather dependence, physical participation and booking needs before building a coastal day.",
@@ -653,6 +658,7 @@ export const editorialPathways = [
       "let-the-room-introduce-mindelo",
       "edinburgh-listen-for-the-change-of-tune-at-sandy-bells",
       "oslo-hear-a-jazz-ensemble-up-close-at-victoria",
+      "tbilisi-watch-a-marionette-decide-where-to-look",
     ],
     visitorUse:
       "Check dates and last entry before travel, then pair one evening guide with a deliberately unhurried day nearby.",
@@ -838,6 +844,9 @@ export const editorialPathways = [
       "hong-kong-island-walk-the-old-police-compound-at-tai-kwun",
       "detroit-trace-a-downtown-block-from-above-on-the-people-mover",
       "santiago-climb-santiagos-cerro-san-cristobal-by-funicular",
+      "cairo-find-the-two-children-behind-ramesses-ii",
+      "kobe-follow-a-temple-model-between-two-floors",
+      "glasgow-see-a-stained-glass-window-from-the-glaziers-side",
     ],
     visitorUse:
       "Pick the city already on your route and use its guide as the anchor for one slower half-day beyond the standard highlights.",
@@ -916,6 +925,8 @@ export const editorialPathways = [
       "stay-until-the-desert-loses-its-colour",
       "sapporo-walk-into-old-forest-beside-sapporos-maruyama-park",
       "barcelona-walk-among-tall-cacti-above-barcelonas-port",
+      "miami-cycle-from-the-canal-to-the-shark-valley-tower",
+      "san-francisco-step-from-a-tropical-pool-into-cool-mountain-air",
     ],
     visitorUse:
       "Choose one landscape, read its responsibility and access sections first, then give it more time than the headline duration suggests.",
@@ -977,6 +988,8 @@ export const editorialPathways = [
       "meet-the-wine-below-the-cellar-floor",
       "let-the-jebena-slow-the-cup",
       "santiago-taste-chilean-wine-in-small-pours-in-lastarria",
+      "kobe-follow-the-rice-to-a-cedar-vat",
+      "cape-town-taste-a-cape-wine-twice-with-one-bite-of-chocolate",
     ],
     visitorUse:
       "Compare the part of the process each guide makes visible, then confirm current access, age rules, transport and tasting arrangements at the official source.",

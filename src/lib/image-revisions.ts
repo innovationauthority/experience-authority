@@ -1,6 +1,30 @@
 /** Content hashes keep replaced photographs consistent across responsive image caches.
  * The media test requires an update when an original file changes. */
 export const imageRevisions: Record<string, string> = {
+  "/images/guides/cairo-find-the-two-children-behind-ramesses-ii.jpg":
+    "9a907c75f8cd",
+  "/images/guides/miami-cycle-from-the-canal-to-the-shark-valley-tower.jpg":
+    "5a66b5b2ef60",
+  "/images/guides/quebec-city-try-quebec-meat-pie-with-fruit-ketchup.jpg":
+    "fa1af9185166",
+  "/images/guides/kobe-follow-a-temple-model-between-two-floors.jpg":
+    "591bbf330cff",
+  "/images/guides/glasgow-see-a-stained-glass-window-from-the-glaziers-side.jpg":
+    "b4f0aaed0405",
+  "/images/guides/sydney-watch-the-swell-from-inside-wylies-baths.jpg":
+    "c35dbc87d15d",
+  "/images/guides/cape-town-taste-a-cape-wine-twice-with-one-bite-of-chocolate.jpg":
+    "4549fa01c2ec",
+  "/images/guides/tbilisi-watch-a-marionette-decide-where-to-look.jpg":
+    "a82112fc1973",
+  "/images/guides/durban-find-where-one-banyan-ends.jpg": "84da06279c41",
+  "/images/guides/adelaide-look-for-the-lines-ice-left-above-hallett-cove.jpg":
+    "92de2d1594ce",
+  "/images/guides/taipei-leave-the-last-hour-in-beitou-for-tea.jpg":
+    "db8cd81bc1a4",
+  "/images/guides/kobe-follow-the-rice-to-a-cedar-vat.jpg": "bdffd266d805",
+  "/images/guides/san-francisco-step-from-a-tropical-pool-into-cool-mountain-air.jpg":
+    "be23fd2ab840",
   "/images/guides/cairo-read-the-nile-on-a-marble-column.jpg": "119b5364beb8",
   "/images/guides/cape-coast-cross-a-gap-in-the-canopy-at-kakum.jpg":
     "2428d316c121",
@@ -1440,7 +1464,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "f549a84e8750";
+export const imageEdition = "edf7dacf989d";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

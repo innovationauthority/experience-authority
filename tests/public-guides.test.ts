@@ -42,8 +42,8 @@ test("Arcachon stays a bay-wide chapter regardless of guide order or a more spec
   }
 });
 
-test("guide set contains 1132 distinct, sourced public experiences, not Selected or demo records", () => {
-  assert.equal(publicGuides.length, 1132);
+test("guide set contains 1145 distinct, sourced public experiences, not Selected or demo records", () => {
+  assert.equal(publicGuides.length, 1145);
   assert.equal(
     new Set(publicGuides.map((p) => p.id)).size,
     publicGuides.length,
@@ -447,6 +447,7 @@ test("new regions are derived from real coverage and recommendations favour a re
       "karuizawa",
       "kasukabe",
       "kinosaki",
+      "kobe",
       "koyasan",
       "kumano-kodo",
       "kyoto",
