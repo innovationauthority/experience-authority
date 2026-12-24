@@ -1,3 +1,4 @@
+import { guideBatch81 } from "./guide-batch-81";
 import { winterReviews } from "./guide-renewals-2026-12-22";
 import { guideReplacements } from "./guide-replacements";
 import { decemberGuideRenewals } from "./guide-renewals-2026-12-17";
@@ -106,6 +107,7 @@ const common = {
 } as const;
 
 const publicGuideDrafts: PublicExperience[] = [
+  ...guideBatch81,
   ...guideBatch80,
   ...guideBatch79,
   ...guideBatch78,

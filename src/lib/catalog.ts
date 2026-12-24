@@ -137,7 +137,19 @@ export const interests: readonly Interest[] = [
   },
 ];
 /** Visitor navigation is independent of the six historical publishing allocations. */
+const edition81Design = [
+  "cairo-read-the-nile-on-a-marble-column",
+  "seattle-walk-the-narrow-aisle-of-seattles-concorde",
+  "chicago-find-the-bend-in-chicagos-river-on-a-model-of-the-city",
+  "tainan-find-the-old-lift-dial-in-tainans-hayashi-store",
+  "taichung-follow-a-wall-into-the-ceiling",
+  "singapore-find-the-line-between-fresh-water-and-salt-at-marina-barrage",
+  "hiroshima-follow-a-car-from-drawing-board-to-bodywork",
+  "copenhagen-take-the-four-storey-slide-through-copenhagens-architecture-centre",
+  "rotterdam-descend-through-rotterdams-past-beneath-the-markthal",
+];
 const designGuideSlugs = [
+  ...edition81Design,
   "st-louis-take-a-route-through-a-reused-warehouse",
   "dundee-find-the-waterline-in-a-design-museum",
   "dundee-look-for-the-ice-in-discoverys-timbers",
@@ -394,6 +406,15 @@ export function filterExperiences(items: PublicExperience[], query: Query) {
   );
 }
 export const territories = [
+  {
+    slug: "philippines",
+    name: "Philippines",
+    region: "manila",
+    regionName: "Manila",
+    intro:
+      "Ride a bamboo bicycle through Intramuros and walk across a gallery to see how two Filipino painters put a crowd in motion.",
+    image: null,
+  },
   {
     slug: "cuba",
     name: "Cuba",
@@ -1414,6 +1435,7 @@ export const territories = [
 ] as const;
 // Area labels can differ from a guide's specific site. Never let the last guide rename the area.
 const additionalRegionNames: Readonly<Record<string, string>> = {
+  "ghana/cape-coast": "Cape Coast area",
   "mexico/oaxaca": "Oaxaca",
   "united-states/st-louis": "St Louis",
   "united-kingdom/dundee": "Dundee",

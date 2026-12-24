@@ -1,4 +1,328 @@
 {
+  "/experiences/cairo-read-the-nile-on-a-marble-column": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "egypt",
+    "regionSlug": "cairo"
+  },
+  "/experiences/cape-coast-cross-a-gap-in-the-canopy-at-kakum": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "ghana",
+    "regionSlug": "cape-coast"
+  },
+  "/experiences/cape-coast-print-a-length-of-batik": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "ghana",
+    "regionSlug": "cape-coast"
+  },
+  "/experiences/hong-kong-island-walk-the-old-police-compound-at-tai-kwun": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "hong-kong",
+    "regionSlug": "hong-kong-island"
+  },
+  "/experiences/seattle-walk-the-narrow-aisle-of-seattles-concorde": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-states",
+    "regionSlug": "seattle"
+  },
+  "/experiences/chicago-find-the-bend-in-chicagos-river-on-a-model-of-the-city": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-states",
+    "regionSlug": "chicago"
+  },
+  "/experiences/sapporo-watch-sapporos-street-grid-light-up-from-mount-moiwa": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "sapporo"
+  },
+  "/experiences/athens-run-an-early-lap-inside-marble-stadium": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "greece",
+    "regionSlug": "athens"
+  },
+  "/experiences/barcelona-walk-among-tall-cacti-above-barcelonas-port": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "spain",
+    "regionSlug": "barcelona"
+  },
+  "/experiences/doha-follow-the-shade-through-dohas-oxygen-park": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "qatar",
+    "regionSlug": "doha"
+  },
+  "/experiences/toronto-walk-from-desert-plants-to-palms-at-allan-gardens": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "canada",
+    "regionSlug": "toronto"
+  },
+  "/experiences/buenos-aires-let-a-red-bridge-disappear-behind-the-trees-in-palermo": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "argentina",
+    "regionSlug": "buenos-aires"
+  },
+  "/experiences/recife-walk-between-ceramic-figures-in-a-former-brickworks": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "brazil",
+    "regionSlug": "recife"
+  },
+  "/experiences/muscat-look-for-regional-details-in-omani-dress": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "oman",
+    "regionSlug": "muscat"
+  },
+  "/experiences/tainan-find-the-old-lift-dial-in-tainans-hayashi-store": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "taiwan",
+    "regionSlug": "tainan"
+  },
+  "/experiences/quebec-city-step-from-a-quebec-jail-into-a-victorian-library": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "canada",
+    "regionSlug": "quebec-city"
+  },
+  "/experiences/cape-town-find-a-lost-street-on-the-district-six-floor-map": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "south-africa",
+    "regionSlug": "cape-town"
+  },
+  "/experiences/gothenburg-order-the-days-shellfish-under-gothenburgs-fish-church-roof": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "sweden",
+    "regionSlug": "gothenburg"
+  },
+  "/experiences/santiago-climb-santiagos-cerro-san-cristobal-by-funicular": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "chile",
+    "regionSlug": "santiago"
+  },
+  "/experiences/toronto-walk-a-new-shoreline-at-torontos-leslie-street-spit": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "canada",
+    "regionSlug": "toronto"
+  },
+  "/experiences/milan-slip-behind-the-brera-galleries-into-a-botanical-garden": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "italy",
+    "regionSlug": "milan"
+  },
+  "/experiences/detroit-listen-for-the-rooms-behind-detroits-motown-records": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-states",
+    "regionSlug": "detroit"
+  },
+  "/experiences/detroit-trace-a-downtown-block-from-above-on-the-people-mover": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-states",
+    "regionSlug": "detroit"
+  },
+  "/experiences/abu-dhabi-watch-the-tide-between-the-roots-at-jubail": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-arab-emirates",
+    "regionSlug": "abu-dhabi"
+  },
+  "/experiences/muscat-look-for-the-moving-parts-of-muscats-opera-house": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "oman",
+    "regionSlug": "muscat"
+  },
+  "/experiences/taichung-follow-a-wall-into-the-ceiling": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "taiwan",
+    "regionSlug": "taichung"
+  },
+  "/experiences/hiroshima-cross-a-miniature-valley-at-hiroshimas-shukkeien": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "hiroshima"
+  },
+  "/experiences/yokohama-pause-for-tea-among-yokohamas-transplanted-buildings": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "yokohama"
+  },
+  "/experiences/singapore-find-the-line-between-fresh-water-and-salt-at-marina-barrage": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "singapore",
+    "regionSlug": "singapore"
+  },
+  "/experiences/kuala-lumpur-compare-mosque-domes-at-eye-level": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "malaysia",
+    "regionSlug": "kuala-lumpur"
+  },
+  "/experiences/hiroshima-follow-a-car-from-drawing-board-to-bodywork": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "hiroshima"
+  },
+  "/experiences/hong-kong-island-climb-through-the-trees-to-pinewood-battery": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "hong-kong",
+    "regionSlug": "hong-kong-island"
+  },
+  "/experiences/copenhagen-take-the-four-storey-slide-through-copenhagens-architecture-centre": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "denmark",
+    "regionSlug": "copenhagen"
+  },
+  "/experiences/santiago-taste-chilean-wine-in-small-pours-in-lastarria": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "chile",
+    "regionSlug": "santiago"
+  },
+  "/experiences/singapore-taste-the-coconut-rice-first-on-beach-road": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "singapore",
+    "regionSlug": "singapore"
+  },
+  "/experiences/edinburgh-listen-for-the-change-of-tune-at-sandy-bells": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "edinburgh"
+  },
+  "/experiences/oslo-hear-a-jazz-ensemble-up-close-at-victoria": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "norway",
+    "regionSlug": "oslo"
+  },
+  "/experiences/tallinn-take-a-morning-sauna-on-tallinns-harbour-edge": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "estonia",
+    "regionSlug": "tallinn"
+  },
+  "/experiences/munich-swim-a-31-metre-length-beside-the-isar": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "germany",
+    "regionSlug": "munich"
+  },
+  "/experiences/rotterdam-descend-through-rotterdams-past-beneath-the-markthal": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "netherlands",
+    "regionSlug": "rotterdam"
+  },
+  "/experiences/sapporo-walk-into-old-forest-beside-sapporos-maruyama-park": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "sapporo"
+  },
+  "/experiences/hobart-step-into-the-weather-of-macquarie-island": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "australia",
+    "regionSlug": "hobart"
+  },
+  "/experiences/manila-ride-a-bamboo-bicycle-through-intramuros": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "philippines",
+    "regionSlug": "manila"
+  },
+  "/experiences/manila-step-back-from-juan-lunas-spoliarium": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "philippines",
+    "regionSlug": "manila"
+  },
+  "/experiences/wellington-make-three-different-chocolate-bars-on-eva-street": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "new-zealand",
+    "regionSlug": "wellington"
+  },
+  "/experiences/seattle-press-a-glass-paperweight": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-states",
+    "regionSlug": "seattle"
+  },
+  "/experiences/chiang-mai-follow-a-fresh-herb-from-a-farm-to-your-pan": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "thailand",
+    "regionSlug": "chiang-mai"
+  },
+  "/experiences/taichung-shake-two-styles-of-tea-by-hand": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "taiwan",
+    "regionSlug": "taichung"
+  },
+  "/experiences/bogota-ride-a-sunday-stretch-of-bogotas-ciclovia": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "colombia",
+    "regionSlug": "bogota"
+  },
+  "/experiences/cleveland-play-a-first-riff-at-clevelands-rock-hall": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-states",
+    "regionSlug": "cleveland"
+  },
+  "/experiences/recife-follow-a-frevo-beat-from-brass-to-footwork": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "brazil",
+    "regionSlug": "recife"
+  },
+  "/experiences/sarajevo-cross-a-courtyard-into-sarajevos-svrzo-house": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "bosnia-and-herzegovina",
+    "regionSlug": "sarajevo"
+  },
+  "/experiences/leipzig-hear-a-motet-under-the-vaults-of-leipzigs-thomaskirche": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "germany",
+    "regionSlug": "leipzig"
+  },
+  "/experiences/yokohama-walk-a-cadets-deck-on-nippon-maru": {
+    "availableFrom": "2026-12-24",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "yokohama"
+  },
   "/experiences/oaxaca-follow-a-fret-around-a-mitla-courtyard": {
     "availableFrom": "2026-12-17",
     "reviewBy": "2027-02-13",

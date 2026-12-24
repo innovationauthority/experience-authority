@@ -42,8 +42,8 @@ test("Arcachon stays a bay-wide chapter regardless of guide order or a more spec
   }
 });
 
-test("guide set contains 1078 distinct, sourced public experiences, not Selected or demo records", () => {
-  assert.equal(publicGuides.length, 1078);
+test("guide set contains 1132 distinct, sourced public experiences, not Selected or demo records", () => {
+  assert.equal(publicGuides.length, 1132);
   assert.equal(
     new Set(publicGuides.map((p) => p.id)).size,
     publicGuides.length,
@@ -52,7 +52,7 @@ test("guide set contains 1078 distinct, sourced public experiences, not Selected
     new Set(publicGuides.map((p) => p.slug)).size,
     publicGuides.length,
   );
-  assert.equal(new Set(publicGuides.map((p) => p.countrySlug)).size, 113);
+  assert.equal(new Set(publicGuides.map((p) => p.countrySlug)).size, 114);
   assert.equal(
     new Set(territories.map((place) => place.slug)).size,
     territories.length,
@@ -438,6 +438,7 @@ test("new regions are derived from real coverage and recommendations favour a re
       "beppu",
       "echizen",
       "fukuoka",
+      "hiroshima",
       "hokkaido",
       "ikeda",
       "kagawa",
@@ -455,11 +456,13 @@ test("new regions are derived from real coverage and recommendations favour a re
       "nara",
       "osaka",
       "otake",
+      "sapporo",
       "shimamoto",
       "takaoka",
       "teshima",
       "tokyo",
       "uji",
+      "yokohama",
     ],
   );
   assert.deepEqual(

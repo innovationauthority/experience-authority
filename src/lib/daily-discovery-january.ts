@@ -152,4 +152,52 @@ export const lateJanuaryDiscoveries: readonly Discovery[] = [
     question:
       "Which small decision do you only see when you look closely at a finished pattern?",
   },
+  {
+    date: "2027-02-02",
+    slug: "cairo-read-the-nile-on-a-marble-column",
+    title: "How high was the harvest?",
+    angle:
+      "On Rawda Island a marble column stands at the bottom of a well. Read one of its divisions as a height and you have a river measurement. Read it as an indication of the farmland that might be watered that year and it starts to look like a tax document.",
+    notice: "Check the open viewing level before planning a descent.",
+    question: "What else could someone predict from a water mark?",
+  },
+  {
+    date: "2027-02-03",
+    slug: "cape-coast-print-a-length-of-batik",
+    title: "Where will the colour stop?",
+    angle:
+      "The decisive mark in a piece of Cape Coast batik is made before the cloth meets the dye. Watch where the edge of a stamp falls across the last impression. The sliver of space in between may become the line that holds a whole pattern together.",
+    notice:
+      "Reserve the Cape Coast workshop and confirm when the cloth will be ready.",
+    question: "Which parts of your design would you leave untouched?",
+  },
+  {
+    date: "2027-02-04",
+    slug: "chicago-find-the-bend-in-chicagos-river-on-a-model-of-the-city",
+    title: "Find Chicago by what is missing",
+    angle:
+      "Thousands of buildings cover a model in the Chicago Architecture Center. The quickest way to find your bearings may be to ignore them all. Follow the empty ribbon pushing inland from Lake Michigan until it forks, then try the same exercise from the street.",
+    notice: "Check exhibition hours for the Center on East Wacker Drive.",
+    question: "Which gap would tell you where you were in your own city?",
+  },
+  {
+    date: "2027-02-05",
+    slug: "wellington-make-three-different-chocolate-bars-on-eva-street",
+    title: "A tasting made for two people",
+    angle:
+      "Make three bars in Wellington and change just one ingredient between two of them. Later, give a square of each to someone who missed the workshop. Listen to the order in which they describe flavour, texture and sweetness before telling them what you changed.",
+    notice:
+      "Book the public session and check ingredients for anyone sharing the chocolate.",
+    question: "What is the smallest change someone else can taste?",
+  },
+  {
+    date: "2027-02-06",
+    slug: "recife-follow-a-frevo-beat-from-brass-to-footwork",
+    title: "Listen with your eyes in Recife",
+    angle:
+      "A frevo dancer can make a tiny brass accent visible from across the street. At Paço do Frevo follow the music down to the knees of the dancer. Watch for the moment when a quick change of direction makes sense of the rhythm you just heard.",
+    notice: "Consult the programme for separate classes and performances.",
+    question:
+      "Where would you put the accent if you had to show it without sound?",
+  },
 ];

@@ -1,3 +1,4 @@
+import { discoveryBatch81 } from "./discovery-batch-81";
 import { discoveryBatch79 } from "./discovery-batch-79";
 import { discoveryBatch80 } from "./discovery-batch-80";
 import { discoveryBatch77 } from "./discovery-batch-77";
@@ -59,6 +60,7 @@ export type DiscoveryProfile = {
 /** Editorial planning lenses, based on the scope and duration stated in each guide.
  * These are not live session lengths, availability or suitability guarantees. */
 export const discoveryProfiles: Record<string, DiscoveryProfile> = {
+  ...discoveryBatch81,
   ...discoveryBatch80,
   ...discoveryBatch79,
   "nice-follow-a-colour-through-the-matisse-collection": {

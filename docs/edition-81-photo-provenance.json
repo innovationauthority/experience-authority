@@ -1,0 +1,545 @@
+{
+  "date": "2026-12-24",
+  "photos": [
+    {
+      "id": "cairo-read-the-nile-on-a-marble-column",
+      "ref": "K4",
+      "source": "https://commons.wikimedia.org/wiki/File:Nilometer,_Cairo,_Egypt.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Nilometer%2C_Cairo%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Michal Huniewicz",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Looking up the dark tiers around the central column of Cairo’s Nilometer"
+    },
+    {
+      "id": "cape-coast-cross-a-gap-in-the-canopy-at-kakum",
+      "ref": "U4",
+      "source": "https://commons.wikimedia.org/wiki/File:Kakum.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/16/Kakum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Chiappinik",
+      "licence": "CC BY 2.5 it",
+      "terms": "https://creativecommons.org/licenses/by/2.5/it/deed.en",
+      "reason": "A narrow suspension bridge disappearing into Kakum’s rainforest canopy"
+    },
+    {
+      "id": "cape-coast-print-a-length-of-batik",
+      "ref": "B32",
+      "source": "https://globalmamas.org/cultural-workshops/",
+      "asset": "https://globalmamas.org/wp-content/uploads/2021/04/GLobalMamasBatikingWorkshop1219201913935.jpg",
+      "credit": "Global Mamas. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://globalmamas.org/cultural-workshops/",
+      "reason": "A maker showing how to stamp a repeat across pink cloth in a Global Mamas workshop"
+    },
+    {
+      "id": "hong-kong-island-walk-the-old-police-compound-at-tai-kwun",
+      "ref": "A20",
+      "source": "https://commons.wikimedia.org/wiki/File:Tai_Kwun_Barrack_Block_201806.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Tai_Kwun_Barrack_Block_201806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Wpcpey",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Visitors crossing the Parade Ground below the arched verandas of Tai Kwun’s Barrack Block"
+    },
+    {
+      "id": "seattle-walk-the-narrow-aisle-of-seattles-concorde",
+      "ref": "D6",
+      "source": "https://commons.wikimedia.org/wiki/File:Concorde_-_The_Museum_of_Flight_Seattle_WA_(46340865815).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/69/Concorde_-_The_Museum_of_Flight_Seattle_WA_%2846340865815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "FaceMePLS from The Hague, The Netherlands",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "Pairs of dark seats on either side of the narrow aisle inside Seattle’s Concorde"
+    },
+    {
+      "id": "chicago-find-the-bend-in-chicagos-river-on-a-model-of-the-city",
+      "ref": "D7",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicago_Model_at_Chicago_Architecture_Foundation.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chicago_Model_at_Chicago_Architecture_Foundation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Sjhebe",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "Visitors gathered at the edge of a detailed scale model of downtown Chicago"
+    },
+    {
+      "id": "sapporo-watch-sapporos-street-grid-light-up-from-mount-moiwa",
+      "ref": "K10",
+      "source": "https://commons.wikimedia.org/wiki/File:City_nightscape_of_Sapporo_from_Mt._Moiwa_20260703b.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d9/City_nightscape_of_Sapporo_from_Mt._Moiwa_20260703b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "掬茶",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Sapporo at night from Mount Moiwa with white and amber streets extending across the plain"
+    },
+    {
+      "id": "athens-run-an-early-lap-inside-marble-stadium",
+      "ref": "K20",
+      "source": "https://commons.wikimedia.org/wiki/File:Panathenaic_Stadium,_Athens,_20240601_1007_0050.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/00/Panathenaic_Stadium%2C_Athens%2C_20240601_1007_0050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Jakub Hałun",
+      "licence": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "reason": "The long track and continuous marble seating of the Panathenaic Stadium in Athens"
+    },
+    {
+      "id": "barcelona-walk-among-tall-cacti-above-barcelonas-port",
+      "ref": "Q13",
+      "source": "https://commons.wikimedia.org/wiki/File:Jardins_de_Moss%C3%A8n_Costa_i_Llobera_-_panoramio.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/63/Jardins_de_Moss%C3%A8n_Costa_i_Llobera_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Jorge Franganillo",
+      "licence": "CC BY 3.0",
+      "terms": "https://creativecommons.org/licenses/by/3.0",
+      "reason": "Tall branching cacti and palms in the Costa i Llobera gardens on Montjuïc"
+    },
+    {
+      "id": "doha-follow-the-shade-through-dohas-oxygen-park",
+      "ref": "Q4",
+      "source": "https://commons.wikimedia.org/wiki/File:Oxygen_Park-Qatar-Architect_Erik_Behrens-Photographer_Markus_Elblaus.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Oxygen_Park-Qatar-Architect_Erik_Behrens-Photographer_Markus_Elblaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Erik Behrens",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A curving path opens to the light beneath a broad canopy in Oxygen Park"
+    },
+    {
+      "id": "toronto-walk-from-desert-plants-to-palms-at-allan-gardens",
+      "ref": "R17",
+      "source": "https://commons.wikimedia.org/wiki/File:AllanGardenPalmHouse.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/69/AllanGardenPalmHouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Diego Silvestre from Sao Paulo, Brazil",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "The glass dome and entrance of the Palm House at Allan Gardens in Toronto"
+    },
+    {
+      "id": "buenos-aires-let-a-red-bridge-disappear-behind-the-trees-in-palermo",
+      "ref": "R26",
+      "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Jard%C3%ADn_Japon%C3%A9s_-_200806c.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Buenos_Aires_-_Jard%C3%ADn_Japon%C3%A9s_-_200806c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Luis Argerich from Buenos Aires, Argentina",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "A red bridge partly hidden by trees beside the pond in Buenos Aires’ Japanese Garden"
+    },
+    {
+      "id": "recife-walk-between-ceramic-figures-in-a-former-brickworks",
+      "ref": "X27",
+      "source": "https://commons.wikimedia.org/wiki/File:Oficina_Cer%C3%A2mica_Francisco_Brennand_01.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/07/Oficina_Cer%C3%A2mica_Francisco_Brennand_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Dave Lonsdale",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "Ceramic figures along a roofed brick gallery at Oficina Francisco Brennand in Recife"
+    },
+    {
+      "id": "muscat-look-for-regional-details-in-omani-dress",
+      "ref": "Y8",
+      "source": "https://commons.wikimedia.org/wiki/File:Muscat,_Bait_Al_Zubair,_interno_01.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Muscat%2C_Bait_Al_Zubair%2C_interno_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Francesco Bini",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Lit display cases arranged around a gallery at Bait Al Zubair in Muscat"
+    },
+    {
+      "id": "tainan-find-the-old-lift-dial-in-tainans-hayashi-store",
+      "ref": "H21",
+      "source": "https://commons.wikimedia.org/wiki/File:Hayashi_Department_Store_(night).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hayashi_Department_Store_%28night%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Ltdccba",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Hayashi Department Store lit at night on its corner in central Tainan"
+    },
+    {
+      "id": "quebec-city-step-from-a-quebec-jail-into-a-victorian-library",
+      "ref": "H32",
+      "source": "https://commons.wikimedia.org/wiki/File:Morrin_Centre,_Quebec,_Canada.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/78/Morrin_Centre%2C_Quebec%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Wilfredo Rodríguez (Wilfredor)",
+      "licence": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reason": "The stone frontage of the Morrin Centre on a narrow street in Old Québec"
+    },
+    {
+      "id": "cape-town-find-a-lost-street-on-the-district-six-floor-map",
+      "ref": "J1",
+      "source": "https://commons.wikimedia.org/wiki/File:District_Six_Museum,_Cape_Town_2018_02.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/5d/District_Six_Museum%2C_Cape_Town_2018_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Mike Peel (www.mikepeel.net)",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Panels of photographs lining the upper gallery at District Six Museum in Cape Town"
+    },
+    {
+      "id": "gothenburg-order-the-days-shellfish-under-gothenburgs-fish-church-roof",
+      "ref": "J24",
+      "source": "https://commons.wikimedia.org/wiki/File:Feskek%C3%B6rka-1.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/88/Feskek%C3%B6rka-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "David Castor (dcastor)",
+      "licence": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:Feskek%C3%B6rka-1.jpg",
+      "reason": "The steep roof and pointed windows of Gothenburg’s Feskekörka beside the canal"
+    },
+    {
+      "id": "santiago-climb-santiagos-cerro-san-cristobal-by-funicular",
+      "ref": "K16",
+      "source": "https://commons.wikimedia.org/wiki/File:Funicular_de_Santiago.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Funicular_de_Santiago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "David Berkowitz from New York, NY, USA",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "A funicular carriage on the wooded incline of Cerro San Cristóbal in Santiago"
+    },
+    {
+      "id": "toronto-walk-a-new-shoreline-at-torontos-leslie-street-spit",
+      "ref": "N4",
+      "source": "https://commons.wikimedia.org/wiki/File:Tommy_Thompson_Park-Toronto-Ontario_(2).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/07/Tommy_Thompson_Park-Toronto-Ontario_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Mhsheikholeslami",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Protected water and a reed-lined edge at Tommy Thompson Park on Lake Ontario"
+    },
+    {
+      "id": "milan-slip-behind-the-brera-galleries-into-a-botanical-garden",
+      "ref": "Q16",
+      "source": "https://commons.wikimedia.org/wiki/File:Orto_Botanico_di_Brera_205.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/51/Orto_Botanico_di_Brera_205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Daniel Ventura",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Sunlight filtering through dense foliage in Milan’s Brera botanical garden"
+    },
+    {
+      "id": "detroit-listen-for-the-rooms-behind-detroits-motown-records",
+      "ref": "X1",
+      "source": "https://commons.wikimedia.org/wiki/File:Motown_Museum_Detroit_(52755960301).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Motown_Museum_Detroit_%2852755960301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "londonexpat from Westerville, OH, USA",
+      "licence": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "reason": "The blue and white Hitsville U.S.A. house facing West Grand Boulevard in Detroit"
+    },
+    {
+      "id": "detroit-trace-a-downtown-block-from-above-on-the-people-mover",
+      "ref": "X3",
+      "source": "https://commons.wikimedia.org/wiki/File:Detroit_People_Mover-1.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Detroit_People_Mover-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Mobilus In Mobili",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A yellow People Mover train on elevated tracks beside a Detroit office block"
+    },
+    {
+      "id": "abu-dhabi-watch-the-tide-between-the-roots-at-jubail",
+      "ref": "Y3",
+      "source": "https://commons.wikimedia.org/wiki/File:Jubail_Mangrove_Park.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jubail_Mangrove_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Sendamuse",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A wooden boardwalk running above tidal water through Jubail’s mangroves"
+    },
+    {
+      "id": "muscat-look-for-the-moving-parts-of-muscats-opera-house",
+      "ref": "Y7",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Opera_House_Muscat,_Muscat,_Sultanate_of_Oman.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Royal_Opera_House_Muscat%2C_Muscat%2C_Sultanate_of_Oman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Chief National Guard Bureau",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "Curved tiers of seating surrounding the Royal Opera House Muscat auditorium"
+    },
+    {
+      "id": "taichung-follow-a-wall-into-the-ceiling",
+      "ref": "Z14",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Taichung_Theater,_Nov_2024_(1).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0c/National_Taichung_Theater%2C_Nov_2024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Ralff Nestor Nacor",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A sweeping opening across the pale facade of the National Taichung Theater"
+    },
+    {
+      "id": "hiroshima-cross-a-miniature-valley-at-hiroshimas-shukkeien",
+      "ref": "Z5",
+      "source": "https://commons.wikimedia.org/wiki/File:Shukkeien_(4167261317).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Shukkeien_%284167261317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "KimonBerlin",
+      "licence": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "reason": "A red wooden bridge reflected in the pond at Shukkeien in Hiroshima"
+    },
+    {
+      "id": "yokohama-pause-for-tea-among-yokohamas-transplanted-buildings",
+      "ref": "Z2",
+      "source": "https://commons.wikimedia.org/wiki/File:Sankeien.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Sankeien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Urashimataro",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "A traditional roof and timber railings among the trees at Sankeien in Yokohama"
+    },
+    {
+      "id": "singapore-find-the-line-between-fresh-water-and-salt-at-marina-barrage",
+      "ref": "D14",
+      "source": "https://commons.wikimedia.org/wiki/File:Marina_Barrage_(8562889699).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/76/Marina_Barrage_%288562889699%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Erwin Soo from Singapore, Singapore",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "The long illuminated curve of Marina Barrage in Singapore seen from below"
+    },
+    {
+      "id": "kuala-lumpur-compare-mosque-domes-at-eye-level",
+      "ref": "H35",
+      "source": "https://commons.wikimedia.org/wiki/File:Islamic_Arts_Museum_Malaysia,_Kuala_Lumpur_(14968692917).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Islamic_Arts_Museum_Malaysia%2C_Kuala_Lumpur_%2814968692917%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Fabio Achilli from Milano, Italy",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "Small domes and towers on an architectural model in the Islamic Arts Museum Malaysia"
+    },
+    {
+      "id": "hiroshima-follow-a-car-from-drawing-board-to-bodywork",
+      "ref": "Z6",
+      "source": "https://commons.wikimedia.org/wiki/File:Mazda_Museum_(52487301127).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Mazda_Museum_%2852487301127%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "dennis bloodnok",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "A white sports car displayed under spotlights at the Mazda Museum in Hiroshima"
+    },
+    {
+      "id": "hong-kong-island-climb-through-the-trees-to-pinewood-battery",
+      "ref": "N17",
+      "source": "https://commons.wikimedia.org/wiki/File:Lung_Fu_Shan_2.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Lung_Fu_Shan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Minghong",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reason": "A paved trail enclosed by dense woodland in Lung Fu Shan Country Park"
+    },
+    {
+      "id": "copenhagen-take-the-four-storey-slide-through-copenhagens-architecture-centre",
+      "ref": "D17",
+      "source": "https://dac.dk/en/exhibitions/dac-slide",
+      "asset": "https://dac.dk/_next/image?url=https%3A%2F%2Fdac.cdn.kontainer.com%2Fcdn-static%2Fdac%2FLxuZ9xe2b3Dc%2F1.webp&w=3840&q=75",
+      "credit": "Danish Architecture Center. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://dac.dk/en/exhibitions/dac-slide",
+      "reason": "The polished steel spiral descending between floors at the Danish Architecture Center"
+    },
+    {
+      "id": "santiago-taste-chilean-wine-in-small-pours-in-lastarria",
+      "ref": "F4",
+      "source": "https://bocanariz.cl/restaurante",
+      "asset": "https://bocanariz.cl/__l5e/assets-v1/f9c10848-2253-462e-b813-29533180b2cd/galeria-66.jpg",
+      "credit": "Bocanáriz. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://bocanariz.cl/restaurante",
+      "reason": "The long bar and dining room at Bocanáriz in Santiago’s Lastarria neighbourhood"
+    },
+    {
+      "id": "singapore-taste-the-coconut-rice-first-on-beach-road",
+      "ref": "F20",
+      "source": "https://www.thecoconutclub.sg/menu",
+      "asset": "https://images.squarespace-cdn.com/content/v1/65e1661400c683708d6f4b2c/45c616fd-8004-49cb-9c44-8990d922dc14/230517_CoconutClub_05.jpg",
+      "credit": "The Coconut Club. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.thecoconutclub.sg/menu",
+      "reason": "Coconut rice with egg, sambal and fried chicken on a plate at The Coconut Club"
+    },
+    {
+      "id": "edinburgh-listen-for-the-change-of-tune-at-sandy-bells",
+      "ref": "C22",
+      "source": "https://sandybells.com/music-sessions/",
+      "asset": "https://sandybells.com/wp-content/uploads/2020/09/Musicians-front-page.jpg",
+      "credit": "Sandy Bell’s. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://sandybells.com/music-sessions/",
+      "reason": "Musicians playing fiddles together around a table at Sandy Bell’s in Edinburgh"
+    },
+    {
+      "id": "oslo-hear-a-jazz-ensemble-up-close-at-victoria",
+      "ref": "C23",
+      "source": "https://nasjonaljazzscene.no/information-in-english/",
+      "asset": "https://nasjonaljazzscene.no/content/uploads/2016/11/victoria-2016.jpg",
+      "credit": "Nasjonal jazzscene. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://nasjonaljazzscene.no/information-in-english/",
+      "reason": "The empty stage and floor of Victoria at Nasjonal jazzscene in Oslo"
+    },
+    {
+      "id": "tallinn-take-a-morning-sauna-on-tallinns-harbour-edge",
+      "ref": "W23",
+      "source": "https://iglupark.com/en/morning-sauna/",
+      "asset": "https://iglupark.com/wp-content/uploads/2023/03/3_Iglupark_views-1536x1024.jpg",
+      "credit": "Iglupark. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://iglupark.com/en/morning-sauna/",
+      "reason": "Two visitors on the waterside deck at Iglupark looking across Tallinn’s harbour"
+    },
+    {
+      "id": "munich-swim-a-31-metre-length-beside-the-isar",
+      "ref": "R9",
+      "source": "https://www.swm.de/baeder/muellersches-volksbad",
+      "asset": "https://www.swm.de/.imaging/mte/swm/ogImage/dam/img/tarife-angebote/baeder/muellersches-volksbad/c-muellerschesvolksbad.jpg/jcr:content/c-muellerschesvolksbad.jpg",
+      "credit": "Stadtwerke München. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.swm.de/baeder/muellersches-volksbad",
+      "reason": "Blue water and high arches in the swimming hall at Müller'sches Volksbad in Munich"
+    },
+    {
+      "id": "rotterdam-descend-through-rotterdams-past-beneath-the-markthal",
+      "ref": "H13",
+      "source": "https://markthal.nl/en/visit-markthal/exhibition/",
+      "asset": "https://markthal.nl/_next/image/?url=https%3A%2F%2Fcms.markthal.nl%2Fwp-content%2Fuploads%2F2024%2F07%2Fed849d8976929c74e23a8b011d3675b7.jpg&w=3840&q=75",
+      "credit": "Markthal Rotterdam. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://markthal.nl/en/visit-markthal/exhibition/",
+      "reason": "Archaeological objects displayed in a green-lit case beneath Rotterdam’s Markthal"
+    },
+    {
+      "id": "sapporo-walk-into-old-forest-beside-sapporos-maruyama-park",
+      "ref": "Q27",
+      "source": "https://visit.sapporo.travel/discover/nature/mt-maruyama/",
+      "asset": "https://visit.sapporo.travel/wp2022/wp-content/uploads/2022/09/spot_mtmaruyama-1.jpg",
+      "credit": "Sapporo International Tourism Promotion Executive Committee. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://visit.sapporo.travel/discover/nature/mt-maruyama/",
+      "reason": "A green path beneath tall trunks at Maruyama in Sapporo"
+    },
+    {
+      "id": "hobart-step-into-the-weather-of-macquarie-island",
+      "ref": "Q34",
+      "source": "https://gardens.tas.gov.au/visit/explore/subantarctic-collection",
+      "asset": "https://gardens.tas.gov.au/ContentImages/_w/Inside_jpg.jpg",
+      "credit": "Royal Tasmanian Botanical Gardens. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://gardens.tas.gov.au/visit/explore/subantarctic-collection",
+      "reason": "Visitors examining low plants in the mist of Hobart’s Subantarctic Plant House"
+    },
+    {
+      "id": "manila-ride-a-bamboo-bicycle-through-intramuros",
+      "ref": "Z29",
+      "source": "https://www.bambike.com/ecotours/intramuros-experience",
+      "asset": "https://static.wixstatic.com/media/774c08_cd9d81dd149742d3bdd2767c79149f52~mv2_d_2959_2226_s_2.jpg/v1/crop/x_0,y_578,w_2959,h_1036/fill/w_1350,h_472,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/774c08_cd9d81dd149742d3bdd2767c79149f52~mv2_d_2959_2226_s_2.jpg",
+      "credit": "Bambike Ecotours. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.bambike.com/ecotours/intramuros-experience",
+      "reason": "Riders with bamboo bicycles gathered on a street in Intramuros, Manila"
+    },
+    {
+      "id": "manila-step-back-from-juan-lunas-spoliarium",
+      "ref": "Z30",
+      "source": "https://www.nationalmuseum.gov.ph/exhibitions/fine-arts/gallery-spoliarium-hall/",
+      "asset": "https://weblinks.nationalmuseum.gov.ph/wp-content/uploads/2026/04/24142317/DJI_20260226085654_0124_D-1-scaled.jpg",
+      "credit": "National Museum of the Philippines. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.nationalmuseum.gov.ph/exhibitions/fine-arts/gallery-spoliarium-hall/",
+      "reason": "Juan Luna’s large dark canvas Spoliarium hanging in the National Museum of Fine Arts in Manila"
+    },
+    {
+      "id": "wellington-make-three-different-chocolate-bars-on-eva-street",
+      "ref": "M27",
+      "source": "https://wcf.co.nz/products/chocolatier-for-the-day",
+      "asset": "https://wcf.co.nz/cdn/shop/files/WCF_Chocolatier_Experience-14.jpg?v=1757547402&width=1500",
+      "credit": "Wellington Chocolate Factory. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://wcf.co.nz/products/chocolatier-for-the-day",
+      "reason": "Participants pouring chocolate into bowls at Wellington Chocolate Factory"
+    },
+    {
+      "id": "seattle-press-a-glass-paperweight",
+      "ref": "M23",
+      "source": "https://seattleglassblowing.com/",
+      "asset": "https://seattleglassblowing.com/cdn/shop/files/PXL_20260914_190600725.PORTRAIT.jpg?v=1793740240&width=1200",
+      "credit": "Seattle Glassblowing Studio. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://seattleglassblowing.com/",
+      "reason": "An instructor assisting a participant at a Seattle Glassblowing Studio workbench"
+    },
+    {
+      "id": "chiang-mai-follow-a-fresh-herb-from-a-farm-to-your-pan",
+      "ref": "M8",
+      "source": "https://thaifarmcooking.net/contact-us/",
+      "asset": "https://thaifarmcooking.net/wp-content/uploads/2023/05/310049020_518443920286584_2601591276936374638_n.jpg",
+      "credit": "Thai Farm Cooking School. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://thaifarmcooking.net/contact-us/",
+      "reason": "Students gathered around an open kitchen workbench at Thai Farm Cooking School"
+    },
+    {
+      "id": "taichung-shake-two-styles-of-tea-by-hand",
+      "ref": "Z15",
+      "source": "https://www.chunshuitang.com.tw/en/course/",
+      "asset": "https://www.chunshuitang.com.tw/upload/base_fb_img/twL_01ns_web_base_23L29_fgOqMNReb2.jpg",
+      "credit": "Chun Shui Tang. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.chunshuitang.com.tw/en/course/",
+      "reason": "Bubble tea and dishes on a table at Chun Shui Tang"
+    },
+    {
+      "id": "bogota-ride-a-sunday-stretch-of-bogotas-ciclovia",
+      "ref": "K29",
+      "source": "https://www.idrd.gov.co/ciclovia/boletin-ciclovia",
+      "asset": "https://www.idrd.gov.co/sites/default/files/2026-05/Ciclov%C3%ADa-programaci%C3%B3n-1.jpg",
+      "credit": "IDRD Bogotá. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.idrd.gov.co/ciclovia/boletin-ciclovia",
+      "reason": "Cyclists sharing a city street during Bogotá’s Ciclovía"
+    },
+    {
+      "id": "cleveland-play-a-first-riff-at-clevelands-rock-hall",
+      "ref": "X5",
+      "source": "https://rockhall.com/exhibit-guide/",
+      "asset": "https://rockhall.com/api/wp-media/wp-content/uploads/2025/10/596A6116-copy.jpg",
+      "credit": "Rock & Roll Hall of Fame. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://rockhall.com/exhibit-guide/",
+      "reason": "Two guitarists playing together inside the Rock & Roll Hall of Fame in Cleveland"
+    },
+    {
+      "id": "recife-follow-a-frevo-beat-from-brass-to-footwork",
+      "ref": "X26",
+      "source": "https://pacodofrevo.org.br/",
+      "asset": "https://pacodofrevo.org.br/wp-content/uploads/2026/01/Facha_Paco_noite.jpeg",
+      "credit": "Paço do Frevo. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://pacodofrevo.org.br/",
+      "reason": "The illuminated facade of Paço do Frevo in Recife at night"
+    },
+    {
+      "id": "sarajevo-cross-a-courtyard-into-sarajevos-svrzo-house",
+      "ref": "A12",
+      "source": "https://www.muzejsarajeva.ba/Depandansi/svrzina-kuca/",
+      "asset": "https://www.muzejsarajeva.ba/wp-content/uploads/2018/09/sk.jpg",
+      "credit": "Muzej Sarajeva. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.muzejsarajeva.ba/Depandansi/svrzina-kuca/",
+      "reason": "A patterned rug and seating along the window walls of a room at Svrzina kuća"
+    },
+    {
+      "id": "leipzig-hear-a-motet-under-the-vaults-of-leipzigs-thomaskirche",
+      "ref": "W1",
+      "source": "https://www.thomaskirche.org/erleben/kalender",
+      "asset": "https://www.thomaskirche.org/fileadmin/_processed_/files/a/7/csm_Deckengewoelbe_c787bcd951.jpg",
+      "credit": "Thomaskirche Leipzig. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.thomaskirche.org/erleben/kalender",
+      "reason": "Intersecting red ribs across the pale vault of the Thomaskirche in Leipzig"
+    },
+    {
+      "id": "yokohama-walk-a-cadets-deck-on-nippon-maru",
+      "ref": "Z3",
+      "source": "https://www.nippon-maru.or.jp/english/",
+      "asset": "https://www.nippon-maru.or.jp/wp-content/uploads/2018/08/souhantenpan.jpg",
+      "credit": "Nippon Maru and Yokohama Port Museum. Individual photographer not named",
+      "licence": "Official source photograph. Reuse rights not independently cleared",
+      "terms": "https://www.nippon-maru.or.jp/english/",
+      "reason": "Nippon Maru with sails unfurled during a special display on Yokohama’s waterfront"
+    }
+  ]
+}

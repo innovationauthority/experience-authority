@@ -1,5 +1,104 @@
 /** Percentage anchors keep the subject inside both a tall guide and a wide card. */
 export const photoFocus: Readonly<Record<string, string>> = {
+  "/images/guides/wellington-make-three-different-chocolate-bars-on-eva-street.jpg":
+    "50% 50%",
+  "/images/guides/seattle-press-a-glass-paperweight.jpg": "50% 50%",
+  "/images/guides/chiang-mai-follow-a-fresh-herb-from-a-farm-to-your-pan.jpg":
+    "50% 50%",
+  "/images/guides/taichung-shake-two-styles-of-tea-by-hand.jpg": "50% 50%",
+  "/images/guides/bogota-ride-a-sunday-stretch-of-bogotas-ciclovia.jpg":
+    "50% 50%",
+  "/images/guides/cleveland-play-a-first-riff-at-clevelands-rock-hall.jpg":
+    "50% 50%",
+  "/images/guides/recife-follow-a-frevo-beat-from-brass-to-footwork.jpg":
+    "50% 50%",
+  "/images/guides/sarajevo-cross-a-courtyard-into-sarajevos-svrzo-house.jpg":
+    "50% 50%",
+  "/images/guides/leipzig-hear-a-motet-under-the-vaults-of-leipzigs-thomaskirche.jpg":
+    "50% 50%",
+  "/images/guides/yokohama-walk-a-cadets-deck-on-nippon-maru.jpg": "50% 50%",
+  "/images/guides/cairo-read-the-nile-on-a-marble-column.jpg": "50% 50%",
+  "/images/guides/cape-coast-cross-a-gap-in-the-canopy-at-kakum.jpg": "50% 50%",
+  "/images/guides/cape-coast-print-a-length-of-batik.jpg": "50% 50%",
+  "/images/guides/hong-kong-island-walk-the-old-police-compound-at-tai-kwun.jpg":
+    "50% 50%",
+  "/images/guides/seattle-walk-the-narrow-aisle-of-seattles-concorde.jpg":
+    "50% 50%",
+  "/images/guides/chicago-find-the-bend-in-chicagos-river-on-a-model-of-the-city.jpg":
+    "50% 50%",
+  "/images/guides/sapporo-watch-sapporos-street-grid-light-up-from-mount-moiwa.jpg":
+    "50% 50%",
+  "/images/guides/athens-run-an-early-lap-inside-marble-stadium.jpg": "50% 50%",
+  "/images/guides/barcelona-walk-among-tall-cacti-above-barcelonas-port.jpg":
+    "50% 50%",
+  "/images/guides/doha-follow-the-shade-through-dohas-oxygen-park.jpg":
+    "50% 50%",
+  "/images/guides/toronto-walk-from-desert-plants-to-palms-at-allan-gardens.jpg":
+    "50% 50%",
+  "/images/guides/buenos-aires-let-a-red-bridge-disappear-behind-the-trees-in-palermo.jpg":
+    "50% 50%",
+  "/images/guides/recife-walk-between-ceramic-figures-in-a-former-brickworks.jpg":
+    "50% 50%",
+  "/images/guides/muscat-look-for-regional-details-in-omani-dress.jpg":
+    "50% 50%",
+  "/images/guides/tainan-find-the-old-lift-dial-in-tainans-hayashi-store.jpg":
+    "50% 50%",
+  "/images/guides/quebec-city-step-from-a-quebec-jail-into-a-victorian-library.jpg":
+    "50% 50%",
+  "/images/guides/cape-town-find-a-lost-street-on-the-district-six-floor-map.jpg":
+    "50% 50%",
+  "/images/guides/gothenburg-order-the-days-shellfish-under-gothenburgs-fish-church-roof.jpg":
+    "50% 50%",
+  "/images/guides/santiago-climb-santiagos-cerro-san-cristobal-by-funicular.jpg":
+    "50% 50%",
+  "/images/guides/toronto-walk-a-new-shoreline-at-torontos-leslie-street-spit.jpg":
+    "50% 50%",
+  "/images/guides/milan-slip-behind-the-brera-galleries-into-a-botanical-garden.jpg":
+    "50% 50%",
+  "/images/guides/detroit-listen-for-the-rooms-behind-detroits-motown-records.jpg":
+    "50% 50%",
+  "/images/guides/detroit-trace-a-downtown-block-from-above-on-the-people-mover.jpg":
+    "50% 50%",
+  "/images/guides/abu-dhabi-watch-the-tide-between-the-roots-at-jubail.jpg":
+    "50% 50%",
+  "/images/guides/muscat-look-for-the-moving-parts-of-muscats-opera-house.jpg":
+    "50% 50%",
+  "/images/guides/taichung-follow-a-wall-into-the-ceiling.jpg": "50% 50%",
+  "/images/guides/hiroshima-cross-a-miniature-valley-at-hiroshimas-shukkeien.jpg":
+    "50% 50%",
+  "/images/guides/yokohama-pause-for-tea-among-yokohamas-transplanted-buildings.jpg":
+    "50% 50%",
+  "/images/guides/singapore-find-the-line-between-fresh-water-and-salt-at-marina-barrage.jpg":
+    "50% 50%",
+  "/images/guides/kuala-lumpur-compare-mosque-domes-at-eye-level.jpg":
+    "50% 50%",
+  "/images/guides/hiroshima-follow-a-car-from-drawing-board-to-bodywork.jpg":
+    "50% 50%",
+  "/images/guides/hong-kong-island-climb-through-the-trees-to-pinewood-battery.jpg":
+    "50% 50%",
+  "/images/guides/copenhagen-take-the-four-storey-slide-through-copenhagens-architecture-centre.jpg":
+    "50% 50%",
+  "/images/guides/santiago-taste-chilean-wine-in-small-pours-in-lastarria.jpg":
+    "50% 50%",
+  "/images/guides/singapore-taste-the-coconut-rice-first-on-beach-road.jpg":
+    "50% 50%",
+  "/images/guides/edinburgh-listen-for-the-change-of-tune-at-sandy-bells.jpg":
+    "50% 50%",
+  "/images/guides/oslo-hear-a-jazz-ensemble-up-close-at-victoria.jpg":
+    "50% 50%",
+  "/images/guides/tallinn-take-a-morning-sauna-on-tallinns-harbour-edge.jpg":
+    "50% 50%",
+  "/images/guides/munich-swim-a-31-metre-length-beside-the-isar.jpg": "50% 50%",
+  "/images/guides/rotterdam-descend-through-rotterdams-past-beneath-the-markthal.jpg":
+    "50% 50%",
+  "/images/guides/sapporo-walk-into-old-forest-beside-sapporos-maruyama-park.jpg":
+    "50% 50%",
+  "/images/guides/hobart-step-into-the-weather-of-macquarie-island.jpg":
+    "50% 50%",
+  "/images/guides/manila-ride-a-bamboo-bicycle-through-intramuros.jpg":
+    "50% 50%",
+  "/images/guides/manila-step-back-from-juan-lunas-spoliarium.jpg": "50% 50%",
+
   "/images/guides/toronto-taste-peameal-at-the-south-market.jpg": "45% 55%",
   "/images/guides/portland-rise-from-the-waterfront-in-a-tram.jpg": "74% 50%",
   "/images/guides/santos-notice-the-forest-beside-the-beach.jpg": "26% 50%",

@@ -87,6 +87,9 @@ export const editorialPathways = [
       "follow-a-museum-guide-beyond-cape-towns-silo-atrium",
       "put-the-gods-back-among-the-machines",
       "meet-berlin-in-a-cabinet-of-ordinary-things",
+      "chicago-find-the-bend-in-chicagos-river-on-a-model-of-the-city",
+      "taichung-follow-a-wall-into-the-ceiling",
+      "rotterdam-descend-through-rotterdams-past-beneath-the-markthal",
     ],
     visitorUse:
       "Choose the object, building or artistic perspective you want to understand. Check each guide for admission, exhibition changes and tour requirements. These are separate visits, not one bookable itinerary.",
@@ -331,6 +334,9 @@ export const editorialPathways = [
       "let-the-jebena-slow-the-cup",
       "hear-the-flute-before-anyone-plays",
       "let-the-drum-recover-its-history",
+      "munich-swim-a-31-metre-length-beside-the-isar",
+      "hiroshima-cross-a-miniature-valley-at-hiroshimas-shukkeien",
+      "milan-slip-behind-the-brera-galleries-into-a-botanical-garden",
     ],
     visitorUse:
       "Choose the format that genuinely fits your day or night. Read bathing rules, dietary and lodging details, current opening times and the scope of any tour before making arrangements.",
@@ -453,6 +459,8 @@ export const editorialPathways = [
       "choose-the-harvest-before-the-cellar",
       "build-hudut-from-the-coconut-outward",
       "pick-the-leaf-before-the-cup",
+      "singapore-taste-the-coconut-rice-first-on-beach-road",
+      "gothenburg-order-the-days-shellfish-under-gothenburgs-fish-church-roof",
     ],
     visitorUse:
       "Choose one guide near a route you already have, then compare access, timing and participation before adding it to your journey.",
@@ -500,6 +508,8 @@ export const editorialPathways = [
       "read-the-island-one-stone-at-a-time",
       "let-the-lateen-sail-read-lamus-water",
       "meet-the-largest-fish-on-its-terms",
+      "abu-dhabi-watch-the-tide-between-the-roots-at-jubail",
+      "toronto-walk-a-new-shoreline-at-torontos-leslie-street-spit",
     ],
     visitorUse:
       "Use this pathway to compare weather dependence, physical participation and booking needs before building a coastal day.",
@@ -552,6 +562,10 @@ export const editorialPathways = [
       "build-hudut-from-the-coconut-outward",
       "coil-the-lowcountry-one-stitch-at-a-time",
       "raise-a-room-from-a-circle",
+      "wellington-make-three-different-chocolate-bars-on-eva-street",
+      "cape-coast-print-a-length-of-batik",
+      "taichung-shake-two-styles-of-tea-by-hand",
+      "chiang-mai-follow-a-fresh-herb-from-a-farm-to-your-pan",
     ],
     visitorUse:
       "Compare the teaching format, duration and preparation notes, then choose the skill you are willing to practise with patience.",
@@ -637,6 +651,8 @@ export const editorialPathways = [
       "let-the-ballad-move-the-circle",
       "hear-the-drum-after-sunset",
       "let-the-room-introduce-mindelo",
+      "edinburgh-listen-for-the-change-of-tune-at-sandy-bells",
+      "oslo-hear-a-jazz-ensemble-up-close-at-victoria",
     ],
     visitorUse:
       "Check dates and last entry before travel, then pair one evening guide with a deliberately unhurried day nearby.",
@@ -819,6 +835,9 @@ export const editorialPathways = [
       "let-the-band-open-the-dance-floor",
       "watch-rio-build-the-parade-before-carnaval",
       "stand-where-the-sound-system-does-the-talking",
+      "hong-kong-island-walk-the-old-police-compound-at-tai-kwun",
+      "detroit-trace-a-downtown-block-from-above-on-the-people-mover",
+      "santiago-climb-santiagos-cerro-san-cristobal-by-funicular",
     ],
     visitorUse:
       "Pick the city already on your route and use its guide as the anchor for one slower half-day beyond the standard highlights.",
@@ -895,6 +914,8 @@ export const editorialPathways = [
       "let-the-lateen-sail-read-lamus-water",
       "meet-the-island-through-the-uga",
       "stay-until-the-desert-loses-its-colour",
+      "sapporo-walk-into-old-forest-beside-sapporos-maruyama-park",
+      "barcelona-walk-among-tall-cacti-above-barcelonas-port",
     ],
     visitorUse:
       "Choose one landscape, read its responsibility and access sections first, then give it more time than the headline duration suggests.",
@@ -955,6 +976,7 @@ export const editorialPathways = [
       "roast-the-cup-on-kilimanjaros-slopes",
       "meet-the-wine-below-the-cellar-floor",
       "let-the-jebena-slow-the-cup",
+      "santiago-taste-chilean-wine-in-small-pours-in-lastarria",
     ],
     visitorUse:
       "Compare the part of the process each guide makes visible, then confirm current access, age rules, transport and tasting arrangements at the official source.",

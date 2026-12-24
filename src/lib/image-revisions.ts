@@ -1,6 +1,109 @@
 /** Content hashes keep replaced photographs consistent across responsive image caches.
  * The media test requires an update when an original file changes. */
 export const imageRevisions: Record<string, string> = {
+  "/images/guides/cairo-read-the-nile-on-a-marble-column.jpg": "119b5364beb8",
+  "/images/guides/cape-coast-cross-a-gap-in-the-canopy-at-kakum.jpg":
+    "2428d316c121",
+  "/images/guides/cape-coast-print-a-length-of-batik.jpg": "82ac187899d2",
+  "/images/guides/hong-kong-island-walk-the-old-police-compound-at-tai-kwun.jpg":
+    "40adb320760b",
+  "/images/guides/seattle-walk-the-narrow-aisle-of-seattles-concorde.jpg":
+    "cb612dd3e403",
+  "/images/guides/chicago-find-the-bend-in-chicagos-river-on-a-model-of-the-city.jpg":
+    "3da1f7c3bd79",
+  "/images/guides/sapporo-watch-sapporos-street-grid-light-up-from-mount-moiwa.jpg":
+    "870321bf1085",
+  "/images/guides/athens-run-an-early-lap-inside-marble-stadium.jpg":
+    "b0dae119d877",
+  "/images/guides/barcelona-walk-among-tall-cacti-above-barcelonas-port.jpg":
+    "8c415f96410a",
+  "/images/guides/doha-follow-the-shade-through-dohas-oxygen-park.jpg":
+    "1a5e50b34158",
+  "/images/guides/toronto-walk-from-desert-plants-to-palms-at-allan-gardens.jpg":
+    "6c497686c68f",
+  "/images/guides/buenos-aires-let-a-red-bridge-disappear-behind-the-trees-in-palermo.jpg":
+    "2c2610345dcc",
+  "/images/guides/recife-walk-between-ceramic-figures-in-a-former-brickworks.jpg":
+    "b5dc56e328f7",
+  "/images/guides/muscat-look-for-regional-details-in-omani-dress.jpg":
+    "e8d6f29e16e4",
+  "/images/guides/tainan-find-the-old-lift-dial-in-tainans-hayashi-store.jpg":
+    "f7f5496dcde1",
+  "/images/guides/quebec-city-step-from-a-quebec-jail-into-a-victorian-library.jpg":
+    "18bfee4d05dd",
+  "/images/guides/cape-town-find-a-lost-street-on-the-district-six-floor-map.jpg":
+    "a3194b0e4608",
+  "/images/guides/gothenburg-order-the-days-shellfish-under-gothenburgs-fish-church-roof.jpg":
+    "4ac0ffbdf163",
+  "/images/guides/santiago-climb-santiagos-cerro-san-cristobal-by-funicular.jpg":
+    "ff708d90dc87",
+  "/images/guides/toronto-walk-a-new-shoreline-at-torontos-leslie-street-spit.jpg":
+    "f28c56875cf3",
+  "/images/guides/milan-slip-behind-the-brera-galleries-into-a-botanical-garden.jpg":
+    "2210944187d9",
+  "/images/guides/detroit-listen-for-the-rooms-behind-detroits-motown-records.jpg":
+    "2122b926dd9b",
+  "/images/guides/detroit-trace-a-downtown-block-from-above-on-the-people-mover.jpg":
+    "4f3552f3fba1",
+  "/images/guides/abu-dhabi-watch-the-tide-between-the-roots-at-jubail.jpg":
+    "5ae8b1a2ef19",
+  "/images/guides/muscat-look-for-the-moving-parts-of-muscats-opera-house.jpg":
+    "df1b17639bb3",
+  "/images/guides/taichung-follow-a-wall-into-the-ceiling.jpg": "779635066516",
+  "/images/guides/hiroshima-cross-a-miniature-valley-at-hiroshimas-shukkeien.jpg":
+    "934cd2d26ec1",
+  "/images/guides/yokohama-pause-for-tea-among-yokohamas-transplanted-buildings.jpg":
+    "64bb75abc0c7",
+  "/images/guides/singapore-find-the-line-between-fresh-water-and-salt-at-marina-barrage.jpg":
+    "83572dae78bc",
+  "/images/guides/kuala-lumpur-compare-mosque-domes-at-eye-level.jpg":
+    "1c9ea9211c01",
+  "/images/guides/hiroshima-follow-a-car-from-drawing-board-to-bodywork.jpg":
+    "0b3be3eb1235",
+  "/images/guides/hong-kong-island-climb-through-the-trees-to-pinewood-battery.jpg":
+    "63b83fd6118a",
+  "/images/guides/copenhagen-take-the-four-storey-slide-through-copenhagens-architecture-centre.jpg":
+    "1fbddb04118a",
+  "/images/guides/santiago-taste-chilean-wine-in-small-pours-in-lastarria.jpg":
+    "2d714bcd48bf",
+  "/images/guides/singapore-taste-the-coconut-rice-first-on-beach-road.jpg":
+    "c0351e8b2dcb",
+  "/images/guides/edinburgh-listen-for-the-change-of-tune-at-sandy-bells.jpg":
+    "ea50b2eb1092",
+  "/images/guides/oslo-hear-a-jazz-ensemble-up-close-at-victoria.jpg":
+    "6fbef732eee1",
+  "/images/guides/tallinn-take-a-morning-sauna-on-tallinns-harbour-edge.jpg":
+    "473ed5b0a5b9",
+  "/images/guides/munich-swim-a-31-metre-length-beside-the-isar.jpg":
+    "087b85736954",
+  "/images/guides/rotterdam-descend-through-rotterdams-past-beneath-the-markthal.jpg":
+    "36db52a49046",
+  "/images/guides/sapporo-walk-into-old-forest-beside-sapporos-maruyama-park.jpg":
+    "1a4556b91f72",
+  "/images/guides/hobart-step-into-the-weather-of-macquarie-island.jpg":
+    "c17ea2c59ebf",
+  "/images/guides/manila-ride-a-bamboo-bicycle-through-intramuros.jpg":
+    "a95c64f88df6",
+  "/images/guides/manila-step-back-from-juan-lunas-spoliarium.jpg":
+    "fb4cc015e6cc",
+  "/images/guides/wellington-make-three-different-chocolate-bars-on-eva-street.jpg":
+    "ef11da93f9fa",
+  "/images/guides/seattle-press-a-glass-paperweight.jpg": "fd36a00a7b0d",
+  "/images/guides/chiang-mai-follow-a-fresh-herb-from-a-farm-to-your-pan.jpg":
+    "8377965ea800",
+  "/images/guides/taichung-shake-two-styles-of-tea-by-hand.jpg": "8e333939ec64",
+  "/images/guides/bogota-ride-a-sunday-stretch-of-bogotas-ciclovia.jpg":
+    "0897556adc8e",
+  "/images/guides/cleveland-play-a-first-riff-at-clevelands-rock-hall.jpg":
+    "de68e0e79ab7",
+  "/images/guides/recife-follow-a-frevo-beat-from-brass-to-footwork.jpg":
+    "00e62a1a808b",
+  "/images/guides/sarajevo-cross-a-courtyard-into-sarajevos-svrzo-house.jpg":
+    "46444eb5109e",
+  "/images/guides/leipzig-hear-a-motet-under-the-vaults-of-leipzigs-thomaskirche.jpg":
+    "a8a86fff24c9",
+  "/images/guides/yokohama-walk-a-cadets-deck-on-nippon-maru.jpg":
+    "719d7bef1ab0",
   "/images/guides/oaxaca-follow-a-fret-around-a-mitla-courtyard.jpg":
     "da45cd947a99",
   "/images/guides/oaxaca-follow-naturally-dyed-thread-to-a-loom.jpg":
@@ -1337,7 +1440,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "2ee5ad04185b";
+export const imageEdition = "f549a84e8750";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;
