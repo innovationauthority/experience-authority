@@ -11,10 +11,10 @@ import { canPublishGuide } from "../src/lib/publication";
 
 test("destination browsing keeps country and city scopes exact, with honest wider-country options", () => {
   const japan = destinationCoverage(publicGuides, "japan");
-  assert.equal(japan.local.length, 91);
+  assert.equal(japan.local.length, 98);
   assert.equal(japan.categories.length, 8);
   const kyoto = destinationCoverage(publicGuides, "japan", "kyoto");
-  assert.equal(kyoto.local.length, 15);
+  assert.equal(kyoto.local.length, 16);
   assert.equal(kyoto.elsewhere.length, japan.local.length - kyoto.local.length);
   assert.ok(
     kyoto.elsewhere.every(
@@ -63,7 +63,7 @@ test("visitor interests can overlap without duplicating the source record", () =
   );
   assert.equal(
     destinationCoverage(publicGuides, "south-africa").local.length,
-    27,
+    28,
   );
   for (const guide of publicGuides)
     assert.ok(discoveryProfiles[guide.slug], guide.slug);
@@ -116,10 +116,10 @@ test("Singapore offers twenty-two guides across visitor interests without inflat
 });
 
 test("the new edition deepens familiar routes and opens new countries without geographic leakage", () => {
-  assert.equal(destinationCoverage(publicGuides, "mexico").local.length, 24);
+  assert.equal(destinationCoverage(publicGuides, "mexico").local.length, 26);
   assert.equal(
     destinationCoverage(publicGuides, "united-kingdom").local.length,
-    54,
+    57,
   );
   assert.equal(
     destinationCoverage(publicGuides, "argentina", "salta").local.length,
@@ -128,7 +128,7 @@ test("the new edition deepens familiar routes and opens new countries without ge
   assert.equal(destinationCoverage(publicGuides, "malta").local.length, 1);
   assert.equal(
     destinationCoverage(publicGuides, "qatar", "doha").local.length,
-    4,
+    5,
   );
   assert.ok(
     destinationCoverage(publicGuides, "qatar").local.every(

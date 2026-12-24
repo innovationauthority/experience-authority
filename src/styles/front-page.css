@@ -556,6 +556,11 @@ body:has(.front-header) {
   padding-block: 30px;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
 }
+.front-day .front-visual {
+  width: 100%;
+  align-self: center;
+  aspect-ratio: var(--ea-photo-card);
+}
 .front-day-copy {
   align-self: center;
 }
@@ -885,7 +890,7 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
   .front-cover .front-visual {
     position: relative;
     inset: auto;
-    aspect-ratio: 1.45;
+    aspect-ratio: var(--ea-photo-card);
   }
   .front-cover .front-photo::after {
     display: none;

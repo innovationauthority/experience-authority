@@ -28,6 +28,21 @@ try {
       ],
       ["/fields", ".place-card-image"],
       ["/today", ".archive-card-image"],
+      ["/today", ".daily-photo", 1.25],
+      [
+        "/journal/be-a-good-guest-at-a-shared-table",
+        ".journal-article-image",
+        1.25,
+      ],
+      ["/journal/before-the-first-sip", ".journal-article-image", 1.25],
+      ["/partners", ".partner-cover > div", 1.25],
+      ["/partners/hospitality/bologna", ".partner-cover > div", 1.25],
+      ["/places/japan/kyoto", ".destination-opening-photo", 1.25],
+      [
+        "/collections/another-way-into-a-familiar-city",
+        ".collection-detail-cover",
+        1.25,
+      ],
       ["/collections", ".collection-image"],
       [
         "/journal",

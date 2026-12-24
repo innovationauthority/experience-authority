@@ -1,6 +1,171 @@
 /** Content hashes keep replaced photographs consistent across responsive image caches.
  * The media test requires an update when an original file changes. */
 export const imageRevisions: Record<string, string> = {
+  "/images/guides/jaipur-watch-a-jaipur-printer-register-the-next-block.jpg":
+    "8c63b8e098d0",
+  "/images/guides/basel-cross-the-rhine-by-current-alone.jpg": "f1ca4024bb58",
+  "/images/guides/bogota-finish-a-spoonful-of-bogota-ajiaco-with-capers-and-cream.jpg":
+    "70c56a70f7b0",
+  "/images/guides/taichung-read-a-tidal-flat-from-the-gaomei-boardwalk.jpg":
+    "4521acae5cd4",
+  "/images/guides/seattle-hear-a-jazz-set-from-a-table-in-belltown.jpg":
+    "9d6f60b6f09d",
+  "/images/guides/glasgow-stand-beneath-the-tree-ferns-in-glasgows-kibble-palace.jpg":
+    "0aa1a3c74285",
+  "/images/guides/melbourne-collect-moving-images-with-acmis-lens.jpg":
+    "abc4289566a3",
+  "/images/guides/turin-watch-cinema-from-a-recliner-under-the-mole.jpg":
+    "01431ef171f5",
+  "/images/guides/prague-see-prague-from-the-window-of-vintage-tram-42.jpg":
+    "262e8ab8f229",
+  "/images/guides/ghent-find-the-reflection-in-a-painted-jewel.jpg":
+    "839dfdf32b60",
+  "/images/guides/naples-find-seven-acts-of-mercy-on-one-naples-street.jpg":
+    "f7bf4818cbfd",
+  "/images/guides/kyoto-listen-for-the-koto-before-the-stage-changes-in-gion.jpg":
+    "679a97cd41e1",
+  "/images/guides/milan-follow-a-bottle-from-a-milan-factory-to-a-poster.jpg":
+    "8dd09b42e703",
+  "/images/guides/munich-watch-aircraft-restoration-through-a-hangar-window.jpg":
+    "75ac4c0e92f2",
+  "/images/guides/hong-kong-island-steer-a-simulated-ship-into-hong-kong-harbour.jpg":
+    "e26fecc7f645",
+  "/images/guides/paris-watch-a-pendulum-mark-the-turn-of-the-earth.jpg":
+    "0fe0ea0d63f8",
+  "/images/guides/lyon-see-how-one-lyon-machine-filmed-and-projected-a-scene.jpg":
+    "029114f66853",
+  "/images/guides/ho-chi-minh-city-read-the-saigon-riverbank-from-a-public-waterbus.jpg":
+    "eb9388168e57",
+  "/images/guides/cologne-follow-cocoa-to-the-chocolate-fountain.jpg":
+    "67052d6dee78",
+  "/images/guides/kobe-test-a-scent-before-the-descent-from-nunobiki.jpg":
+    "af4bb22c1bc4",
+  "/images/guides/berlin-sail-from-wannsee-to-kladow-on-the-f10.jpg":
+    "8ba00884fd0b",
+  "/images/guides/chicago-wait-beside-chicagos-magic-hedge-for-a-change-in-the-canopy.jpg":
+    "9ff3f733a0ea",
+  "/images/guides/san-francisco-descend-towards-the-serpentine-cliffs-above-marshalls-beach.jpg":
+    "5fdcad7d93bd",
+  "/images/guides/hobart-pick-out-the-organ-pipes-above-hobarts-scree.jpg":
+    "e49041308bcb",
+  "/images/guides/rotterdam-pass-under-the-skyline-of-cranes.jpg":
+    "18a598b3094d",
+  "/images/guides/sydney-follow-wendys-garden-down-towards-lavender-bay.jpg":
+    "6ceb77ede704",
+  "/images/guides/zurich-trade-a-zurich-swimming-deck-for-a-winter-sauna.jpg":
+    "805c46b24e96",
+  "/images/guides/cologne-float-in-thermal-water-by-the-rhine.jpg":
+    "c751d9c836b3",
+  "/images/guides/tallinn-take-a-virtual-flight-inside-a-tallinn-foundry.jpg":
+    "a58992ebcfa3",
+  "/images/guides/sarajevo-ride-above-sarajevo-to-the-edge-of-the-trebevic-woods.jpg":
+    "f71102a804d8",
+  "/images/guides/philadelphia-find-a-door-hinge-that-changes-how-you-see-a-painting.jpg":
+    "e1081b5e29a7",
+  "/images/guides/doha-look-down-into-dohas-heritage-library.jpg":
+    "c3f09f46e07f",
+  "/images/guides/bengaluru-walk-from-old-granite-towards-lalbaghs-glasshouse.jpg":
+    "5a89796e4989",
+  "/images/guides/nashville-taste-the-pepper-oil-on-the-bread-under-nashville-hot-chicken.jpg":
+    "4ad09bcd56f7",
+  "/images/guides/miami-learn-a-salsa-step-in-little-havana-before-the-band-starts.jpg":
+    "f682d99a4bf7",
+  "/images/guides/marrakech-trace-a-silhouette-from-sketch-to-dress.jpg":
+    "f095ef4e8eb7",
+  "/images/guides/glasgow-try-the-banking-on-a-first-glasgow-track-session.jpg":
+    "f19d3b71c048",
+  "/images/guides/bogota-book-a-morning-walk-above-bogotas-chapinero.jpg":
+    "f8b9ed2722d3",
+  "/images/guides/tokyo-hear-an-afternoon-jazz-set-in-shinjuku.jpg":
+    "a26e5f741029",
+  "/images/guides/cape-town-watch-rondevlei-from-a-reed-lined-hide.jpg":
+    "6dc6373e3235",
+  "/images/guides/palermo-change-floors-to-read-palermos-triumph-of-death.jpg":
+    "f82fc7f99b34",
+  "/images/guides/bogota-follow-a-gold-object-from-wax-model-to-offering.jpg":
+    "6ec1aa299954",
+  "/images/guides/auckland-read-aotearoa-art-with-a-gallery-guide.jpg":
+    "3f0452a1c52c",
+  "/images/guides/wellington-trace-a-changing-portrait-of-aotearoa-at-te-papa.jpg":
+    "1e5bb73b9a75",
+  "/images/guides/yerevan-compare-the-influence-of-oak-in-armenian-brandy.jpg":
+    "92a4b1667d48",
+  "/images/guides/amsterdam-watch-an-etching-emerge-from-the-press-in-rembrandts-house.jpg":
+    "15e3d2dae033",
+  "/images/guides/sao-paulo-listen-for-the-many-voices-of-portuguese-at-estacao-da-luz.jpg":
+    "19aceaabee64",
+  "/images/guides/mexico-city-watch-couples-hold-a-pause-in-a-mexico-city-danzon.jpg":
+    "61273f7d785e",
+  "/images/guides/melbourne-listen-for-a-single-instrument-in-a-melbourne-timber-hall.jpg":
+    "3f20a6a5b5ab",
+  "/images/guides/osaka-see-osakas-sky-rebuilt-above-nakanoshima.jpg":
+    "bb57cbf029ef",
+  "/images/guides/zurich-follow-a-ramp-from-enamel-panels-to-the-roof.jpg":
+    "4a361bf97535",
+  "/images/guides/lausanne-trace-a-material-through-a-swiss-design-display.jpg":
+    "30a032e09087",
+  "/images/guides/stockholm-watch-hot-glass-take-shape-at-skansen.jpg":
+    "26fb65029284",
+  "/images/guides/toronto-read-a-toronto-shoe-display-from-the-sole-up.jpg":
+    "e010160c6f95",
+  "/images/guides/philadelphia-trace-a-philadelphia-mosaic-from-alley-to-garden.jpg":
+    "c68a53e35c95",
+  "/images/guides/gothenburg-hear-an-opera-by-the-water.jpg": "f8f8f1811be3",
+  "/images/guides/bucharest-read-a-regional-house-through-the-shade-of-its-porch.jpg":
+    "2d3b944421c1",
+  "/images/guides/dubai-cross-dubai-creek-on-a-shared-wooden-abra.jpg":
+    "bb38361dc578",
+  "/images/guides/sapporo-compare-a-historic-sapporo-recipe-with-a-modern-pour.jpg":
+    "bf55f4e12f8a",
+  "/images/guides/vancouver-cross-false-creek-on-a-small-passenger-ferry.jpg":
+    "d92c8fc48fdf",
+  "/images/guides/taipei-watch-the-river-meet-a-reed-bed-at-guandu.jpg":
+    "632a5f45ce37",
+  "/images/guides/wellington-follow-the-cool-gullies-of-wellington-botanic-garden.jpg":
+    "3ae5119030f6",
+  "/images/guides/edinburgh-follow-edinburghs-rock-garden-to-the-water.jpg":
+    "d5446e7ba879",
+  "/images/guides/munich-walk-from-alpine-beds-to-the-munich-glasshouses.jpg":
+    "2c74f5d30ee6",
+  "/images/guides/dubai-look-for-feeding-waders-from-dubais-flamingo-hide.jpg":
+    "5cce4c1e937e",
+  "/images/guides/portland-pause-over-tea-in-a-portland-chinese-courtyard.jpg":
+    "bf9e32548d16",
+  "/images/guides/berlin-spend-lunch-in-the-berlin-philharmonie-foyer.jpg":
+    "1facccebda95",
+  "/images/guides/dresden-walk-through-the-dresden-opera-foyers-on-a-guided-visit.jpg":
+    "248b670bd44b",
+  "/images/guides/dresden-read-dresdens-glass-factory-after-the-last-car.jpg":
+    "aa0a5cf16c64",
+  "/images/guides/gothenburg-climb-through-the-levels-of-an-indoor-rainforest.jpg":
+    "4cc0fc38c725",
+  "/images/guides/vilnius-read-the-staircase-as-part-of-a-vilnius-exhibition.jpg":
+    "fba28da34a03",
+  "/images/guides/baltimore-look-for-the-change-from-brick-to-mosaic-at-baltimores-visionary-museum.jpg":
+    "b886d014eb04",
+  "/images/guides/baltimore-step-between-the-decks-of-uss-constellation.jpg":
+    "a40656ac50e1",
+  "/images/guides/baltimore-see-baltimores-inner-harbour-from-a-water-taxi.jpg":
+    "3de4febef07c",
+  "/images/guides/guadalajara-hear-the-jalisco-orchestra-from-the-horseshoe-of-the-degollado.jpg":
+    "49c195d94778",
+  "/images/guides/recife-follow-a-dutch-view-of-pernambuco-back-to-recife.jpg":
+    "3cacdc721360",
+  "/images/guides/belo-horizonte-follow-the-curve-of-a-former-dance-hall-on-pampulha.jpg":
+    "34494a2793e3",
+  "/images/guides/dubai-ride-a-short-section-of-the-al-qudra-cycle-track.jpg":
+    "5cf7d15d6ec0",
+  "/images/guides/mumbai-hear-live-music-behind-a-restored-mumbai-proscenium.jpg":
+    "0ecc40e29b9a",
+  "/images/guides/yokohama-design-a-cup-and-choose-the-soup-inside-it.jpg":
+    "3c3753c85bd3",
+  "/images/guides/sapporo-walk-around-noguchis-glass-pyramid.jpg":
+    "0ad988b2713b",
+  "/images/guides/tainan-hear-drums-inside-a-former-tainan-sugar-mill.jpg":
+    "7b4222fe7ccf",
+  "/images/guides/jakarta-follow-a-contemporary-exhibition-at-jakartas-macan.jpg":
+    "c50fafcfc6ca",
+
   "/images/guides/cairo-find-the-two-children-behind-ramesses-ii.jpg":
     "9a907c75f8cd",
   "/images/guides/miami-cycle-from-the-canal-to-the-shark-valley-tower.jpg":
@@ -1464,7 +1629,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "edf7dacf989d";
+export const imageEdition = "490524036faf";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

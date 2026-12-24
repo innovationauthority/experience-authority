@@ -227,7 +227,9 @@
   background: var(--ea-paper);
 }
 .daily-photo {
-  min-height: 550px;
+  width: 100%;
+  aspect-ratio: var(--ea-photo-feature);
+  align-self: center;
   position: relative;
 }
 .daily-photo-link {
@@ -239,7 +241,8 @@
   outline-offset: -6px;
 }
 .daily-story {
-  padding: clamp(25px, 4vw, 58px);
+  align-self: center;
+  padding: clamp(25px, 2.5vw, 44px);
 }
 .daily-angle {
   font-size: var(--ea-type-lead);
@@ -340,10 +343,6 @@
   }
   .archive-links {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .daily-photo {
-    min-height: 0;
-    aspect-ratio: var(--ea-photo-feature);
   }
   .chapter-footer {
     flex-direction: column;

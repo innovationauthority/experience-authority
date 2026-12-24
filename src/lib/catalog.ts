@@ -149,7 +149,25 @@ const edition81Design = [
   "rotterdam-descend-through-rotterdams-past-beneath-the-markthal",
 ];
 const edition82Design = ["kobe-follow-a-temple-model-between-two-floors"];
+const edition83Design = [
+  "melbourne-collect-moving-images-with-acmis-lens",
+  "milan-follow-a-bottle-from-a-milan-factory-to-a-poster",
+  "munich-watch-aircraft-restoration-through-a-hangar-window",
+  "hong-kong-island-steer-a-simulated-ship-into-hong-kong-harbour",
+  "paris-watch-a-pendulum-mark-the-turn-of-the-earth",
+  "lyon-see-how-one-lyon-machine-filmed-and-projected-a-scene",
+  "tallinn-take-a-virtual-flight-inside-a-tallinn-foundry",
+  "doha-look-down-into-dohas-heritage-library",
+  "osaka-see-osakas-sky-rebuilt-above-nakanoshima",
+  "zurich-follow-a-ramp-from-enamel-panels-to-the-roof",
+  "lausanne-trace-a-material-through-a-swiss-design-display",
+  "toronto-read-a-toronto-shoe-display-from-the-sole-up",
+  "dresden-read-dresdens-glass-factory-after-the-last-car",
+  "vilnius-read-the-staircase-as-part-of-a-vilnius-exhibition",
+  "belo-horizonte-follow-the-curve-of-a-former-dance-hall-on-pampulha",
+];
 const designGuideSlugs = [
+  ...edition83Design,
   ...edition82Design,
   ...edition81Design,
   "st-louis-take-a-route-through-a-reused-warehouse",
@@ -408,6 +426,15 @@ export function filterExperiences(items: PublicExperience[], query: Query) {
   );
 }
 export const territories = [
+  {
+    slug: "lithuania",
+    name: "Lithuania",
+    region: "vilnius",
+    regionName: "Vilnius",
+    intro:
+      "Follow a spiral through the galleries of Vilnius and see how a staircase changes the view from one floor to the next.",
+    image: null,
+  },
   {
     slug: "philippines",
     name: "Philippines",

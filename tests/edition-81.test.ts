@@ -1,4 +1,5 @@
 import { guideBatch82 } from "../src/lib/guide-batch-82";
+import { guideBatch83 } from "../src/lib/guide-batch-83";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { guideBatch81 } from "../src/lib/guide-batch-81";
@@ -14,7 +15,9 @@ test("December 24 retains the first 54 public guides across all eight interests 
   assert.equal(guideBatch81.length, 54);
   assert.deepEqual(
     new Set(releases[0].slugs),
-    new Set([...guideBatch81, ...guideBatch82].map((g) => g.slug)),
+    new Set(
+      [...guideBatch81, ...guideBatch82, ...guideBatch83].map((g) => g.slug),
+    ),
   );
   for (const interest of browseInterests)
     assert.ok(

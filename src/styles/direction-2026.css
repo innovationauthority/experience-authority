@@ -2140,7 +2140,7 @@ h3,
   position: relative;
   align-self: start;
   width: 100%;
-  aspect-ratio: var(--ea-photo-card);
+  aspect-ratio: var(--ea-photo-feature);
   margin: 0;
   overflow: hidden;
   background: var(--ea-night);

@@ -1,0 +1,835 @@
+{
+  "date": "2026-12-24",
+  "photos": [
+    {
+      "id": "jaipur-watch-a-jaipur-printer-register-the-next-block",
+      "ref": "M11",
+      "source": "https://commons.wikimedia.org/wiki/File:Master_artist_carves_a_woodblock_for_textile_printing.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Master_artist_carves_a_woodblock_for_textile_printing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Journyes",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A craftsperson cutting a pattern into a wooden printing block"
+    },
+    {
+      "id": "basel-cross-the-rhine-by-current-alone",
+      "ref": "W9",
+      "source": "https://commons.wikimedia.org/wiki/File:Leu-F%C3%A4hre_Basel.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Leu-F%C3%A4hre_Basel.jpg",
+      "credit": "Pedemann",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The Leu ferry against the green Rhine seen from above"
+    },
+    {
+      "id": "bogota-finish-a-spoonful-of-bogota-ajiaco-with-capers-and-cream",
+      "ref": "F11",
+      "source": "https://commons.wikimedia.org/wiki/File:Ajiaco_la_puerta_falsa.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ajiaco_la_puerta_falsa.jpg",
+      "credit": "Cesar.cely",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A bowl of ajiaco with accompaniments at La Puerta Falsa"
+    },
+    {
+      "id": "taichung-read-a-tidal-flat-from-the-gaomei-boardwalk",
+      "ref": "Z16",
+      "source": "https://commons.wikimedia.org/wiki/File:Gaomei_Wetland_chung_photography.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/01/Gaomei_Wetland_chung_photography.jpg",
+      "credit": "鐘昱翔",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Light reflected in the tidal channels at Gaomei Wetlands"
+    },
+    {
+      "id": "seattle-hear-a-jazz-set-from-a-table-in-belltown",
+      "ref": "C3",
+      "source": "https://commons.wikimedia.org/wiki/File:Mindi_Abair_-_Jazz_Alley_-_Seattle_-_2011.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Mindi_Abair_-_Jazz_Alley_-_Seattle_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Kirk Stauffer",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "Mindi Abair performing on saxophone at Jazz Alley in 2011"
+    },
+    {
+      "id": "glasgow-stand-beneath-the-tree-ferns-in-glasgows-kibble-palace",
+      "ref": "Q40",
+      "source": "https://commons.wikimedia.org/wiki/File:Glasgow_Botanic_Gardens_(50418804751).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/57/Glasgow_Botanic_Gardens_%2850418804751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Alex Liivet",
+      "licence": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reason": "Tree ferns rising into the iron and glass dome of Kibble Palace"
+    },
+    {
+      "id": "melbourne-collect-moving-images-with-acmis-lens",
+      "ref": "D10",
+      "source": "https://commons.wikimedia.org/wiki/File:Lightwell_-_Shannon_McGrath.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Lightwell_-_Shannon_McGrath.jpg",
+      "credit": "Shannon McGrath / Ravalight",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Red seating and circular ceiling lights in ACMI’s Lightwell foyer"
+    },
+    {
+      "id": "turin-watch-cinema-from-a-recliner-under-the-mole",
+      "ref": "A3",
+      "source": "https://commons.wikimedia.org/wiki/File:Torino_Mole_Antonelliana_Interno_2.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Torino_Mole_Antonelliana_Interno_2.jpg",
+      "credit": "Zairon",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The illuminated vault rising over the central hall of Turin’s cinema museum"
+    },
+    {
+      "id": "prague-see-prague-from-the-window-of-vintage-tram-42",
+      "ref": "K22",
+      "source": "https://commons.wikimedia.org/wiki/File:Historick%C3%A1_tramvaj_na_smy%C4%8Dce_Dlaba%C4%8Dov_08.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Historick%C3%A1_tramvaj_na_smy%C4%8Dce_Dlaba%C4%8Dov_08.jpg",
+      "credit": "Matěj \"Dědek\" Baťha",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A red and cream historic tram at Prague’s Dlabačov loop"
+    },
+    {
+      "id": "ghent-find-the-reflection-in-a-painted-jewel",
+      "ref": "A1",
+      "source": "https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ghent_Altarpiece.jpg",
+      "credit": "Joseolgon",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Painted panels of the Ghent Altarpiece seen together"
+    },
+    {
+      "id": "naples-find-seven-acts-of-mercy-on-one-naples-street",
+      "ref": "A5",
+      "source": "https://commons.wikimedia.org/wiki/File:Pio_Monte_della_Misericordia._Sette_opere_di_Misericordia.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/02/Pio_Monte_della_Misericordia._Sette_opere_di_Misericordia.jpg",
+      "credit": "Giuseppe Guida",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Caravaggio’s altarpiece framed by the chapel interior in Naples"
+    },
+    {
+      "id": "kyoto-listen-for-the-koto-before-the-stage-changes-in-gion",
+      "ref": "C30",
+      "source": "https://commons.wikimedia.org/wiki/File:2014-08-17_Bunraku_demonstration_at_Kyoto_Gion_Corner.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c0/2014-08-17_Bunraku_demonstration_at_Kyoto_Gion_Corner.jpg",
+      "credit": "tjabeljan",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "Puppeteers presenting a bunraku figure at Gion Corner"
+    },
+    {
+      "id": "milan-follow-a-bottle-from-a-milan-factory-to-a-poster",
+      "ref": "D1",
+      "source": "https://commons.wikimedia.org/wiki/File:Sesto_san_giovanni%2C_ex-stabilimento_e_sede_campari%2C_02.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sesto_san_giovanni%2C_ex-stabilimento_e_sede_campari%2C_02.jpg",
+      "credit": "Sailko",
+      "licence": "CC BY 3.0",
+      "terms": "https://creativecommons.org/licenses/by/3.0",
+      "reason": "The brick frontage of the former Campari site in Sesto San Giovanni"
+    },
+    {
+      "id": "munich-watch-aircraft-restoration-through-a-hangar-window",
+      "ref": "D3",
+      "source": "https://commons.wikimedia.org/wiki/File:F-4_Phantom_II%2C_MiG-23_and_MiG-21_%40_Deutsche_Museum_Flugwerft_Schlei%C3%9Fheim.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/91/F-4_Phantom_II%2C_MiG-23_and_MiG-21_%40_Deutsche_Museum_Flugwerft_Schlei%C3%9Fheim.jpg",
+      "credit": "Vestman",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "Aircraft displayed side by side in the Schleißheim hangar"
+    },
+    {
+      "id": "hong-kong-island-steer-a-simulated-ship-into-hong-kong-harbour",
+      "ref": "D5",
+      "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Maritime_Museum_Interior2.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Hong_Kong_Maritime_Museum_Interior2.jpg",
+      "credit": "WiNG",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "Illuminated controls and harbour screens inside the maritime museum"
+    },
+    {
+      "id": "paris-watch-a-pendulum-mark-the-turn-of-the-earth",
+      "ref": "D23",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_7,_Paris.JPG",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/14/Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_7%2C_Paris.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Rilba",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "The vaulted church interior housing the pendulum in Paris"
+    },
+    {
+      "id": "lyon-see-how-one-lyon-machine-filmed-and-projected-a-scene",
+      "ref": "D25",
+      "source": "https://commons.wikimedia.org/wiki/File:Lyon_08_-_Institut_Lumi%C3%A8re.JPG",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lyon_08_-_Institut_Lumi%C3%A8re.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Xavier Caré",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The villa housing Musée Lumière in Lyon"
+    },
+    {
+      "id": "ho-chi-minh-city-read-the-saigon-riverbank-from-a-public-waterbus",
+      "ref": "H23",
+      "source": "https://commons.wikimedia.org/wiki/File:Bach_Dang_Station_-_Sai_Gon_Water_Bus.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Bach_Dang_Station_-_Sai_Gon_Water_Bus.jpg",
+      "credit": "Pk.over",
+      "licence": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reason": "The Bạch Đằng waterbus landing with the city beyond"
+    },
+    {
+      "id": "cologne-follow-cocoa-to-the-chocolate-fountain",
+      "ref": "J9",
+      "source": "https://commons.wikimedia.org/wiki/File:Schokoladenbrunnen_Schokoladenmuseum_K%C3%B6ln.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Schokoladenbrunnen_Schokoladenmuseum_K%C3%B6ln.jpg",
+      "credit": "Schokoladenmuseum Köln",
+      "licence": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reason": "Visitors gathered at the chocolate fountain in Cologne"
+    },
+    {
+      "id": "kobe-test-a-scent-before-the-descent-from-nunobiki",
+      "ref": "J20",
+      "source": "https://commons.wikimedia.org/wiki/File:121208_Nunobiki_Herb_Garden_Kobe_Hyogo_pref_Japan02s3.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f5/121208_Nunobiki_Herb_Garden_Kobe_Hyogo_pref_Japan02s3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "663highland",
+      "licence": "CC BY 2.5",
+      "terms": "https://creativecommons.org/licenses/by/2.5",
+      "reason": "Hillside buildings and planting at Nunobiki Herb Gardens"
+    },
+    {
+      "id": "berlin-sail-from-wannsee-to-kladow-on-the-f10",
+      "ref": "K23",
+      "source": "https://commons.wikimedia.org/wiki/File:Kladow_Anleger.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Kladow_Anleger.jpg",
+      "credit": "Fridolin freudenfett",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The blue landing sign and boarding ramp at Kladow"
+    },
+    {
+      "id": "chicago-wait-beside-chicagos-magic-hedge-for-a-change-in-the-canopy",
+      "ref": "N3",
+      "source": "https://commons.wikimedia.org/wiki/File:Montrose_Point_Bird_Sanctuary.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Montrose_Point_Bird_Sanctuary.jpg",
+      "credit": "Theemausoliam",
+      "licence": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reason": "A path through the trees at Montrose Point Bird Sanctuary"
+    },
+    {
+      "id": "san-francisco-descend-towards-the-serpentine-cliffs-above-marshalls-beach",
+      "ref": "N5",
+      "source": "https://commons.wikimedia.org/wiki/File:Marshall%E2%80%99s_Beach_%26_Golden_Gate_Bridge%2C_Battery_to_Bluffs_Trail%2C_The_Presidio%2C_San_Francisco_%2852821068877%29.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Marshall%E2%80%99s_Beach_%26_Golden_Gate_Bridge%2C_Battery_to_Bluffs_Trail%2C_The_Presidio%2C_San_Francisco_%2852821068877%29.jpg",
+      "credit": "lamblukas",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "A sea stack off Marshall’s Beach with the Golden Gate Bridge beyond"
+    },
+    {
+      "id": "hobart-pick-out-the-organ-pipes-above-hobarts-scree",
+      "ref": "N23",
+      "source": "https://commons.wikimedia.org/wiki/File:Mountain_Organ_Pipes_2022.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mountain_Organ_Pipes_2022.jpg",
+      "credit": "Paris Buttfield-Addison",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "The Organ Pipes below the summit of kunanyi"
+    },
+    {
+      "id": "rotterdam-pass-under-the-skyline-of-cranes",
+      "ref": "P6",
+      "source": "https://commons.wikimedia.org/wiki/File:.00_2017_Rotterda_-_Spido_%28Niederlande%29.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/ad/.00_2017_Rotterda_-_Spido_%28Niederlande%29.jpg",
+      "credit": "W. Bulach",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A sightseeing vessel alongside the quay in Rotterdam"
+    },
+    {
+      "id": "sydney-follow-wendys-garden-down-towards-lavender-bay",
+      "ref": "Q5",
+      "source": "https://commons.wikimedia.org/wiki/File:%281%29Wendy_Whiteleys_Garden_025.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%281%29Wendy_Whiteleys_Garden_025.jpg",
+      "credit": "Sardaka",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "A shaded path descending through Wendy Whiteley’s garden"
+    },
+    {
+      "id": "zurich-trade-a-zurich-swimming-deck-for-a-winter-sauna",
+      "ref": "R10",
+      "source": "https://commons.wikimedia.org/wiki/File:Enge_-_Seebad_-_Arboretum_Z%C3%BCrich_2015-02-26_11-56-02.JPG",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Enge_-_Seebad_-_Arboretum_Z%C3%BCrich_2015-02-26_11-56-02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Roland zh",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "Seebad Enge extending into Lake Zürich"
+    },
+    {
+      "id": "cologne-float-in-thermal-water-by-the-rhine",
+      "ref": "W6",
+      "source": "https://commons.wikimedia.org/wiki/File:2008-07-30_Claudius_Therme.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2008-07-30_Claudius_Therme.jpg",
+      "credit": "Maksym Kozlenko",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Curving pools at Claudius Therme in Cologne"
+    },
+    {
+      "id": "tallinn-take-a-virtual-flight-inside-a-tallinn-foundry",
+      "ref": "W24",
+      "source": "https://commons.wikimedia.org/wiki/File:Noblessner_proto_invention_factory_tallinn_interior4_monorail_-_2019.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/84/Noblessner_proto_invention_factory_tallinn_interior4_monorail_-_2019.jpg",
+      "credit": "Sinikka Halme",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "An airship suspended inside the former Noblessner foundry"
+    },
+    {
+      "id": "sarajevo-ride-above-sarajevo-to-the-edge-of-the-trebevic-woods",
+      "ref": "W30",
+      "source": "https://commons.wikimedia.org/wiki/File:Trebevi%C4%87ka_%C5%BEi%C4%8Dara_2018_05.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/db/Trebevi%C4%87ka_%C5%BEi%C4%8Dara_2018_05.jpg",
+      "credit": "Julian Nyča",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "A Trebević cable car cabin above Sarajevo in 2018"
+    },
+    {
+      "id": "philadelphia-find-a-door-hinge-that-changes-how-you-see-a-painting",
+      "ref": "X9",
+      "source": "https://commons.wikimedia.org/wiki/File:Barnes_Philly_1.JPG",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Barnes_Philly_1.JPG",
+      "credit": "Smallbones",
+      "licence": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reason": "The stone exterior of the Barnes Foundation in Philadelphia"
+    },
+    {
+      "id": "doha-look-down-into-dohas-heritage-library",
+      "ref": "Y10",
+      "source": "https://commons.wikimedia.org/wiki/File:Qatar_National_Library.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Qatar_National_Library.jpg",
+      "credit": "En Merker",
+      "licence": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reason": "Terraced book stacks at Qatar National Library"
+    },
+    {
+      "id": "bengaluru-walk-from-old-granite-towards-lalbaghs-glasshouse",
+      "ref": "Y28",
+      "source": "https://commons.wikimedia.org/wiki/File:Glasshouse_Lalbagh.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/46/Glasshouse_Lalbagh.jpg",
+      "credit": "Swathi ural",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The Lalbagh glasshouse and fountain in Bengaluru"
+    },
+    {
+      "id": "nashville-taste-the-pepper-oil-on-the-bread-under-nashville-hot-chicken",
+      "ref": "F10",
+      "source": "https://commons.wikimedia.org/wiki/File:Princes_hot_chicken.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Princes_hot_chicken.jpg",
+      "credit": "Sean Russell",
+      "licence": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "reason": "Nashville hot chicken with pickles and sides at Prince’s"
+    },
+    {
+      "id": "miami-learn-a-salsa-step-in-little-havana-before-the-band-starts",
+      "ref": "C7",
+      "source": "https://commons.wikimedia.org/wiki/File:Ball_%26_Chain_Little_Havana%2C_Miami_FL_25_May_2025_-_1.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ball_%26_Chain_Little_Havana%2C_Miami_FL_25_May_2025_-_1.jpg",
+      "credit": "Phillip Pessar",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "Tables facing the performance area at Ball & Chain"
+    },
+    {
+      "id": "marrakech-trace-a-silhouette-from-sketch-to-dress",
+      "ref": "J16",
+      "source": "https://commons.wikimedia.org/wiki/File:Architetti_studio_ko%2C_museo_YSL_a_Marrakech.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/52/Architetti_studio_ko%2C_museo_YSL_a_Marrakech.jpg",
+      "credit": "Pivari",
+      "licence": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "reason": "The patterned brick exterior of the Yves Saint Laurent museum in Marrakech"
+    },
+    {
+      "id": "glasgow-try-the-banking-on-a-first-glasgow-track-session",
+      "ref": "P15",
+      "source": "https://commons.wikimedia.org/wiki/File:Sir_Chris_Hoy_Velodrome_26.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/47/Sir_Chris_Hoy_Velodrome_26.jpg",
+      "credit": "Nicola",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "Cyclists racing on the banked track at Sir Chris Hoy Velodrome"
+    },
+    {
+      "id": "bogota-book-a-morning-walk-above-bogotas-chapinero",
+      "ref": "Q35",
+      "source": "https://commons.wikimedia.org/wiki/File:2016_Quebrada_La_Vieja_Bogot%C3%A1.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/1f/2016_Quebrada_La_Vieja_Bogot%C3%A1.jpg",
+      "credit": "Felipe Restrepo Acosta",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Water running over rocks under trees at Quebrada La Vieja"
+    },
+    {
+      "id": "tokyo-hear-an-afternoon-jazz-set-in-shinjuku",
+      "ref": "S19",
+      "source": "https://commons.wikimedia.org/wiki/File:Jazz_club_PIT_INN_-_lobby.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/03/Jazz_club_PIT_INN_-_lobby.jpg",
+      "credit": "Ville Hyvönen",
+      "licence": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "reason": "The red Pit Inn sign above posters in the Shinjuku club lobby"
+    },
+    {
+      "id": "cape-town-watch-rondevlei-from-a-reed-lined-hide",
+      "ref": "Q30",
+      "source": "https://commons.wikimedia.org/wiki/File:Rondevlei_Nature_Reserve_..._%28Photo_JC_PLE%29_%2852674335842%29.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Rondevlei_Nature_Reserve_..._%28Photo_JC_PLE%29_%2852674335842%29.jpg",
+      "credit": "JC PLE / Bernard DUPONT",
+      "licence": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "reason": "Reed beds and open water across Rondevlei"
+    },
+    {
+      "id": "palermo-change-floors-to-read-palermos-triumph-of-death",
+      "ref": "A4",
+      "source": "https://commons.wikimedia.org/wiki/File:Palermo_-_Palazzo_Abatellis_-_2026-09-02_18-41-39_005.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/15/Palermo_-_Palazzo_Abatellis_-_2026-09-02_18-41-39_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Effems",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Stone courtyard and windows of Palazzo Abatellis"
+    },
+    {
+      "id": "bogota-follow-a-gold-object-from-wax-model-to-offering",
+      "ref": "A15",
+      "source": "https://commons.wikimedia.org/wiki/File:Detalle_de_corona.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/df/Detalle_de_corona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Banrep cultural",
+      "licence": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "reason": "Detail of a gold crown in the Museo del Oro collection"
+    },
+    {
+      "id": "auckland-read-aotearoa-art-with-a-gallery-guide",
+      "ref": "A24",
+      "source": "https://commons.wikimedia.org/wiki/File:Auckland_Art_Gallery%2C_Auckland.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Auckland_Art_Gallery%2C_Auckland.jpg",
+      "credit": "AnnWoolliams",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Visitors in a light-filled gallery at Auckland Art Gallery"
+    },
+    {
+      "id": "wellington-trace-a-changing-portrait-of-aotearoa-at-te-papa",
+      "ref": "A25",
+      "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Toi_Art,_Te_Papa.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Entrance_to_Toi_Art%2C_Te_Papa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Museum of New Zealand Te Papa Tongarewa",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Visitors passing the entrance to Toi Art at Te Papa"
+    },
+    {
+      "id": "yerevan-compare-the-influence-of-oak-in-armenian-brandy",
+      "ref": "B4",
+      "source": "https://commons.wikimedia.org/wiki/File:Yerevan%2C_Brandy_barrel%2C_Yerevan_Brandy_Company%2C_Armenia.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Yerevan%2C_Brandy_barrel%2C_Yerevan_Brandy_Company%2C_Armenia.jpg",
+      "credit": "Vyacheslav Argenberg",
+      "licence": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "reason": "A barrel in the cellars of the Yerevan Brandy Company"
+    },
+    {
+      "id": "amsterdam-watch-an-etching-emerge-from-the-press-in-rembrandts-house",
+      "ref": "B11",
+      "source": "https://commons.wikimedia.org/wiki/File:Rembrandthuis,_Amsterdam,_2015-04-25b.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/30/Rembrandthuis%2C_Amsterdam%2C_2015-04-25b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Bysmon",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The street frontage of Rembrandt’s house in Amsterdam"
+    },
+    {
+      "id": "sao-paulo-listen-for-the-many-voices-of-portuguese-at-estacao-da-luz",
+      "ref": "B23",
+      "source": "https://commons.wikimedia.org/wiki/File:Museu_da_L%C3%ADngua_Portuguesa.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/93/Museu_da_L%C3%ADngua_Portuguesa.jpg",
+      "credit": "Marilane Borges",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "Glowing suspended displays inside the Portuguese language museum"
+    },
+    {
+      "id": "mexico-city-watch-couples-hold-a-pause-in-a-mexico-city-danzon",
+      "ref": "C8",
+      "source": "https://commons.wikimedia.org/wiki/File:MX_TV_BAILONGO_SAL%C3%93N_LOS_%C3%81NGELES_17_Junio_2017_-_29.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/81/MX_TV_BAILONGO_SAL%C3%93N_LOS_%C3%81NGELES_17_Junio_2017_-_29.jpg",
+      "credit": "Secretaría de Cultura CDMX",
+      "licence": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "reason": "A musician playing brass at Salón Los Ángeles"
+    },
+    {
+      "id": "melbourne-listen-for-a-single-instrument-in-a-melbourne-timber-hall",
+      "ref": "C31",
+      "source": "https://commons.wikimedia.org/wiki/File:Elisabeth_Murdoch_Hall_before_a_concert_September_2025.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Elisabeth_Murdoch_Hall_before_a_concert_September_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Nick-D",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Timber walls and seating around the stage of Elisabeth Murdoch Hall"
+    },
+    {
+      "id": "osaka-see-osakas-sky-rebuilt-above-nakanoshima",
+      "ref": "D4",
+      "source": "https://commons.wikimedia.org/wiki/File:OSAKA_SCIENCE_MUSEUM.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/35/OSAKA_SCIENCE_MUSEUM.jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The rounded exterior of Osaka Science Museum"
+    },
+    {
+      "id": "zurich-follow-a-ramp-from-enamel-panels-to-the-roof",
+      "ref": "D13",
+      "source": "https://commons.wikimedia.org/wiki/File:Pavillon_Le_Corbusier%2C_Zurich_%28Ank_Kumar_%29_01.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Pavillon_Le_Corbusier%2C_Zurich_%28Ank_Kumar_%29_01.jpg",
+      "credit": "Ank Kumar",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A view across the lawn beneath the pavilion’s projecting roof"
+    },
+    {
+      "id": "lausanne-trace-a-material-through-a-swiss-design-display",
+      "ref": "D20",
+      "source": "https://commons.wikimedia.org/wiki/File:Plateforme_10_et_Poste_Directeur.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/15/Plateforme_10_et_Poste_Directeur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Stedewa",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The buildings and railway edge of Plateforme 10 in Lausanne"
+    },
+    {
+      "id": "stockholm-watch-hot-glass-take-shape-at-skansen",
+      "ref": "H8",
+      "source": "https://commons.wikimedia.org/wiki/File:Martin_Ehrensv%C3%A4rd_och_Aleksandra_Pavlenkova%2C_Stockholms_glasbruk.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Martin_Ehrensv%C3%A4rd_och_Aleksandra_Pavlenkova%2C_Stockholms_glasbruk.jpg",
+      "credit": "Effektiva Media",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Glassworkers shaping hot glass together at Skansen"
+    },
+    {
+      "id": "toronto-read-a-toronto-shoe-display-from-the-sole-up",
+      "ref": "H11",
+      "source": "https://commons.wikimedia.org/wiki/File:Bata_Shoes_Museum_All_about_shoes_2024.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bata_Shoes_Museum_All_about_shoes_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Canmenwalker",
+      "licence": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "reason": "Cases of footwear in the All About Shoes exhibition"
+    },
+    {
+      "id": "philadelphia-trace-a-philadelphia-mosaic-from-alley-to-garden",
+      "ref": "H16",
+      "source": "https://commons.wikimedia.org/wiki/File:Magic_Garden-Philadelphia.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/33/Magic_Garden-Philadelphia.jpg",
+      "credit": "sashafatcat",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "A narrow mosaic-lined passage in Philadelphia’s Magic Gardens"
+    },
+    {
+      "id": "gothenburg-hear-an-opera-by-the-water",
+      "ref": "H24",
+      "source": "https://commons.wikimedia.org/wiki/File:00_3151_G%C3%B6teborg_-_Oper.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/94/00_3151_G%C3%B6teborg_-_Oper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "W. Bulach",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Gothenburg’s waterfront opera house seen from outside"
+    },
+    {
+      "id": "bucharest-read-a-regional-house-through-the-shade-of-its-porch",
+      "ref": "H36",
+      "source": "https://commons.wikimedia.org/wiki/File:Muzeul_Satului_11.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Muzeul_Satului_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Nicubunu",
+      "licence": "CC BY-SA 3.0 ro",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/ro/deed.en",
+      "reason": "Traditional buildings along a path at Bucharest’s Village Museum"
+    },
+    {
+      "id": "dubai-cross-dubai-creek-on-a-shared-wooden-abra",
+      "ref": "K3",
+      "source": "https://commons.wikimedia.org/wiki/File:Abra_%40_From_Bur_Dubai_to_Deira_%40_Dubai_Creek_%2815884554071%29.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Abra_%40_From_Bur_Dubai_to_Deira_%40_Dubai_Creek_%2815884554071%29.jpg",
+      "credit": "Guilhem Vellut",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "A passenger abra crossing Dubai Creek from Bur Dubai towards Deira"
+    },
+    {
+      "id": "sapporo-compare-a-historic-sapporo-recipe-with-a-modern-pour",
+      "ref": "K9",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapporo_beer_museum-20091012-RM-211854.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sapporo_beer_museum-20091012-RM-211854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Ermell",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The red brick Sapporo Beer Museum illuminated at night"
+    },
+    {
+      "id": "vancouver-cross-false-creek-on-a-small-passenger-ferry",
+      "ref": "K13",
+      "source": "https://commons.wikimedia.org/wiki/File:2018-09-02_Water_taxi%2C_Shelagh_McInnis%2C_of_False_Creek_Ferries.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2018-09-02_Water_taxi%2C_Shelagh_McInnis%2C_of_False_Creek_Ferries.jpg",
+      "credit": "Gordon Leggett",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A small False Creek ferry against Vancouver’s waterfront towers"
+    },
+    {
+      "id": "taipei-watch-the-river-meet-a-reed-bed-at-guandu",
+      "ref": "N18",
+      "source": "https://commons.wikimedia.org/wiki/File:Guandu_Nature_ParkFUJI0072.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Guandu_Nature_ParkFUJI0072.jpg",
+      "credit": "Taiwankengo",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Wetland vegetation and a distant city skyline at Guandu Nature Park"
+    },
+    {
+      "id": "wellington-follow-the-cool-gullies-of-wellington-botanic-garden",
+      "ref": "Q8",
+      "source": "https://commons.wikimedia.org/wiki/File:Wellington_Botanic_Garden_waterfall.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Wellington_Botanic_Garden_waterfall.jpg",
+      "credit": "Panamitsu",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A small waterfall surrounded by foliage in Wellington Botanic Garden"
+    },
+    {
+      "id": "edinburgh-follow-edinburghs-rock-garden-to-the-water",
+      "ref": "Q9",
+      "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_botanic_garden_pond_20211020.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Edinburgh_botanic_garden_pond_20211020.jpg",
+      "credit": "Daniel Kraft",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "Autumn foliage reflected in the Edinburgh garden pond"
+    },
+    {
+      "id": "munich-walk-from-alpine-beds-to-the-munich-glasshouses",
+      "ref": "Q21",
+      "source": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_-_M%C3%BCnchen_-_Gew%C3%A4chsh%C3%A4user.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Botanischer_Garten_-_M%C3%BCnchen_-_Gew%C3%A4chsh%C3%A4user.jpg",
+      "credit": "Digital cat",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The glasshouse frontage at Munich’s botanical garden"
+    },
+    {
+      "id": "dubai-look-for-feeding-waders-from-dubais-flamingo-hide",
+      "ref": "Q32",
+      "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_flamingos.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Close-up_of_flamingos.jpg",
+      "credit": "Sonia Dapic",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Flamingos gathered in the shallows at Ras Al Khor"
+    },
+    {
+      "id": "portland-pause-over-tea-in-a-portland-chinese-courtyard",
+      "ref": "R18",
+      "source": "https://commons.wikimedia.org/wiki/File:Lan_Su_Chinese_Garden_-_Portland%2C_Oregon_-_DSC01610.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Lan_Su_Chinese_Garden_-_Portland%2C_Oregon_-_DSC01610.jpg",
+      "credit": "Daderot",
+      "licence": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reason": "Pavilions and planting around the pond at Lan Su Chinese Garden"
+    },
+    {
+      "id": "berlin-spend-lunch-in-the-berlin-philharmonie-foyer",
+      "ref": "S16",
+      "source": "https://commons.wikimedia.org/wiki/File:2024-05-19-Philharmonie-Foyer.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fd/2024-05-19-Philharmonie-Foyer.jpg",
+      "credit": "Gunnar Klack",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Listeners gathered in the foyer of the Berlin Philharmonie"
+    },
+    {
+      "id": "dresden-walk-through-the-dresden-opera-foyers-on-a-guided-visit",
+      "ref": "W2",
+      "source": "https://commons.wikimedia.org/wiki/File:Dresden_Semperoper_Foyer_01.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Dresden_Semperoper_Foyer_01.jpg",
+      "credit": "Andreas Praefcke",
+      "licence": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:Dresden_Semperoper_Foyer_01.jpg",
+      "reason": "Gilded arches and painted ceilings in a Semperoper foyer"
+    },
+    {
+      "id": "dresden-read-dresdens-glass-factory-after-the-last-car",
+      "ref": "W4",
+      "source": "https://commons.wikimedia.org/wiki/File:VW-Manufaktur_017.JPG",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/2f/VW-Manufaktur_017.JPG",
+      "credit": "Bybbisch94, Christian Gebhardt",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The glazed production hall of Dresden’s Transparent Factory"
+    },
+    {
+      "id": "gothenburg-climb-through-the-levels-of-an-indoor-rainforest",
+      "ref": "W15",
+      "source": "https://commons.wikimedia.org/wiki/File:A_sleeping_Linnaeus%E2%80%99s_two-toed_sloth_in_the_rainforest_exhibit_at_Universeum,_Gothenburg,_Sweden.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/63/A_sleeping_Linnaeus%E2%80%99s_two-toed_sloth_in_the_rainforest_exhibit_at_Universeum%2C_Gothenburg%2C_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "Gldnjsyektlhliekr",
+      "licence": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reason": "A sloth resting on a branch in the Universeum rainforest"
+    },
+    {
+      "id": "vilnius-read-the-staircase-as-part-of-a-vilnius-exhibition",
+      "ref": "W20",
+      "source": "https://commons.wikimedia.org/wiki/File:Mo_Museum%2C_Vilnius.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/18/Mo_Museum%2C_Vilnius.jpg",
+      "credit": "Felix Winkelnkemper",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "The white angular façade of MO Museum in Vilnius"
+    },
+    {
+      "id": "baltimore-look-for-the-change-from-brick-to-mosaic-at-baltimores-visionary-museum",
+      "ref": "X13",
+      "source": "https://commons.wikimedia.org/wiki/File:American_Visionary_Art_Museum_-_3517543210.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/American_Visionary_Art_Museum_-_3517543210.jpg",
+      "credit": "-ted",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "The brick exterior of Baltimore’s American Visionary Art Museum"
+    },
+    {
+      "id": "baltimore-step-between-the-decks-of-uss-constellation",
+      "ref": "X14",
+      "source": "https://commons.wikimedia.org/wiki/File:USS_Constellation_%281854%29_in_Baltimore.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0e/USS_Constellation_%281854%29_in_Baltimore.jpg",
+      "credit": "Joe Ravi",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "The masts and hull of USS Constellation at its Baltimore berth"
+    },
+    {
+      "id": "baltimore-see-baltimores-inner-harbour-from-a-water-taxi",
+      "ref": "X15",
+      "source": "https://commons.wikimedia.org/wiki/File:Baltimore_Water_taxi_and_Harborview_seen_from_Seven_Foot_Knoll_Light.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Baltimore_Water_taxi_and_Harborview_seen_from_Seven_Foot_Knoll_Light.jpg",
+      "credit": "Ymblanter",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A Baltimore water taxi passing the harbour waterfront"
+    },
+    {
+      "id": "guadalajara-hear-the-jalisco-orchestra-from-the-horseshoe-of-the-degollado",
+      "ref": "X18",
+      "source": "https://commons.wikimedia.org/wiki/File:Teatro_Degollado.JPG",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/24/Teatro_Degollado.JPG",
+      "credit": "Salvador alc",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "Columns across the front of Teatro Degollado in Guadalajara"
+    },
+    {
+      "id": "recife-follow-a-dutch-view-of-pernambuco-back-to-recife",
+      "ref": "X28",
+      "source": "https://commons.wikimedia.org/wiki/File:Instituto_Ricardo_Brennand_-_Recife.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/57/Instituto_Ricardo_Brennand_-_Recife.jpg",
+      "credit": "Carl242",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "reason": "Long stone walls on the grounds of Instituto Ricardo Brennand"
+    },
+    {
+      "id": "belo-horizonte-follow-the-curve-of-a-former-dance-hall-on-pampulha",
+      "ref": "X30",
+      "source": "https://commons.wikimedia.org/wiki/File:Casa_do_Baile_-_Pampulha_BH.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Casa_do_Baile_-_Pampulha_BH.jpg",
+      "credit": "Eduardo Gabão",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Casa do Baile and its illuminated canopy reflected in Pampulha"
+    },
+    {
+      "id": "dubai-ride-a-short-section-of-the-al-qudra-cycle-track",
+      "ref": "Y5",
+      "source": "https://commons.wikimedia.org/wiki/File:Al_Qudra_cycle_path_2018_09.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Al_Qudra_cycle_path_2018_09.jpg",
+      "credit": "Nicor",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "A paved cycle track running through the desert at Al Qudra"
+    },
+    {
+      "id": "mumbai-hear-live-music-behind-a-restored-mumbai-proscenium",
+      "ref": "Y25",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Opera_House%2C_Mumbai_%2823007%29.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/64/Royal_Opera_House%2C_Mumbai_%2823007%29.jpg",
+      "credit": "DesiBoy101",
+      "licence": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "reason": "Balconies and stage lighting inside Mumbai’s Royal Opera House"
+    },
+    {
+      "id": "yokohama-design-a-cup-and-choose-the-soup-inside-it",
+      "ref": "Z1",
+      "source": "https://commons.wikimedia.org/wiki/File:Cupnoodles-Museum-Yokohama.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cupnoodles-Museum-Yokohama.jpg",
+      "credit": "Rs1421",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reason": "Visitors approaching the red brick CUPNOODLES Museum in Yokohama"
+    },
+    {
+      "id": "sapporo-walk-around-noguchis-glass-pyramid",
+      "ref": "Z8",
+      "source": "https://commons.wikimedia.org/wiki/File:Glass_pyramid_in_Moerenuma_Park_202607a.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Glass_pyramid_in_Moerenuma_Park_202607a.jpg",
+      "credit": "掬茶",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "The glass pyramid against blue sky at Moerenuma Park"
+    },
+    {
+      "id": "tainan-hear-drums-inside-a-former-tainan-sugar-mill",
+      "ref": "Z11",
+      "source": "https://commons.wikimedia.org/wiki/File:2023%E5%B9%B4%E7%9A%84%E5%8D%81%E9%BC%93%E4%BB%81%E7%B3%96%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80_01.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a9/2023%E5%B9%B4%E7%9A%84%E5%8D%81%E9%BC%93%E4%BB%81%E7%B3%96%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80_01.jpg",
+      "credit": "Mrmarkertw",
+      "licence": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reason": "Industrial equipment and structures at Ten Drum’s former sugar works"
+    },
+    {
+      "id": "jakarta-follow-a-contemporary-exhibition-at-jakartas-macan",
+      "ref": "Z27",
+      "source": "https://commons.wikimedia.org/wiki/File:Koleksi_Museum_Macan_yang_dipamerkan.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Koleksi_Museum_Macan_yang_dipamerkan.jpg",
+      "credit": "Rerereririri",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reason": "Visitors looking at works on a gallery wall at Museum MACAN"
+    }
+  ]
+}

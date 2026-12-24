@@ -143,9 +143,6 @@
   text-decoration: underline;
   text-underline-offset: 2px;
 }
-.guest-page .partner-cover > div {
-  aspect-ratio: 2;
-}
 .guest-page .visit-choices {
   margin-block: clamp(16px, 2.6vw, 44px) 20px;
 }
@@ -190,9 +187,6 @@
   }
   .partner-intro .text-link {
     margin-block: 6px 14px;
-  }
-  .guest-page .partner-cover > div {
-    aspect-ratio: 2.5;
   }
   .visit-choices > div > a + a {
     border-left: 0;

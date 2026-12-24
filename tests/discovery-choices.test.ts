@@ -47,7 +47,7 @@ test("surprises exhaust every eligible choice before repeating and avoid an imme
   );
 });
 test("surprises prefer unsaved choices and geographic/activity contrast without escaping the pool", () => {
-  const first = publicGuides[0];
+  const first = publicGuides.find((g) => g.field === "taste")!;
   const same = { ...first, id: "same", slug: "same" };
   const different = {
     ...first,

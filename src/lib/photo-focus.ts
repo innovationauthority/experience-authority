@@ -1,5 +1,163 @@
 /** Percentage anchors keep the subject inside both a tall guide and a wide card. */
 export const photoFocus: Readonly<Record<string, string>> = {
+  "/images/guides/jaipur-watch-a-jaipur-printer-register-the-next-block.jpg":
+    "42% 50%",
+  "/images/guides/basel-cross-the-rhine-by-current-alone.jpg": "60% 50%",
+  "/images/guides/bogota-finish-a-spoonful-of-bogota-ajiaco-with-capers-and-cream.jpg":
+    "50% 50%",
+  "/images/guides/taichung-read-a-tidal-flat-from-the-gaomei-boardwalk.jpg":
+    "50% 50%",
+  "/images/guides/seattle-hear-a-jazz-set-from-a-table-in-belltown.jpg":
+    "50% 50%",
+  "/images/guides/glasgow-stand-beneath-the-tree-ferns-in-glasgows-kibble-palace.jpg":
+    "50% 50%",
+  "/images/guides/melbourne-collect-moving-images-with-acmis-lens.jpg":
+    "50% 50%",
+  "/images/guides/turin-watch-cinema-from-a-recliner-under-the-mole.jpg":
+    "50% 50%",
+  "/images/guides/prague-see-prague-from-the-window-of-vintage-tram-42.jpg":
+    "26% 50%",
+  "/images/guides/ghent-find-the-reflection-in-a-painted-jewel.jpg": "50% 50%",
+  "/images/guides/naples-find-seven-acts-of-mercy-on-one-naples-street.jpg":
+    "50% 50%",
+  "/images/guides/kyoto-listen-for-the-koto-before-the-stage-changes-in-gion.jpg":
+    "50% 50%",
+  "/images/guides/milan-follow-a-bottle-from-a-milan-factory-to-a-poster.jpg":
+    "50% 50%",
+  "/images/guides/munich-watch-aircraft-restoration-through-a-hangar-window.jpg":
+    "50% 50%",
+  "/images/guides/hong-kong-island-steer-a-simulated-ship-into-hong-kong-harbour.jpg":
+    "50% 50%",
+  "/images/guides/paris-watch-a-pendulum-mark-the-turn-of-the-earth.jpg":
+    "50% 50%",
+  "/images/guides/lyon-see-how-one-lyon-machine-filmed-and-projected-a-scene.jpg":
+    "50% 50%",
+  "/images/guides/ho-chi-minh-city-read-the-saigon-riverbank-from-a-public-waterbus.jpg":
+    "50% 50%",
+  "/images/guides/cologne-follow-cocoa-to-the-chocolate-fountain.jpg":
+    "50% 50%",
+  "/images/guides/kobe-test-a-scent-before-the-descent-from-nunobiki.jpg":
+    "50% 50%",
+  "/images/guides/berlin-sail-from-wannsee-to-kladow-on-the-f10.jpg": "50% 50%",
+  "/images/guides/chicago-wait-beside-chicagos-magic-hedge-for-a-change-in-the-canopy.jpg":
+    "50% 50%",
+  "/images/guides/san-francisco-descend-towards-the-serpentine-cliffs-above-marshalls-beach.jpg":
+    "50% 50%",
+  "/images/guides/hobart-pick-out-the-organ-pipes-above-hobarts-scree.jpg":
+    "50% 95%",
+  "/images/guides/rotterdam-pass-under-the-skyline-of-cranes.jpg": "50% 50%",
+  "/images/guides/sydney-follow-wendys-garden-down-towards-lavender-bay.jpg":
+    "50% 50%",
+  "/images/guides/zurich-trade-a-zurich-swimming-deck-for-a-winter-sauna.jpg":
+    "50% 50%",
+  "/images/guides/cologne-float-in-thermal-water-by-the-rhine.jpg": "50% 50%",
+  "/images/guides/tallinn-take-a-virtual-flight-inside-a-tallinn-foundry.jpg":
+    "50% 50%",
+  "/images/guides/sarajevo-ride-above-sarajevo-to-the-edge-of-the-trebevic-woods.jpg":
+    "50% 50%",
+  "/images/guides/philadelphia-find-a-door-hinge-that-changes-how-you-see-a-painting.jpg":
+    "50% 50%",
+  "/images/guides/doha-look-down-into-dohas-heritage-library.jpg": "50% 50%",
+  "/images/guides/bengaluru-walk-from-old-granite-towards-lalbaghs-glasshouse.jpg":
+    "50% 50%",
+  "/images/guides/nashville-taste-the-pepper-oil-on-the-bread-under-nashville-hot-chicken.jpg":
+    "50% 50%",
+  "/images/guides/miami-learn-a-salsa-step-in-little-havana-before-the-band-starts.jpg":
+    "50% 50%",
+  "/images/guides/marrakech-trace-a-silhouette-from-sketch-to-dress.jpg":
+    "50% 50%",
+  "/images/guides/glasgow-try-the-banking-on-a-first-glasgow-track-session.jpg":
+    "50% 50%",
+  "/images/guides/bogota-book-a-morning-walk-above-bogotas-chapinero.jpg":
+    "50% 50%",
+  "/images/guides/tokyo-hear-an-afternoon-jazz-set-in-shinjuku.jpg": "50% 50%",
+  "/images/guides/cape-town-watch-rondevlei-from-a-reed-lined-hide.jpg":
+    "50% 50%",
+  "/images/guides/palermo-change-floors-to-read-palermos-triumph-of-death.jpg":
+    "50% 50%",
+  "/images/guides/bogota-follow-a-gold-object-from-wax-model-to-offering.jpg":
+    "50% 50%",
+  "/images/guides/auckland-read-aotearoa-art-with-a-gallery-guide.jpg":
+    "50% 50%",
+  "/images/guides/wellington-trace-a-changing-portrait-of-aotearoa-at-te-papa.jpg":
+    "50% 50%",
+  "/images/guides/yerevan-compare-the-influence-of-oak-in-armenian-brandy.jpg":
+    "50% 50%",
+  "/images/guides/amsterdam-watch-an-etching-emerge-from-the-press-in-rembrandts-house.jpg":
+    "50% 50%",
+  "/images/guides/sao-paulo-listen-for-the-many-voices-of-portuguese-at-estacao-da-luz.jpg":
+    "50% 50%",
+  "/images/guides/mexico-city-watch-couples-hold-a-pause-in-a-mexico-city-danzon.jpg":
+    "50% 50%",
+  "/images/guides/melbourne-listen-for-a-single-instrument-in-a-melbourne-timber-hall.jpg":
+    "50% 50%",
+  "/images/guides/osaka-see-osakas-sky-rebuilt-above-nakanoshima.jpg":
+    "50% 50%",
+  "/images/guides/zurich-follow-a-ramp-from-enamel-panels-to-the-roof.jpg":
+    "50% 50%",
+  "/images/guides/lausanne-trace-a-material-through-a-swiss-design-display.jpg":
+    "50% 50%",
+  "/images/guides/stockholm-watch-hot-glass-take-shape-at-skansen.jpg":
+    "50% 50%",
+  "/images/guides/toronto-read-a-toronto-shoe-display-from-the-sole-up.jpg":
+    "50% 50%",
+  "/images/guides/philadelphia-trace-a-philadelphia-mosaic-from-alley-to-garden.jpg":
+    "50% 50%",
+  "/images/guides/gothenburg-hear-an-opera-by-the-water.jpg": "50% 50%",
+  "/images/guides/bucharest-read-a-regional-house-through-the-shade-of-its-porch.jpg":
+    "50% 50%",
+  "/images/guides/dubai-cross-dubai-creek-on-a-shared-wooden-abra.jpg":
+    "50% 50%",
+  "/images/guides/sapporo-compare-a-historic-sapporo-recipe-with-a-modern-pour.jpg":
+    "50% 50%",
+  "/images/guides/vancouver-cross-false-creek-on-a-small-passenger-ferry.jpg":
+    "50% 50%",
+  "/images/guides/taipei-watch-the-river-meet-a-reed-bed-at-guandu.jpg":
+    "50% 50%",
+  "/images/guides/wellington-follow-the-cool-gullies-of-wellington-botanic-garden.jpg":
+    "50% 50%",
+  "/images/guides/edinburgh-follow-edinburghs-rock-garden-to-the-water.jpg":
+    "50% 50%",
+  "/images/guides/munich-walk-from-alpine-beds-to-the-munich-glasshouses.jpg":
+    "50% 50%",
+  "/images/guides/dubai-look-for-feeding-waders-from-dubais-flamingo-hide.jpg":
+    "50% 50%",
+  "/images/guides/portland-pause-over-tea-in-a-portland-chinese-courtyard.jpg":
+    "50% 50%",
+  "/images/guides/berlin-spend-lunch-in-the-berlin-philharmonie-foyer.jpg":
+    "50% 50%",
+  "/images/guides/dresden-walk-through-the-dresden-opera-foyers-on-a-guided-visit.jpg":
+    "50% 50%",
+  "/images/guides/dresden-read-dresdens-glass-factory-after-the-last-car.jpg":
+    "50% 50%",
+  "/images/guides/gothenburg-climb-through-the-levels-of-an-indoor-rainforest.jpg":
+    "50% 50%",
+  "/images/guides/vilnius-read-the-staircase-as-part-of-a-vilnius-exhibition.jpg":
+    "50% 50%",
+  "/images/guides/baltimore-look-for-the-change-from-brick-to-mosaic-at-baltimores-visionary-museum.jpg":
+    "50% 50%",
+  "/images/guides/baltimore-step-between-the-decks-of-uss-constellation.jpg":
+    "50% 50%",
+  "/images/guides/baltimore-see-baltimores-inner-harbour-from-a-water-taxi.jpg":
+    "50% 50%",
+  "/images/guides/guadalajara-hear-the-jalisco-orchestra-from-the-horseshoe-of-the-degollado.jpg":
+    "50% 50%",
+  "/images/guides/recife-follow-a-dutch-view-of-pernambuco-back-to-recife.jpg":
+    "50% 50%",
+  "/images/guides/belo-horizonte-follow-the-curve-of-a-former-dance-hall-on-pampulha.jpg":
+    "50% 50%",
+  "/images/guides/dubai-ride-a-short-section-of-the-al-qudra-cycle-track.jpg":
+    "50% 50%",
+  "/images/guides/mumbai-hear-live-music-behind-a-restored-mumbai-proscenium.jpg":
+    "50% 50%",
+  "/images/guides/yokohama-design-a-cup-and-choose-the-soup-inside-it.jpg":
+    "50% 50%",
+  "/images/guides/sapporo-walk-around-noguchis-glass-pyramid.jpg": "50% 50%",
+  "/images/guides/tainan-hear-drums-inside-a-former-tainan-sugar-mill.jpg":
+    "50% 50%",
+  "/images/guides/jakarta-follow-a-contemporary-exhibition-at-jakartas-macan.jpg":
+    "50% 50%",
+
   "/images/guides/cairo-find-the-two-children-behind-ramesses-ii.jpg":
     "22% 50%",
   "/images/guides/miami-cycle-from-the-canal-to-the-shark-valley-tower.jpg":
@@ -170,7 +328,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/barcelona-disfrutar.jpg": "48% 55%",
   "/images/guides/medellin-arvi-cable.jpg": "48% 65%",
   "/images/guides/lisbon-gulbenkian-garden.jpg": "42% 55%",
-  "/images/guides/buenos-aires-fileteado-introduction.jpg": "48% 0%",
+  "/images/guides/buenos-aires-fileteado-introduction.jpg": "48% 18%",
   "/images/guides/budapest-zugliget-chairlift.jpg": "46% 50%",
   "/images/guides/oslo-hovedoya-ferry-walk.jpg": "53% 55%",
   "/images/guides/krakow-hejnal-listening.jpg": "63% 22%",
@@ -189,7 +347,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/melbourne-qvm-counter.jpg": "50% 65%",
   "/images/guides/london-parliament-hill-pool.jpg": "25% 46%",
   "/images/guides/charleston-sweetgrass.png": "60% 5%",
-  "/images/guides/barbados-road-tennis.jpg": "47% 65%",
+  "/images/guides/barbados-road-tennis.jpg": "64% 65%",
   "/images/guides/heeia-fishpond-workday.jpg": "8% 30%",
   "/images/guides/rome-pasta-faini.jpg": "43% 55%",
   "/images/guides/istria-truffle-handler.jpg": "52% 39%",
