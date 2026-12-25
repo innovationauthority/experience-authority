@@ -328,7 +328,7 @@ export default async function Place({ params }: Props) {
                       </Link>
                     </div>
                     <div className="country-city-credit">
-                      <ImageCredit media={media} />
+                      <ImageCredit preview media={media} />
                     </div>
                   </div>
                   <div>

@@ -190,7 +190,7 @@ export default async function Today({ searchParams }: Props) {
                         sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw"
                       />
                     </Link>
-                    <ImageCredit media={archiveMedia} />
+                    <ImageCredit preview media={archiveMedia} />
                   </div>
                   <Link className="archive-card-copy" href={href}>
                     <time dateTime={edition.date}>

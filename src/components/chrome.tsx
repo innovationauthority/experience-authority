@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ArrowUpRight, Bookmark, Menu, X } from "lucide-react";
+import { PagePhotoCredits } from "./page-photo-credits";
 import { Horizon } from "./horizon";
 import { HomeDiscovery } from "./home-discovery";
 import { usePassport } from "./passport-provider";
@@ -193,6 +194,7 @@ export function Footer({
           </Link>
         </nav>
       </div>
+      <PagePhotoCredits key={usePathname()} />
       <div className="footer-bottom">
         <span>
           © {new Date().getFullYear()} Innovation Authority Ltd. All rights

@@ -63,7 +63,7 @@ export function CityEditPicker({ edits }: { edits: CityEditView[] }) {
                   sizes="(max-width: 700px) 100vw, 33vw"
                 />
               </Link>
-              <ImageCredit media={stop.photo} />
+              <ImageCredit preview media={stop.photo} />
             </div>
             <div className="chapter-preview-copy">
               <p className="eyebrow">{stop.role}</p>

@@ -48,7 +48,7 @@ export function CityChapterSection({
                       sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 38vw"
                     />
                   </Link>
-                  <ImageCredit media={media} />
+                  <ImageCredit preview media={media} />
                 </div>
               )}
               <span className="chapter-number" aria-hidden="true">

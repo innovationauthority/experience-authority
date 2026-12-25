@@ -151,7 +151,7 @@ export function SharedPlan() {
                   {item.place}, {item.country}
                 </p>
               )}
-              {item?.photo && <ImageCredit media={item.photo} />}
+              {item?.photo && <ImageCredit preview media={item.photo} />}
             </div>
           </li>
         ))}

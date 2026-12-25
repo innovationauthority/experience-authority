@@ -9,14 +9,17 @@ import { GuideArt, Photo, ImageCredit as Credit } from "./editorial-ui";
 export { GuideArt, Photo, EmptyState, StatusBadge } from "./editorial-ui";
 
 export function ImageCredit({
+  preview = false,
   media,
   className,
 }: {
+  preview?: boolean;
   media: Pick<GuideMedia, "sourceUrl" | "photographer">;
   className?: string;
 }) {
   return (
     <Credit
+      preview={preview}
       media={{ sourceUrl: media.sourceUrl, credit: imageCreditText(media) }}
       className={className}
     />
@@ -64,7 +67,7 @@ export function PathwayCard({
         {showNumber && (
           <span>Pathway {String(index + 1).padStart(2, "0")}</span>
         )}
-        {media && <ImageCredit media={media} />}
+        {media && <ImageCredit preview media={media} />}
       </div>
       <div className="collection-card-copy">
         <h3>

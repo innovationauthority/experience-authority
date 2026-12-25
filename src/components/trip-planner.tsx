@@ -397,7 +397,7 @@ export function TripPlanner({
                             sizes="(max-width: 700px) 100vw, (max-width: 1000px) 42vw, 33vw"
                           />
                         </Link>
-                        <ImageCredit media={item.photo} />
+                        <ImageCredit preview media={item.photo} />
                       </div>
                     )}
                     <div className="trip-choice-body">
@@ -488,7 +488,7 @@ export function TripPlanner({
                     sizes="(max-width: 700px) 100vw, 220px"
                   />
                 </Link>
-                <ImageCredit media={suggested.photo} />
+                <ImageCredit preview media={suggested.photo} />
               </div>
             )}
             <div>
@@ -671,7 +671,7 @@ export function TripPlanner({
                               sizes="(max-width: 700px) 100vw, 33vw"
                             />
                           </Link>
-                          <ImageCredit media={item.photo} />
+                          <ImageCredit preview media={item.photo} />
                         </div>
                       )}
                       <p className="eyebrow">
@@ -812,7 +812,7 @@ export function TripPlanner({
                         sizes="(max-width:700px) 100vw, 33vw"
                       />
                     </Link>
-                    <ImageCredit media={item.photo} />
+                    <ImageCredit preview media={item.photo} />
                   </div>
                 )}
                 <div>

@@ -59,7 +59,7 @@ export default function Fields() {
                       sizes="(max-width: 600px) 100vw, 33vw"
                     />
                   </Link>
-                  <ImageCredit media={media} />
+                  <ImageCredit preview media={media} />
                 </div>
               )}
               <h2>

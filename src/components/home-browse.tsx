@@ -97,7 +97,7 @@ function Pick({
             </ViewTransition>
           )}
         </Link>
-        {item.media && <ImageCredit media={item.media} />}
+        {item.media && <ImageCredit preview media={item.media} />}
       </figure>
       <div className="front-caption">
         <div className="front-meta-row">

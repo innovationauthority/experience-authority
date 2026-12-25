@@ -521,7 +521,7 @@ body:has(.front-header) {
 body:has(.front-header) .site-footer {
   padding-inline: 0;
 }
-body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
+body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom, .page-photo-credits) {
   width: min(91%, 1440px);
   max-width: 1440px;
   margin-inline: auto;
@@ -617,7 +617,7 @@ body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
 }
 @media (max-width: 740px) {
   .front-width,
-  body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom) {
+  body:has(.front-header) .site-footer :is(.footer-main, .footer-bottom, .page-photo-credits) {
     width: min(calc(100% - 40px), 560px);
   }
   .front-results-head {

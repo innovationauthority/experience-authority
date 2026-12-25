@@ -206,7 +206,7 @@ export default async function PlanPage({
                         sizes="(max-width: 700px) 45vw, 25vw"
                       />
                     </Link>
-                    <ImageCredit media={media} />
+                    <ImageCredit preview media={media} />
                   </div>
                   <div className="journey-place-copy">
                     <p className="eyebrow">{item.country}</p>

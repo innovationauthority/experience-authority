@@ -16,6 +16,7 @@ try {
     });
     let count = 0;
     for (const [path, selector, ratio = 1.5] of [
+      ["/", ".front-cover .front-photo", width === 768 ? 1.25 : 1.5],
       ["/", ".front-picks .front-card .front-photo", width <= 740 ? 1 : 1.5],
       ["/", ".front-city-grid .front-photo", width <= 740 ? 1 : 1.5],
       ["/explore", ".experience-card .card-image"],
@@ -66,6 +67,14 @@ try {
       const frames = page.locator(selector + ":visible");
       await frames.first().waitFor();
       await page.evaluate(() => document.fonts.ready);
+      const previews = page.locator("main template[data-photo-source]");
+      if (await previews.count()) {
+        const credits = page.locator(".page-photo-credits");
+        await credits.locator("summary").waitFor();
+        if (!(await credits.evaluate((el) => el.open)))
+          await credits.locator("summary").click();
+        await credits.locator("li a").first().waitFor();
+      }
       const issues = await frames.evaluateAll(async (nodes, expected) => {
         const errors = [];
         for (const frame of nodes) {
@@ -85,9 +94,24 @@ try {
             getComputedStyle(image).objectFit !== "cover"
           )
             errors.push(label + " crop");
-          const credit = (
-            frame.closest("article, figure") || frame
-          ).querySelector("a.image-source-badge");
+          const box = frame.closest("article, figure") || frame;
+          const marker = box.querySelector("template[data-photo-source]");
+          const detail = frame.matches(
+            ".prototype-detail-photo,.journal-article-image,.daily-photo,.partner-cover > div,.destination-opening-photo,.collection-detail-cover",
+          );
+          const badge = box.querySelector("a.image-source-badge");
+          if (detail && !badge) errors.push(label + " missing in-image credit");
+          if (!detail && badge && !badge.href.includes("53443110493"))
+            errors.push(label + " unexpected preview badge");
+          const credit =
+            badge ||
+            Array.from(
+              document.querySelectorAll(".page-photo-credits li a"),
+            ).find(
+              (a) =>
+                a.getAttribute("href") === marker?.dataset.photoSource &&
+                a.innerText.includes(marker.dataset.photoAuthor),
+            );
           if (
             !credit ||
             credit.target !== "_blank" ||

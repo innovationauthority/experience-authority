@@ -107,7 +107,7 @@ export function HomeHero({
             />
           </ViewTransition>
         </Link>
-        <ImageCredit media={media} />
+        <ImageCredit preview media={media} />
       </figure>
     </section>
   );

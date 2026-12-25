@@ -73,7 +73,7 @@ export function ExperienceCardView({
             </span>
           )}
         </Link>
-        {media && <ImageCredit media={media} />}
+        {media && <ImageCredit preview media={media} />}
         {item.demo && <span className="image-demo">Illustrative · demo</span>}
         <ExperienceActions item={item} compact />
       </div>

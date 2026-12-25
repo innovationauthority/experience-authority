@@ -229,7 +229,7 @@ export default async function Home() {
                 sizes="(max-width:740px) 100vw, 54vw"
               />
             </Link>
-            <ImageCredit media={dayPhoto} />
+            <ImageCredit preview media={dayPhoto} />
           </figure>
           <div className="front-day-copy">
             <div className="front-kicker">
@@ -289,7 +289,7 @@ export default async function Home() {
                         sizes="(max-width:980px) 45vw, 23vw"
                       />
                     </Link>
-                    <ImageCredit media={media} />
+                    <ImageCredit preview media={media} />
                   </figure>
                   <div className="front-city-copy">
                     <h3>
@@ -322,7 +322,7 @@ export default async function Home() {
                 sizes="(max-width:740px) 94vw, 24vw"
               />
             </Link>
-            <ImageCredit media={discoveryMedia} />
+            <ImageCredit preview media={discoveryMedia} />
           </figure>
           <div>
             <div className="front-kicker">
@@ -383,7 +383,7 @@ export default async function Home() {
                         sizes="(max-width:740px) 40vw, 31vw"
                       />
                     </Link>
-                    <ImageCredit media={media} />
+                    <ImageCredit preview media={media} />
                   </figure>
                   <div className="front-caption">
                     <h3>

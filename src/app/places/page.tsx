@@ -106,7 +106,7 @@ export default function Places() {
                       </Link>
                     </div>
                     <div className="country-city-credit">
-                      <ImageCredit media={media} />
+                      <ImageCredit preview media={media} />
                     </div>
                     <h3>
                       <Link href={chapterHref(chapter).split("#")[0]}>
@@ -141,7 +141,7 @@ export default function Places() {
                       sizes="(max-width: 500px) 100vw, (max-width: 1000px) 50vw, 33vw"
                     />
                   </Link>
-                  <ImageCredit media={media} />
+                  <ImageCredit preview media={media} />
                 </div>
               )}
               <h2>

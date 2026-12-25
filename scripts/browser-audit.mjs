@@ -405,9 +405,24 @@ try {
     await expect(page.locator(".experience-card").first()).toBeVisible();
     await page.goto(base + "/explore", { waitUntil: "networkidle" });
     const firstCard = page.locator(".experience-card").first();
+    const preview = firstCard.locator("template[data-photo-source]");
     const firstCredit = firstCard.locator(".image-source-badge");
-    assert.match(await firstCredit.getAttribute("href"), /^https:\/\//);
-    assert.equal(await firstCredit.getAttribute("target"), "_blank");
+    if (await preview.count()) {
+      await expect(firstCredit).toHaveCount(0);
+      await page.locator(".page-photo-credits summary").click();
+      const source = await preview.getAttribute("data-photo-source");
+      assert.match(source, /^https:\/\//);
+      await expect(
+        page
+          .locator(".page-photo-credits li a")
+          .filter({ hasText: await preview.getAttribute("data-photo-author") })
+          .first(),
+      ).toBeVisible();
+      await page.locator(".page-photo-credits summary").click();
+    } else {
+      assert.match(await firstCredit.getAttribute("href"), /^https:\/\//);
+      assert.equal(await firstCredit.getAttribute("target"), "_blank");
+    }
     await page.goto(base + "/experiences/taste-what-time-does-to-port", {
       waitUntil: "networkidle",
     });

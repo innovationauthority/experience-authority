@@ -68,7 +68,7 @@ export default function JournalPage() {
                       }
                     />
                   </Link>
-                  <ImageCredit media={article.media} />
+                  <ImageCredit preview media={article.media} />
                   <span className="journal-card-number">
                     {String(index + 1).padStart(2, "0")}
                   </span>
