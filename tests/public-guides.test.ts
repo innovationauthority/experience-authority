@@ -42,8 +42,8 @@ test("Arcachon stays a bay-wide chapter regardless of guide order or a more spec
   }
 });
 
-test("guide set contains 1228 distinct, sourced public experiences, not Selected or demo records", () => {
-  assert.equal(publicGuides.length, 1228);
+test("guide set contains 1428 distinct, sourced public experiences, not Selected or demo records", () => {
+  assert.equal(publicGuides.length, 1428);
   assert.equal(
     new Set(publicGuides.map((p) => p.id)).size,
     publicGuides.length,
@@ -286,7 +286,7 @@ test("New York connects a recognisable food with living production and a difficu
       guide.countrySlug === "united-states" &&
       guide.regionSlug === "new-york-city",
   );
-  assert.equal(newYork.length, 12);
+  assert.equal(newYork.length, 14);
   assert.deepEqual([...new Set(newYork.map((guide) => guide.field))].sort(), [
     "gather",
     "learn",
@@ -317,7 +317,7 @@ test("Rome moves from a familiar food to ancient infrastructure and an unexpecte
   const rome = publicGuides.filter(
     (guide) => guide.countrySlug === "italy" && guide.regionSlug === "rome",
   );
-  assert.equal(rome.length, 5);
+  assert.equal(rome.length, 7);
   assert.deepEqual([...new Set(rome.map((guide) => guide.field))].sort(), [
     "learn",
     "move",
@@ -341,7 +341,7 @@ test("London connects a recognisable market with production work and hidden infr
     (guide) =>
       guide.countrySlug === "united-kingdom" && guide.regionSlug === "london",
   );
-  assert.equal(london.length, 23);
+  assert.equal(london.length, 26);
   assert.deepEqual([...new Set(london.map((guide) => guide.field))].sort(), [
     "gather",
     "learn",
@@ -372,7 +372,7 @@ test("Paris offers a recognisable entry, a living craft and hidden city work", (
   const paris = publicGuides.filter(
     (guide) => guide.countrySlug === "france" && guide.regionSlug === "paris",
   );
-  assert.equal(paris.length, 16);
+  assert.equal(paris.length, 19);
   assert.deepEqual([...new Set(paris.map((guide) => guide.field))].sort(), [
     "gather",
     "learn",
@@ -411,14 +411,15 @@ test("public guide headlines avoid sensational, extreme and objectifying travel 
   assert.equal(kuopio.title, "Make an evening of the smoke sauna");
   assert.match(kuopio.responsibility, /swimming are optional/);
 });
-test("Kraków offers four distinct, connected reasons to stay with an honest event boundary", () => {
+test("Kraków offers five distinct, connected reasons to stay with an honest event boundary", () => {
   const krakow = publicGuides.filter(
     (guide) => guide.countrySlug === "poland" && guide.regionSlug === "krakow",
   );
-  assert.equal(krakow.length, 4);
+  assert.equal(krakow.length, 5);
   assert.deepEqual([...new Set(krakow.map((guide) => guide.field))].sort(), [
     "gather",
     "make",
+    "nature",
     "taste",
     "witness",
   ]);
@@ -438,6 +439,7 @@ test("new regions are derived from real coverage and recommendations favour a re
       "beppu",
       "echizen",
       "fukuoka",
+      "hakone",
       "hiroshima",
       "hokkaido",
       "ikeda",
@@ -455,6 +457,7 @@ test("new regions are derived from real coverage and recommendations favour a re
       "nagoya",
       "naoshima",
       "nara",
+      "nishinomiya",
       "osaka",
       "otake",
       "sapporo",

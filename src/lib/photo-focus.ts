@@ -1,5 +1,387 @@
 /** Percentage anchors keep the subject inside both a tall guide and a wide card. */
 export const photoFocus: Readonly<Record<string, string>> = {
+  "/images/guides/san-francisco-watch-the-wheels-pulling-san-franciscos-cable-cars.jpg":
+    "50% 50%",
+  "/images/guides/hanoi-finish-hanois-turmeric-fish-with-dill-at-the-table.jpg":
+    "50% 50%",
+  "/images/guides/fukuoka-climb-a-hillside-built-into-a-fukuoka-office-block.jpg":
+    "50% 50%",
+  "/images/guides/antwerp-watch-loose-letters-become-a-printed-page.jpg":
+    "50% 50%",
+  "/images/guides/yogyakarta-follow-the-ramayana-through-dance-at-prambanan.jpg":
+    "50% 50%",
+  "/images/guides/sydney-step-below-the-street-into-sydneys-former-reservoir.jpg":
+    "50% 50%",
+  "/images/guides/lima-walk-between-the-pots-in-limas-open-storerooms.jpg":
+    "50% 50%",
+  "/images/guides/falkirk-go-up-a-canal-without-climbing-a-staircase-of-locks.jpg":
+    "50% 50%",
+  "/images/guides/waterford-watch-the-first-cut-change-a-waterford-crystal-blank.jpg":
+    "50% 50%",
+  "/images/guides/milwaukee-watch-milwaukees-museum-fold-its-wings.jpg":
+    "50% 50%",
+  "/images/guides/amsterdam-hear-the-story-of-tuschinski-before-the-screen-lights-up.jpg":
+    "50% 50%",
+  "/images/guides/oslo-compare-the-seafood-counter-with-a-bowl-of-soup.jpg":
+    "50% 50%",
+  "/images/guides/siem-reap-look-for-a-carved-lotus-in-the-bed-of-a-forest-river.jpg":
+    "50% 50%",
+  "/images/guides/singapore-follow-a-melody-across-a-chinese-orchestra.jpg":
+    "50% 50%",
+  "/images/guides/genoa-ride-sideways-before-the-lift-goes-up.jpg": "50% 50%",
+  "/images/guides/brussels-take-the-little-boat-to-a-table-in-the-bois-de-la-cambre.jpg":
+    "50% 50%",
+  "/images/guides/lausanne-cross-a-library-floor-that-rises-like-a-hill.jpg":
+    "50% 50%",
+  "/images/guides/gaziantep-follow-a-roman-floor-uphill-from-the-euphrates.jpg":
+    "50% 50%",
+  "/images/guides/stoke-on-trent-follow-a-cup-through-a-working-pottery-in-middleport.jpg":
+    "50% 50%",
+  "/images/guides/cleveland-find-the-family-bratwurst-counter-under-clevelands-market-vault.jpg":
+    "50% 50%",
+  "/images/guides/prizren-climb-from-shadervan-square-to-the-walls-above-prizren.jpg":
+    "50% 50%",
+  "/images/guides/oslo-go-behind-the-public-foyer-of-oslos-opera-house.jpg":
+    "50% 50%",
+  "/images/guides/jakarta-trace-indonesias-islands-from-a-cable-car.jpg":
+    "50% 50%",
+  "/images/guides/hannover-walk-the-symmetry-of-hanovers-great-garden.jpg":
+    "50% 50%",
+  "/images/guides/abu-dhabi-find-the-older-fort-inside-abu-dhabis-palace-walls.jpg":
+    "50% 50%",
+  "/images/guides/yerevan-go-up-inside-yerevans-cascade-and-walk-down-outside.jpg":
+    "50% 50%",
+  "/images/guides/aarhus-watch-a-cooper-make-a-curve-from-straight-staves.jpg":
+    "50% 50%",
+  "/images/guides/cork-have-lunch-above-corks-english-market.jpg": "50% 50%",
+  "/images/guides/salford-find-the-canal-steps-where-worsley-passengers-boarded.jpg":
+    "50% 50%",
+  "/images/guides/san-francisco-listen-for-the-handover-between-two-soloists-at-sfjazz.jpg":
+    "50% 50%",
+  "/images/guides/budapest-listen-for-the-rack-on-budapests-climb-into-the-buda-hills.jpg":
+    "50% 50%",
+  "/images/guides/zurich-climb-through-the-steel-frame-of-zurichs-vertical-garden.jpg":
+    "50% 50%",
+  "/images/guides/bengaluru-work-out-how-a-zipper-moves-in-bengalurus-engine-hall.jpg":
+    "50% 50%",
+  "/images/guides/siem-reap-compare-two-hand-gestures-in-siem-reaps-buddhist-sculpture-galleries.jpg":
+    "50% 50%",
+  "/images/guides/zaandam-see-a-wooden-shoe-copied-from-a-turning-model.jpg":
+    "50% 50%",
+  "/images/guides/ghent-break-through-the-shell-of-a-fresh-ghent-cuberdon.jpg":
+    "50% 50%",
+  "/images/guides/kanazawa-look-for-the-ropes-holding-kanazawas-pines-above-the-snow.jpg":
+    "50% 50%",
+  "/images/guides/auckland-hear-a-hall-change-colour-with-one-organ-stop.jpg":
+    "50% 50%",
+  "/images/guides/hamburg-walk-under-the-elbe-between-the-old-lift-shafts.jpg":
+    "50% 50%",
+  "/images/guides/london-look-for-the-theatre-inside-the-barbicans-glass-garden.jpg":
+    "50% 50%",
+  "/images/guides/abu-dhabi-follow-the-shifting-patches-of-daylight-under-the-louvre-abu-dhabi-dome.jpg":
+    "50% 50%",
+  "/images/guides/cognac-look-for-a-royal-residence-inside-cognacs-cellars.jpg":
+    "50% 50%",
+  "/images/guides/naples-find-a-present-day-neapolitan-in-a-traditional-crib-scene.jpg":
+    "50% 50%",
+  "/images/guides/new-orleans-try-chicory-coffee-alongside-a-hot-beignet.jpg":
+    "50% 50%",
+  "/images/guides/krakow-walk-the-spiral-of-krakows-hand-built-mound.jpg":
+    "50% 50%",
+  "/images/guides/budapest-hear-a-short-performance-inside-budapests-opera-house.jpg":
+    "50% 50%",
+  "/images/guides/bergen-follow-bergens-rooftops-into-the-woods-on-flibanen.jpg":
+    "50% 50%",
+  "/images/guides/seoul-take-a-quiet-pine-walk-between-royal-burial-mounds.jpg":
+    "50% 50%",
+  "/images/guides/meissen-find-the-palace-rooms-that-became-a-porcelain-factory-in-meissen.jpg":
+    "50% 50%",
+  "/images/guides/ho-chi-minh-city-follow-coloured-light-around-a-saigon-museum-courtyard.jpg":
+    "50% 50%",
+  "/images/guides/ironbridge-read-a-working-street-through-the-shop-windows-of-blists-hill.jpg":
+    "50% 50%",
+  "/images/guides/amsterdam-take-the-first-sip-of-genever-without-lifting-the-glass.jpg":
+    "50% 50%",
+  "/images/guides/palermo-walk-around-the-tree-that-grew-its-own-columns.jpg":
+    "50% 50%",
+  "/images/guides/osaka-watch-three-puppeteers-share-a-single-gesture.jpg":
+    "50% 50%",
+  "/images/guides/los-angeles-ride-a-city-block-up-bunker-hill.jpg": "50% 50%",
+  "/images/guides/shanghai-let-a-rockery-interrupt-the-city-in-shanghais-yu-garden.jpg":
+    "50% 50%",
+  "/images/guides/porto-follow-the-current-from-massarelos-power-station-to-a-porto-tram.jpg":
+    "50% 50%",
+  "/images/guides/istanbul-find-two-different-ways-of-turning-medusa-into-a-column-base.jpg":
+    "50% 50%",
+  "/images/guides/ghent-follow-a-stolen-idea-through-ghents-spinning-machinery.jpg":
+    "50% 50%",
+  "/images/guides/madrid-listen-for-the-crackle-of-madrids-roast-suckling-pig.jpg":
+    "50% 50%",
+  "/images/guides/potsdam-follow-the-indoor-waterfall-through-potsdams-tropical-hall.jpg":
+    "50% 50%",
+  "/images/guides/wellington-hear-a-wellington-orchestra-from-a-seat-beside-the-stage.jpg":
+    "50% 50%",
+  "/images/guides/brighton-take-the-little-electric-railway-along-brighton-beach.jpg":
+    "50% 50%",
+  "/images/guides/rome-let-the-orange-trees-frame-the-last-steps-to-an-aventine-view.jpg":
+    "50% 50%",
+  "/images/guides/vienna-look-up-through-otto-wagners-former-banking-hall.jpg":
+    "50% 50%",
+  "/images/guides/paris-follow-monets-horizon-around-two-oval-rooms.jpg":
+    "50% 50%",
+  "/images/guides/kyoto-weave-a-small-strip-of-nishijin-cloth.jpg": "50% 50%",
+  "/images/guides/lisbon-taste-a-belem-tart-while-its-pastry-still-flakes.jpg":
+    "50% 50%",
+  "/images/guides/philadelphia-walk-forbidden-drive-to-philadelphias-covered-bridge.jpg":
+    "50% 50%",
+  "/images/guides/bergen-hear-bergens-orchestra-in-a-hall-shaped-for-the-city.jpg":
+    "50% 50%",
+  "/images/guides/wuppertal-follow-the-wupper-from-a-train-hanging-over-the-river.jpg":
+    "50% 50%",
+  "/images/guides/kowloon-find-the-surviving-office-inside-kowloon-walled-city-park.jpg":
+    "50% 50%",
+  "/images/guides/doha-frame-dohas-skyline-twice-at-the-museum-of-islamic-art.jpg":
+    "50% 50%",
+  "/images/guides/salford-follow-a-tudor-kitchen-out-to-a-knot-garden-at-ordsall-hall.jpg":
+    "50% 50%",
+  "/images/guides/ottawa-follow-the-making-of-a-collectors-coin.jpg": "50% 50%",
+  "/images/guides/rome-order-an-espresso-on-the-square-of-santeustachio.jpg":
+    "50% 50%",
+  "/images/guides/hakone-see-the-steam-vents-from-above-the-hakone-valley.jpg":
+    "50% 50%",
+  "/images/guides/copenhagen-take-a-seat-around-the-orchestra.jpg": "50% 50%",
+  "/images/guides/philadelphia-compare-sleeping-spaces-aboard-philadelphias-olympia.jpg":
+    "50% 50%",
+  "/images/guides/geneva-take-a-geneva-lakeside-pause-in-the-winter-garden.jpg":
+    "50% 50%",
+  "/images/guides/melbourne-look-out-over-melbourne-from-the-exhibition-dome.jpg":
+    "50% 50%",
+  "/images/guides/oslo-compare-two-polar-ships-on-the-same-oslo-waterfront.jpg":
+    "50% 50%",
+  "/images/guides/cologne-follow-a-citrus-scent-back-to-the-original-cologne-workshop.jpg":
+    "50% 50%",
+  "/images/guides/madeira-taste-what-warmth-does-to-madeira-in-a-funchal-wine-lodge.jpg":
+    "50% 50%",
+  "/images/guides/penang-watch-the-hillside-close-around-the-train-on-penang-hill.jpg":
+    "50% 50%",
+  "/images/guides/manchester-hear-a-manchester-band-at-close-range-on-swan-street.jpg":
+    "50% 50%",
+  "/images/guides/kobe-ride-from-kobe-towards-the-ridge-on-the-rokko-cable.jpg":
+    "50% 50%",
+  "/images/guides/florence-walk-beneath-florences-hanging-wisteria-at-villa-bardini.jpg":
+    "50% 50%",
+  "/images/guides/washington-dc-look-into-the-library-of-congress-from-the-visitors-gallery.jpg":
+    "50% 50%",
+  "/images/guides/hague-find-where-the-real-sand-ends-in-a-painted-seaside-town.jpg":
+    "50% 50%",
+  "/images/guides/paris-build-a-scent-from-measured-notes-in-a-paris-perfume-museum.jpg":
+    "50% 50%",
+  "/images/guides/montreal-catch-a-warm-bagel-on-montreals-saint-viateur.jpg":
+    "50% 50%",
+  "/images/guides/cape-town-let-the-rotating-floor-reveal-cape-town-below.jpg":
+    "50% 50%",
+  "/images/guides/aarhus-catch-a-free-performance-in-aarhuss-glass-foyer.jpg":
+    "50% 50%",
+  "/images/guides/dresden-climb-the-elbe-slope-beneath-a-suspended-carriage.jpg":
+    "50% 50%",
+  "/images/guides/brighton-swim-along-the-curve-of-saltdeans-seaside-lido.jpg":
+    "50% 50%",
+  "/images/guides/brussels-ride-the-escalator-between-two-atoms.jpg": "50% 50%",
+  "/images/guides/alexandria-look-across-the-terraces-of-alexandrias-reading-room.jpg":
+    "50% 50%",
+  "/images/guides/seattle-change-one-part-of-a-track-in-seattles-sound-lab.jpg":
+    "50% 50%",
+  "/images/guides/venice-take-a-chocolate-break-in-a-painted-room-on-piazza-san-marco.jpg":
+    "50% 50%",
+  "/images/guides/dublin-read-the-tide-from-dublins-island-of-sand.jpg":
+    "50% 50%",
+  "/images/guides/utrecht-choose-a-utrecht-concert-by-the-room-it-plays-in.jpg":
+    "50% 50%",
+  "/images/guides/melbourne-look-for-the-person-who-brakes-melbournes-wooden-coaster.jpg":
+    "50% 50%",
+  "/images/guides/stockholm-pause-by-the-japanese-pond-at-stockholms-bergius-garden.jpg":
+    "50% 50%",
+  "/images/guides/bordeaux-catch-a-bordeaux-street-lifting-into-the-air.jpg":
+    "50% 50%",
+  "/images/guides/birmingham-enter-four-periods-of-birmingham-life-through-one-courtyard.jpg":
+    "50% 50%",
+  "/images/guides/muscat-trace-a-perfume-through-a-working-factory-outside-muscat.jpg":
+    "50% 50%",
+  "/images/guides/hamburg-taste-coffee-in-hamburgs-old-warehouse-district.jpg":
+    "50% 50%",
+  "/images/guides/brussels-walk-a-beech-avenue-at-the-edge-of-brussels.jpg":
+    "50% 50%",
+  "/images/guides/los-angeles-listen-beneath-the-splayed-organ-pipes-of-disney-hall.jpg":
+    "50% 50%",
+  "/images/guides/christchurch-read-christchurch-from-a-heritage-tram-window.jpg":
+    "50% 50%",
+  "/images/guides/reykjavik-spend-a-quiet-hour-by-reykjaviks-garden-pond.jpg":
+    "50% 50%",
+  "/images/guides/prato-find-the-join-between-two-generations-of-pratos-art-museum.jpg":
+    "50% 50%",
+  "/images/guides/casablanca-trace-the-join-between-wood-and-plaster.jpg":
+    "50% 50%",
+  "/images/guides/lyon-watch-a-pattern-rise-thread-by-thread-in-croix-rousse.jpg":
+    "50% 50%",
+  "/images/guides/buenos-aires-share-a-thick-slice-of-onion-pizza.jpg":
+    "50% 50%",
+  "/images/guides/london-watch-birds-on-a-working-london-water-supply.jpg":
+    "50% 50%",
+  "/images/guides/sapporo-hear-an-orchestra-in-the-middle-of-sapporos-nakajima-park.jpg":
+    "50% 50%",
+  "/images/guides/wolfsburg-watch-a-column-of-fire-turn.jpg": "50% 50%",
+  "/images/guides/warsaw-follow-the-water-around-warsaws-island-palace.jpg":
+    "50% 50%",
+  "/images/guides/prague-look-down-on-pragues-first-generation-of-cars.jpg":
+    "50% 50%",
+  "/images/guides/antwerp-climb-antwerps-docks-through-a-spiral-of-windows.jpg":
+    "50% 50%",
+  "/images/guides/washington-dc-watch-sheets-of-us-currency-pass-through-the-presses.jpg":
+    "50% 50%",
+  "/images/guides/rio-de-janeiro-take-coffee-between-the-mirrors-of-old-rio.jpg":
+    "50% 50%",
+  "/images/guides/amsterdam-feel-amsterdams-weather-change-under-glass.jpg":
+    "50% 50%",
+  "/images/guides/las-pinas-hear-bamboo-pipes-fill-a-church.jpg": "50% 50%",
+  "/images/guides/lima-walk-through-a-tunnel-of-water-after-dark.jpg":
+    "50% 50%",
+  "/images/guides/bristol-break-a-bristol-morning-with-a-swim-behind-cliftons-terraces.jpg":
+    "50% 50%",
+  "/images/guides/milan-trace-a-milan-villas-route-from-the-pool-to-the-living-rooms.jpg":
+    "50% 50%",
+  "/images/guides/marrakech-find-a-students-view-of-the-courtyard.jpg":
+    "50% 50%",
+  "/images/guides/singapore-shape-clay-beside-a-dragon-kiln.jpg": "50% 50%",
+  "/images/guides/brussels-taste-a-brussels-gueuze-at-a-long-cafe-table.jpg":
+    "50% 50%",
+  "/images/guides/madeira-see-how-a-steep-madeira-garden-draws-a-pattern.jpg":
+    "50% 50%",
+  "/images/guides/nashville-trade-a-concert-seat-for-a-church-pew.jpg":
+    "50% 50%",
+  "/images/guides/melbourne-follow-a-melbourne-game-from-the-boundary-to-the-stands.jpg":
+    "50% 50%",
+  "/images/guides/dessau-walk-from-a-designed-garden-into-dessaus-floodplain-woods.jpg":
+    "50% 50%",
+  "/images/guides/hong-kong-island-ride-hong-kongs-moving-street-in-the-right-direction.jpg":
+    "50% 50%",
+  "/images/guides/salford-find-the-crowd-heading-to-the-match.jpg": "50% 50%",
+  "/images/guides/yokohama-press-a-sheet-of-ramen-dough.jpg": "50% 50%",
+  "/images/guides/salvador-compare-two-black-eyed-pea-preparations.jpg":
+    "50% 50%",
+  "/images/guides/vienna-walk-through-three-climates-under-one-viennese-roof.jpg":
+    "50% 50%",
+  "/images/guides/madrid-hear-a-madrid-stage-switch-between-speech-and-song.jpg":
+    "50% 50%",
+  "/images/guides/paris-follow-the-corridor-to-the-paris-clay-at-roland-garros.jpg":
+    "50% 50%",
+  "/images/guides/naples-take-in-naples-one-headland-at-a-time.jpg": "50% 50%",
+  "/images/guides/lisbon-follow-the-coal-route-through-lisbons-power-station.jpg":
+    "50% 50%",
+  "/images/guides/tunis-look-for-a-whole-sea-in-the-bardos-roman-mosaics.jpg":
+    "50% 50%",
+  "/images/guides/minneapolis-look-inside-the-spine-of-a-handmade-book.jpg":
+    "50% 50%",
+  "/images/guides/singapore-taste-the-rice-before-the-chicken-at-maxwell.jpg":
+    "50% 50%",
+  "/images/guides/belfast-walk-from-a-glass-palm-house-to-a-sunken-forest.jpg":
+    "50% 50%",
+  "/images/guides/utrecht-hear-a-utrecht-clock-play-a-tune-without-a-musician.jpg":
+    "50% 50%",
+  "/images/guides/nishinomiya-find-the-high-school-teams-at-koshien-stadium.jpg":
+    "50% 50%",
+  "/images/guides/berlin-swim-in-neukollns-vaulted-municipal-baths.jpg":
+    "50% 50%",
+  "/images/guides/seoul-cross-seoul-stations-rail-lines-on-a-former-road.jpg":
+    "50% 50%",
+  "/images/guides/buenos-aires-browse-a-buenos-aires-bookshop-from-the-theatre-boxes.jpg":
+    "50% 50%",
+  "/images/guides/sevres-follow-porcelain-through-two-working-ateliers-at-sevres.jpg":
+    "50% 50%",
+  "/images/guides/copenhagen-trace-the-curve-of-copenhagens-palm-house.jpg":
+    "50% 50%",
+  "/images/guides/new-york-city-assemble-a-lower-east-side-breakfast-one-layer-at-a-time.jpg":
+    "50% 50%",
+  "/images/guides/rio-de-janeiro-walk-the-players-route-into-rios-maracana.jpg":
+    "50% 50%",
+  "/images/guides/glasgow-follow-glasgows-neon-sign-onto-the-barrowland-dance-floor.jpg":
+    "50% 50%",
+  "/images/guides/brentwood-bay-slow-down-beside-the-pools-in-a-former-quarry-garden.jpg":
+    "50% 50%",
+  "/images/guides/dublin-take-the-backstage-route-through-dublins-abbey-theatre.jpg":
+    "50% 50%",
+  "/images/guides/sinsheim-compare-two-rival-supersonic-cabins.jpg": "50% 50%",
+  "/images/guides/oslo-find-the-plants-of-a-viking-household.jpg": "50% 50%",
+  "/images/guides/vienna-watch-vienna-rise-and-fall-through-a-ferris-wheel-window.jpg":
+    "50% 50%",
+  "/images/guides/carson-see-a-printing-press-at-work-in-carson.jpg": "50% 50%",
+  "/images/guides/yokohama-meet-lucy-the-pipe-organ-on-yokohamas-waterfront.jpg":
+    "50% 50%",
+  "/images/guides/bordeaux-wait-for-bordeauxs-square-to-disappear-into-mist.jpg":
+    "50% 50%",
+  "/images/guides/palermo-listen-for-an-echo-inside-palermos-opera-house.jpg":
+    "50% 50%",
+  "/images/guides/gateshead-walk-the-curve-of-gatesheads-tilting-footbridge.jpg":
+    "50% 50%",
+  "/images/guides/aarhus-follow-a-trail-between-climates.jpg": "50% 50%",
+  "/images/guides/dortmund-face-dortmunds-standing-terrace-in-an-empty-stadium.jpg":
+    "50% 50%",
+  "/images/guides/los-angeles-choose-how-deeply-to-dip-a-los-angeles-sandwich.jpg":
+    "50% 50%",
+  "/images/guides/taipei-find-the-old-public-baths-beneath-beitous-tatami-rooms.jpg":
+    "50% 50%",
+  "/images/guides/tokyo-wait-for-a-stone-arch-to-turn-into-a-circle.jpg":
+    "50% 50%",
+  "/images/guides/tin-shui-wai-take-a-seat-in-a-bird-hide-on-hong-kongs-wetland-edge.jpg":
+    "50% 50%",
+  "/images/guides/sheffield-follow-a-sheffield-blade-from-one-little-workshop-to-the-next.jpg":
+    "50% 50%",
+  "/images/guides/dresden-hear-the-organ-settle-into-dresdens-rebuilt-dome.jpg":
+    "50% 50%",
+  "/images/guides/bologna-pause-by-bolognas-old-municipal-greenhouses.jpg":
+    "50% 50%",
+  "/images/guides/houston-find-the-scars-of-re-entry-on-an-apollo-cabin.jpg":
+    "50% 50%",
+  "/images/guides/london-read-the-slope-of-lords-from-the-stands.jpg":
+    "50% 50%",
+  "/images/guides/berlin-compare-the-spines-and-ribs-in-berlins-cactus-house.jpg":
+    "50% 50%",
+  "/images/guides/san-francisco-watch-a-san-francisco-sourdough-loaf-take-shape.jpg":
+    "50% 50%",
+  "/images/guides/kyoto-take-a-kyoto-reading-break-in-a-former-school.jpg":
+    "50% 50%",
+  "/images/guides/newcastle-follow-the-coal-wagons-under-newcastle.jpg":
+    "50% 50%",
+  "/images/guides/san-diego-walk-between-working-studios-in-san-diegos-spanish-village.jpg":
+    "50% 50%",
+  "/images/guides/belfast-step-aboard-the-ship-that-met-titanic-offshore.jpg":
+    "50% 50%",
+  "/images/guides/seattle-watch-a-seattle-evening-shift-from-the-glass-lobby-to-the-hall.jpg":
+    "50% 50%",
+  "/images/guides/edinburgh-compare-the-keyboards-in-edinburghs-old-concert-hall.jpg":
+    "50% 50%",
+  "/images/guides/los-angeles-put-your-eye-to-the-zeiss-telescope-above-los-angeles.jpg":
+    "50% 50%",
+  "/images/guides/new-lanark-count-spindles-on-a-cotton-frame-above-the-clyde.jpg":
+    "50% 50%",
+  "/images/guides/phoenix-wait-for-a-landing-in-a-phoenix-butterfly-pavilion.jpg":
+    "50% 50%",
+  "/images/guides/washington-dc-order-a-half-smoke-on-washingtons-u-street.jpg":
+    "50% 50%",
+  "/images/guides/birmingham-press-your-own-steel-pen-nib.jpg": "50% 50%",
+  "/images/guides/portland-follow-portlands-theatre-lights-into-a-symphony-concert.jpg":
+    "50% 50%",
+  "/images/guides/las-vegas-read-las-vegas-through-the-signs-that-survived-it.jpg":
+    "50% 50%",
+  "/images/guides/edinburgh-look-down-on-a-tapestry-in-progress.jpg": "50% 50%",
+  "/images/guides/boston-measure-fenways-outfield-by-eye-from-the-terraces.jpg":
+    "50% 50%",
+  "/images/guides/new-york-city-share-a-coal-oven-pie-on-spring-street-in-manhattan.jpg":
+    "50% 50%",
+  "/images/guides/morrison-hear-a-concert-between-two-colorado-rock-walls.jpg":
+    "50% 50%",
+  "/images/guides/washington-dc-find-a-pocket-garden-across-from-the-us-capitol.jpg":
+    "50% 50%",
+
   "/images/guides/jaipur-watch-a-jaipur-printer-register-the-next-block.jpg":
     "42% 50%",
   "/images/guides/basel-cross-the-rhine-by-current-alone.jpg": "60% 50%",

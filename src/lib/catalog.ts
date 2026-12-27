@@ -166,7 +166,34 @@ const edition83Design = [
   "vilnius-read-the-staircase-as-part-of-a-vilnius-exhibition",
   "belo-horizonte-follow-the-curve-of-a-former-dance-hall-on-pampulha",
 ];
+const edition84Design = [
+  "san-francisco-watch-the-wheels-pulling-san-franciscos-cable-cars",
+  "milwaukee-watch-milwaukees-museum-fold-its-wings",
+  "lausanne-cross-a-library-floor-that-rises-like-a-hill",
+  "abu-dhabi-find-the-older-fort-inside-abu-dhabis-palace-walls",
+  "bengaluru-work-out-how-a-zipper-moves-in-bengalurus-engine-hall",
+  "abu-dhabi-follow-the-shifting-patches-of-daylight-under-the-louvre-abu-dhabi-dome",
+  "meissen-find-the-palace-rooms-that-became-a-porcelain-factory-in-meissen",
+  "porto-follow-the-current-from-massarelos-power-station-to-a-porto-tram",
+  "vienna-look-up-through-otto-wagners-former-banking-hall",
+  "doha-frame-dohas-skyline-twice-at-the-museum-of-islamic-art",
+  "melbourne-look-out-over-melbourne-from-the-exhibition-dome",
+  "washington-dc-look-into-the-library-of-congress-from-the-visitors-gallery",
+  "brussels-ride-the-escalator-between-two-atoms",
+  "bordeaux-catch-a-bordeaux-street-lifting-into-the-air",
+  "prato-find-the-join-between-two-generations-of-pratos-art-museum",
+  "prague-look-down-on-pragues-first-generation-of-cars",
+  "milan-trace-a-milan-villas-route-from-the-pool-to-the-living-rooms",
+  "hong-kong-island-ride-hong-kongs-moving-street-in-the-right-direction",
+  "lisbon-follow-the-coal-route-through-lisbons-power-station",
+  "seoul-cross-seoul-stations-rail-lines-on-a-former-road",
+  "sinsheim-compare-two-rival-supersonic-cabins",
+  "gateshead-walk-the-curve-of-gatesheads-tilting-footbridge",
+  "houston-find-the-scars-of-re-entry-on-an-apollo-cabin",
+  "belfast-step-aboard-the-ship-that-met-titanic-offshore",
+];
 const designGuideSlugs = [
+  ...edition84Design,
   ...edition83Design,
   ...edition82Design,
   ...edition81Design,
@@ -1477,6 +1504,8 @@ export const territories = [
 ] as const;
 // Area labels can differ from a guide's specific site. Never let the last guide rename the area.
 const additionalRegionNames: Readonly<Record<string, string>> = {
+  "united-kingdom/stoke-on-trent": "Stoke-on-Trent",
+  "germany/dessau": "Dessau-Roßlau",
   "ghana/cape-coast": "Cape Coast area",
   "mexico/oaxaca": "Oaxaca",
   "united-states/st-louis": "St Louis",

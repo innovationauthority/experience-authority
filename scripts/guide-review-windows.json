@@ -1,4 +1,1204 @@
 {
+  "/experiences/san-francisco-watch-the-wheels-pulling-san-franciscos-cable-cars": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "san-francisco"
+  },
+  "/experiences/hanoi-finish-hanois-turmeric-fish-with-dill-at-the-table": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "vietnam",
+    "regionSlug": "hanoi"
+  },
+  "/experiences/fukuoka-climb-a-hillside-built-into-a-fukuoka-office-block": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "japan",
+    "regionSlug": "fukuoka"
+  },
+  "/experiences/antwerp-watch-loose-letters-become-a-printed-page": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "belgium",
+    "regionSlug": "antwerp"
+  },
+  "/experiences/yogyakarta-follow-the-ramayana-through-dance-at-prambanan": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "indonesia",
+    "regionSlug": "yogyakarta"
+  },
+  "/experiences/sydney-step-below-the-street-into-sydneys-former-reservoir": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "australia",
+    "regionSlug": "sydney"
+  },
+  "/experiences/lima-walk-between-the-pots-in-limas-open-storerooms": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "peru",
+    "regionSlug": "lima"
+  },
+  "/experiences/falkirk-go-up-a-canal-without-climbing-a-staircase-of-locks": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "falkirk"
+  },
+  "/experiences/waterford-watch-the-first-cut-change-a-waterford-crystal-blank": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "ireland",
+    "regionSlug": "waterford"
+  },
+  "/experiences/milwaukee-watch-milwaukees-museum-fold-its-wings": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "milwaukee"
+  },
+  "/experiences/amsterdam-hear-the-story-of-tuschinski-before-the-screen-lights-up": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "netherlands",
+    "regionSlug": "amsterdam"
+  },
+  "/experiences/oslo-compare-the-seafood-counter-with-a-bowl-of-soup": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "norway",
+    "regionSlug": "oslo"
+  },
+  "/experiences/siem-reap-look-for-a-carved-lotus-in-the-bed-of-a-forest-river": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "cambodia",
+    "regionSlug": "siem-reap"
+  },
+  "/experiences/singapore-follow-a-melody-across-a-chinese-orchestra": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "singapore",
+    "regionSlug": "singapore"
+  },
+  "/experiences/genoa-ride-sideways-before-the-lift-goes-up": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "italy",
+    "regionSlug": "genoa"
+  },
+  "/experiences/brussels-take-the-little-boat-to-a-table-in-the-bois-de-la-cambre": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "belgium",
+    "regionSlug": "brussels"
+  },
+  "/experiences/lausanne-cross-a-library-floor-that-rises-like-a-hill": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "switzerland",
+    "regionSlug": "lausanne"
+  },
+  "/experiences/gaziantep-follow-a-roman-floor-uphill-from-the-euphrates": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "turkiye",
+    "regionSlug": "gaziantep"
+  },
+  "/experiences/stoke-on-trent-follow-a-cup-through-a-working-pottery-in-middleport": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "stoke-on-trent"
+  },
+  "/experiences/cleveland-find-the-family-bratwurst-counter-under-clevelands-market-vault": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "cleveland"
+  },
+  "/experiences/prizren-climb-from-shadervan-square-to-the-walls-above-prizren": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "kosovo",
+    "regionSlug": "prizren"
+  },
+  "/experiences/oslo-go-behind-the-public-foyer-of-oslos-opera-house": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "norway",
+    "regionSlug": "oslo"
+  },
+  "/experiences/jakarta-trace-indonesias-islands-from-a-cable-car": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "indonesia",
+    "regionSlug": "jakarta"
+  },
+  "/experiences/hannover-walk-the-symmetry-of-hanovers-great-garden": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "hannover"
+  },
+  "/experiences/abu-dhabi-find-the-older-fort-inside-abu-dhabis-palace-walls": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-arab-emirates",
+    "regionSlug": "abu-dhabi"
+  },
+  "/experiences/yerevan-go-up-inside-yerevans-cascade-and-walk-down-outside": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "armenia",
+    "regionSlug": "yerevan"
+  },
+  "/experiences/aarhus-watch-a-cooper-make-a-curve-from-straight-staves": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "denmark",
+    "regionSlug": "aarhus"
+  },
+  "/experiences/cork-have-lunch-above-corks-english-market": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "ireland",
+    "regionSlug": "cork"
+  },
+  "/experiences/salford-find-the-canal-steps-where-worsley-passengers-boarded": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "salford"
+  },
+  "/experiences/san-francisco-listen-for-the-handover-between-two-soloists-at-sfjazz": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "san-francisco"
+  },
+  "/experiences/budapest-listen-for-the-rack-on-budapests-climb-into-the-buda-hills": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "hungary",
+    "regionSlug": "budapest"
+  },
+  "/experiences/zurich-climb-through-the-steel-frame-of-zurichs-vertical-garden": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "switzerland",
+    "regionSlug": "zurich"
+  },
+  "/experiences/bengaluru-work-out-how-a-zipper-moves-in-bengalurus-engine-hall": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "india",
+    "regionSlug": "bengaluru"
+  },
+  "/experiences/siem-reap-compare-two-hand-gestures-in-siem-reaps-buddhist-sculpture-galleries": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "cambodia",
+    "regionSlug": "siem-reap"
+  },
+  "/experiences/zaandam-see-a-wooden-shoe-copied-from-a-turning-model": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "netherlands",
+    "regionSlug": "zaandam"
+  },
+  "/experiences/ghent-break-through-the-shell-of-a-fresh-ghent-cuberdon": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "belgium",
+    "regionSlug": "ghent"
+  },
+  "/experiences/kanazawa-look-for-the-ropes-holding-kanazawas-pines-above-the-snow": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "japan",
+    "regionSlug": "kanazawa"
+  },
+  "/experiences/auckland-hear-a-hall-change-colour-with-one-organ-stop": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "new-zealand",
+    "regionSlug": "auckland"
+  },
+  "/experiences/hamburg-walk-under-the-elbe-between-the-old-lift-shafts": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "hamburg"
+  },
+  "/experiences/london-look-for-the-theatre-inside-the-barbicans-glass-garden": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "london"
+  },
+  "/experiences/abu-dhabi-follow-the-shifting-patches-of-daylight-under-the-louvre-abu-dhabi-dome": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-arab-emirates",
+    "regionSlug": "abu-dhabi"
+  },
+  "/experiences/cognac-look-for-a-royal-residence-inside-cognacs-cellars": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "france",
+    "regionSlug": "cognac"
+  },
+  "/experiences/naples-find-a-present-day-neapolitan-in-a-traditional-crib-scene": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "italy",
+    "regionSlug": "naples"
+  },
+  "/experiences/new-orleans-try-chicory-coffee-alongside-a-hot-beignet": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "new-orleans"
+  },
+  "/experiences/krakow-walk-the-spiral-of-krakows-hand-built-mound": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "poland",
+    "regionSlug": "krakow"
+  },
+  "/experiences/budapest-hear-a-short-performance-inside-budapests-opera-house": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "hungary",
+    "regionSlug": "budapest"
+  },
+  "/experiences/bergen-follow-bergens-rooftops-into-the-woods-on-flibanen": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "norway",
+    "regionSlug": "bergen"
+  },
+  "/experiences/seoul-take-a-quiet-pine-walk-between-royal-burial-mounds": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "south-korea",
+    "regionSlug": "seoul"
+  },
+  "/experiences/meissen-find-the-palace-rooms-that-became-a-porcelain-factory-in-meissen": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "germany",
+    "regionSlug": "meissen"
+  },
+  "/experiences/ho-chi-minh-city-follow-coloured-light-around-a-saigon-museum-courtyard": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "vietnam",
+    "regionSlug": "ho-chi-minh-city"
+  },
+  "/experiences/ironbridge-read-a-working-street-through-the-shop-windows-of-blists-hill": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "ironbridge"
+  },
+  "/experiences/amsterdam-take-the-first-sip-of-genever-without-lifting-the-glass": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "netherlands",
+    "regionSlug": "amsterdam"
+  },
+  "/experiences/palermo-walk-around-the-tree-that-grew-its-own-columns": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "italy",
+    "regionSlug": "palermo"
+  },
+  "/experiences/osaka-watch-three-puppeteers-share-a-single-gesture": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "japan",
+    "regionSlug": "osaka"
+  },
+  "/experiences/los-angeles-ride-a-city-block-up-bunker-hill": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "los-angeles"
+  },
+  "/experiences/shanghai-let-a-rockery-interrupt-the-city-in-shanghais-yu-garden": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "china",
+    "regionSlug": "shanghai"
+  },
+  "/experiences/porto-follow-the-current-from-massarelos-power-station-to-a-porto-tram": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "portugal",
+    "regionSlug": "porto"
+  },
+  "/experiences/istanbul-find-two-different-ways-of-turning-medusa-into-a-column-base": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "turkiye",
+    "regionSlug": "istanbul"
+  },
+  "/experiences/ghent-follow-a-stolen-idea-through-ghents-spinning-machinery": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "belgium",
+    "regionSlug": "ghent"
+  },
+  "/experiences/madrid-listen-for-the-crackle-of-madrids-roast-suckling-pig": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "spain",
+    "regionSlug": "madrid"
+  },
+  "/experiences/potsdam-follow-the-indoor-waterfall-through-potsdams-tropical-hall": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "potsdam"
+  },
+  "/experiences/wellington-hear-a-wellington-orchestra-from-a-seat-beside-the-stage": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "new-zealand",
+    "regionSlug": "wellington"
+  },
+  "/experiences/brighton-take-the-little-electric-railway-along-brighton-beach": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "brighton"
+  },
+  "/experiences/rome-let-the-orange-trees-frame-the-last-steps-to-an-aventine-view": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "italy",
+    "regionSlug": "rome"
+  },
+  "/experiences/vienna-look-up-through-otto-wagners-former-banking-hall": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "austria",
+    "regionSlug": "vienna"
+  },
+  "/experiences/paris-follow-monets-horizon-around-two-oval-rooms": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "france",
+    "regionSlug": "paris"
+  },
+  "/experiences/kyoto-weave-a-small-strip-of-nishijin-cloth": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "japan",
+    "regionSlug": "kyoto"
+  },
+  "/experiences/lisbon-taste-a-belem-tart-while-its-pastry-still-flakes": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "portugal",
+    "regionSlug": "lisbon"
+  },
+  "/experiences/philadelphia-walk-forbidden-drive-to-philadelphias-covered-bridge": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "philadelphia"
+  },
+  "/experiences/bergen-hear-bergens-orchestra-in-a-hall-shaped-for-the-city": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "norway",
+    "regionSlug": "bergen"
+  },
+  "/experiences/wuppertal-follow-the-wupper-from-a-train-hanging-over-the-river": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "wuppertal"
+  },
+  "/experiences/kowloon-find-the-surviving-office-inside-kowloon-walled-city-park": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "hong-kong",
+    "regionSlug": "kowloon"
+  },
+  "/experiences/doha-frame-dohas-skyline-twice-at-the-museum-of-islamic-art": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "qatar",
+    "regionSlug": "doha"
+  },
+  "/experiences/salford-follow-a-tudor-kitchen-out-to-a-knot-garden-at-ordsall-hall": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "salford"
+  },
+  "/experiences/ottawa-follow-the-making-of-a-collectors-coin": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "canada",
+    "regionSlug": "ottawa"
+  },
+  "/experiences/rome-order-an-espresso-on-the-square-of-santeustachio": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "italy",
+    "regionSlug": "rome"
+  },
+  "/experiences/hakone-see-the-steam-vents-from-above-the-hakone-valley": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "japan",
+    "regionSlug": "hakone"
+  },
+  "/experiences/copenhagen-take-a-seat-around-the-orchestra": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "denmark",
+    "regionSlug": "copenhagen"
+  },
+  "/experiences/philadelphia-compare-sleeping-spaces-aboard-philadelphias-olympia": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "philadelphia"
+  },
+  "/experiences/geneva-take-a-geneva-lakeside-pause-in-the-winter-garden": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "switzerland",
+    "regionSlug": "geneva"
+  },
+  "/experiences/melbourne-look-out-over-melbourne-from-the-exhibition-dome": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "australia",
+    "regionSlug": "melbourne"
+  },
+  "/experiences/oslo-compare-two-polar-ships-on-the-same-oslo-waterfront": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "norway",
+    "regionSlug": "oslo"
+  },
+  "/experiences/cologne-follow-a-citrus-scent-back-to-the-original-cologne-workshop": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "cologne"
+  },
+  "/experiences/madeira-taste-what-warmth-does-to-madeira-in-a-funchal-wine-lodge": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "portugal",
+    "regionSlug": "madeira"
+  },
+  "/experiences/penang-watch-the-hillside-close-around-the-train-on-penang-hill": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "malaysia",
+    "regionSlug": "penang"
+  },
+  "/experiences/manchester-hear-a-manchester-band-at-close-range-on-swan-street": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "manchester"
+  },
+  "/experiences/kobe-ride-from-kobe-towards-the-ridge-on-the-rokko-cable": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "japan",
+    "regionSlug": "kobe"
+  },
+  "/experiences/florence-walk-beneath-florences-hanging-wisteria-at-villa-bardini": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "italy",
+    "regionSlug": "florence"
+  },
+  "/experiences/washington-dc-look-into-the-library-of-congress-from-the-visitors-gallery": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "washington-dc"
+  },
+  "/experiences/hague-find-where-the-real-sand-ends-in-a-painted-seaside-town": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "netherlands",
+    "regionSlug": "hague"
+  },
+  "/experiences/paris-build-a-scent-from-measured-notes-in-a-paris-perfume-museum": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "france",
+    "regionSlug": "paris"
+  },
+  "/experiences/montreal-catch-a-warm-bagel-on-montreals-saint-viateur": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "canada",
+    "regionSlug": "montreal"
+  },
+  "/experiences/cape-town-let-the-rotating-floor-reveal-cape-town-below": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "south-africa",
+    "regionSlug": "cape-town"
+  },
+  "/experiences/aarhus-catch-a-free-performance-in-aarhuss-glass-foyer": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "denmark",
+    "regionSlug": "aarhus"
+  },
+  "/experiences/dresden-climb-the-elbe-slope-beneath-a-suspended-carriage": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "germany",
+    "regionSlug": "dresden"
+  },
+  "/experiences/brighton-swim-along-the-curve-of-saltdeans-seaside-lido": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "brighton"
+  },
+  "/experiences/brussels-ride-the-escalator-between-two-atoms": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "belgium",
+    "regionSlug": "brussels"
+  },
+  "/experiences/alexandria-look-across-the-terraces-of-alexandrias-reading-room": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "egypt",
+    "regionSlug": "alexandria"
+  },
+  "/experiences/seattle-change-one-part-of-a-track-in-seattles-sound-lab": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "seattle"
+  },
+  "/experiences/venice-take-a-chocolate-break-in-a-painted-room-on-piazza-san-marco": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "italy",
+    "regionSlug": "venice"
+  },
+  "/experiences/dublin-read-the-tide-from-dublins-island-of-sand": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "ireland",
+    "regionSlug": "dublin"
+  },
+  "/experiences/utrecht-choose-a-utrecht-concert-by-the-room-it-plays-in": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "netherlands",
+    "regionSlug": "utrecht"
+  },
+  "/experiences/melbourne-look-for-the-person-who-brakes-melbournes-wooden-coaster": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "australia",
+    "regionSlug": "melbourne"
+  },
+  "/experiences/stockholm-pause-by-the-japanese-pond-at-stockholms-bergius-garden": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "sweden",
+    "regionSlug": "stockholm"
+  },
+  "/experiences/bordeaux-catch-a-bordeaux-street-lifting-into-the-air": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "france",
+    "regionSlug": "bordeaux"
+  },
+  "/experiences/birmingham-enter-four-periods-of-birmingham-life-through-one-courtyard": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "birmingham"
+  },
+  "/experiences/muscat-trace-a-perfume-through-a-working-factory-outside-muscat": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "oman",
+    "regionSlug": "muscat"
+  },
+  "/experiences/hamburg-taste-coffee-in-hamburgs-old-warehouse-district": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "hamburg"
+  },
+  "/experiences/brussels-walk-a-beech-avenue-at-the-edge-of-brussels": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "belgium",
+    "regionSlug": "brussels"
+  },
+  "/experiences/los-angeles-listen-beneath-the-splayed-organ-pipes-of-disney-hall": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "los-angeles"
+  },
+  "/experiences/christchurch-read-christchurch-from-a-heritage-tram-window": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "new-zealand",
+    "regionSlug": "christchurch"
+  },
+  "/experiences/reykjavik-spend-a-quiet-hour-by-reykjaviks-garden-pond": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "iceland",
+    "regionSlug": "reykjavik"
+  },
+  "/experiences/prato-find-the-join-between-two-generations-of-pratos-art-museum": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "italy",
+    "regionSlug": "prato"
+  },
+  "/experiences/casablanca-trace-the-join-between-wood-and-plaster": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "morocco",
+    "regionSlug": "casablanca"
+  },
+  "/experiences/lyon-watch-a-pattern-rise-thread-by-thread-in-croix-rousse": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "france",
+    "regionSlug": "lyon"
+  },
+  "/experiences/buenos-aires-share-a-thick-slice-of-onion-pizza": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "argentina",
+    "regionSlug": "buenos-aires"
+  },
+  "/experiences/london-watch-birds-on-a-working-london-water-supply": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "london"
+  },
+  "/experiences/sapporo-hear-an-orchestra-in-the-middle-of-sapporos-nakajima-park": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "japan",
+    "regionSlug": "sapporo"
+  },
+  "/experiences/wolfsburg-watch-a-column-of-fire-turn": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "wolfsburg"
+  },
+  "/experiences/warsaw-follow-the-water-around-warsaws-island-palace": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "poland",
+    "regionSlug": "warsaw"
+  },
+  "/experiences/prague-look-down-on-pragues-first-generation-of-cars": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "czechia",
+    "regionSlug": "prague"
+  },
+  "/experiences/antwerp-climb-antwerps-docks-through-a-spiral-of-windows": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "belgium",
+    "regionSlug": "antwerp"
+  },
+  "/experiences/washington-dc-watch-sheets-of-us-currency-pass-through-the-presses": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-states",
+    "regionSlug": "washington-dc"
+  },
+  "/experiences/rio-de-janeiro-take-coffee-between-the-mirrors-of-old-rio": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "brazil",
+    "regionSlug": "rio-de-janeiro"
+  },
+  "/experiences/amsterdam-feel-amsterdams-weather-change-under-glass": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "netherlands",
+    "regionSlug": "amsterdam"
+  },
+  "/experiences/las-pinas-hear-bamboo-pipes-fill-a-church": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "philippines",
+    "regionSlug": "las-pinas"
+  },
+  "/experiences/lima-walk-through-a-tunnel-of-water-after-dark": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "peru",
+    "regionSlug": "lima"
+  },
+  "/experiences/bristol-break-a-bristol-morning-with-a-swim-behind-cliftons-terraces": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "bristol"
+  },
+  "/experiences/milan-trace-a-milan-villas-route-from-the-pool-to-the-living-rooms": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "italy",
+    "regionSlug": "milan"
+  },
+  "/experiences/marrakech-find-a-students-view-of-the-courtyard": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "morocco",
+    "regionSlug": "marrakech"
+  },
+  "/experiences/singapore-shape-clay-beside-a-dragon-kiln": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "singapore",
+    "regionSlug": "singapore"
+  },
+  "/experiences/brussels-taste-a-brussels-gueuze-at-a-long-cafe-table": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "belgium",
+    "regionSlug": "brussels"
+  },
+  "/experiences/madeira-see-how-a-steep-madeira-garden-draws-a-pattern": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "portugal",
+    "regionSlug": "madeira"
+  },
+  "/experiences/nashville-trade-a-concert-seat-for-a-church-pew": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "nashville"
+  },
+  "/experiences/melbourne-follow-a-melbourne-game-from-the-boundary-to-the-stands": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "australia",
+    "regionSlug": "melbourne"
+  },
+  "/experiences/dessau-walk-from-a-designed-garden-into-dessaus-floodplain-woods": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "dessau"
+  },
+  "/experiences/hong-kong-island-ride-hong-kongs-moving-street-in-the-right-direction": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "hong-kong",
+    "regionSlug": "hong-kong-island"
+  },
+  "/experiences/salford-find-the-crowd-heading-to-the-match": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "salford"
+  },
+  "/experiences/yokohama-press-a-sheet-of-ramen-dough": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "japan",
+    "regionSlug": "yokohama"
+  },
+  "/experiences/salvador-compare-two-black-eyed-pea-preparations": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "brazil",
+    "regionSlug": "salvador"
+  },
+  "/experiences/vienna-walk-through-three-climates-under-one-viennese-roof": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "austria",
+    "regionSlug": "vienna"
+  },
+  "/experiences/madrid-hear-a-madrid-stage-switch-between-speech-and-song": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "spain",
+    "regionSlug": "madrid"
+  },
+  "/experiences/paris-follow-the-corridor-to-the-paris-clay-at-roland-garros": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "france",
+    "regionSlug": "paris"
+  },
+  "/experiences/naples-take-in-naples-one-headland-at-a-time": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "italy",
+    "regionSlug": "naples"
+  },
+  "/experiences/lisbon-follow-the-coal-route-through-lisbons-power-station": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "portugal",
+    "regionSlug": "lisbon"
+  },
+  "/experiences/tunis-look-for-a-whole-sea-in-the-bardos-roman-mosaics": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "tunisia",
+    "regionSlug": "tunis"
+  },
+  "/experiences/minneapolis-look-inside-the-spine-of-a-handmade-book": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "minneapolis"
+  },
+  "/experiences/singapore-taste-the-rice-before-the-chicken-at-maxwell": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "singapore",
+    "regionSlug": "singapore"
+  },
+  "/experiences/belfast-walk-from-a-glass-palm-house-to-a-sunken-forest": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "belfast"
+  },
+  "/experiences/utrecht-hear-a-utrecht-clock-play-a-tune-without-a-musician": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "netherlands",
+    "regionSlug": "utrecht"
+  },
+  "/experiences/nishinomiya-find-the-high-school-teams-at-koshien-stadium": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "japan",
+    "regionSlug": "nishinomiya"
+  },
+  "/experiences/berlin-swim-in-neukollns-vaulted-municipal-baths": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "berlin"
+  },
+  "/experiences/seoul-cross-seoul-stations-rail-lines-on-a-former-road": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "south-korea",
+    "regionSlug": "seoul"
+  },
+  "/experiences/buenos-aires-browse-a-buenos-aires-bookshop-from-the-theatre-boxes": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "argentina",
+    "regionSlug": "buenos-aires"
+  },
+  "/experiences/sevres-follow-porcelain-through-two-working-ateliers-at-sevres": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "france",
+    "regionSlug": "sevres"
+  },
+  "/experiences/copenhagen-trace-the-curve-of-copenhagens-palm-house": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "denmark",
+    "regionSlug": "copenhagen"
+  },
+  "/experiences/new-york-city-assemble-a-lower-east-side-breakfast-one-layer-at-a-time": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "new-york-city"
+  },
+  "/experiences/rio-de-janeiro-walk-the-players-route-into-rios-maracana": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "brazil",
+    "regionSlug": "rio-de-janeiro"
+  },
+  "/experiences/glasgow-follow-glasgows-neon-sign-onto-the-barrowland-dance-floor": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "glasgow"
+  },
+  "/experiences/brentwood-bay-slow-down-beside-the-pools-in-a-former-quarry-garden": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "canada",
+    "regionSlug": "brentwood-bay"
+  },
+  "/experiences/dublin-take-the-backstage-route-through-dublins-abbey-theatre": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "ireland",
+    "regionSlug": "dublin"
+  },
+  "/experiences/sinsheim-compare-two-rival-supersonic-cabins": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "sinsheim"
+  },
+  "/experiences/oslo-find-the-plants-of-a-viking-household": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "norway",
+    "regionSlug": "oslo"
+  },
+  "/experiences/vienna-watch-vienna-rise-and-fall-through-a-ferris-wheel-window": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "austria",
+    "regionSlug": "vienna"
+  },
+  "/experiences/carson-see-a-printing-press-at-work-in-carson": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "carson"
+  },
+  "/experiences/yokohama-meet-lucy-the-pipe-organ-on-yokohamas-waterfront": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "japan",
+    "regionSlug": "yokohama"
+  },
+  "/experiences/bordeaux-wait-for-bordeauxs-square-to-disappear-into-mist": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "france",
+    "regionSlug": "bordeaux"
+  },
+  "/experiences/palermo-listen-for-an-echo-inside-palermos-opera-house": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "italy",
+    "regionSlug": "palermo"
+  },
+  "/experiences/gateshead-walk-the-curve-of-gatesheads-tilting-footbridge": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "gateshead"
+  },
+  "/experiences/aarhus-follow-a-trail-between-climates": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "denmark",
+    "regionSlug": "aarhus"
+  },
+  "/experiences/dortmund-face-dortmunds-standing-terrace-in-an-empty-stadium": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "dortmund"
+  },
+  "/experiences/los-angeles-choose-how-deeply-to-dip-a-los-angeles-sandwich": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "los-angeles"
+  },
+  "/experiences/taipei-find-the-old-public-baths-beneath-beitous-tatami-rooms": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "taiwan",
+    "regionSlug": "taipei"
+  },
+  "/experiences/tokyo-wait-for-a-stone-arch-to-turn-into-a-circle": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "japan",
+    "regionSlug": "tokyo"
+  },
+  "/experiences/tin-shui-wai-take-a-seat-in-a-bird-hide-on-hong-kongs-wetland-edge": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "hong-kong",
+    "regionSlug": "tin-shui-wai"
+  },
+  "/experiences/sheffield-follow-a-sheffield-blade-from-one-little-workshop-to-the-next": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "sheffield"
+  },
+  "/experiences/dresden-hear-the-organ-settle-into-dresdens-rebuilt-dome": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "dresden"
+  },
+  "/experiences/bologna-pause-by-bolognas-old-municipal-greenhouses": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "italy",
+    "regionSlug": "bologna"
+  },
+  "/experiences/houston-find-the-scars-of-re-entry-on-an-apollo-cabin": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "houston"
+  },
+  "/experiences/london-read-the-slope-of-lords-from-the-stands": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "london"
+  },
+  "/experiences/berlin-compare-the-spines-and-ribs-in-berlins-cactus-house": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "germany",
+    "regionSlug": "berlin"
+  },
+  "/experiences/san-francisco-watch-a-san-francisco-sourdough-loaf-take-shape": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "san-francisco"
+  },
+  "/experiences/kyoto-take-a-kyoto-reading-break-in-a-former-school": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "japan",
+    "regionSlug": "kyoto"
+  },
+  "/experiences/newcastle-follow-the-coal-wagons-under-newcastle": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "newcastle"
+  },
+  "/experiences/san-diego-walk-between-working-studios-in-san-diegos-spanish-village": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "san-diego"
+  },
+  "/experiences/belfast-step-aboard-the-ship-that-met-titanic-offshore": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "belfast"
+  },
+  "/experiences/seattle-watch-a-seattle-evening-shift-from-the-glass-lobby-to-the-hall": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "seattle"
+  },
+  "/experiences/edinburgh-compare-the-keyboards-in-edinburghs-old-concert-hall": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "edinburgh"
+  },
+  "/experiences/los-angeles-put-your-eye-to-the-zeiss-telescope-above-los-angeles": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "los-angeles"
+  },
+  "/experiences/new-lanark-count-spindles-on-a-cotton-frame-above-the-clyde": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "new-lanark"
+  },
+  "/experiences/phoenix-wait-for-a-landing-in-a-phoenix-butterfly-pavilion": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-01-15",
+    "countrySlug": "united-states",
+    "regionSlug": "phoenix"
+  },
+  "/experiences/washington-dc-order-a-half-smoke-on-washingtons-u-street": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "washington-dc"
+  },
+  "/experiences/birmingham-press-your-own-steel-pen-nib": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "birmingham"
+  },
+  "/experiences/portland-follow-portlands-theatre-lights-into-a-symphony-concert": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "portland"
+  },
+  "/experiences/las-vegas-read-las-vegas-through-the-signs-that-survived-it": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "las-vegas"
+  },
+  "/experiences/edinburgh-look-down-on-a-tapestry-in-progress": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "edinburgh"
+  },
+  "/experiences/boston-measure-fenways-outfield-by-eye-from-the-terraces": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "boston"
+  },
+  "/experiences/new-york-city-share-a-coal-oven-pie-on-spring-street-in-manhattan": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "new-york-city"
+  },
+  "/experiences/morrison-hear-a-concert-between-two-colorado-rock-walls": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "morrison"
+  },
+  "/experiences/washington-dc-find-a-pocket-garden-across-from-the-us-capitol": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-24",
+    "countrySlug": "united-states",
+    "regionSlug": "washington-dc"
+  },
   "/experiences/jaipur-watch-a-jaipur-printer-register-the-next-block": {
     "availableFrom": "2026-12-24",
     "reviewBy": "2027-02-20",

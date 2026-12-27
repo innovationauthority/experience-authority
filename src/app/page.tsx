@@ -1,3 +1,5 @@
+import { DiscoveryPair } from "@/components/discovery-pair";
+import { discoveryPairs } from "@/lib/discovery-pairs";
 import { connection } from "next/server";
 import { fitsHour } from "@/lib/visit-time";
 import Link from "next/link";
@@ -90,6 +92,12 @@ export default async function Home() {
   const cover = homeCovers.find((row) => row.slug === lead?.slug);
   if (lead) reserve(lead);
   companions.forEach(reserve);
+  const doubles = discoveryPairs(experiences.filter(free));
+  const duo =
+    doubles[
+      Math.floor(Date.parse(today) / 86400000) % Math.max(1, doubles.length)
+    ];
+  duo?.stops.forEach(reserve);
 
   const portraits = portraitDestinations(experiences.filter(isDiscoverable));
   const offset =
@@ -212,6 +220,7 @@ export default async function Home() {
         groups={groups}
         shortVisits={experiences.some((item) => fitsHour(item.slug))}
       />
+      {duo && <DiscoveryPair pair={duo} />}
       {day && dayPhoto && (
         <section
           className="front-day front-section"

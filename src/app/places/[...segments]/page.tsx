@@ -1,3 +1,5 @@
+import { DiscoveryPair } from "@/components/discovery-pair";
+import { discoveryPairs } from "@/lib/discovery-pairs";
 import { DestinationTimeLinks } from "@/components/destination-time-links";
 import { cityChoices } from "@/lib/city-choices";
 import { resolveCityEdits } from "@/lib/city-edits";
@@ -126,6 +128,7 @@ export default async function Place({ params }: Props) {
   const openingChapter = region ? chapters[0] : undefined;
   const timedEdit = openingChapter && cityChoices(openingChapter);
   const featuredDay = openingChapter?.publishedOn ? openingChapter : undefined;
+  const duo = region ? discoveryPairs(items)[0] : undefined;
   const localEdits = region
     ? resolveCityEdits(orderedExperiences).filter(
         (edit) =>
@@ -358,6 +361,7 @@ export default async function Place({ params }: Props) {
           </nav>
         </details>
       )}
+      {duo && <DiscoveryPair pair={duo} />}
       {localEdits.length > 0 && <CityEdits edits={localEdits} />}
       {!openingChapter && chapters.length > 0 && (
         <nav className="chapter-jumps" aria-label="Local planning ideas">

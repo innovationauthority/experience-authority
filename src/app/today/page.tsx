@@ -1,3 +1,5 @@
+import { DiscoveryPair } from "@/components/discovery-pair";
+import { companion } from "@/lib/discovery-pairs";
 import Link from "next/link";
 import { RevealList } from "@/components/reveal-list";
 import { DailyGuideLink } from "@/components/daily-guide-link";
@@ -70,7 +72,8 @@ export default async function Today({ searchParams }: Props) {
   const chapter = resolveCityChapters(items).find((chapter) =>
     chapter.stops.some((stop) => stop.slug === item.slug),
   );
-  const related = chapter ? [] : connectedExperiences(item, items, 3);
+  const duo = companion(item, items);
+  const related = chapter || duo ? [] : connectedExperiences(item, items, 3);
   const previous = editions
     .filter((edition) => edition.date !== current.date)
     .reverse();
@@ -137,7 +140,8 @@ export default async function Today({ searchParams }: Props) {
           label="Send to someone curious"
         />
       </div>
-      {chapter && (
+      {duo && <DiscoveryPair pair={duo.pair} exclude={item.id} />}
+      {chapter && !duo && (
         <CityChapterSection chapter={chapter} excludePhotoSlug={item.slug} />
       )}
       {related.length > 0 && (

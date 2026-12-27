@@ -1,3 +1,4 @@
+import { companion } from "@/lib/discovery-pairs";
 import { ViewTransition } from "react";
 import Link from "next/link";
 import { visitAccess } from "@/lib/visit-access";
@@ -177,10 +178,14 @@ export default async function Experience({ params, searchParams }: Props) {
     item.regionSlug && connections.every((c) => c.scope === "same_area")
       ? connections[0]
       : undefined;
-  const localPair = connections.find(
-    (connection) =>
-      connection.scope === "same_area" || connection.scope === "connected_area",
-  );
+  const duo = companion(item, getExperiences());
+  const localPair =
+    duo ??
+    connections.find(
+      (connection) =>
+        connection.scope === "same_area" ||
+        connection.scope === "connected_area",
+    );
   return (
     <div className="experience-page">
       {structuredData && <StructuredData data={structuredData} />}
@@ -356,7 +361,7 @@ export default async function Experience({ params, searchParams }: Props) {
         <div className="detail-layout">
           <article>
             <section className="story-section" id="the-experience">
-              <h2>The experience</h2>
+              <h2>What to notice</h2>
               <p>{item.kernel}</p>
             </section>
             <section className="story-section" id="before-you-go">
@@ -369,7 +374,7 @@ export default async function Experience({ params, searchParams }: Props) {
                     <p>{item.participation}</p>
                   </div>
                   <div>
-                    <span>Before you commit</span>
+                    <span>Access and booking</span>
                     <p>{item.access}</p>
                   </div>
                 </div>
@@ -379,11 +384,13 @@ export default async function Experience({ params, searchParams }: Props) {
               <h2>Why here</h2>
               <p>{item.rootedness}</p>
             </section>
-            <details className="story-section">
-              <summary>What might stay with you</summary>
-              <p>{item.shift}</p>
-              <p>{item.humanReturn}</p>
-            </details>
+            {item.shift !== item.summary && (
+              <details className="story-section">
+                <summary>What might stay with you</summary>
+                <p>{item.shift}</p>
+                <p>{item.humanReturn}</p>
+              </details>
+            )}
 
             <section className="story-section">
               <h2>What we know. What we don’t.</h2>
@@ -510,7 +517,7 @@ export default async function Experience({ params, searchParams }: Props) {
             <div className="local-pair-save">
               <div>
                 <p className="eyebrow">Start with a pair</p>
-                <h3>Give your visit another dimension.</h3>
+                <h3>{duo?.line ?? "What to do nearby"}</h3>
                 <p>
                   Keep this guide together with{" "}
                   <Link
@@ -523,7 +530,15 @@ export default async function Experience({ params, searchParams }: Props) {
                   travel to check.
                 </p>
               </div>
-              <SaveJourney ids={[item.id, localPair.item.id]} />
+              <SaveJourney
+                secondDay={duo?.pair.secondDay}
+                ids={
+                  duo?.pair.stops.map((s) => s.id) ?? [
+                    item.id,
+                    localPair.item.id,
+                  ]
+                }
+              />
             </div>
           )}
           {chapter && (

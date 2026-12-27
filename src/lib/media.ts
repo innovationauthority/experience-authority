@@ -1,3 +1,4 @@
+import { mediaBatch84 } from "./media-batch-84";
 import { mediaBatch83 } from "./media-batch-83";
 import { mediaBatch82 } from "./media-batch-82";
 import { mediaBatch81 } from "./media-batch-81";
@@ -94,6 +95,7 @@ export type GuideMedia = {
 };
 
 export const publicGuideMedia: readonly GuideMedia[] = [
+  ...mediaBatch84,
   ...mediaBatch83,
   ...mediaBatch82,
   ...mediaBatch81,
@@ -1198,8 +1200,12 @@ export const publicGuideMedia: readonly GuideMedia[] = [
   },
 ];
 
+const mediaById = new Map(
+  publicGuideMedia.map((media) => [media.guideId, media]),
+);
+
 export function guideMediaFor(guideId: string) {
-  return publicGuideMedia.find((media) => media.guideId === guideId);
+  return mediaById.get(guideId);
 }
 
 export { imageCreditText } from "./image-credit";

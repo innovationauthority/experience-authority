@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import {
   territories,
   regionsForCountry,
@@ -188,7 +189,8 @@ function makeDemo(seed: Seed): PublicExperience {
         : "This is a design demonstration. No visit, booking, contact or availability is offered.",
   };
 }
-export function getExperiences(): PublicExperience[] {
+// Reuse the eligibility check within one render, never across publication dates.
+const checkedExperiences = cache(function (): PublicExperience[] {
   return (demoMode ? seeds.map(makeDemo) : catalogueGuides).flatMap((p) => {
     const dto = toPublicExperience({
       id: p.id,
@@ -198,6 +200,9 @@ export function getExperiences(): PublicExperience[] {
     });
     return dto ? [dto] : [];
   });
+});
+export function getExperiences(): PublicExperience[] {
+  return checkedExperiences().slice();
 }
 export function getExperience(slug: string) {
   return getExperiences().find((p) => p.slug === slug);
