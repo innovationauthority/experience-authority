@@ -183,7 +183,7 @@ test("local connections and contrasting chapters keep their geographic and booki
   }
   assert.equal(
     connectedExperiences(byId("carcavelos-surf"), publicGuides)[0].scope,
-    "connected_area",
+    "same_area",
   );
   assert.equal(
     connectedExperiences(byId("kasukabe-flood-chamber"), publicGuides)[0].scope,

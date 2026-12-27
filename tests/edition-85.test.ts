@@ -14,6 +14,7 @@ test("Each new local day connects two new guides to one distinct existing guide"
   const linked = new Set<string>();
   const edition = guideReleases.find((r) => r.date === "2026-12-27");
   assert.ok(edition);
+  assert.equal(fresh.size, 240);
   assert.equal(fresh.size, guideBatch85.length);
   assert.equal(fresh.size, destinationDepthChapters85.length * 2);
   assert.equal(new Set(mediaBatch85.map((m) => m.sourceUrl)).size, fresh.size);

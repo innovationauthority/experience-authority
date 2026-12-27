@@ -346,7 +346,7 @@ export default async function Experience({ params, searchParams }: Props) {
         <nav className="guide-section-nav" aria-label="In this guide">
           <a href="#the-experience">The experience</a>
           <a href="#before-you-go">Before you go</a>
-          <a href="#why-here">Why here</a>
+          {item.rootedness !== item.summary && <a href="#why-here">Why here</a>}
           {accessFact &&
             item.guideReview &&
             accessFact.source !== item.guideReview.accessUrl && (
@@ -408,10 +408,12 @@ export default async function Experience({ params, searchParams }: Props) {
                 />
               </div>
             )}
-            <section className="story-section" id="why-here">
-              <h2>Why here</h2>
-              <p>{item.rootedness}</p>
-            </section>
+            {item.rootedness !== item.summary && (
+              <section className="story-section" id="why-here">
+                <h2>Why here</h2>
+                <p>{item.rootedness}</p>
+              </section>
+            )}
             {item.shift !== item.summary && (
               <details className="story-section">
                 <summary>What might stay with you</summary>

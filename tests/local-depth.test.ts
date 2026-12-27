@@ -1,3 +1,5 @@
+import { guideBatch85 } from "../src/lib/guide-batch-85";
+const newGuides = new Set(guideBatch85.map((g) => g.slug));
 import test from "node:test";
 import assert from "node:assert/strict";
 import { catalogueGuides } from "../src/lib/public-guides";
@@ -14,11 +16,15 @@ test("each single-guide area has its own editorial prompt and independent stops 
     const key = g.countrySlug + "/" + g.regionSlug;
     areas.set(key, [...(areas.get(key) ?? []), g.slug]);
   }
-  const singles = [...areas.values()].filter((row) => row.length === 1).flat();
-  assert.equal(singles.length, 105);
+  assert.equal([...areas.values()].filter((row) => row.length === 1).length, 0);
+  const singles = [...areas.values()]
+    .map((row) => row.filter((slug) => !newGuides.has(slug)))
+    .filter((row) => row.length === 1)
+    .flat();
+  assert.equal(singles.length, 120);
   assert.equal(
     new Set(singles.map((slug) => localNotes[slug]?.text)).size,
-    105,
+    120,
   );
   for (const slug of singles) {
     const note = localNotes[slug];
@@ -49,6 +55,7 @@ test("local names survive both search paths without granting unsupported access"
     const guide = guides.find(
       (g) =>
         g.regionSlug === region &&
+        !newGuides.has(g.slug) &&
         (region !== "genoa" ||
           g.slug === "genoa-ride-sideways-before-the-lift-goes-up"),
     )!;

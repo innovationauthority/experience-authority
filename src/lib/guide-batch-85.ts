@@ -1395,6 +1395,9569 @@ const records: Omit<
     countrySlug: "canada",
     regionSlug: "ottawa",
   },
+  {
+    slug: "waterford-find-the-prison-inside-a-viking-tower",
+    field: "witness",
+    title: "Find the prison inside a Viking tower",
+    place: "Reginald's Tower",
+    summary:
+      "Waterford reused the riverside tower long after its Viking defences lost their purpose.",
+    kernel:
+      "Climb the spiral stair and look for the point where a defensive wall becomes a cell.",
+    rootedness:
+      "Waterford reused the riverside tower long after its Viking defences lost their purpose.",
+    shift:
+      "Waterford reused the riverside tower long after its Viking defences lost their purpose.",
+    humanReturn:
+      "Climb the spiral stair and look for the point where a defensive wall becomes a cell.",
+    responsibility: "The upper floors involve narrow turns.",
+    evidence:
+      "The linked sources describe Reginald's Tower and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check tower admission and stair access.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://heritageireland.ie/visit/places-to-visit/reginalds-tower/",
+      sources: [
+        {
+          title: "heritageireland.ie · Reginald's Tower",
+          url: "https://heritageireland.ie/visit/places-to-visit/reginalds-tower/",
+          note: "Check tower admission and stair access. The upper floors involve narrow turns.",
+        },
+        {
+          title: "waterfordtreasures.com · Reginald's Tower",
+          url: "https://waterfordtreasures.com/museum/reginalds-tower/",
+          note: "Waterford reused the riverside tower long after its Viking defences lost their purpose.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Ireland",
+    countrySlug: "ireland",
+    regionSlug: "waterford",
+  },
+  {
+    slug: "waterford-catch-the-gold-in-a-medieval-stitch",
+    field: "witness",
+    title: "Catch the gold in a medieval stitch",
+    place: "Medieval Museum, Waterford",
+    summary:
+      "Metal thread gave Waterford’s fifteenth-century church garments a brilliance that changes with the viewer.",
+    kernel:
+      "Move sideways in front of the vestments and watch which threads light up first.",
+    rootedness:
+      "Metal thread gave Waterford’s fifteenth-century church garments a brilliance that changes with the viewer.",
+    shift:
+      "Metal thread gave Waterford’s fifteenth-century church garments a brilliance that changes with the viewer.",
+    humanReturn:
+      "Move sideways in front of the vestments and watch which threads light up first.",
+    responsibility: "Keep flash off around textiles.",
+    evidence:
+      "The linked sources describe Medieval Museum, Waterford and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Book the Medieval Museum separately and check gallery access.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://waterfordtreasures.com/museum/medieval-museum/",
+      sources: [
+        {
+          title: "waterfordtreasures.com · Medieval Museum, Waterford",
+          url: "https://waterfordtreasures.com/museum/medieval-museum/",
+          note: "Book the Medieval Museum separately and check gallery access. Keep flash off around textiles.",
+        },
+        {
+          title: "visitwaterford.com · Medieval Museum, Waterford",
+          url: "https://visitwaterford.com/activities/medieval-museum",
+          note: "Metal thread gave Waterford’s fifteenth-century church garments a brilliance that changes with the viewer.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Ireland",
+    countrySlug: "ireland",
+    regionSlug: "waterford",
+  },
+  {
+    slug: "milwaukee-pull-up-a-stool-for-a-milwaukee-fish-fry",
+    field: "taste",
+    title: "Pull up a stool for a Milwaukee fish fry",
+    place: "St. Paul Fish Company, Milwaukee Public Market",
+    summary:
+      "The public market brings a Wisconsin Friday supper tradition to a Third Ward counter.",
+    kernel:
+      "Break through the crust while the fish is hot and try the first bite before adding anything.",
+    rootedness:
+      "The public market brings a Wisconsin Friday supper tradition to a Third Ward counter.",
+    shift:
+      "The public market brings a Wisconsin Friday supper tradition to a Third Ward counter.",
+    humanReturn:
+      "Break through the crust while the fish is hot and try the first bite before adding anything.",
+    responsibility: "Ask about fish species and shared fryers before ordering.",
+    evidence:
+      "The linked sources describe St. Paul Fish Company, Milwaukee Public Market and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Order on site.",
+    access: "Check the fish fry menu and counter hours.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl:
+        "https://milwaukeepublicmarket.org/vendors/st-paul-fish-company",
+      sources: [
+        {
+          title:
+            "milwaukeepublicmarket.org · St. Paul Fish Company, Milwaukee Public Market",
+          url: "https://milwaukeepublicmarket.org/vendors/st-paul-fish-company",
+          note: "Check the fish fry menu and counter hours. Ask about fish species and shared fryers before ordering.",
+        },
+        {
+          title:
+            "theinfatuation.com · St. Paul Fish Company, Milwaukee Public Market",
+          url: "https://www.theinfatuation.com/milwaukee/reviews/st-paul-fish-company",
+          note: "The public market brings a Wisconsin Friday supper tradition to a Third Ward counter.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "milwaukee",
+  },
+  {
+    slug: "milwaukee-look-behind-the-reception-rooms-at-pabst-mansion",
+    field: "witness",
+    title: "Look behind the reception rooms at Pabst Mansion",
+    place: "Pabst Mansion",
+    summary:
+      "The brewing family’s house depended on a second pattern of movement almost invisible to guests.",
+    kernel:
+      "Trace the distance from a room made for entertaining to the nearest service door.",
+    rootedness:
+      "The brewing family’s house depended on a second pattern of movement almost invisible to guests.",
+    shift:
+      "The brewing family’s house depended on a second pattern of movement almost invisible to guests.",
+    humanReturn:
+      "Trace the distance from a room made for entertaining to the nearest service door.",
+    responsibility: "Special tours have separate tickets.",
+    evidence:
+      "The linked sources describe Pabst Mansion and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Choose the regular house visit and confirm accessible floors.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.pabstmansion.com/faqs-2/",
+      sources: [
+        {
+          title: "pabstmansion.com · Pabst Mansion",
+          url: "https://www.pabstmansion.com/faqs-2/",
+          note: "Choose the regular house visit and confirm accessible floors. Special tours have separate tickets.",
+        },
+        {
+          title: "travelwisconsin.com · Pabst Mansion",
+          url: "https://www.travelwisconsin.com/things-to-do/culture-arts/museums-history/pabst-mansion",
+          note: "The brewing family’s house depended on a second pattern of movement almost invisible to guests.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "milwaukee",
+  },
+  {
+    slug: "cork-stand-where-the-prison-wings-meet",
+    field: "witness",
+    title: "Stand where the prison wings meet",
+    place: "Cork City Gaol",
+    summary:
+      "The radial layout of Cork City Gaol made sightlines an instrument of supervision.",
+    kernel:
+      "From the centre look along each gallery and find the doors visible from a single position.",
+    rootedness:
+      "The radial layout of Cork City Gaol made sightlines an instrument of supervision.",
+    shift:
+      "The radial layout of Cork City Gaol made sightlines an instrument of supervision.",
+    humanReturn:
+      "From the centre look along each gallery and find the doors visible from a single position.",
+    responsibility: "Check language options and access to upper levels.",
+    evidence:
+      "The linked sources describe Cork City Gaol and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Choose guided or independent admission.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://corkcitygaol.com/visit-us/",
+      sources: [
+        {
+          title: "corkcitygaol.com · Cork City Gaol",
+          url: "https://corkcitygaol.com/visit-us/",
+          note: "Choose guided or independent admission. Check language options and access to upper levels.",
+        },
+        {
+          title: "discoverireland.ie · Cork City Gaol",
+          url: "https://www.discoverireland.ie/cork/cork-city-gaol-heritage-centre",
+          note: "The radial layout of Cork City Gaol made sightlines an instrument of supervision.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Ireland",
+    countrySlug: "ireland",
+    regionSlug: "cork",
+  },
+  {
+    slug: "cork-line-up-corks-cathedral-spires-from-the-fort",
+    field: "witness",
+    title: "Line up Cork’s cathedral spires from the fort",
+    place: "Elizabeth Fort, Cork",
+    summary:
+      "Elizabeth Fort guarded the southern approach to a city built low along the Lee.",
+    kernel:
+      "Walk the open rampart and use the cathedral to orient yourself above the falling streets.",
+    rootedness:
+      "Elizabeth Fort guarded the southern approach to a city built low along the Lee.",
+    shift:
+      "Elizabeth Fort guarded the southern approach to a city built low along the Lee.",
+    humanReturn:
+      "Walk the open rampart and use the cathedral to orient yourself above the falling streets.",
+    responsibility:
+      "A guided visit is a separate arrangement. Stay behind railings.",
+    evidence:
+      "The linked sources describe Elizabeth Fort, Cork and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Check opening and weather restrictions.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.corkcity.ie/en/elizabeth-fort",
+      sources: [
+        {
+          title: "corkcity.ie · Elizabeth Fort, Cork",
+          url: "https://www.corkcity.ie/en/elizabeth-fort",
+          note: "Check opening and weather restrictions. A guided visit is a separate arrangement. Stay behind railings.",
+        },
+        {
+          title: "discoverireland.ie · Elizabeth Fort, Cork",
+          url: "https://www.discoverireland.ie/cork/elizabeth-fort",
+          note: "Elizabeth Fort guarded the southern approach to a city built low along the Lee.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Ireland",
+    countrySlug: "ireland",
+    regionSlug: "cork",
+  },
+  {
+    slug: "zaandam-follow-colour-through-a-windmill",
+    field: "learn",
+    title: "Follow colour through a windmill",
+    place: "De Kat, Zaanse Schans",
+    summary:
+      "At De Kat the Zaan’s industrial wind power turns raw material into painters’ colour.",
+    kernel:
+      "Find the pigment barrels and trace the drive from the sails down to the grinding stones.",
+    rootedness:
+      "At De Kat the Zaan’s industrial wind power turns raw material into painters’ colour.",
+    shift:
+      "At De Kat the Zaan’s industrial wind power turns raw material into painters’ colour.",
+    humanReturn:
+      "Find the pigment barrels and trace the drive from the sails down to the grinding stones.",
+    responsibility:
+      "Check operation and steep stair access. Keep clear of the machinery.",
+    evidence:
+      "The linked sources describe De Kat, Zaanse Schans and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Get mill admission separately.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.verfmolendekat.com/nl/kom-langs/praktische-informatie/",
+      sources: [
+        {
+          title: "verfmolendekat.com · De Kat, Zaanse Schans",
+          url: "https://www.verfmolendekat.com/nl/kom-langs/praktische-informatie/",
+          note: "Get mill admission separately. Check operation and steep stair access. Keep clear of the machinery.",
+        },
+        {
+          title: "dezaanseschans.nl · De Kat, Zaanse Schans",
+          url: "https://www.dezaanseschans.nl/molens/de-kat",
+          note: "At De Kat the Zaan’s industrial wind power turns raw material into painters’ colour.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "zaandam",
+  },
+  {
+    slug: "zaandam-find-a-wooden-cottage-inside-its-own-museum",
+    field: "witness",
+    title: "Find a wooden cottage inside its own museum",
+    place: "Czaar Peterhuisje",
+    summary:
+      "The modest shipworker’s house where Peter the Great lodged in Zaandam acquired an entire protective building.",
+    kernel:
+      "Stand between the two buildings and look up to see where the older roof stops.",
+    rootedness:
+      "The modest shipworker’s house where Peter the Great lodged in Zaandam acquired an entire protective building.",
+    shift:
+      "The modest shipworker’s house where Peter the Great lodged in Zaandam acquired an entire protective building.",
+    humanReturn:
+      "Stand between the two buildings and look up to see where the older roof stops.",
+    responsibility: "Space around the cottage is tight.",
+    evidence:
+      "The linked sources describe Czaar Peterhuisje and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Visit during public opening hours.",
+    access:
+      "Check Zaans Museum’s separate house calendar and holiday closures.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://zaansmuseum.nl/en/tsar-peter-house/",
+      sources: [
+        {
+          title: "zaansmuseum.nl · Czaar Peterhuisje",
+          url: "https://zaansmuseum.nl/en/tsar-peter-house/",
+          note: "Check Zaans Museum’s separate house calendar and holiday closures. Space around the cottage is tight.",
+        },
+        {
+          title: "zaans.nl · Czaar Peterhuisje",
+          url: "https://www.zaans.nl/en/locations/2582052081/tsar-peter-house",
+          note: "The modest shipworker’s house where Peter the Great lodged in Zaandam acquired an entire protective building.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "zaandam",
+  },
+  {
+    slug: "shanghai-follow-the-huangpu-around-a-miniature-shanghai",
+    field: "learn",
+    title: "Follow the Huangpu around a miniature Shanghai",
+    place: "Shanghai Urban Planning Exhibition Center",
+    summary:
+      "The city model compresses the distance between Shanghai’s older core and the towers across the water.",
+    kernel:
+      "Use the bend in the river to locate the old town, then try to pick out a street you know.",
+    rootedness:
+      "The city model compresses the distance between Shanghai’s older core and the towers across the water.",
+    shift:
+      "The city model compresses the distance between Shanghai’s older core and the towers across the water.",
+    humanReturn:
+      "Use the bend in the river to locate the old town, then try to pick out a street you know.",
+    responsibility: "The exhibition centre normally closes Wednesday.",
+    evidence:
+      "The linked sources describe Shanghai Urban Planning Exhibition Center and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check admission arrangements and model availability.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.supec.org.cn/index-en.html",
+      sources: [
+        {
+          title: "supec.org.cn · Shanghai Urban Planning Exhibition Center",
+          url: "https://www.supec.org.cn/index-en.html",
+          note: "Check admission arrangements and model availability. The exhibition centre normally closes Wednesday.",
+        },
+        {
+          title:
+            "meet-in-shanghai.net · Shanghai Urban Planning Exhibition Center",
+          url: "https://www.meet-in-shanghai.net/en/museums/shanghai-urban-planning-exhibition-center-296331/",
+          note: "The city model compresses the distance between Shanghai’s older core and the towers across the water.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "China",
+    countrySlug: "china",
+    regionSlug: "shanghai",
+  },
+  {
+    slug: "shanghai-hear-a-melody-change-hands-on-the-bund",
+    field: "witness",
+    title: "Hear a melody change hands on the Bund",
+    place: "Jazz Bar, Fairmont Peace Hotel",
+    summary:
+      "The Peace Hotel’s Old Jazz Band keeps a strand of Shanghai ballroom music audible in a hotel bar.",
+    kernel:
+      "Follow the last few notes of one solo into the next instrument’s first phrase.",
+    rootedness:
+      "The Peace Hotel’s Old Jazz Band keeps a strand of Shanghai ballroom music audible in a hotel bar.",
+    shift:
+      "The Peace Hotel’s Old Jazz Band keeps a strand of Shanghai ballroom music audible in a hotel bar.",
+    humanReturn:
+      "Follow the last few notes of one solo into the next instrument’s first phrase.",
+    responsibility:
+      "Confirm musicians, minimum spend and age rules. Ask before recording.",
+    evidence:
+      "The linked sources describe Jazz Bar, Fairmont Peace Hotel and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access: "Reserve for the named set.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl:
+        "https://www.fairmont.com/en/hotels/shanghai/fairmont-peace-hotel/dining/the-jazz-bar.bar.html-0.html",
+      sources: [
+        {
+          title: "fairmont.com · Jazz Bar, Fairmont Peace Hotel",
+          url: "https://www.fairmont.com/en/hotels/shanghai/fairmont-peace-hotel/dining/the-jazz-bar.bar.html-0.html",
+          note: "Reserve for the named set. Confirm musicians, minimum spend and age rules. Ask before recording.",
+        },
+        {
+          title: "rachelgouk.com · Jazz Bar, Fairmont Peace Hotel",
+          url: "https://www.rachelgouk.com/listings/the-jazz-bar-fairmont-peace-hotel/",
+          note: "The Peace Hotel’s Old Jazz Band keeps a strand of Shanghai ballroom music audible in a hotel bar.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "China",
+    countrySlug: "china",
+    regionSlug: "shanghai",
+  },
+  {
+    slug: "potsdam-compare-two-versions-of-afternoon-light",
+    field: "witness",
+    title: "Compare two versions of afternoon light",
+    place: "Museum Barberini",
+    summary:
+      "Potsdam’s reconstructed riverside palace houses a collection especially rich in French Impressionism.",
+    kernel:
+      "Choose two Impressionist landscapes and compare the colour of the shadows before looking at the labels.",
+    rootedness:
+      "Potsdam’s reconstructed riverside palace houses a collection especially rich in French Impressionism.",
+    shift:
+      "Potsdam’s reconstructed riverside palace houses a collection especially rich in French Impressionism.",
+    humanReturn:
+      "Choose two Impressionist landscapes and compare the colour of the shadows before looking at the labels.",
+    responsibility:
+      "Loans and individual works change. Usually closed Tuesday.",
+    evidence:
+      "The linked sources describe Museum Barberini and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Book museum admission and check the display list.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.museum-barberini.de/de/besuch/692/besuch-planen",
+      sources: [
+        {
+          title: "museum-barberini.de · Museum Barberini",
+          url: "https://www.museum-barberini.de/de/besuch/692/besuch-planen",
+          note: "Book museum admission and check the display list. Loans and individual works change. Usually closed Tuesday.",
+        },
+        {
+          title: "potsdamtourismus.de · Museum Barberini",
+          url: "https://www.potsdamtourismus.de/poi/museum-barberini",
+          note: "Potsdam’s reconstructed riverside palace houses a collection especially rich in French Impressionism.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "potsdam",
+  },
+  {
+    slug: "potsdam-climb-through-the-vines-at-sanssouci",
+    field: "restore",
+    title: "Climb through the vines at Sanssouci",
+    place: "Sanssouci",
+    summary:
+      "The slope below Frederick’s palace was built as a terraced vineyard, with cultivation folded into the architecture.",
+    kernel:
+      "Follow the central axis up the terraces and turn at each landing to watch the garden widen.",
+    rootedness:
+      "The slope below Frederick’s palace was built as a terraced vineyard, with cultivation folded into the architecture.",
+    shift:
+      "The slope below Frederick’s palace was built as a terraced vineyard, with cultivation folded into the architecture.",
+    humanReturn:
+      "Follow the central axis up the terraces and turn at each landing to watch the garden widen.",
+    responsibility: "The palace interior requires its own timed admission.",
+    evidence:
+      "The linked sources describe Sanssouci and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Independent visit.",
+    access: "Check park access and step-free alternatives.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.spsg.de/schloesser-gaerten/objekt/schloss-sanssouci",
+      sources: [
+        {
+          title: "spsg.de · Sanssouci",
+          url: "https://www.spsg.de/schloesser-gaerten/objekt/schloss-sanssouci",
+          note: "Check park access and step-free alternatives. The palace interior requires its own timed admission.",
+        },
+        {
+          title: "potsdamtourismus.de · Sanssouci",
+          url: "https://www.potsdamtourismus.de/poi/schloss-sanssouci",
+          note: "The slope below Frederick’s palace was built as a terraced vineyard, with cultivation folded into the architecture.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "potsdam",
+  },
+  {
+    slug: "wuppertal-look-for-an-industrial-city-in-its-paintings",
+    field: "witness",
+    title: "Look for an industrial city in its paintings",
+    place: "Von der Heydt-Museum",
+    summary:
+      "Elberfeld’s former seat of government became a gallery shaped by the valley’s collecting families.",
+    kernel:
+      "Choose a street scene and compare its colours with the façades outside the old town hall.",
+    rootedness:
+      "Elberfeld’s former seat of government became a gallery shaped by the valley’s collecting families.",
+    shift:
+      "Elberfeld’s former seat of government became a gallery shaped by the valley’s collecting families.",
+    humanReturn:
+      "Choose a street scene and compare its colours with the façades outside the old town hall.",
+    responsibility:
+      "Plan from Tuesday onwards without relying on a particular painting.",
+    evidence:
+      "The linked sources describe Von der Heydt-Museum and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check the current hang and ticket options.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://von-der-heydt-museum.de/besuchen/informationen/",
+      sources: [
+        {
+          title: "von-der-heydt-museum.de · Von der Heydt-Museum",
+          url: "https://von-der-heydt-museum.de/besuchen/informationen/",
+          note: "Check the current hang and ticket options. Plan from Tuesday onwards without relying on a particular painting.",
+        },
+        {
+          title: "nrw-tourismus.de · Von der Heydt-Museum",
+          url: "https://www.nrw-tourismus.de/museen/von-der-heydt-museum",
+          note: "Elberfeld’s former seat of government became a gallery shaped by the valley’s collecting families.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "wuppertal",
+  },
+  {
+    slug: "wuppertal-cycle-from-a-viaduct-into-a-railway-tunnel",
+    field: "move",
+    title: "Cycle from a viaduct into a railway tunnel",
+    place: "Nordbahntrasse, Wuppertal",
+    summary:
+      "Freight trains needed a level line across Wuppertal’s steep neighbourhoods. Cyclists inherited it.",
+    kernel:
+      "Pick a signed section near Mirke and notice how little the gradient changes as the ground drops away.",
+    rootedness:
+      "Freight trains needed a level line across Wuppertal’s steep neighbourhoods. Cyclists inherited it.",
+    shift:
+      "Freight trains needed a level line across Wuppertal’s steep neighbourhoods. Cyclists inherited it.",
+    humanReturn:
+      "Pick a signed section near Mirke and notice how little the gradient changes as the ground drops away.",
+    responsibility: "Check tunnel closures and yield on shared stretches.",
+    evidence:
+      "The linked sources describe Nordbahntrasse, Wuppertal and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Independent visit.",
+    access: "Arrange a bike, lights and helmet separately.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.naturparkbergischesland.de/tour/nordbahntrasse",
+      sources: [
+        {
+          title: "naturparkbergischesland.de · Nordbahntrasse, Wuppertal",
+          url: "https://www.naturparkbergischesland.de/tour/nordbahntrasse",
+          note: "Arrange a bike, lights and helmet separately. Check tunnel closures and yield on shared stretches.",
+        },
+        {
+          title: "nordbahntrasse.de · Nordbahntrasse, Wuppertal",
+          url: "https://nordbahntrasse.de/service",
+          note: "Freight trains needed a level line across Wuppertal’s steep neighbourhoods. Cyclists inherited it.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "wuppertal",
+  },
+  {
+    slug: "hakone-compare-lake-ashi-with-a-painted-landscape",
+    field: "witness",
+    title: "Compare Lake Ashi with a painted landscape",
+    place: "Narukawa Art Museum",
+    summary:
+      "The museum sets modern Japanese painting against a broad view across Hakone’s crater lake.",
+    kernel:
+      "Look through the lounge window before choosing a landscape in the galleries. Compare where each horizon sits.",
+    rootedness:
+      "The museum sets modern Japanese painting against a broad view across Hakone’s crater lake.",
+    shift:
+      "The museum sets modern Japanese painting against a broad view across Hakone’s crater lake.",
+    humanReturn:
+      "Look through the lounge window before choosing a landscape in the galleries. Compare where each horizon sits.",
+    responsibility: "Visibility and displayed paintings vary.",
+    evidence:
+      "The linked sources describe Narukawa Art Museum and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check museum admission and transport from Moto-Hakone.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.narukawamuseum.co.jp/en/about/access.html",
+      sources: [
+        {
+          title: "narukawamuseum.co.jp · Narukawa Art Museum",
+          url: "https://www.narukawamuseum.co.jp/en/about/access.html",
+          note: "Check museum admission and transport from Moto-Hakone. Visibility and displayed paintings vary.",
+        },
+        {
+          title: "hakonenavi.jp · Narukawa Art Museum",
+          url: "https://www.hakonenavi.jp/international/en/spot/431",
+          note: "The museum sets modern Japanese painting against a broad view across Hakone’s crater lake.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "hakone",
+  },
+  {
+    slug: "hakone-see-how-a-road-could-be-watched-from-the-lake",
+    field: "witness",
+    title: "See how a road could be watched from the lake",
+    place: "Hakone Checkpoint",
+    summary:
+      "The reconstructed checkpoint recalls the controls on travel along the Tōkaidō through Hakone.",
+    kernel:
+      "Trace the old road between the gates and find where a guard could see both land and water.",
+    rootedness:
+      "The reconstructed checkpoint recalls the controls on travel along the Tōkaidō through Hakone.",
+    shift:
+      "The reconstructed checkpoint recalls the controls on travel along the Tōkaidō through Hakone.",
+    humanReturn:
+      "Trace the old road between the gates and find where a guard could see both land and water.",
+    responsibility:
+      "The upper lookout involves steps. Use the lower route if needed.",
+    evidence:
+      "The linked sources describe Hakone Checkpoint and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 50 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check seasonal admission and last entry.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.hakonesekisyo.jp/userguide/index.html",
+      sources: [
+        {
+          title: "hakonesekisyo.jp · Hakone Checkpoint",
+          url: "https://www.hakonesekisyo.jp/userguide/index.html",
+          note: "Check seasonal admission and last entry. The upper lookout involves steps. Use the lower route if needed.",
+        },
+        {
+          title: "visitkanagawa.jp · Hakone Checkpoint",
+          url: "https://visitkanagawa.jp/destination/hakone-checkpoint/193",
+          note: "The reconstructed checkpoint recalls the controls on travel along the Tōkaidō through Hakone.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "hakone",
+  },
+  {
+    slug: "manchester-follow-daylight-along-a-gothic-reading-desk",
+    field: "witness",
+    title: "Follow daylight along a Gothic reading desk",
+    place: "John Rylands Library",
+    summary:
+      "Manchester’s John Rylands Library borrowed the scale of a church for the practical work of reading.",
+    kernel:
+      "Look for the brightest seat in the historic reading room and follow the light back to its window.",
+    rootedness:
+      "Manchester’s John Rylands Library borrowed the scale of a church for the practical work of reading.",
+    shift:
+      "Manchester’s John Rylands Library borrowed the scale of a church for the practical work of reading.",
+    humanReturn:
+      "Look for the brightest seat in the historic reading room and follow the light back to its window.",
+    responsibility: "Respect readers and any limits on photography.",
+    evidence:
+      "The linked sources describe John Rylands Library and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Check free visitor hours and room closures.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.library.manchester.ac.uk/rylands/visit/",
+      sources: [
+        {
+          title: "library.manchester.ac.uk · John Rylands Library",
+          url: "https://www.library.manchester.ac.uk/rylands/visit/",
+          note: "Check free visitor hours and room closures. Respect readers and any limits on photography.",
+        },
+        {
+          title: "library.manchester.ac.uk · John Rylands Library",
+          url: "https://www.library.manchester.ac.uk/rylands/visit/plan-your-visit/",
+          note: "Manchester’s John Rylands Library borrowed the scale of a church for the practical work of reading.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "manchester",
+  },
+  {
+    slug: "manchester-put-together-supper-under-a-former-meat-market-roof",
+    field: "taste",
+    title: "Put together supper under a former meat-market roof",
+    place: "Mackie Mayor, Manchester",
+    summary:
+      "The old Smithfield market building still gathers independent food traders under one span.",
+    kernel:
+      "Take a lap before ordering and compare the kitchens you can reach from one communal table.",
+    rootedness:
+      "The old Smithfield market building still gathers independent food traders under one span.",
+    shift:
+      "The old Smithfield market building still gathers independent food traders under one span.",
+    humanReturn:
+      "Take a lap before ordering and compare the kitchens you can reach from one communal table.",
+    responsibility: "Shared seating depends on space.",
+    evidence:
+      "The linked sources describe Mackie Mayor, Manchester and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Order on site.",
+    access: "Check each kitchen’s last orders and allergen information.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl: "https://mackie-mayor.co.uk/",
+      sources: [
+        {
+          title: "mackie-mayor.co.uk · Mackie Mayor, Manchester",
+          url: "https://mackie-mayor.co.uk/",
+          note: "Check each kitchen’s last orders and allergen information. Shared seating depends on space.",
+        },
+        {
+          title: "manchester-list.com · Mackie Mayor, Manchester",
+          url: "https://manchester-list.com/food-and-drink/the-best-food-halls-in-manchester/",
+          note: "The old Smithfield market building still gathers independent food traders under one span.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "manchester",
+  },
+  {
+    slug: "hague-try-to-walk-an-impossible-staircase",
+    field: "learn",
+    title: "Try to walk an impossible staircase",
+    place: "Escher in Het Paleis",
+    summary:
+      "A former royal palace in The Hague provides real stairs against which to test the artist’s invented ones.",
+    kernel:
+      "Pick a route through an Escher print and follow every landing until the levels stop agreeing.",
+    rootedness:
+      "A former royal palace in The Hague provides real stairs against which to test the artist’s invented ones.",
+    shift:
+      "A former royal palace in The Hague provides real stairs against which to test the artist’s invented ones.",
+    humanReturn:
+      "Pick a route through an Escher print and follow every landing until the levels stop agreeing.",
+    responsibility:
+      "Choose an available architectural print rather than counting on a named work.",
+    evidence:
+      "The linked sources describe Escher in Het Paleis and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check palace admission and displays.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.escherinhetpaleis.nl/bezoek/openingstijden",
+      sources: [
+        {
+          title: "escherinhetpaleis.nl · Escher in Het Paleis",
+          url: "https://www.escherinhetpaleis.nl/bezoek/openingstijden",
+          note: "Check palace admission and displays. Choose an available architectural print rather than counting on a named work.",
+        },
+        {
+          title: "escherinhetpaleis.nl · Escher in Het Paleis",
+          url: "https://www.escherinhetpaleis.nl/het-paleis/geschiedenis",
+          note: "A former royal palace in The Hague provides real stairs against which to test the artist’s invented ones.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "hague",
+  },
+  {
+    slug: "hague-step-down-into-a-sculpture-museum-in-the-dunes",
+    field: "witness",
+    title: "Step down into a sculpture museum in the dunes",
+    place: "Museum Beelden aan Zee",
+    summary:
+      "Beelden aan Zee fits galleries into the dune behind the busy Scheveningen seafront.",
+    kernel:
+      "From the promenade look for the entrance, then trace the return of daylight around the sculptures.",
+    rootedness:
+      "Beelden aan Zee fits galleries into the dune behind the busy Scheveningen seafront.",
+    shift:
+      "Beelden aan Zee fits galleries into the dune behind the busy Scheveningen seafront.",
+    humanReturn:
+      "From the promenade look for the entrance, then trace the return of daylight around the sculptures.",
+    responsibility: "Allow for the journey from central The Hague.",
+    evidence:
+      "The linked sources describe Museum Beelden aan Zee and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check museum hours and terrace access.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.beeldenaanzee.nl/tickets",
+      sources: [
+        {
+          title: "beeldenaanzee.nl · Museum Beelden aan Zee",
+          url: "https://www.beeldenaanzee.nl/tickets",
+          note: "Check museum hours and terrace access. Allow for the journey from central The Hague.",
+        },
+        {
+          title: "beeldenaanzee.nl · Museum Beelden aan Zee",
+          url: "https://www.beeldenaanzee.nl/tickets/veelgestelde-vragen",
+          note: "Beelden aan Zee fits galleries into the dune behind the busy Scheveningen seafront.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "hague",
+  },
+  {
+    slug: "alexandria-compare-two-seas-from-the-walls-of-qaitbay",
+    field: "witness",
+    title: "Compare two seas from the walls of Qaitbay",
+    place: "Qaitbay Citadel",
+    summary:
+      "At the end of the former island of Pharos the citadel marks a turning point on Alexandria’s waterfront.",
+    kernel:
+      "Find an opening facing the harbour and another facing open water. Compare the surface on each side.",
+    rootedness:
+      "At the end of the former island of Pharos the citadel marks a turning point on Alexandria’s waterfront.",
+    shift:
+      "At the end of the former island of Pharos the citadel marks a turning point on Alexandria’s waterfront.",
+    humanReturn:
+      "Find an opening facing the harbour and another facing open water. Compare the surface on each side.",
+    responsibility: "Use permitted viewpoints away from exposed edges.",
+    evidence:
+      "The linked sources describe Qaitbay Citadel and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check monument tickets and open levels.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://egymonuments.gov.eg/en/monuments/qaitbay-fort/",
+      sources: [
+        {
+          title: "egymonuments.gov.eg · Qaitbay Citadel",
+          url: "https://egymonuments.gov.eg/en/monuments/qaitbay-fort/",
+          note: "Check monument tickets and open levels. Use permitted viewpoints away from exposed edges.",
+        },
+        {
+          title: "sis.gov.eg · Qaitbay Citadel",
+          url: "https://sis.gov.eg/en/media-center/news/tourism-ministry-inaugurates-new-visitor-centre-of-alexandrias-qaitbay-citadel/",
+          note: "At the end of the former island of Pharos the citadel marks a turning point on Alexandria’s waterfront.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Egypt",
+    countrySlug: "egypt",
+    regionSlug: "alexandria",
+  },
+  {
+    slug: "alexandria-follow-one-material-through-alexandrias-history",
+    field: "learn",
+    title: "Follow one material through Alexandria’s history",
+    place: "Alexandria National Museum",
+    summary:
+      "A former private palace holds a collection spanning successive versions of the Mediterranean city.",
+    kernel:
+      "Pick glass, stone or metal and look for it in objects from two different periods.",
+    rootedness:
+      "A former private palace holds a collection spanning successive versions of the Mediterranean city.",
+    shift:
+      "A former private palace holds a collection spanning successive versions of the Mediterranean city.",
+    humanReturn:
+      "Pick glass, stone or metal and look for it in objects from two different periods.",
+    responsibility: "Some galleries may be unavailable.",
+    evidence:
+      "The linked sources describe Alexandria National Museum and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check ministry hours, tickets and open rooms.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://egymonuments.gov.eg/en/museums/alexandria-national-museum",
+      sources: [
+        {
+          title: "egymonuments.gov.eg · Alexandria National Museum",
+          url: "https://egymonuments.gov.eg/en/museums/alexandria-national-museum",
+          note: "Check ministry hours, tickets and open rooms. Some galleries may be unavailable.",
+        },
+        {
+          title: "egymonuments.com · Alexandria National Museum",
+          url: "https://egymonuments.com/en/locations/details/AlexandriaNationalMuseum",
+          note: "A former private palace holds a collection spanning successive versions of the Mediterranean city.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Egypt",
+    countrySlug: "egypt",
+    regionSlug: "alexandria",
+  },
+  {
+    slug: "christchurch-count-the-colours-on-new-regent-street",
+    field: "witness",
+    title: "Count the colours on New Regent Street",
+    place: "New Regent Street, Christchurch",
+    summary:
+      "The Spanish Mission shopfronts were planned as an ensemble in Christchurch’s centre.",
+    kernel:
+      "Compare two adjacent upper façades before stepping back to see the repeated pattern down the street.",
+    rootedness:
+      "The Spanish Mission shopfronts were planned as an ensemble in Christchurch’s centre.",
+    shift:
+      "The Spanish Mission shopfronts were planned as an ensemble in Christchurch’s centre.",
+    humanReturn:
+      "Compare two adjacent upper façades before stepping back to see the repeated pattern down the street.",
+    responsibility: "Shop interiors keep independent hours.",
+    evidence:
+      "The linked sources describe New Regent Street, Christchurch and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 25 minutes.",
+    participation: "Independent visit.",
+    access: "Stay clear of tram tracks and use public footways.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.heritage.org.nz/list-details/4385/Listing",
+      sources: [
+        {
+          title: "heritage.org.nz · New Regent Street, Christchurch",
+          url: "https://www.heritage.org.nz/list-details/4385/Listing",
+          note: "Stay clear of tram tracks and use public footways. Shop interiors keep independent hours.",
+        },
+        {
+          title: "openchch.nz · New Regent Street, Christchurch",
+          url: "https://openchch.nz/buildings/new-regent-street/",
+          note: "The Spanish Mission shopfronts were planned as an ensemble in Christchurch’s centre.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "New Zealand",
+    countrySlug: "new-zealand",
+    regionSlug: "christchurch",
+  },
+  {
+    slug: "christchurch-step-into-another-climate-by-the-avon",
+    field: "restore",
+    title: "Step into another climate by the Avon",
+    place: "Christchurch Botanic Gardens",
+    summary:
+      "Christchurch’s garden uses glass to sustain plants that could hardly share a border outdoors.",
+    kernel:
+      "Walk in from the riverside planting and pause just inside an open conservatory to feel the change in humidity.",
+    rootedness:
+      "Christchurch’s garden uses glass to sustain plants that could hardly share a border outdoors.",
+    shift:
+      "Christchurch’s garden uses glass to sustain plants that could hardly share a border outdoors.",
+    humanReturn:
+      "Walk in from the riverside planting and pause just inside an open conservatory to feel the change in humidity.",
+    responsibility: "Follow any plant hygiene notices.",
+    evidence:
+      "The linked sources describe Christchurch Botanic Gardens and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Independent visit.",
+    access: "Check conservatory access separately from the grounds.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.gardens.org.nz/visit/christchurch-botanic-garden",
+      sources: [
+        {
+          title: "gardens.org.nz · Christchurch Botanic Gardens",
+          url: "https://www.gardens.org.nz/visit/christchurch-botanic-garden",
+          note: "Check conservatory access separately from the grounds. Follow any plant hygiene notices.",
+        },
+        {
+          title: "christchurchattractions.nz · Christchurch Botanic Gardens",
+          url: "https://www.christchurchattractions.nz/botanic-gardens-tour/",
+          note: "Christchurch’s garden uses glass to sustain plants that could hardly share a border outdoors.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "New Zealand",
+    countrySlug: "new-zealand",
+    regionSlug: "christchurch",
+  },
+  {
+    slug: "casablanca-walk-a-ruler-straight-line-of-palms",
+    field: "restore",
+    title: "Walk a ruler-straight line of palms",
+    place: "Parc de la Ligue Arabe, Casablanca",
+    summary:
+      "The park makes an unusually long green corridor through central Casablanca.",
+    kernel:
+      "Follow the water channels towards the former cathedral and notice where shade begins to cross the central axis.",
+    rootedness:
+      "The park makes an unusually long green corridor through central Casablanca.",
+    shift:
+      "The park makes an unusually long green corridor through central Casablanca.",
+    humanReturn:
+      "Follow the water channels towards the former cathedral and notice where shade begins to cross the central axis.",
+    responsibility: "The walk does not require access to the former cathedral.",
+    evidence:
+      "The linked sources describe Parc de la Ligue Arabe, Casablanca and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Use public paths during opening hours.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.madein.city/casablanca/fr/places/parc-de-la-ligue-arabe-p37mb3txnm88yp9leib1xhdf/",
+      sources: [
+        {
+          title: "madein.city · Parc de la Ligue Arabe, Casablanca",
+          url: "https://www.madein.city/casablanca/fr/places/parc-de-la-ligue-arabe-p37mb3txnm88yp9leib1xhdf/",
+          note: "Use public paths during opening hours. The walk does not require access to the former cathedral.",
+        },
+        {
+          title: "les-tresors-du-maroc.fr · Parc de la Ligue Arabe, Casablanca",
+          url: "https://les-tresors-du-maroc.fr/que-voir-a-casablanca/",
+          note: "The park makes an unusually long green corridor through central Casablanca.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Morocco",
+    countrySlug: "morocco",
+    regionSlug: "casablanca",
+  },
+  {
+    slug: "casablanca-compare-the-arches-around-mohammed-v-square",
+    field: "learn",
+    title: "Compare the arches around Mohammed V Square",
+    place: "Place Mohammed V, Casablanca",
+    summary:
+      "Casablanca’s civic buildings brought local decorative craft into a formal administrative square.",
+    kernel:
+      "Use the fountain as a pivot and look for the same curve framed by different geometric borders.",
+    rootedness:
+      "Casablanca’s civic buildings brought local decorative craft into a formal administrative square.",
+    shift:
+      "Casablanca’s civic buildings brought local decorative craft into a formal administrative square.",
+    humanReturn:
+      "Use the fountain as a pivot and look for the same curve framed by different geometric borders.",
+    responsibility:
+      "Avoid photographing security posts or entering official buildings.",
+    evidence:
+      "The linked sources describe Place Mohammed V, Casablanca and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 30 minutes.",
+    participation: "Independent visit.",
+    access: "Stay in the public square.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://visitcasablanca.ma/pois/place-mohammed-5/",
+      sources: [
+        {
+          title: "visitcasablanca.ma · Place Mohammed V, Casablanca",
+          url: "https://visitcasablanca.ma/pois/place-mohammed-5/",
+          note: "Stay in the public square. Avoid photographing security posts or entering official buildings.",
+        },
+        {
+          title: "casablancacity.ma · Place Mohammed V, Casablanca",
+          url: "https://www.casablancacity.ma/fr/article/211/ville-art-deco",
+          note: "Casablanca’s civic buildings brought local decorative craft into a formal administrative square.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Morocco",
+    countrySlug: "morocco",
+    regionSlug: "casablanca",
+  },
+  {
+    slug: "warsaw-find-where-a-garden-becomes-a-library-roof",
+    field: "witness",
+    title: "Find where a garden becomes a library roof",
+    place: "Ogród Biblioteki Uniwersyteckiej, Warszawa",
+    summary:
+      "At Warsaw University Library a planted roof connects the reading rooms visually with the Vistula side of town.",
+    kernel:
+      "From the lower planting look for the slope that seems to carry the garden up the building.",
+    rootedness:
+      "At Warsaw University Library a planted roof connects the reading rooms visually with the Vistula side of town.",
+    shift:
+      "At Warsaw University Library a planted roof connects the reading rooms visually with the Vistula side of town.",
+    humanReturn:
+      "From the lower planting look for the slope that seems to carry the garden up the building.",
+    responsibility:
+      "The upper garden closes for winter, normally November through March. Stay on open paths.",
+    evidence:
+      "The linked sources describe Ogród Biblioteki Uniwersyteckiej, Warszawa and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Check seasonal hours.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.buw.uw.edu.pl/o-nas/o-bibliotece/budynek-i-ogrod/",
+      sources: [
+        {
+          title: "buw.uw.edu.pl · Ogród Biblioteki Uniwersyteckiej, Warszawa",
+          url: "https://www.buw.uw.edu.pl/o-nas/o-bibliotece/budynek-i-ogrod/",
+          note: "Check seasonal hours. The upper garden closes for winter, normally November through March. Stay on open paths.",
+        },
+        {
+          title: "go2warsaw.pl · Ogród Biblioteki Uniwersyteckiej, Warszawa",
+          url: "https://go2warsaw.pl/en/warsaw-is-awash-with-greenery/",
+          note: "At Warsaw University Library a planted roof connects the reading rooms visually with the Vistula side of town.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Poland",
+    countrySlug: "poland",
+    regionSlug: "warsaw",
+  },
+  {
+    slug: "warsaw-watch-two-photographs-become-one-deep-street",
+    field: "witness",
+    title: "Watch two photographs become one deep street",
+    place: "Fotoplastikon Warszawski",
+    summary:
+      "Warsaw’s Fotoplastikon gives several people different views of the same rotating photographic programme.",
+    kernel:
+      "Take a seat around the wooden drum and wait for the next pair of images to click into place.",
+    rootedness:
+      "Warsaw’s Fotoplastikon gives several people different views of the same rotating photographic programme.",
+    shift:
+      "Warsaw’s Fotoplastikon gives several people different views of the same rotating photographic programme.",
+    humanReturn:
+      "Take a seat around the wooden drum and wait for the next pair of images to click into place.",
+    responsibility: "The depth effect depends on binocular vision.",
+    evidence:
+      "The linked sources describe Fotoplastikon Warszawski and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check the day’s subject, opening and ticketing.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://fotoplastikonwarszawski.pl/",
+      sources: [
+        {
+          title: "fotoplastikonwarszawski.pl · Fotoplastikon Warszawski",
+          url: "https://fotoplastikonwarszawski.pl/",
+          note: "Check the day’s subject, opening and ticketing. The depth effect depends on binocular vision.",
+        },
+        {
+          title: "fotoplastikonwarszawski.pl · Fotoplastikon Warszawski",
+          url: "https://fotoplastikonwarszawski.pl/historia/?mo=8&yr=2026",
+          note: "Warsaw’s Fotoplastikon gives several people different views of the same rotating photographic programme.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Poland",
+    countrySlug: "poland",
+    regionSlug: "warsaw",
+  },
+  {
+    slug: "las-pinas-find-the-first-personal-detail-on-a-jeepney",
+    field: "witness",
+    title: "Find the first personal detail on a jeepney",
+    place: "Sarao Motors, Las Piñas",
+    summary:
+      "The Sarao works in Las Piñas helped make the jeepney a canvas for its owner’s choices.",
+    kernel:
+      "From the visitor area compare the repeated metal body with the first piece of decoration that belongs to one vehicle alone.",
+    rootedness:
+      "The Sarao works in Las Piñas helped make the jeepney a canvas for its owner’s choices.",
+    shift:
+      "The Sarao works in Las Piñas helped make the jeepney a canvas for its owner’s choices.",
+    humanReturn:
+      "From the visitor area compare the repeated metal body with the first piece of decoration that belongs to one vehicle alone.",
+    responsibility:
+      "Stay clear of active bays and ask before taking photographs.",
+    evidence:
+      "The linked sources describe Sarao Motors, Las Piñas and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Confirm weekday visitor access directly before travelling.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://laspinascity.gov.ph/lifestyle/21/index.html",
+      sources: [
+        {
+          title: "laspinascity.gov.ph · Sarao Motors, Las Piñas",
+          url: "https://laspinascity.gov.ph/lifestyle/21/index.html",
+          note: "Confirm weekday visitor access directly before travelling. Stay clear of active bays and ask before taking photographs.",
+        },
+        {
+          title: "manilatrips.com · Sarao Motors, Las Piñas",
+          url: "https://www.manilatrips.com/city/manila/articles/chrome-horses-the-riotous-life-of-manila-s-jeepneys",
+          note: "The Sarao works in Las Piñas helped make the jeepney a canvas for its owner’s choices.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Philippines",
+    countrySlug: "philippines",
+    regionSlug: "las-pinas",
+  },
+  {
+    slug: "las-pinas-choose-a-fish-and-negotiate-its-trip-to-the-pan",
+    field: "taste",
+    title: "Choose a fish and negotiate its trip to the pan",
+    place: "Seaside Dampa, Pasay",
+    summary:
+      "Pasay’s dampa separates buying seafood from paying someone to prepare it.",
+    kernel:
+      "Agree on weight and price with the market seller, then ask a nearby kitchen how it would cook the catch.",
+    rootedness:
+      "Pasay’s dampa separates buying seafood from paying someone to prepare it.",
+    shift:
+      "Pasay’s dampa separates buying seafood from paying someone to prepare it.",
+    humanReturn:
+      "Agree on weight and price with the market seller, then ask a nearby kitchen how it would cook the catch.",
+    responsibility: "Check which kitchens are open.",
+    evidence:
+      "The linked sources describe Seaside Dampa, Pasay and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 90 minutes.",
+    participation: "Order on site.",
+    access:
+      "Confirm cooking charges, allergens and portions before handing over the purchase.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl: "https://pasay.gov.ph/tourism-spots/seaside-dampa-macapagal/",
+      sources: [
+        {
+          title: "pasay.gov.ph · Seaside Dampa, Pasay",
+          url: "https://pasay.gov.ph/tourism-spots/seaside-dampa-macapagal/",
+          note: "Confirm cooking charges, allergens and portions before handing over the purchase. Check which kitchens are open.",
+        },
+        {
+          title: "primer.com.ph · Seaside Dampa, Pasay",
+          url: "https://primer.com.ph/travel/new-dampa-seaside-macapagal",
+          note: "Pasay’s dampa separates buying seafood from paying someone to prepare it.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Philippines",
+    countrySlug: "philippines",
+    regionSlug: "las-pinas",
+  },
+  {
+    slug: "bristol-look-back-at-clifton-from-the-far-tower",
+    field: "witness",
+    title: "Look back at Clifton from the far tower",
+    place: "Clifton Suspension Bridge",
+    summary:
+      "Bristol’s suspension bridge relies on the rock beyond the towers as much as the span above the Avon.",
+    kernel:
+      "Cross on the pedestrian path and turn on the Leigh Woods side to see how the chains descend into the hillside.",
+    rootedness:
+      "Bristol’s suspension bridge relies on the rock beyond the towers as much as the span above the Avon.",
+    shift:
+      "Bristol’s suspension bridge relies on the rock beyond the towers as much as the span above the Avon.",
+    humanReturn:
+      "Cross on the pedestrian path and turn on the Leigh Woods side to see how the chains descend into the hillside.",
+    responsibility: "Use the signed crossing and keep clear of traffic.",
+    evidence:
+      "The linked sources describe Clifton Suspension Bridge and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Check path restrictions and visitor centre hours separately.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://cliftonbridge.org.uk/visit-explore/museum/",
+      sources: [
+        {
+          title: "cliftonbridge.org.uk · Clifton Suspension Bridge",
+          url: "https://cliftonbridge.org.uk/visit-explore/museum/",
+          note: "Check path restrictions and visitor centre hours separately. Use the signed crossing and keep clear of traffic.",
+        },
+        {
+          title: "cliftonbridge.org.uk · Clifton Suspension Bridge",
+          url: "https://cliftonbridge.org.uk/visit-explore/",
+          note: "Bristol’s suspension bridge relies on the rock beyond the towers as much as the span above the Avon.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "bristol",
+  },
+  {
+    slug: "bristol-stand-where-the-waterline-should-be",
+    field: "learn",
+    title: "Stand where the waterline should be",
+    place: "SS Great Britain, Bristol",
+    summary:
+      "The dry dock in Bristol exposes the part of Brunel’s steamship that once did its work out of sight.",
+    kernel:
+      "Descend beside the hull and look towards the propeller from below the ship’s working waterline.",
+    rootedness:
+      "The dry dock in Bristol exposes the part of Brunel’s steamship that once did its work out of sight.",
+    shift:
+      "The dry dock in Bristol exposes the part of Brunel’s steamship that once did its work out of sight.",
+    humanReturn:
+      "Descend beside the hull and look towards the propeller from below the ship’s working waterline.",
+    responsibility: "Confined spaces can be bypassed with staff guidance.",
+    evidence:
+      "The linked sources describe SS Great Britain, Bristol and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 90 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Book ship admission and check dry dock and lift access.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.bristoldockyards.org/blog/things-to-do-in-bristol-when-it-rains",
+      sources: [
+        {
+          title: "bristoldockyards.org · SS Great Britain, Bristol",
+          url: "https://www.bristoldockyards.org/blog/things-to-do-in-bristol-when-it-rains",
+          note: "Book ship admission and check dry dock and lift access. Confined spaces can be bypassed with staff guidance.",
+        },
+        {
+          title: "bristoldockyards.org · SS Great Britain, Bristol",
+          url: "https://www.bristoldockyards.org/access",
+          note: "The dry dock in Bristol exposes the part of Brunel’s steamship that once did its work out of sight.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "bristol",
+  },
+  {
+    slug: "salvador-listen-for-the-rooms-in-jorge-amados-stories",
+    field: "witness",
+    title: "Listen for the rooms in Jorge Amado’s stories",
+    place: "A Casa do Rio Vermelho",
+    summary:
+      "Jorge Amado and Zélia Gattai made this Rio Vermelho address both a home and a meeting place.",
+    kernel:
+      "Choose one room and match a detail from the projections to an object in the house.",
+    rootedness:
+      "Jorge Amado and Zélia Gattai made this Rio Vermelho address both a home and a meeting place.",
+    shift:
+      "Jorge Amado and Zélia Gattai made this Rio Vermelho address both a home and a meeting place.",
+    humanReturn:
+      "Choose one room and match a detail from the projections to an object in the house.",
+    responsibility: "Leave personal objects untouched.",
+    evidence:
+      "The linked sources describe A Casa do Rio Vermelho and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check the house calendar, projection languages and ticketing.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://visite.museus.gov.br/instituicoes/memorial-a-casa-do-rio-vermelho-jorge-amado-e-zelia-gattai/",
+      sources: [
+        {
+          title: "visite.museus.gov.br · A Casa do Rio Vermelho",
+          url: "https://visite.museus.gov.br/instituicoes/memorial-a-casa-do-rio-vermelho-jorge-amado-e-zelia-gattai/",
+          note: "Check the house calendar, projection languages and ticketing. Leave personal objects untouched.",
+        },
+        {
+          title: "atarde.com.br · A Casa do Rio Vermelho",
+          url: "https://atarde.com.br/verao/casa-do-rio-vermelho-melhores-dias-horarios-e-o-que-ver-no-memorial-de-jorge-amado-1410930",
+          note: "Jorge Amado and Zélia Gattai made this Rio Vermelho address both a home and a meeting place.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Brazil",
+    countrySlug: "brazil",
+    regionSlug: "salvador",
+  },
+  {
+    slug: "salvador-hear-salvador-change-from-district-to-district",
+    field: "witness",
+    title: "Hear Salvador change from district to district",
+    place: "Cidade da Música da Bahia",
+    summary:
+      "Cidade da Música da Bahia maps a city through sounds made in very different streets and gathering places.",
+    kernel:
+      "Pick two neighbourhoods at the listening stations and follow the percussion through both recordings.",
+    rootedness:
+      "Cidade da Música da Bahia maps a city through sounds made in very different streets and gathering places.",
+    shift:
+      "Cidade da Música da Bahia maps a city through sounds made in very different streets and gathering places.",
+    humanReturn:
+      "Pick two neighbourhoods at the listening stations and follow the percussion through both recordings.",
+    responsibility: "Live music is a separate programme.",
+    evidence:
+      "The linked sources describe Cidade da Música da Bahia and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access:
+      "Check municipal museum admission and available listening stations.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://visite.museus.gov.br/instituicoes/museu-cidade-da-musica-da-bahia/",
+      sources: [
+        {
+          title: "visite.museus.gov.br · Cidade da Música da Bahia",
+          url: "https://visite.museus.gov.br/instituicoes/museu-cidade-da-musica-da-bahia/",
+          note: "Check municipal museum admission and available listening stations. Live music is a separate programme.",
+        },
+        {
+          title: "salvadordabahia.com · Cidade da Música da Bahia",
+          url: "https://www.salvadordabahia.com/experiencias/cidade-da-musica-da-bahia/",
+          note: "Cidade da Música da Bahia maps a city through sounds made in very different streets and gathering places.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Brazil",
+    countrySlug: "brazil",
+    regionSlug: "salvador",
+  },
+  {
+    slug: "tunis-read-a-royal-hall-through-its-marble-headstones",
+    field: "witness",
+    title: "Read a royal hall through its marble headstones",
+    place: "Tourbet El Bey, Tunis",
+    summary:
+      "Tourbet El Bey gathers generations of Tunis’s ruling household into a sequence of burial rooms.",
+    kernel:
+      "From the edge of the chamber compare the carved tops of the tombs with the domes overhead.",
+    rootedness:
+      "Tourbet El Bey gathers generations of Tunis’s ruling household into a sequence of burial rooms.",
+    shift:
+      "Tourbet El Bey gathers generations of Tunis’s ruling household into a sequence of burial rooms.",
+    humanReturn:
+      "From the edge of the chamber compare the carved tops of the tombs with the domes overhead.",
+    responsibility: "Keep quiet and respect barriers and worship.",
+    evidence:
+      "The linked sources describe Tourbet El Bey, Tunis and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Visit during public opening hours.",
+    access:
+      "Confirm opening and accessible chambers before crossing the medina.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.patrimoinedetunisie.com.tn/fr/monuments/tourbet-el-bey-tunis/filecusersmsidesktoptourba01test20zied20tourbat2025042023html/",
+      sources: [
+        {
+          title: "patrimoinedetunisie.com.tn · Tourbet El Bey, Tunis",
+          url: "https://www.patrimoinedetunisie.com.tn/fr/monuments/tourbet-el-bey-tunis/filecusersmsidesktoptourba01test20zied20tourbat2025042023html/",
+          note: "Confirm opening and accessible chambers before crossing the medina. Keep quiet and respect barriers and worship.",
+        },
+        {
+          title: "routard.com · Tourbet El Bey, Tunis",
+          url: "https://www.routard.com/fr/guide/afrique/tunisie/tunis/tourbet-el-bey",
+          note: "Tourbet El Bey gathers generations of Tunis’s ruling household into a sequence of burial rooms.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Tunisia",
+    countrySlug: "tunisia",
+    regionSlug: "tunis",
+  },
+  {
+    slug: "tunis-take-tea-on-the-mats-of-sidi-bou-said",
+    field: "taste",
+    title: "Take tea on the mats of Sidi Bou Saïd",
+    place: "Café des Nattes, Sidi Bou Saïd",
+    summary:
+      "The mats gave Café des Nattes its name. This is the village café at the top of the main street.",
+    kernel:
+      "Climb the steps and look at the woven surfaces along the walls before ordering tea.",
+    rootedness:
+      "The mats gave Café des Nattes its name. This is the village café at the top of the main street.",
+    shift:
+      "The mats gave Café des Nattes its name. This is the village café at the top of the main street.",
+    humanReturn:
+      "Climb the steps and look at the woven surfaces along the walls before ordering tea.",
+    responsibility: "The stairs can limit access. No sea view is promised.",
+    evidence:
+      "The linked sources describe Café des Nattes, Sidi Bou Saïd and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Order on site.",
+    access: "Check service on arrival and ask which teas are available.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl:
+        "https://tunisie.co/article/10464/actus/actualites/le-petit-paradis-blanc-bleu-422724",
+      sources: [
+        {
+          title: "tunisie.co · Café des Nattes, Sidi Bou Saïd",
+          url: "https://tunisie.co/article/10464/actus/actualites/le-petit-paradis-blanc-bleu-422724",
+          note: "Check service on arrival and ask which teas are available. The stairs can limit access. No sea view is promised.",
+        },
+        {
+          title: "petitfute.com · Café des Nattes, Sidi Bou Saïd",
+          url: "https://www.petitfute.com/v44419-sidi-bou-said-2026/c1169-s-amuser-sortir/c182-bar-cafe/138603-cafe-des-nattes.html",
+          note: "The mats gave Café des Nattes its name. This is the village café at the top of the main street.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Tunisia",
+    countrySlug: "tunisia",
+    regionSlug: "tunis",
+  },
+  {
+    slug: "sevres-look-down-the-old-axis-of-meudon",
+    field: "witness",
+    title: "Look down the old axis of Meudon",
+    place: "Terrasse de l’Observatoire, Meudon",
+    summary:
+      "The observatory occupies the heights of a royal estate with a commanding view of the Seine valley.",
+    kernel:
+      "Stand on the public terrace and follow the long line of the former gardens towards the city beyond.",
+    rootedness:
+      "The observatory occupies the heights of a royal estate with a commanding view of the Seine valley.",
+    shift:
+      "The observatory occupies the heights of a royal estate with a commanding view of the Seine valley.",
+    humanReturn:
+      "Stand on the public terrace and follow the long line of the former gardens towards the city beyond.",
+    responsibility: "Research buildings are outside the visitor route.",
+    evidence:
+      "The linked sources describe Terrasse de l’Observatoire, Meudon and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Check terrace gates and weather.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://visitmeudon.com/fr/voir-et-faire/terrasse-observatoire/",
+      sources: [
+        {
+          title: "visitmeudon.com · Terrasse de l’Observatoire, Meudon",
+          url: "https://visitmeudon.com/fr/voir-et-faire/terrasse-observatoire/",
+          note: "Check terrace gates and weather. Research buildings are outside the visitor route.",
+        },
+        {
+          title:
+            "destination.hauts-de-seine.fr · Terrasse de l’Observatoire, Meudon",
+          url: "https://destination.hauts-de-seine.fr/les-terrasses-de-l-observatoire-meudon.html",
+          note: "The observatory occupies the heights of a royal estate with a commanding view of the Seine valley.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "sevres",
+  },
+  {
+    slug: "sevres-walk-the-drop-behind-a-great-cascade",
+    field: "witness",
+    title: "Walk the drop behind a great cascade",
+    place: "Domaine national de Saint-Cloud",
+    summary:
+      "At Saint-Cloud the hillside above the Seine is part of the engineering of the formal garden.",
+    kernel:
+      "Descend between terraces and turn back to see how much height the water has to lose.",
+    rootedness:
+      "At Saint-Cloud the hillside above the Seine is part of the engineering of the formal garden.",
+    shift:
+      "At Saint-Cloud the hillside above the Seine is part of the engineering of the formal garden.",
+    humanReturn:
+      "Descend between terraces and turn back to see how much height the water has to lose.",
+    responsibility: "Water displays run on selected dates. Allow for slopes.",
+    evidence:
+      "The linked sources describe Domaine national de Saint-Cloud and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Independent visit.",
+    access: "Check estate entrances and seasonal hours.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.domaine-saint-cloud.fr/visiter/informations-pratiques",
+      sources: [
+        {
+          title: "domaine-saint-cloud.fr · Domaine national de Saint-Cloud",
+          url: "https://www.domaine-saint-cloud.fr/visiter/informations-pratiques",
+          note: "Check estate entrances and seasonal hours. Water displays run on selected dates. Allow for slopes.",
+        },
+        {
+          title: "hauts-de-seine.fr · Domaine national de Saint-Cloud",
+          url: "https://www.hauts-de-seine.fr/sortir-et-decouvrir/patrimoine-vert/les-grands-espaces-naturels/le-domaine-national-de-saint-cloud",
+          note: "At Saint-Cloud the hillside above the Seine is part of the engineering of the formal garden.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "sevres",
+  },
+  {
+    slug: "brentwood-bay-wait-for-a-butterfly-to-fold-its-colours-away",
+    field: "nature",
+    title: "Wait for a butterfly to fold its colours away",
+    place: "Victoria Butterfly Gardens",
+    summary:
+      "The indoor habitat at Brentwood Bay lets visitors observe tropical species through a Vancouver Island winter.",
+    kernel:
+      "Watch one resting insect until it opens its wings. Compare the pattern above with the camouflage below.",
+    rootedness:
+      "The indoor habitat at Brentwood Bay lets visitors observe tropical species through a Vancouver Island winter.",
+    shift:
+      "The indoor habitat at Brentwood Bay lets visitors observe tropical species through a Vancouver Island winter.",
+    humanReturn:
+      "Watch one resting insect until it opens its wings. Compare the pattern above with the camouflage below.",
+    responsibility:
+      "Never touch butterflies and inspect clothing before leaving.",
+    evidence:
+      "The linked sources describe Victoria Butterfly Gardens and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check admission and humidity suitability.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://butterflygardens.com/pages/faq",
+      sources: [
+        {
+          title: "butterflygardens.com · Victoria Butterfly Gardens",
+          url: "https://butterflygardens.com/pages/faq",
+          note: "Check admission and humidity suitability. Never touch butterflies and inspect clothing before leaving.",
+        },
+        {
+          title: "tourismvictoria.com · Victoria Butterfly Gardens",
+          url: "https://www.tourismvictoria.com/things-to-do/attractions/victoria-butterfly-gardens",
+          note: "The indoor habitat at Brentwood Bay lets visitors observe tropical species through a Vancouver Island winter.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Canada",
+    countrySlug: "canada",
+    regionSlug: "brentwood-bay",
+  },
+  {
+    slug: "brentwood-bay-find-the-industrial-shoreline-of-tod-inlet",
+    field: "nature",
+    title: "Find the industrial shoreline of Tod Inlet",
+    place: "Tod Inlet",
+    summary:
+      "The quiet shore retains traces of the cement works connected to the quarry at nearby Butchart Gardens.",
+    kernel:
+      "Follow the forest trail towards the inlet and look for straight edges among the trees at the water.",
+    rootedness:
+      "The quiet shore retains traces of the cement works connected to the quarry at nearby Butchart Gardens.",
+    shift:
+      "The quiet shore retains traces of the cement works connected to the quarry at nearby Butchart Gardens.",
+    humanReturn:
+      "Follow the forest trail towards the inlet and look for straight edges among the trees at the water.",
+    responsibility:
+      "Leave remains in place and respect sensitive shoreline habitat.",
+    evidence:
+      "The linked sources describe Tod Inlet and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Independent visit.",
+    access: "Use the BC Parks trailhead and check conditions.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://bcparks.ca/gowlland-tod-park/",
+      sources: [
+        {
+          title: "bcparks.ca · Tod Inlet",
+          url: "https://bcparks.ca/gowlland-tod-park/",
+          note: "Use the BC Parks trailhead and check conditions. Leave remains in place and respect sensitive shoreline habitat.",
+        },
+        {
+          title: "visitorinvictoria.ca · Tod Inlet",
+          url: "https://visitorinvictoria.ca/tod-inlet-a-hidden-gem/?noamp=mobile",
+          note: "The quiet shore retains traces of the cement works connected to the quarry at nearby Butchart Gardens.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Canada",
+    countrySlug: "canada",
+    regionSlug: "brentwood-bay",
+  },
+  {
+    slug: "sinsheim-count-vineyard-rows-from-an-eight-sided-tower",
+    field: "witness",
+    title: "Count vineyard rows from an eight-sided tower",
+    place: "Burg Steinsberg",
+    summary:
+      "Steinsberg’s octagonal tower rises above a vineyard landscape shaped by the hill itself.",
+    kernel:
+      "Circle the keep and compare how the rows run across each slope below.",
+    rootedness:
+      "Steinsberg’s octagonal tower rises above a vineyard landscape shaped by the hill itself.",
+    shift:
+      "Steinsberg’s octagonal tower rises above a vineyard landscape shaped by the hill itself.",
+    humanReturn:
+      "Circle the keep and compare how the rows run across each slope below.",
+    responsibility:
+      "Use the courtyard if the climb is closed. Stay out of the vines.",
+    evidence:
+      "The linked sources describe Burg Steinsberg and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Check tower opening and stair access.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.sinsheim.de/rathaus-service/aktuelles-presse/pressemitteilungen/1120/burg-steinsberg",
+      sources: [
+        {
+          title: "sinsheim.de · Burg Steinsberg",
+          url: "https://www.sinsheim.de/rathaus-service/aktuelles-presse/pressemitteilungen/1120/burg-steinsberg",
+          note: "Check tower opening and stair access. Use the courtyard if the climb is closed. Stay out of the vines.",
+        },
+        {
+          title: "kraichgau-regional.de · Burg Steinsberg",
+          url: "https://kraichgau-regional.de/ausflugsziele/burg-steinsberg",
+          note: "Steinsberg’s octagonal tower rises above a vineyard landscape shaped by the hill itself.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "sinsheim",
+  },
+  {
+    slug: "sinsheim-float-beneath-the-glass-roof-of-palmenparadies",
+    field: "restore",
+    title: "Float beneath the glass roof of Palmenparadies",
+    place: "Palmenparadies, Sinsheim",
+    summary:
+      "Sinsheim’s bathing hall builds a sheltered palm garden around a warm lagoon.",
+    kernel:
+      "From the water follow the roof ribs over the palms to the point where the panels meet.",
+    rootedness:
+      "Sinsheim’s bathing hall builds a sheltered palm garden around a warm lagoon.",
+    shift:
+      "Sinsheim’s bathing hall builds a sheltered palm garden around a warm lagoon.",
+    humanReturn:
+      "From the water follow the roof ribs over the palms to the point where the panels meet.",
+    responsibility:
+      "Normally 16 and over, with separate rules for small children and family dates. Check health restrictions.",
+    evidence:
+      "The linked sources describe Palmenparadies, Sinsheim and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 120 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Book the correct pool area.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.badewelt-sinsheim.de/sinsheim/de/palmenparadies/",
+      sources: [
+        {
+          title: "badewelt-sinsheim.de · Palmenparadies, Sinsheim",
+          url: "https://www.badewelt-sinsheim.de/sinsheim/de/palmenparadies/",
+          note: "Book the correct pool area. Normally 16 and over, with separate rules for small children and family dates. Check health restrictions.",
+        },
+        {
+          title: "badewelt-sinsheim.de · Palmenparadies, Sinsheim",
+          url: "https://www.badewelt-sinsheim.de/de/information/oeffnungszeiten-tarife.php",
+          note: "Sinsheim’s bathing hall builds a sheltered palm garden around a warm lagoon.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "sinsheim",
+  },
+  {
+    slug: "carson-ask-what-came-in-at-the-sea-urchin-counter",
+    field: "taste",
+    title: "Ask what came in at the sea urchin counter",
+    place: "Quality Seafood, Redondo Beach",
+    summary:
+      "At Redondo Beach the fish market and the place to eat share the pier.",
+    kernel:
+      "Ask which urchins are available and how the counter prepares them. Compare the five orange sections in an opened shell.",
+    rootedness:
+      "At Redondo Beach the fish market and the place to eat share the pier.",
+    shift:
+      "At Redondo Beach the fish market and the place to eat share the pier.",
+    humanReturn:
+      "Ask which urchins are available and how the counter prepares them. Compare the five orange sections in an opened shell.",
+    responsibility:
+      "Check seafood allergies and raw food risks. The species photograph is illustrative.",
+    evidence:
+      "The linked sources describe Quality Seafood, Redondo Beach and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Order on site.",
+    access: "Confirm availability, price and preparation.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl: "https://redondopier.com/directory/name/quality-seafood/",
+      sources: [
+        {
+          title: "redondopier.com · Quality Seafood, Redondo Beach",
+          url: "https://redondopier.com/directory/name/quality-seafood/",
+          note: "Confirm availability, price and preparation. Check seafood allergies and raw food risks. The species photograph is illustrative.",
+        },
+        {
+          title: "timeout.com · Quality Seafood, Redondo Beach",
+          url: "https://www.timeout.com/los-angeles/restaurants/quality-seafood",
+          note: "At Redondo Beach the fish market and the place to eat share the pier.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "carson",
+  },
+  {
+    slug: "carson-read-a-working-ranch-from-its-courtyard",
+    field: "learn",
+    title: "Read a working ranch from its courtyard",
+    place: "Dominguez Rancho Adobe Museum",
+    summary:
+      "The adobe at Rancho Dominguez preserves an earlier pattern of land use in the Los Angeles basin.",
+    kernel:
+      "On a house tour trace the route from the shaded veranda to the rooms where daily work happened.",
+    rootedness:
+      "The adobe at Rancho Dominguez preserves an earlier pattern of land use in the Los Angeles basin.",
+    shift:
+      "The adobe at Rancho Dominguez preserves an earlier pattern of land use in the Los Angeles basin.",
+    humanReturn:
+      "On a house tour trace the route from the shaded veranda to the rooms where daily work happened.",
+    responsibility:
+      "Reserve Sunday visits. Arrange transport separately from Carson.",
+    evidence:
+      "The linked sources describe Dominguez Rancho Adobe Museum and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access: "Confirm a Wednesday, Saturday or Sunday tour and language.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://dominguezrancho.org/visit-adobe-rancho-museum/",
+      sources: [
+        {
+          title: "dominguezrancho.org · Dominguez Rancho Adobe Museum",
+          url: "https://dominguezrancho.org/visit-adobe-rancho-museum/",
+          note: "Confirm a Wednesday, Saturday or Sunday tour and language. Reserve Sunday visits. Arrange transport separately from Carson.",
+        },
+        {
+          title: "dominguezrancho.org · Dominguez Rancho Adobe Museum",
+          url: "https://dominguezrancho.org/about-dominguez-rancho-adobe-museum/",
+          note: "The adobe at Rancho Dominguez preserves an earlier pattern of land use in the Los Angeles basin.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "carson",
+  },
+  {
+    slug: "dortmund-look-out-from-a-former-beer-store",
+    field: "witness",
+    title: "Look out from a former beer store",
+    place: "Dortmunder U",
+    summary:
+      "The U on Dortmund’s skyline survived the conversion of a beer complex into a cultural centre.",
+    kernel:
+      "Follow the old brewery building upwards and pick out the rail lines from the highest open public level.",
+    rootedness:
+      "The U on Dortmund’s skyline survived the conversion of a beer complex into a cultural centre.",
+    shift:
+      "The U on Dortmund’s skyline survived the conversion of a beer complex into a cultural centre.",
+    humanReturn:
+      "Follow the old brewery building upwards and pick out the rail lines from the highest open public level.",
+    responsibility: "High winds can change terrace access.",
+    evidence:
+      "The linked sources describe Dortmunder U and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check exhibition hours and roof access separately.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://dortmunder-u.de/oeffnungszeiten/",
+      sources: [
+        {
+          title: "dortmunder-u.de · Dortmunder U",
+          url: "https://dortmunder-u.de/oeffnungszeiten/",
+          note: "Check exhibition hours and roof access separately. High winds can change terrace access.",
+        },
+        {
+          title: "dortmund.de · Dortmunder U",
+          url: "https://www.dortmund.de/themen/freizeit-und-kultur/dortmunder-u/",
+          note: "The U on Dortmund’s skyline survived the conversion of a beer complex into a cultural centre.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "dortmund",
+  },
+  {
+    slug: "dortmund-find-a-steel-converter-beside-a-lake",
+    field: "witness",
+    title: "Find a steel converter beside a lake",
+    place: "Phoenix-See",
+    summary:
+      "Phoenix-See occupies ground once given over to steel production in Hörde.",
+    kernel:
+      "Walk the harbour edge until the Thomasbirne comes into view. Imagine the vessel tipping towards the works floor.",
+    rootedness:
+      "Phoenix-See occupies ground once given over to steel production in Hörde.",
+    shift:
+      "Phoenix-See occupies ground once given over to steel production in Hörde.",
+    humanReturn:
+      "Walk the harbour edge until the Thomasbirne comes into view. Imagine the vessel tipping towards the works floor.",
+    responsibility: "Keep outside industrial displays.",
+    evidence:
+      "The linked sources describe Phoenix-See and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Use signed lakeside paths and check diversions.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.dortmund.de/themen/freizeit-und-kultur/parks-seen-und-zoo/phoenix-see/",
+      sources: [
+        {
+          title: "dortmund.de · Phoenix-See",
+          url: "https://www.dortmund.de/themen/freizeit-und-kultur/parks-seen-und-zoo/phoenix-see/",
+          note: "Use signed lakeside paths and check diversions. Keep outside industrial displays.",
+        },
+        {
+          title: "ruhrgebiet-industriekultur.de · Phoenix-See",
+          url: "https://www.ruhrgebiet-industriekultur.de/phoenixsee/",
+          note: "Phoenix-See occupies ground once given over to steel production in Hörde.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "dortmund",
+  },
+  {
+    slug: "tin-shui-wai-follow-the-trail-to-the-old-police-station",
+    field: "witness",
+    title: "Follow the trail to the old police station",
+    place: "Ping Shan Heritage Trail",
+    summary:
+      "Ping Shan puts clan buildings and a colonial police post on the same walking map.",
+    kernel:
+      "Take a section of the marked heritage trail and look back from the former station towards the villages below.",
+    rootedness:
+      "Ping Shan puts clan buildings and a colonial police post on the same walking map.",
+    shift:
+      "Ping Shan puts clan buildings and a colonial police post on the same walking map.",
+    humanReturn:
+      "Take a section of the marked heritage trail and look back from the former station towards the villages below.",
+    responsibility:
+      "Keep to public lanes and respect occupied homes and ancestral halls.",
+    evidence:
+      "The linked sources describe Ping Shan Heritage Trail and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Independent visit.",
+    access: "Check the gallery calendar separately.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.amo.gov.hk/en/heritage-trails/ping-shan-heritage-trail/visitors-centre/index.html",
+      sources: [
+        {
+          title: "amo.gov.hk · Ping Shan Heritage Trail",
+          url: "https://www.amo.gov.hk/en/heritage-trails/ping-shan-heritage-trail/visitors-centre/index.html",
+          note: "Check the gallery calendar separately. Keep to public lanes and respect occupied homes and ancestral halls.",
+        },
+        {
+          title: "gohk.gov.hk · Ping Shan Heritage Trail",
+          url: "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Ping+Shan+Heritage+Trail",
+          note: "Ping Shan puts clan buildings and a colonial police post on the same walking map.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Hong Kong",
+    countrySlug: "hong-kong",
+    regionSlug: "tin-shui-wai",
+  },
+  {
+    slug: "tin-shui-wai-follow-the-carved-roofline-around-tai-fu-tai",
+    field: "witness",
+    title: "Follow the carved roofline around Tai Fu Tai",
+    place: "Tai Fu Tai Mansion",
+    summary:
+      "The mansion in San Tin made status visible in the transition from plain open ground to richly finished rooms.",
+    kernel:
+      "Compare the open courtyard with the decorated shelter just inside the entrance.",
+    rootedness:
+      "The mansion in San Tin made status visible in the transition from plain open ground to richly finished rooms.",
+    shift:
+      "The mansion in San Tin made status visible in the transition from plain open ground to richly finished rooms.",
+    humanReturn:
+      "Compare the open courtyard with the decorated shelter just inside the entrance.",
+    responsibility:
+      "Avoid the 1pm to 2pm break. Allow travel from Tin Shui Wai.",
+    evidence:
+      "The linked sources describe Tai Fu Tai Mansion and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check heritage office hours and holidays.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.amo.gov.hk/en/historic-buildings/monuments/new-territories/monuments_32/index.html",
+      sources: [
+        {
+          title: "amo.gov.hk · Tai Fu Tai Mansion",
+          url: "https://www.amo.gov.hk/en/historic-buildings/monuments/new-territories/monuments_32/index.html",
+          note: "Check heritage office hours and holidays. Avoid the 1pm to 2pm break. Allow travel from Tin Shui Wai.",
+        },
+        {
+          title: "amo.gov.hk · Tai Fu Tai Mansion",
+          url: "https://www.amo.gov.hk/en/visitor-centre/opening-hours/index.html",
+          note: "The mansion in San Tin made status visible in the transition from plain open ground to richly finished rooms.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Hong Kong",
+    countrySlug: "hong-kong",
+    regionSlug: "tin-shui-wai",
+  },
+  {
+    slug: "sheffield-step-under-sheffields-timber-canopy",
+    field: "restore",
+    title: "Step under Sheffield’s timber canopy",
+    place: "Sheffield Winter Garden",
+    summary:
+      "The Winter Garden turns a route through central Sheffield into a sheltered growing space.",
+    kernel:
+      "Walk from the street into the planted hall and notice how quickly the noise and air change.",
+    rootedness:
+      "The Winter Garden turns a route through central Sheffield into a sheltered growing space.",
+    shift:
+      "The Winter Garden turns a route through central Sheffield into a sheltered growing space.",
+    humanReturn:
+      "Walk from the street into the planted hall and notice how quickly the noise and air change.",
+    responsibility: "Keep paths clear for people crossing the centre.",
+    evidence:
+      "The linked sources describe Sheffield Winter Garden and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 25 minutes.",
+    participation: "Independent visit.",
+    access: "Check public opening and events.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.sheffield.gov.uk/parks-sport-recreation/public-spaces/winter-garden",
+      sources: [
+        {
+          title: "sheffield.gov.uk · Sheffield Winter Garden",
+          url: "https://www.sheffield.gov.uk/parks-sport-recreation/public-spaces/winter-garden",
+          note: "Check public opening and events. Keep paths clear for people crossing the centre.",
+        },
+        {
+          title: "welcometosheffield.co.uk · Sheffield Winter Garden",
+          url: "https://www.welcometosheffield.co.uk/content/attractions/sheffield-winter-garden/",
+          note: "The Winter Garden turns a route through central Sheffield into a sheltered growing space.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "sheffield",
+  },
+  {
+    slug: "sheffield-trace-the-curve-of-a-victorian-glasshouse",
+    field: "restore",
+    title: "Trace the curve of a Victorian glasshouse",
+    place: "Sheffield Botanical Gardens",
+    summary:
+      "The botanical gardens use a long glazed sweep to link growing spaces across the slope.",
+    kernel:
+      "Walk the length of the pavilions outside before comparing the planting under glass.",
+    rootedness:
+      "The botanical gardens use a long glazed sweep to link growing spaces across the slope.",
+    shift:
+      "The botanical gardens use a long glazed sweep to link growing spaces across the slope.",
+    humanReturn:
+      "Walk the length of the pavilions outside before comparing the planting under glass.",
+    responsibility: "An outdoor visit does not guarantee indoor access.",
+    evidence:
+      "The linked sources describe Sheffield Botanical Gardens and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Independent visit.",
+    access: "Check pavilion hours separately from garden gates.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.sbg.org.uk/opening-times",
+      sources: [
+        {
+          title: "sbg.org.uk · Sheffield Botanical Gardens",
+          url: "https://www.sbg.org.uk/opening-times",
+          note: "Check pavilion hours separately from garden gates. An outdoor visit does not guarantee indoor access.",
+        },
+        {
+          title: "sheffield.gov.uk · Sheffield Botanical Gardens",
+          url: "https://www.sheffield.gov.uk/parks-sport-recreation/parks-gardens/botanical-gardens",
+          note: "The botanical gardens use a long glazed sweep to link growing spaces across the slope.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "sheffield",
+  },
+  {
+    slug: "houston-catch-a-fossil-skeleton-mid-stride",
+    field: "witness",
+    title: "Catch a fossil skeleton mid-stride",
+    place: "Morian Hall of Paleontology, Houston",
+    summary:
+      "Houston’s Morian Hall stages fossil mounts in motion, making posture part of the interpretation.",
+    kernel:
+      "Pick a raised foot and follow the angle of the hips to see where the animal’s weight would fall.",
+    rootedness:
+      "Houston’s Morian Hall stages fossil mounts in motion, making posture part of the interpretation.",
+    shift:
+      "Houston’s Morian Hall stages fossil mounts in motion, making posture part of the interpretation.",
+    humanReturn:
+      "Pick a raised foot and follow the angle of the hips to see where the animal’s weight would fall.",
+    responsibility: "Follow gallery barriers around mounts.",
+    evidence:
+      "The linked sources describe Morian Hall of Paleontology, Houston and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check permanent hall admission and final entry.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.hmns.org/visit/",
+      sources: [
+        {
+          title: "hmns.org · Morian Hall of Paleontology, Houston",
+          url: "https://www.hmns.org/visit/",
+          note: "Check permanent hall admission and final entry. Follow gallery barriers around mounts.",
+        },
+        {
+          title: "hmns.org · Morian Hall of Paleontology, Houston",
+          url: "https://www.hmns.org/exhibits/morian-hall-of-paleontology/",
+          note: "Houston’s Morian Hall stages fossil mounts in motion, making posture part of the interpretation.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "houston",
+  },
+  {
+    slug: "houston-listen-to-the-spaces-between-concrete-columns",
+    field: "learn",
+    title: "Listen to the spaces between concrete columns",
+    place: "Buffalo Bayou Park Cistern",
+    summary:
+      "Buffalo Bayou Park’s former drinking water reservoir carries sound through a grid of columns.",
+    kernel:
+      "On a guided visit listen to the last syllable of the guide’s voice after the group falls silent.",
+    rootedness:
+      "Buffalo Bayou Park’s former drinking water reservoir carries sound through a grid of columns.",
+    shift:
+      "Buffalo Bayou Park’s former drinking water reservoir carries sound through a grid of columns.",
+    humanReturn:
+      "On a guided visit listen to the last syllable of the guide’s voice after the group falls silent.",
+    responsibility: "Sound performances have separate tickets.",
+    evidence:
+      "The linked sources describe Buffalo Bayou Park Cistern and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access:
+      "Reserve a history visit and confirm age, language and low-light access.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://www.buffalobayou.org/location/the-cistern/",
+      sources: [
+        {
+          title: "buffalobayou.org · Buffalo Bayou Park Cistern",
+          url: "https://www.buffalobayou.org/location/the-cistern/",
+          note: "Reserve a history visit and confirm age, language and low-light access. Sound performances have separate tickets.",
+        },
+        {
+          title: "buffalobayou.org · Buffalo Bayou Park Cistern",
+          url: "https://www.buffalobayou.org/tours/",
+          note: "Buffalo Bayou Park’s former drinking water reservoir carries sound through a grid of columns.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "houston",
+  },
+  {
+    slug: "newcastle-find-the-industrial-north-east-in-a-gallery",
+    field: "witness",
+    title: "Find the industrial North East in a gallery",
+    place: "Laing Art Gallery, Newcastle",
+    summary:
+      "The Laing brings decorative craft into the same account of Tyneside as painting and industry.",
+    kernel:
+      "Choose a work in Northern Spirit and look for the local trade behind its materials or subject.",
+    rootedness:
+      "The Laing brings decorative craft into the same account of Tyneside as painting and industry.",
+    shift:
+      "The Laing brings decorative craft into the same account of Tyneside as painting and industry.",
+    humanReturn:
+      "Choose a work in Northern Spirit and look for the local trade behind its materials or subject.",
+    responsibility: "The pictured stained glass may not be on the day’s route.",
+    evidence:
+      "The linked sources describe Laing Art Gallery, Newcastle and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check gallery opening and current displays.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.northeastmuseums.org.uk/laing/visit",
+      sources: [
+        {
+          title: "northeastmuseums.org.uk · Laing Art Gallery, Newcastle",
+          url: "https://www.northeastmuseums.org.uk/laing/visit",
+          note: "Check gallery opening and current displays. The pictured stained glass may not be on the day’s route.",
+        },
+        {
+          title: "northeastmuseums.org.uk · Laing Art Gallery, Newcastle",
+          url: "https://www.northeastmuseums.org.uk/laing/whats-on/northern-spirit",
+          note: "The Laing brings decorative craft into the same account of Tyneside as painting and industry.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "newcastle",
+  },
+  {
+    slug: "newcastle-look-for-newcastle-brown-ale-under-a-pastry-lid",
+    field: "taste",
+    title: "Look for Newcastle Brown Ale under a pastry lid",
+    place: "Grainger Market, Newcastle",
+    summary:
+      "Grainger Market brings a beer associated with the city into the lunch trade.",
+    kernel:
+      "Ask a pie seller whether the beef and local ale filling is on today, then find a seat under the market roof.",
+    rootedness:
+      "Grainger Market brings a beer associated with the city into the lunch trade.",
+    shift:
+      "Grainger Market brings a beer associated with the city into the lunch trade.",
+    humanReturn:
+      "Ask a pie seller whether the beef and local ale filling is on today, then find a seat under the market roof.",
+    responsibility: "Confirm alcohol and allergens. The filling can sell out.",
+    evidence:
+      "The linked sources describe Grainger Market, Newcastle and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Order on site.",
+    access: "Check the trader directory and opening times.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl: "https://ourgraingermarket.co.uk/eat",
+      sources: [
+        {
+          title: "ourgraingermarket.co.uk · Grainger Market, Newcastle",
+          url: "https://ourgraingermarket.co.uk/eat",
+          note: "Check the trader directory and opening times. Confirm alcohol and allergens. The filling can sell out.",
+        },
+        {
+          title: "ourgraingermarket.co.uk · Grainger Market, Newcastle",
+          url: "https://ourgraingermarket.co.uk/visit",
+          note: "Grainger Market brings a beer associated with the city into the lunch trade.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "newcastle",
+  },
+  {
+    slug: "san-diego-look-for-a-pilots-view-past-the-spirits-nose",
+    field: "learn",
+    title: "Look for a pilot’s view past the Spirit’s nose",
+    place: "San Diego Air & Space Museum",
+    summary:
+      "San Diego built the original Spirit of St Louis. The museum’s replica makes the unusual forward view easier to understand.",
+    kernel:
+      "Stand beside the replica and trace a sightline from the cockpit towards the front of the aircraft.",
+    rootedness:
+      "San Diego built the original Spirit of St Louis. The museum’s replica makes the unusual forward view easier to understand.",
+    shift:
+      "San Diego built the original Spirit of St Louis. The museum’s replica makes the unusual forward view easier to understand.",
+    humanReturn:
+      "Stand beside the replica and trace a sightline from the cockpit towards the front of the aircraft.",
+    responsibility: "No cockpit access is assumed.",
+    evidence:
+      "The linked sources describe San Diego Air & Space Museum and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check museum admission and display status.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://sandiegoairandspace.org/visit/",
+      sources: [
+        {
+          title: "sandiegoairandspace.org · San Diego Air & Space Museum",
+          url: "https://sandiegoairandspace.org/visit/",
+          note: "Check museum admission and display status. No cockpit access is assumed.",
+        },
+        {
+          title: "sandiegoairandspace.org · San Diego Air & Space Museum",
+          url: "https://sandiegoairandspace.org/collection/item/nyp-3-spirit-of-st.-louis-flying-replica",
+          note: "San Diego built the original Spirit of St Louis. The museum’s replica makes the unusual forward view easier to understand.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "san-diego",
+  },
+  {
+    slug: "san-diego-listen-to-a-pipe-organ-in-the-open-air",
+    field: "witness",
+    title: "Listen to a pipe organ in the open air",
+    place: "Spreckels Organ Pavilion",
+    summary:
+      "Balboa Park makes a concert instrument usually enclosed by stone walls part of an outdoor public space.",
+    kernel:
+      "Take a bench in the pavilion and hear how the lowest notes travel beyond the seating.",
+    rootedness:
+      "Balboa Park makes a concert instrument usually enclosed by stone walls part of an outdoor public space.",
+    shift:
+      "Balboa Park makes a concert instrument usually enclosed by stone walls part of an outdoor public space.",
+    humanReturn:
+      "Take a bench in the pavilion and hear how the lowest notes travel beyond the seating.",
+    responsibility: "Arrive early for seating and respect recording rules.",
+    evidence:
+      "The linked sources describe Spreckels Organ Pavilion and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access: "Check the free Sunday recital calendar and weather.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl:
+        "https://www.sandiego.gov/park-and-recreation/parks/regional/balboa/spreckelsorgan",
+      sources: [
+        {
+          title: "sandiego.gov · Spreckels Organ Pavilion",
+          url: "https://www.sandiego.gov/park-and-recreation/parks/regional/balboa/spreckelsorgan",
+          note: "Check the free Sunday recital calendar and weather. Arrive early for seating and respect recording rules.",
+        },
+        {
+          title: "spreckelsorgan.org · Spreckels Organ Pavilion",
+          url: "https://www.spreckelsorgan.org/history",
+          note: "Balboa Park makes a concert instrument usually enclosed by stone walls part of an outdoor public space.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "san-diego",
+  },
+  {
+    slug: "new-lanark-walk-upstream-to-corra-linn",
+    field: "nature",
+    title: "Walk upstream to Corra Linn",
+    place: "Falls of Clyde, Corra Linn",
+    summary:
+      "The Clyde’s changing level helps explain why cotton machinery once crowded this stretch of valley.",
+    kernel:
+      "Follow the signed path from the mill towards the sound of the falls. Watch how the river narrows before dropping.",
+    rootedness:
+      "The Clyde’s changing level helps explain why cotton machinery once crowded this stretch of valley.",
+    shift:
+      "The Clyde’s changing level helps explain why cotton machinery once crowded this stretch of valley.",
+    humanReturn:
+      "Follow the signed path from the mill towards the sound of the falls. Watch how the river narrows before dropping.",
+    responsibility:
+      "Check closures and footing. Stay behind viewpoint barriers.",
+    evidence:
+      "The linked sources describe Falls of Clyde, Corra Linn and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 70 minutes.",
+    participation: "Independent visit.",
+    access: "Allow 20 to 30 minutes each way plus stops.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://newlanark.org/your-visit/what-to-see/falls-of-clyde/",
+      sources: [
+        {
+          title: "newlanark.org · Falls of Clyde, Corra Linn",
+          url: "https://newlanark.org/your-visit/what-to-see/falls-of-clyde/",
+          note: "Allow 20 to 30 minutes each way plus stops. Check closures and footing. Stay behind viewpoint barriers.",
+        },
+        {
+          title: "visitlanarkshire.com · Falls of Clyde, Corra Linn",
+          url: "https://visitlanarkshire.com/routes/new-lanark-falls-of-clyde/",
+          note: "The Clyde’s changing level helps explain why cotton machinery once crowded this stretch of valley.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "new-lanark",
+  },
+  {
+    slug: "new-lanark-follow-the-old-burgh-along-lanark-high-street",
+    field: "witness",
+    title: "Follow the old burgh along Lanark High Street",
+    place: "The Tolbooth and High Street, Lanark",
+    summary:
+      "Lanark’s burgh history predates the planned mill settlement down the hill.",
+    kernel:
+      "Use the heritage map at the Tolbooth to locate the sites associated with William Wallace between today’s shops.",
+    rootedness:
+      "Lanark’s burgh history predates the planned mill settlement down the hill.",
+    shift:
+      "Lanark’s burgh history predates the planned mill settlement down the hill.",
+    humanReturn:
+      "Use the heritage map at the Tolbooth to locate the sites associated with William Wallace between today’s shops.",
+    responsibility:
+      "The route uses public streets and includes local tradition as well as records.",
+    evidence:
+      "The linked sources describe The Tolbooth and High Street, Lanark and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Download the trail if the Tolbooth is shut.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.discoverlanark.co.uk/things-to-do/walking-leaflet-the-heritage-trail",
+      sources: [
+        {
+          title: "discoverlanark.co.uk · The Tolbooth and High Street, Lanark",
+          url: "https://www.discoverlanark.co.uk/things-to-do/walking-leaflet-the-heritage-trail",
+          note: "Download the trail if the Tolbooth is shut. The route uses public streets and includes local tradition as well as records.",
+        },
+        {
+          title:
+            "southlanarkshire.gov.uk · The Tolbooth and High Street, Lanark",
+          url: "https://www.southlanarkshire.gov.uk/local-family-history/lanark-kings-covenanters",
+          note: "Lanark’s burgh history predates the planned mill settlement down the hill.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "new-lanark",
+  },
+  {
+    slug: "phoenix-approach-hole-in-the-rock-from-behind",
+    field: "nature",
+    title: "Approach Hole-in-the-Rock from behind",
+    place: "Hole-in-the-Rock, Papago Park",
+    summary:
+      "The eroded chamber in Papago Park turns a short climb into a frame for Phoenix.",
+    kernel:
+      "Follow the official trail around the sandstone and wait for the skyline to appear in the opening.",
+    rootedness:
+      "The eroded chamber in Papago Park turns a short climb into a frame for Phoenix.",
+    shift:
+      "The eroded chamber in Papago Park turns a short climb into a frame for Phoenix.",
+    humanReturn:
+      "Follow the official trail around the sandstone and wait for the skyline to appear in the opening.",
+    responsibility:
+      "Carry water, avoid exposed edges and skip the climb in heat or storms.",
+    evidence:
+      "The linked sources describe Hole-in-the-Rock, Papago Park and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Check heat closures and park notices.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.cityofphoenix.org/administration/departments/parks/activities-facilities/trails/papago-park.html",
+      sources: [
+        {
+          title: "cityofphoenix.org · Hole-in-the-Rock, Papago Park",
+          url: "https://www.cityofphoenix.org/administration/departments/parks/activities-facilities/trails/papago-park.html",
+          note: "Check heat closures and park notices. Carry water, avoid exposed edges and skip the climb in heat or storms.",
+        },
+        {
+          title: "tempetourism.com · Hole-in-the-Rock, Papago Park",
+          url: "https://www.tempetourism.com/blog/take-a-hike-tempe/",
+          note: "The eroded chamber in Papago Park turns a short climb into a frame for Phoenix.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "phoenix",
+  },
+  {
+    slug: "phoenix-play-back-a-sound-from-the-instrument-galleries",
+    field: "witness",
+    title: "Play back a sound from the instrument galleries",
+    place: "Musical Instrument Museum (Phoenix)",
+    summary:
+      "Phoenix’s instrument museum connects objects in cases to recordings of the people who play them.",
+    kernel:
+      "Listen to one filmed performance and find a related instrument visitors can try in the Experience Gallery.",
+    rootedness:
+      "Phoenix’s instrument museum connects objects in cases to recordings of the people who play them.",
+    shift:
+      "Phoenix’s instrument museum connects objects in cases to recordings of the people who play them.",
+    humanReturn:
+      "Listen to one filmed performance and find a related instrument visitors can try in the Experience Gallery.",
+    responsibility: "Play only the instruments marked for use.",
+    evidence:
+      "The linked sources describe Musical Instrument Museum (Phoenix) and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 120 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check admission and hands-on gallery hours.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://mim.org/plan-your-visit/",
+      sources: [
+        {
+          title: "mim.org · Musical Instrument Museum (Phoenix)",
+          url: "https://mim.org/plan-your-visit/",
+          note: "Check admission and hands-on gallery hours. Play only the instruments marked for use.",
+        },
+        {
+          title: "mim.org · Musical Instrument Museum (Phoenix)",
+          url: "https://mim.org/galleries/experience-gallery/",
+          note: "Phoenix’s instrument museum connects objects in cases to recordings of the people who play them.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "phoenix",
+  },
+  {
+    slug: "boston-try-one-roasted-nut-two-ways",
+    field: "taste",
+    title: "Try one roasted nut two ways",
+    place: "Q’s Nuts, Boston Public Market",
+    summary:
+      "A family roaster sells its changing combinations at Boston Public Market.",
+    kernel:
+      "Ask which nut is available in both a sweet and a savoury batch. Compare the first crunch before the seasoning takes over.",
+    rootedness:
+      "A family roaster sells its changing combinations at Boston Public Market.",
+    shift:
+      "A family roaster sells its changing combinations at Boston Public Market.",
+    humanReturn:
+      "Ask which nut is available in both a sweet and a savoury batch. Compare the first crunch before the seasoning takes over.",
+    responsibility:
+      "Confirm allergens and cross-contact. Purchase portions rather than expecting samples.",
+    evidence:
+      "The linked sources describe Q’s Nuts, Boston Public Market and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 25 minutes.",
+    participation: "Order on site.",
+    access: "Find the counter at 100 Hanover Street.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl: "https://bostonpublicmarket.org/vendors/qs-nuts/",
+      sources: [
+        {
+          title: "bostonpublicmarket.org · Q’s Nuts, Boston Public Market",
+          url: "https://bostonpublicmarket.org/vendors/qs-nuts/",
+          note: "Find the counter at 100 Hanover Street. Confirm allergens and cross-contact. Purchase portions rather than expecting samples.",
+        },
+        {
+          title: "qsnuts.com · Q’s Nuts, Boston Public Market",
+          url: "https://qsnuts.com/locations/",
+          note: "A family roaster sells its changing combinations at Boston Public Market.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "boston",
+  },
+  {
+    slug: "boston-find-trinity-church-twice-in-copley-square",
+    field: "witness",
+    title: "Find Trinity Church twice in Copley Square",
+    place: "Trinity Church, Copley Square",
+    summary:
+      "The contrast between Richardson’s masonry and the mirrored façade puts two eras of Boston on one square.",
+    kernel:
+      "Line up the stone church with its reflection in the glass tower before walking inside.",
+    rootedness:
+      "The contrast between Richardson’s masonry and the mirrored façade puts two eras of Boston on one square.",
+    shift:
+      "The contrast between Richardson’s masonry and the mirrored façade puts two eras of Boston on one square.",
+    humanReturn:
+      "Line up the stone church with its reflection in the glass tower before walking inside.",
+    responsibility: "Stay in public areas and avoid photographing worshippers.",
+    evidence:
+      "The linked sources describe Trinity Church, Copley Square and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check visitor tickets and service times.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://trinitychurchboston.org/tours/",
+      sources: [
+        {
+          title: "trinitychurchboston.org · Trinity Church, Copley Square",
+          url: "https://trinitychurchboston.org/tours/",
+          note: "Check visitor tickets and service times. Stay in public areas and avoid photographing worshippers.",
+        },
+        {
+          title: "museumsofboston.org · Trinity Church, Copley Square",
+          url: "https://museumsofboston.org/portfolio-item/trinity-church/",
+          note: "The contrast between Richardson’s masonry and the mirrored façade puts two eras of Boston on one square.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "boston",
+  },
+  {
+    slug: "morrison-join-three-dinosaur-footprints-into-a-stride",
+    field: "learn",
+    title: "Join three dinosaur footprints into a stride",
+    place: "Dinosaur Ridge",
+    summary:
+      "A tilted layer at Dinosaur Ridge preserves movement across what was once level ground.",
+    kernel:
+      "On the exposed bed find three consecutive prints and compare the distance between left and right steps.",
+    rootedness:
+      "A tilted layer at Dinosaur Ridge preserves movement across what was once level ground.",
+    shift:
+      "A tilted layer at Dinosaur Ridge preserves movement across what was once level ground.",
+    humanReturn:
+      "On the exposed bed find three consecutive prints and compare the distance between left and right steps.",
+    responsibility: "Never step on tracks.",
+    evidence:
+      "The linked sources describe Dinosaur Ridge and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access:
+      "Choose a scheduled bus or guided option and confirm stops and mobility access.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://dinoridge.org/visit-dinosaur-ridge/hours-directions/",
+      sources: [
+        {
+          title: "dinoridge.org · Dinosaur Ridge",
+          url: "https://dinoridge.org/visit-dinosaur-ridge/hours-directions/",
+          note: "Choose a scheduled bus or guided option and confirm stops and mobility access. Never step on tracks.",
+        },
+        {
+          title: "dinoridge.org · Dinosaur Ridge",
+          url: "https://dinoridge.org/visit-dinosaur-ridge/public-tours/walking-tour-of-dinosaur-ridge/",
+          note: "A tilted layer at Dinosaur Ridge preserves movement across what was once level ground.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "morrison",
+  },
+  {
+    slug: "morrison-watch-the-foothills-rise-behind-bear-creek-lake",
+    field: "nature",
+    title: "Watch the foothills rise behind Bear Creek Lake",
+    place: "Bear Creek Lake Park, Lakewood",
+    summary:
+      "The Lakewood reservoir puts a strip of flat water right against the first folds of the Front Range.",
+    kernel:
+      "Choose a short open trail and compare the skyline from the shore and a little higher up.",
+    rootedness:
+      "The Lakewood reservoir puts a strip of flat water right against the first folds of the Front Range.",
+    shift:
+      "The Lakewood reservoir puts a strip of flat water right against the first folds of the Front Range.",
+    humanReturn:
+      "Choose a short open trail and compare the skyline from the shore and a little higher up.",
+    responsibility: "Carry water and avoid ridges during lightning.",
+    evidence:
+      "The linked sources describe Bear Creek Lake Park, Lakewood and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Independent visit.",
+    access: "Check vehicle admission, trail status and storms.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/A-to-Z-Park-List/Bear-Creek-Lake-Park",
+      sources: [
+        {
+          title: "lakewoodco.gov · Bear Creek Lake Park, Lakewood",
+          url: "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/A-to-Z-Park-List/Bear-Creek-Lake-Park",
+          note: "Check vehicle admission, trail status and storms. Carry water and avoid ridges during lightning.",
+        },
+        {
+          title: "lakewoodco.gov · Bear Creek Lake Park, Lakewood",
+          url: "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/A-to-Z-Park-List/Bear-Creek-Lake-Park/BCLP-Map-and-Trails?lang_update=639332913971537358",
+          note: "The Lakewood reservoir puts a strip of flat water right against the first folds of the Front Range.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "morrison",
+  },
+  {
+    slug: "vilnius-make-breakfast-from-the-stalls-at-hales",
+    field: "taste",
+    title: "Make breakfast from the stalls at Halės",
+    place: "Halės turgus, Vilnius",
+    summary:
+      "The steel-roofed market serves the stretch of Vilnius between the railway station and the old town.",
+    kernel:
+      "Follow the produce aisles until the first counters serving prepared food. Ask what has just come out warm.",
+    rootedness:
+      "The steel-roofed market serves the stretch of Vilnius between the railway station and the old town.",
+    shift:
+      "The steel-roofed market serves the stretch of Vilnius between the railway station and the old town.",
+    humanReturn:
+      "Follow the produce aisles until the first counters serving prepared food. Ask what has just come out warm.",
+    responsibility: "Check ingredients before ordering.",
+    evidence:
+      "The linked sources describe Halės turgus, Vilnius and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Order on site.",
+    access:
+      "Choose a Tuesday to Saturday morning and verify individual stall hours.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl: "https://halesturgaviete.lt/en/for-visitors/",
+      sources: [
+        {
+          title: "halesturgaviete.lt · Halės turgus, Vilnius",
+          url: "https://halesturgaviete.lt/en/for-visitors/",
+          note: "Choose a Tuesday to Saturday morning and verify individual stall hours. Check ingredients before ordering.",
+        },
+        {
+          title: "lithuania.travel · Halės turgus, Vilnius",
+          url: "https://lithuania.travel/en/where-to-visit/major-cities/vilnius/top-10-places-beloved-by-locals-in-vilnius/hale-market-place",
+          note: "The steel-roofed market serves the stretch of Vilnius between the railway station and the old town.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Lithuania",
+    countrySlug: "lithuania",
+    regionSlug: "vilnius",
+  },
+  {
+    slug: "vilnius-find-a-writers-portrait-made-of-metal",
+    field: "witness",
+    title: "Find a writer’s portrait made of metal",
+    place: "Literatų gatvė, Vilnius",
+    summary:
+      "Literatų Street remembers people connected to Lithuanian writing through individual works embedded in the masonry.",
+    kernel:
+      "Choose one small object set into the wall and look for the name that explains its shape.",
+    rootedness:
+      "Literatų Street remembers people connected to Lithuanian writing through individual works embedded in the masonry.",
+    shift:
+      "Literatų Street remembers people connected to Lithuanian writing through individual works embedded in the masonry.",
+    humanReturn:
+      "Choose one small object set into the wall and look for the name that explains its shape.",
+    responsibility:
+      "Leave the pieces untouched and keep residential doorways free.",
+    evidence:
+      "The linked sources describe Literatų gatvė, Vilnius and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 25 minutes.",
+    participation: "Independent visit.",
+    access: "Visit on foot in daylight.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.govilnius.lt/visit-vilnius/places/literatai-street2",
+      sources: [
+        {
+          title: "govilnius.lt · Literatų gatvė, Vilnius",
+          url: "https://www.govilnius.lt/visit-vilnius/places/literatai-street2",
+          note: "Visit on foot in daylight. Leave the pieces untouched and keep residential doorways free.",
+        },
+        {
+          title: "lithuania.travel · Literatų gatvė, Vilnius",
+          url: "https://lithuania.travel/en/where-to-visit/major-cities/vilnius/top-10-places-to-visit-in-vilnius/literatai-street",
+          note: "Literatų Street remembers people connected to Lithuanian writing through individual works embedded in the masonry.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Lithuania",
+    countrySlug: "lithuania",
+    regionSlug: "vilnius",
+  },
+  {
+    slug: "guadalajara-change-the-direction-of-orozcos-falling-figure",
+    field: "witness",
+    title: "Change the direction of Orozco’s falling figure",
+    place: "Museo Cabañas, Guadalajara",
+    summary:
+      "Orozco painted the curved surfaces of a former Guadalajara hospice, giving the viewer’s position an unusually active role.",
+    kernel:
+      "Look up from two sides of the chapel and see when the figure in flames seems to turn.",
+    rootedness:
+      "Orozco painted the curved surfaces of a former Guadalajara hospice, giving the viewer’s position an unusually active role.",
+    shift:
+      "Orozco painted the curved surfaces of a former Guadalajara hospice, giving the viewer’s position an unusually active role.",
+    humanReturn:
+      "Look up from two sides of the chapel and see when the figure in flames seems to turn.",
+    responsibility: "Confirm chapel access and any guided language options.",
+    evidence:
+      "The linked sources describe Museo Cabañas, Guadalajara and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "The cultural register lists Tuesday to Sunday from 10am to 5pm.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1027",
+      sources: [
+        {
+          title: "sic.cultura.gob.mx · Museo Cabañas, Guadalajara",
+          url: "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1027",
+          note: "The cultural register lists Tuesday to Sunday from 10am to 5pm. Confirm chapel access and any guided language options.",
+        },
+        {
+          title: "lugares.inah.gob.mx · Museo Cabañas, Guadalajara",
+          url: "https://lugares.inah.gob.mx/es/node/6146",
+          note: "Orozco painted the curved surfaces of a former Guadalajara hospice, giving the viewer’s position an unusually active role.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Mexico",
+    countrySlug: "mexico",
+    regionSlug: "guadalajara",
+  },
+  {
+    slug: "guadalajara-order-carne-en-su-jugo-at-san-juan-de-dios",
+    field: "taste",
+    title: "Order carne en su jugo at San Juan de Dios",
+    place: "Mercado San Juan de Dios, Guadalajara",
+    summary:
+      "This Jalisco beef dish makes the cooking juices the centre of the bowl.",
+    kernel:
+      "Ask a cook which accompaniments go into the broth and which stay on the side. Taste before adding them.",
+    rootedness:
+      "This Jalisco beef dish makes the cooking juices the centre of the bowl.",
+    shift:
+      "This Jalisco beef dish makes the cooking juices the centre of the bowl.",
+    humanReturn:
+      "Ask a cook which accompaniments go into the broth and which stay on the side. Taste before adding them.",
+    responsibility: "Menus vary.",
+    evidence:
+      "The linked sources describe Mercado San Juan de Dios, Guadalajara and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Order on site.",
+    access:
+      "Find an open food counter and confirm the dish, meat ingredients, allergens and price.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl:
+        "https://tequiero.guadalajara.gob.mx/lugares/mercado-san-juan-de-dios",
+      sources: [
+        {
+          title:
+            "tequiero.guadalajara.gob.mx · Mercado San Juan de Dios, Guadalajara",
+          url: "https://tequiero.guadalajara.gob.mx/lugares/mercado-san-juan-de-dios",
+          note: "Find an open food counter and confirm the dish, meat ingredients, allergens and price. Menus vary.",
+        },
+        {
+          title: "informador.mx · Mercado San Juan de Dios, Guadalajara",
+          url: "https://www.informador.mx/jalisco/comida-de-tour-por-la-gastronomia-local-de-guadalajara-20260528-0001.html",
+          note: "This Jalisco beef dish makes the cooking juices the centre of the bowl.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Mexico",
+    countrySlug: "mexico",
+    regionSlug: "guadalajara",
+  },
+  {
+    slug: "belo-horizonte-read-a-weekend-house-from-the-garden",
+    field: "learn",
+    title: "Read a weekend house from the garden",
+    place: "Casa Kubitschek, Belo Horizonte",
+    summary:
+      "Pampulha’s modernism took a domestic turn at the house built for Juscelino Kubitschek.",
+    kernel:
+      "Stand outside the living space and find the point where the roof starts to frame the planting.",
+    rootedness:
+      "Pampulha’s modernism took a domestic turn at the house built for Juscelino Kubitschek.",
+    shift:
+      "Pampulha’s modernism took a domestic turn at the house built for Juscelino Kubitschek.",
+    humanReturn:
+      "Stand outside the living space and find the point where the roof starts to frame the planting.",
+    responsibility: "Use the signed garden paths.",
+    evidence:
+      "The linked sources describe Casa Kubitschek, Belo Horizonte and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check municipal museum hours and open rooms.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://prefeitura.pbh.gov.br/fundacao-municipal-de-cultura/museus/casakubitschek",
+      sources: [
+        {
+          title: "prefeitura.pbh.gov.br · Casa Kubitschek, Belo Horizonte",
+          url: "https://prefeitura.pbh.gov.br/fundacao-municipal-de-cultura/museus/casakubitschek",
+          note: "Check municipal museum hours and open rooms. Use the signed garden paths.",
+        },
+        {
+          title: "prefeitura.pbh.gov.br · Casa Kubitschek, Belo Horizonte",
+          url: "https://prefeitura.pbh.gov.br/fundacao-municipal-de-cultura/museus/casakubitschek/historico",
+          note: "Pampulha’s modernism took a domestic turn at the house built for Juscelino Kubitschek.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Brazil",
+    countrySlug: "brazil",
+    regionSlug: "belo-horizonte",
+  },
+  {
+    slug: "belo-horizonte-match-a-mineral-to-a-metal",
+    field: "witness",
+    title: "Match a mineral to a metal",
+    place: "MM Gerdau, Belo Horizonte",
+    summary:
+      "In the capital of Minas Gerais the collection brings the state’s mining history inside a former government building.",
+    kernel:
+      "Pick a specimen and seek out its processed counterpart in the metals displays.",
+    rootedness:
+      "In the capital of Minas Gerais the collection brings the state’s mining history inside a former government building.",
+    shift:
+      "In the capital of Minas Gerais the collection brings the state’s mining history inside a former government building.",
+    humanReturn:
+      "Pick a specimen and seek out its processed counterpart in the metals displays.",
+    responsibility: "Special activities need separate confirmation.",
+    evidence:
+      "The linked sources describe MM Gerdau, Belo Horizonte and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check the MM Gerdau calendar and admission procedure.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://mmgerdau.org.br/visita-presencial/",
+      sources: [
+        {
+          title: "mmgerdau.org.br · MM Gerdau, Belo Horizonte",
+          url: "https://mmgerdau.org.br/visita-presencial/",
+          note: "Check the MM Gerdau calendar and admission procedure. Special activities need separate confirmation.",
+        },
+        {
+          title: "mmgerdau.org.br · MM Gerdau, Belo Horizonte",
+          url: "https://mmgerdau.org.br/o-museu/",
+          note: "In the capital of Minas Gerais the collection brings the state’s mining history inside a former government building.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Brazil",
+    countrySlug: "brazil",
+    regionSlug: "belo-horizonte",
+  },
+  {
+    slug: "durban-ask-for-a-durban-curry-blend-by-dish",
+    field: "taste",
+    title: "Ask for a Durban curry blend by dish",
+    place: "Victoria Street Market, Durban",
+    summary:
+      "The spice counters at Victoria Street Market keep Durban’s Indian Ocean food connections in everyday use.",
+    kernel:
+      "Tell a spice merchant what you intend to cook and ask how the mix would change for a different main ingredient.",
+    rootedness:
+      "The spice counters at Victoria Street Market keep Durban’s Indian Ocean food connections in everyday use.",
+    shift:
+      "The spice counters at Victoria Street Market keep Durban’s Indian Ocean food connections in everyday use.",
+    humanReturn:
+      "Tell a spice merchant what you intend to cook and ask how the mix would change for a different main ingredient.",
+    responsibility:
+      "Buy a labelled portion and verify import rules before carrying spices home.",
+    evidence:
+      "The linked sources describe Victoria Street Market, Durban and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Order on site.",
+    access: "Check trading hours and ingredients.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl: "https://www.victoriastreetmarket.co.za/",
+      sources: [
+        {
+          title: "victoriastreetmarket.co.za · Victoria Street Market, Durban",
+          url: "https://www.victoriastreetmarket.co.za/",
+          note: "Check trading hours and ingredients. Buy a labelled portion and verify import rules before carrying spices home.",
+        },
+        {
+          title: "victoriastreetmarket.co.za · Victoria Street Market, Durban",
+          url: "https://www.victoriastreetmarket.co.za/category/spices/",
+          note: "The spice counters at Victoria Street Market keep Durban’s Indian Ocean food connections in everyday use.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "South Africa",
+    countrySlug: "south-africa",
+    regionSlug: "durban",
+  },
+  {
+    slug: "durban-walk-through-the-ribs-of-umhlanga-pier",
+    field: "witness",
+    title: "Walk through the ribs of uMhlanga Pier",
+    place: "uMhlanga Pier",
+    summary:
+      "The pier turns part of the coast’s drainage infrastructure into a public walk above the surf.",
+    kernel:
+      "Follow the arching forms out towards the point where the beach disappears from your peripheral vision.",
+    rootedness:
+      "The pier turns part of the coast’s drainage infrastructure into a public walk above the surf.",
+    shift:
+      "The pier turns part of the coast’s drainage infrastructure into a public walk above the surf.",
+    humanReturn:
+      "Follow the arching forms out towards the point where the beach disappears from your peripheral vision.",
+    responsibility: "Respect closures and avoid the pier in heavy seas.",
+    evidence:
+      "The linked sources describe uMhlanga Pier and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 30 minutes.",
+    participation: "Independent visit.",
+    access: "Use the promenade in daylight.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://visitdurban.travel/space/umhlanga-pier",
+      sources: [
+        {
+          title: "visitdurban.travel · uMhlanga Pier",
+          url: "https://visitdurban.travel/space/umhlanga-pier",
+          note: "Use the promenade in daylight. Respect closures and avoid the pier in heavy seas.",
+        },
+        {
+          title: "timeout.com · uMhlanga Pier",
+          url: "https://www.timeout.com/durban/things-to-do/the-best-free-activities-in-durban-and-kwazulu-natal",
+          note: "The pier turns part of the coast’s drainage infrastructure into a public walk above the surf.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "South Africa",
+    countrySlug: "south-africa",
+    regionSlug: "durban",
+  },
+  {
+    slug: "hondarribia-enter-hondarribia-beneath-its-coat-of-arms",
+    field: "witness",
+    title: "Enter Hondarribia beneath its coat of arms",
+    place: "Puerta de Santa María, Hondarribia",
+    summary:
+      "Santa María compresses the transition between open ground and the old walled streets into a single doorway.",
+    kernel:
+      "Walk under the arch into Calle Mayor and turn around to compare the town side with the outer face.",
+    rootedness:
+      "Santa María compresses the transition between open ground and the old walled streets into a single doorway.",
+    shift:
+      "Santa María compresses the transition between open ground and the old walled streets into a single doorway.",
+    humanReturn:
+      "Walk under the arch into Calle Mayor and turn around to compare the town side with the outer face.",
+    responsibility: "No access to internal defences is implied.",
+    evidence:
+      "The linked sources describe Puerta de Santa María, Hondarribia and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 25 minutes.",
+    participation: "Independent visit.",
+    access: "Use the public passage and keep clear of traffic.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://hondarribiaturismo.com/el-casco-antiguo-de-hondarribia/",
+      sources: [
+        {
+          title: "hondarribiaturismo.com · Puerta de Santa María, Hondarribia",
+          url: "https://hondarribiaturismo.com/el-casco-antiguo-de-hondarribia/",
+          note: "Use the public passage and keep clear of traffic. No access to internal defences is implied.",
+        },
+        {
+          title: "turismo.euskadi.eus · Puerta de Santa María, Hondarribia",
+          url: "https://turismo.euskadi.eus/es/rutas/puerta-de-santa-maria-puerta-de-san-nicolas/webtur00-content/es/",
+          note: "Santa María compresses the transition between open ground and the old walled streets into a single doorway.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Spain",
+    countrySlug: "spain",
+    regionSlug: "hondarribia",
+  },
+  {
+    slug: "hondarribia-find-the-fort-hidden-in-jaizkibel",
+    field: "learn",
+    title: "Find the fort hidden in Jaizkibel",
+    place: "Fuerte de Guadalupe, Jaizkibel",
+    summary:
+      "Guadalupe was built to blend into high ground overlooking the borderlands near Hondarribia.",
+    kernel:
+      "Follow a guide alongside the ditch and look for the earth above the storage rooms.",
+    rootedness:
+      "Guadalupe was built to blend into high ground overlooking the borderlands near Hondarribia.",
+    shift:
+      "Guadalupe was built to blend into high ground overlooking the borderlands near Hondarribia.",
+    humanReturn:
+      "Follow a guide alongside the ditch and look for the earth above the storage rooms.",
+    responsibility: "Stay with the tour.",
+    evidence:
+      "The linked sources describe Fuerte de Guadalupe, Jaizkibel and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access:
+      "Book with Arma Plaza and confirm dates, language, uneven surfaces and transport.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl:
+        "https://www.armaplaza-bisitak.eus/index.php/es/component/sppagebuilder/page/5",
+      sources: [
+        {
+          title: "armaplaza-bisitak.eus · Fuerte de Guadalupe, Jaizkibel",
+          url: "https://www.armaplaza-bisitak.eus/index.php/es/component/sppagebuilder/page/5",
+          note: "Book with Arma Plaza and confirm dates, language, uneven surfaces and transport. Stay with the tour.",
+        },
+        {
+          title: "turismo.euskadi.eus · Fuerte de Guadalupe, Jaizkibel",
+          url: "https://turismo.euskadi.eus/es/patrimonio-cultural/fuerte-de-guadalupe/webtur00-content/es/",
+          note: "Guadalupe was built to blend into high ground overlooking the borderlands near Hondarribia.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Spain",
+    countrySlug: "spain",
+    regionSlug: "hondarribia",
+  },
+  {
+    slug: "laguiole-follow-the-still-inside-a-former-convent",
+    field: "learn",
+    title: "Follow the still inside a former convent",
+    place: "Distillerie Twelve, Laguiole",
+    summary:
+      "Twelve moved a distilling operation into the upper village of Laguiole beneath Saint-Matthieu.",
+    kernel:
+      "Ask the guide to trace the path from the heated vessel to the point where the spirit runs clear.",
+    rootedness:
+      "Twelve moved a distilling operation into the upper village of Laguiole beneath Saint-Matthieu.",
+    shift:
+      "Twelve moved a distilling operation into the upper village of Laguiole beneath Saint-Matthieu.",
+    humanReturn:
+      "Ask the guide to trace the path from the heated vessel to the point where the spirit runs clear.",
+    responsibility: "Skip alcohol if driving.",
+    evidence:
+      "The linked sources describe Distillerie Twelve, Laguiole and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access:
+      "Reserve an individual place and confirm language and legal tasting age.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://whiskytwelve.fr/visites/",
+      sources: [
+        {
+          title: "whiskytwelve.fr · Distillerie Twelve, Laguiole",
+          url: "https://whiskytwelve.fr/visites/",
+          note: "Reserve an individual place and confirm language and legal tasting age. Skip alcohol if driving.",
+        },
+        {
+          title: "tourisme-en-aubrac.com · Distillerie Twelve, Laguiole",
+          url: "https://www.tourisme-en-aubrac.com/commerce/twelve-distillerie-de-laguiole/",
+          note: "Twelve moved a distilling operation into the upper village of Laguiole beneath Saint-Matthieu.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "laguiole",
+  },
+  {
+    slug: "laguiole-climb-above-the-shopfronts-of-laguiole",
+    field: "witness",
+    title: "Climb above the shopfronts of Laguiole",
+    place: "Esplanade de l’église, Laguiole",
+    summary:
+      "The climb reveals how tightly the old village gathered on higher ground above the Aubrac pastures.",
+    kernel:
+      "Walk to the church esplanade and look back towards the lower roofs and countryside beyond.",
+    rootedness:
+      "The climb reveals how tightly the old village gathered on higher ground above the Aubrac pastures.",
+    shift:
+      "The climb reveals how tightly the old village gathered on higher ground above the Aubrac pastures.",
+    humanReturn:
+      "Walk to the church esplanade and look back towards the lower roofs and countryside beyond.",
+    responsibility:
+      "The photograph looks towards private Oustrac grounds. No estate entry is included.",
+    evidence:
+      "The linked sources describe Esplanade de l’église, Laguiole and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Use public streets in daylight.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.tourisme-en-aubrac.com/patrimoine-culturel/visitez-laguiole-capitale-de-laubrac-et-des-couteaux/",
+      sources: [
+        {
+          title: "tourisme-en-aubrac.com · Esplanade de l’église, Laguiole",
+          url: "https://www.tourisme-en-aubrac.com/patrimoine-culturel/visitez-laguiole-capitale-de-laubrac-et-des-couteaux/",
+          note: "Use public streets in daylight. The photograph looks towards private Oustrac grounds. No estate entry is included.",
+        },
+        {
+          title: "rando-aubrac.fr · Esplanade de l’église, Laguiole",
+          url: "https://www.rando-aubrac.fr/service/109740-Visitez-Laguiole%2C-capitale-de-l-Aubrac-et-des-couteaux",
+          note: "The climb reveals how tightly the old village gathered on higher ground above the Aubrac pastures.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "laguiole",
+  },
+  {
+    slug: "spilamberto-read-the-old-boundary-of-spilamberto",
+    field: "witness",
+    title: "Read the old boundary of Spilamberto",
+    place: "Rocca Rangoni, Spilamberto",
+    summary: "Rocca Rangoni marked the edge of a settlement on the Panaro.",
+    kernel:
+      "Follow the open garden path beside the fortress and look for the point where defensive masonry meets town streets.",
+    rootedness: "Rocca Rangoni marked the edge of a settlement on the Panaro.",
+    shift: "Rocca Rangoni marked the edge of a settlement on the Panaro.",
+    humanReturn:
+      "Follow the open garden path beside the fortress and look for the point where defensive masonry meets town streets.",
+    responsibility: "This is an exterior visit.",
+    evidence:
+      "The linked sources describe Rocca Rangoni, Spilamberto and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 30 minutes.",
+    participation: "Independent visit.",
+    access: "Confirm seasonal park hours and restoration restrictions.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://artbonus.gov.it/rocca-rangoni-di-spilamberto.html",
+      sources: [
+        {
+          title: "artbonus.gov.it · Rocca Rangoni, Spilamberto",
+          url: "https://artbonus.gov.it/rocca-rangoni-di-spilamberto.html",
+          note: "Confirm seasonal park hours and restoration restrictions. This is an exterior visit.",
+        },
+        {
+          title: "castelliemiliaromagna.it · Rocca Rangoni, Spilamberto",
+          url: "https://castelliemiliaromagna.it/it/s/spilamberto/13377-rocca-rangoni",
+          note: "Rocca Rangoni marked the edge of a settlement on the Panaro.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Italy",
+    countrySlug: "italy",
+    regionSlug: "spilamberto",
+  },
+  {
+    slug: "spilamberto-follow-a-painted-story-over-the-chapel-vault",
+    field: "witness",
+    title: "Follow a painted story over the chapel vault",
+    place: "Rocca di Vignola",
+    summary:
+      "The Contrari family chapel gives Vignola’s fortified residence an unexpectedly intricate painted interior.",
+    kernel:
+      "Choose one figure and follow its gaze across the ribs into the next panel.",
+    rootedness:
+      "The Contrari family chapel gives Vignola’s fortified residence an unexpectedly intricate painted interior.",
+    shift:
+      "The Contrari family chapel gives Vignola’s fortified residence an unexpectedly intricate painted interior.",
+    humanReturn:
+      "Choose one figure and follow its gaze across the ribs into the next panel.",
+    responsibility: "Observe light and photography restrictions.",
+    evidence:
+      "The linked sources describe Rocca di Vignola and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 50 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Verify chapel access when choosing admission.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.roccadivignola.it/info-e-orari/",
+      sources: [
+        {
+          title: "roccadivignola.it · Rocca di Vignola",
+          url: "https://www.roccadivignola.it/info-e-orari/",
+          note: "Verify chapel access when choosing admission. Observe light and photography restrictions.",
+        },
+        {
+          title: "visitvignola.it · Rocca di Vignola",
+          url: "https://www.visitvignola.it/luoghi/la-rocca-di-vignola/",
+          note: "The Contrari family chapel gives Vignola’s fortified residence an unexpectedly intricate painted interior.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Italy",
+    countrySlug: "italy",
+    regionSlug: "spilamberto",
+  },
+  {
+    slug: "la-chaux-de-fonds-look-for-a-watchmakers-light-between-two-streets",
+    field: "witness",
+    title: "Look for a watchmaker’s light between two streets",
+    place: "Urbanisme horloger, La Chaux-de-Fonds",
+    summary:
+      "The regular plan of La Chaux-de-Fonds helped distribute daylight to watchmaking workspaces.",
+    kernel:
+      "Walk two parallel blocks and compare the width and position of the upper windows.",
+    rootedness:
+      "The regular plan of La Chaux-de-Fonds helped distribute daylight to watchmaking workspaces.",
+    shift:
+      "The regular plan of La Chaux-de-Fonds helped distribute daylight to watchmaking workspaces.",
+    humanReturn:
+      "Walk two parallel blocks and compare the width and position of the upper windows.",
+    responsibility:
+      "The aerial view shows the grid from above the walking route.",
+    evidence:
+      "The linked sources describe Urbanisme horloger, La Chaux-de-Fonds and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Stay on public streets and respect homes.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.bls.ch/fr/freizeit-und-ferien/ausfluege/chaux-de-fonds",
+      sources: [
+        {
+          title: "bls.ch · Urbanisme horloger, La Chaux-de-Fonds",
+          url: "https://www.bls.ch/fr/freizeit-und-ferien/ausfluege/chaux-de-fonds",
+          note: "Stay on public streets and respect homes. The aerial view shows the grid from above the walking route.",
+        },
+        {
+          title: "bfh.ch · Urbanisme horloger, La Chaux-de-Fonds",
+          url: "https://www.bfh.ch/fr/actualites/stories/2024/la-chaux-de-fonds-grande-flexibilite/",
+          note: "The regular plan of La Chaux-de-Fonds helped distribute daylight to watchmaking workspaces.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Switzerland",
+    countrySlug: "switzerland",
+    regionSlug: "la-chaux-de-fonds",
+  },
+  {
+    slug: "la-chaux-de-fonds-follow-daylight-into-the-art-museum",
+    field: "witness",
+    title: "Follow daylight into the art museum",
+    place: "Musée des beaux-arts, La Chaux-de-Fonds",
+    summary:
+      "The purpose-built museum offers another answer to a local question about getting even light indoors.",
+    kernel:
+      "Pause in the first gallery and locate the light source before choosing a painting to study.",
+    rootedness:
+      "The purpose-built museum offers another answer to a local question about getting even light indoors.",
+    shift:
+      "The purpose-built museum offers another answer to a local question about getting even light indoors.",
+    humanReturn:
+      "Pause in the first gallery and locate the light source before choosing a painting to study.",
+    responsibility: "No particular painting is guaranteed.",
+    evidence:
+      "The linked sources describe Musée des beaux-arts, La Chaux-de-Fonds and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check exhibitions, closures and admission.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.mbac.ch/visite/",
+      sources: [
+        {
+          title: "mbac.ch · Musée des beaux-arts, La Chaux-de-Fonds",
+          url: "https://www.mbac.ch/visite/",
+          note: "Check exhibitions, closures and admission. No particular painting is guaranteed.",
+        },
+        {
+          title: "mbac.ch · Musée des beaux-arts, La Chaux-de-Fonds",
+          url: "https://www.mbac.ch/musee/",
+          note: "The purpose-built museum offers another answer to a local question about getting even light indoors.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Switzerland",
+    countrySlug: "switzerland",
+    regionSlug: "la-chaux-de-fonds",
+  },
+  {
+    slug: "chemnitz-look-for-an-otto-dix-face-in-a-former-bank",
+    field: "witness",
+    title: "Look for an Otto Dix face in a former bank",
+    place: "Museum Gunzenhauser, Chemnitz",
+    summary:
+      "The Gunzenhauser collection brought a substantial body of Dix’s work into a converted Chemnitz savings bank.",
+    kernel:
+      "Find a portrait in the current selection and study the hands before returning to the eyes.",
+    rootedness:
+      "The Gunzenhauser collection brought a substantial body of Dix’s work into a converted Chemnitz savings bank.",
+    shift:
+      "The Gunzenhauser collection brought a substantial body of Dix’s work into a converted Chemnitz savings bank.",
+    humanReturn:
+      "Find a portrait in the current selection and study the hands before returning to the eyes.",
+    responsibility:
+      "Check which works are on view and current gallery hours before buying a ticket.",
+    evidence:
+      "The linked sources describe Museum Gunzenhauser, Chemnitz and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Museum Gunzenhauser, Chemnitz.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.kunstsammlungen-chemnitz.de/haeuser/museum-gunzenhauser/",
+      sources: [
+        {
+          title: "kunstsammlungen-chemnitz.de · Museum Gunzenhauser, Chemnitz",
+          url: "https://www.kunstsammlungen-chemnitz.de/haeuser/museum-gunzenhauser/",
+          note: "Check which works are on view and current gallery hours before buying a ticket.",
+        },
+        {
+          title: "chemnitz.travel · Museum Gunzenhauser, Chemnitz",
+          url: "https://www.chemnitz.travel/poi/museum-gunzenhauser-kunstsammlungen-chemnitz",
+          note: "The Gunzenhauser collection brought a substantial body of Dix’s work into a converted Chemnitz savings bank.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "chemnitz",
+  },
+  {
+    slug: "chemnitz-match-the-windows-to-the-furniture-at-villa-esche",
+    field: "learn",
+    title: "Match the windows to the furniture at Villa Esche",
+    place: "Villa Esche",
+    summary:
+      "Henry van de Velde designed the Chemnitz textile manufacturer’s home as a continuous composition.",
+    kernel:
+      "Choose a curve in the joinery and follow its relatives through the furnishings and garden view.",
+    rootedness:
+      "Henry van de Velde designed the Chemnitz textile manufacturer’s home as a continuous composition.",
+    shift:
+      "Henry van de Velde designed the Chemnitz textile manufacturer’s home as a continuous composition.",
+    humanReturn:
+      "Choose a curve in the joinery and follow its relatives through the furnishings and garden view.",
+    responsibility: "Private events can restrict visits.",
+    evidence:
+      "The linked sources describe Villa Esche and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 50 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check house opening days, accessible rooms and tour languages.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.kunstsammlungen-chemnitz.de/haeuser/henry-van-de-velde-museum/",
+      sources: [
+        {
+          title: "kunstsammlungen-chemnitz.de · Villa Esche",
+          url: "https://www.kunstsammlungen-chemnitz.de/haeuser/henry-van-de-velde-museum/",
+          note: "Check house opening days, accessible rooms and tour languages. Private events can restrict visits.",
+        },
+        {
+          title: "c3-chemnitz.de · Villa Esche",
+          url: "https://www.c3-chemnitz.de/unsere-haeuser/villa-esche/museum",
+          note: "Henry van de Velde designed the Chemnitz textile manufacturer’s home as a continuous composition.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "chemnitz",
+  },
+  {
+    slug: "aubusson-locate-the-old-castle-above-the-weaving-town",
+    field: "witness",
+    title: "Locate the old castle above the weaving town",
+    place: "Le Chapitre, Aubusson",
+    summary:
+      "The former stronghold offers a plan of Aubusson that disappears once you return to its narrow streets.",
+    kernel:
+      "Climb to Le Chapitre and use the fragments of wall to frame the roofs beside the Creuse.",
+    rootedness:
+      "The former stronghold offers a plan of Aubusson that disappears once you return to its narrow streets.",
+    shift:
+      "The former stronghold offers a plan of Aubusson that disappears once you return to its narrow streets.",
+    humanReturn:
+      "Climb to Le Chapitre and use the fragments of wall to frame the roofs beside the Creuse.",
+    responsibility: "Avoid loose masonry and slippery steps.",
+    evidence:
+      "The linked sources describe Le Chapitre, Aubusson and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Check the public approach in daylight.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.tourisme-creuse.com/offres/patrimoine-chateau-daubusson-aubusson-fr-770197/",
+      sources: [
+        {
+          title: "tourisme-creuse.com · Le Chapitre, Aubusson",
+          url: "https://www.tourisme-creuse.com/offres/patrimoine-chateau-daubusson-aubusson-fr-770197/",
+          note: "Check the public approach in daylight. Avoid loose masonry and slippery steps.",
+        },
+        {
+          title: "tourisme-creuse.com · Le Chapitre, Aubusson",
+          url: "https://www.tourisme-creuse.com/toute-la-creuse/decouvrir/sites-a-visiter/villes-et-villages-de-caractere/aubusson/",
+          note: "The former stronghold offers a plan of Aubusson that disappears once you return to its narrow streets.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "aubusson",
+  },
+  {
+    slug: "aubusson-trace-the-dyers-route-to-water",
+    field: "witness",
+    title: "Trace the dyers’ route to water",
+    place: "Pont de la Terrade, Aubusson",
+    summary:
+      "The Terrade quarter links Aubusson’s weaving trade to the water its dyers needed.",
+    kernel:
+      "Look from the bridge towards the riverside houses and count how few steps separate a workshop wall from the current.",
+    rootedness:
+      "The Terrade quarter links Aubusson’s weaving trade to the water its dyers needed.",
+    shift:
+      "The Terrade quarter links Aubusson’s weaving trade to the water its dyers needed.",
+    humanReturn:
+      "Look from the bridge towards the riverside houses and count how few steps separate a workshop wall from the current.",
+    responsibility:
+      "Riverside houses and workshops require their own invitation.",
+    evidence:
+      "The linked sources describe Pont de la Terrade, Aubusson and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 25 minutes.",
+    participation: "Independent visit.",
+    access: "Use the public crossing.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.tourisme-creuse.com/offres/patrimoine-quartier-de-la-terrade-aubusson-fr-2774676/",
+      sources: [
+        {
+          title: "tourisme-creuse.com · Pont de la Terrade, Aubusson",
+          url: "https://www.tourisme-creuse.com/offres/patrimoine-quartier-de-la-terrade-aubusson-fr-2774676/",
+          note: "Use the public crossing. Riverside houses and workshops require their own invitation.",
+        },
+        {
+          title: "aubusson.fr · Pont de la Terrade, Aubusson",
+          url: "https://www.aubusson.fr/transitions/tapisserie-et-patrimoine/",
+          note: "The Terrade quarter links Aubusson’s weaving trade to the water its dyers needed.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "aubusson",
+  },
+  {
+    slug: "orjan-look-along-the-ridges-from-ajloun-castle",
+    field: "witness",
+    title: "Look along the ridges from Ajloun Castle",
+    place: "Ajloun Castle",
+    summary:
+      "The castle’s high position made distant routes through northern Jordan visible to its defenders.",
+    kernel:
+      "From an open terrace follow the valleys until the wooded slopes give way to cultivated ground.",
+    rootedness:
+      "The castle’s high position made distant routes through northern Jordan visible to its defenders.",
+    shift:
+      "The castle’s high position made distant routes through northern Jordan visible to its defenders.",
+    humanReturn:
+      "From an open terrace follow the valleys until the wooded slopes give way to cultivated ground.",
+    responsibility: "Stay within open terraces.",
+    evidence:
+      "The linked sources describe Ajloun Castle and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check seasonal opening, entry arrangements and stair access.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.jordanpass.jo/Contents/Opening_Hours.aspx",
+      sources: [
+        {
+          title: "jordanpass.jo · Ajloun Castle",
+          url: "https://www.jordanpass.jo/Contents/Opening_Hours.aspx",
+          note: "Check seasonal opening, entry arrangements and stair access. Stay within open terraces.",
+        },
+        {
+          title: "ancientjordan.com · Ajloun Castle",
+          url: "https://ancientjordan.com/travel-guide/ajloun-castle/",
+          note: "The castle’s high position made distant routes through northern Jordan visible to its defenders.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Jordan",
+    countrySlug: "jordan",
+    regionSlug: "orjan",
+  },
+  {
+    slug: "orjan-watch-an-oval-become-a-straight-street",
+    field: "witness",
+    title: "Watch an oval become a straight street",
+    place: "Oval Plaza, Jerash",
+    summary:
+      "Jerash’s Oval Plaza joins two different directions in the ancient city without a sharp corner.",
+    kernel:
+      "Walk the curve of the colonnade until the columns align with the long street beyond.",
+    rootedness:
+      "Jerash’s Oval Plaza joins two different directions in the ancient city without a sharp corner.",
+    shift:
+      "Jerash’s Oval Plaza joins two different directions in the ancient city without a sharp corner.",
+    humanReturn:
+      "Walk the curve of the colonnade until the columns align with the long street beyond.",
+    responsibility: "Bring water and allow for exposed uneven paving.",
+    evidence:
+      "The linked sources describe Oval Plaza, Jerash and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 70 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Arrange separate archaeological admission and travel from Ajloun.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://jerash.visitjordan.com/en/page/10/Jerash-Visiting-Information",
+      sources: [
+        {
+          title: "jerash.visitjordan.com · Oval Plaza, Jerash",
+          url: "https://jerash.visitjordan.com/en/page/10/Jerash-Visiting-Information",
+          note: "Arrange separate archaeological admission and travel from Ajloun. Bring water and allow for exposed uneven paving.",
+        },
+        {
+          title: "international.visitjordan.com · Oval Plaza, Jerash",
+          url: "https://international.visitjordan.com/wheretogo/jerash/",
+          note: "Jerash’s Oval Plaza joins two different directions in the ancient city without a sharp corner.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Jordan",
+    countrySlug: "jordan",
+    regionSlug: "orjan",
+  },
+  {
+    slug: "judique-follow-the-copper-pipes-at-glenora",
+    field: "learn",
+    title: "Follow the copper pipes at Glenora",
+    place: "Glenora, Glenville",
+    summary:
+      "A working malt distillery in the Cape Breton valley gives a familiar island connection with Scotland a different expression.",
+    kernel:
+      "Ask where vapour leaves the still and where it becomes liquid again.",
+    rootedness:
+      "A working malt distillery in the Cape Breton valley gives a familiar island connection with Scotland a different expression.",
+    shift:
+      "A working malt distillery in the Cape Breton valley gives a familiar island connection with Scotland a different expression.",
+    humanReturn:
+      "Ask where vapour leaves the still and where it becomes liquid again.",
+    responsibility: "Check age limits and leave tasting to non-drivers.",
+    evidence:
+      "The linked sources describe Glenora, Glenville and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access: "Confirm the seasonal tour, usually offered in warmer months.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://glenoradistillery.com/distillery/",
+      sources: [
+        {
+          title: "glenoradistillery.com · Glenora, Glenville",
+          url: "https://glenoradistillery.com/distillery/",
+          note: "Confirm the seasonal tour, usually offered in warmer months. Check age limits and leave tasting to non-drivers.",
+        },
+        {
+          title: "glenoradistillery.com · Glenora, Glenville",
+          url: "https://glenoradistillery.com/hours-of-operation/",
+          note: "A working malt distillery in the Cape Breton valley gives a familiar island connection with Scotland a different expression.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Canada",
+    countrySlug: "canada",
+    regionSlug: "judique",
+  },
+  {
+    slug: "judique-look-for-the-shelter-of-port-hood-island",
+    field: "restore",
+    title: "Look for the shelter of Port Hood Island",
+    place: "Port Hood Station Provincial Park",
+    summary:
+      "The island changes the way waves reach this stretch of Cape Breton’s west coast.",
+    kernel:
+      "From the end of the boardwalk compare the water facing the island with the more exposed reach of shore.",
+    rootedness:
+      "The island changes the way waves reach this stretch of Cape Breton’s west coast.",
+    shift:
+      "The island changes the way waves reach this stretch of Cape Breton’s west coast.",
+    humanReturn:
+      "From the end of the boardwalk compare the water facing the island with the more exposed reach of shore.",
+    responsibility:
+      "The archive view shows the wider coast. No swimming or supervision is assumed.",
+    evidence:
+      "The linked sources describe Port Hood Station Provincial Park and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Check park season and boardwalk access.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://novascotia.com/listing/port-hood-station-provincial-park/",
+      sources: [
+        {
+          title: "novascotia.com · Port Hood Station Provincial Park",
+          url: "https://novascotia.com/listing/port-hood-station-provincial-park/",
+          note: "Check park season and boardwalk access. The archive view shows the wider coast. No swimming or supervision is assumed.",
+        },
+        {
+          title: "porthoodcapebreton.ca · Port Hood Station Provincial Park",
+          url: "https://porthoodcapebreton.ca/listings/provincial-day-park-boardwalk-2/",
+          note: "The island changes the way waves reach this stretch of Cape Breton’s west coast.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Canada",
+    countrySlug: "canada",
+    regionSlug: "judique",
+  },
+  {
+    slug: "limmared-find-the-open-grown-oaks-of-torpanaset",
+    field: "nature",
+    title: "Find the open-grown oaks of Torpanäset",
+    place: "Torpanäset, Hofsnäs",
+    summary:
+      "Their broad crowns suggest how much space surrounded them before the woodland closed in.",
+    kernel:
+      "Look across the water towards Torpa’s stone house before moving on to Hofsnäs. Pick out the oaks with branches spreading close to the ground.",
+    rootedness:
+      "Their broad crowns suggest how much space surrounded them before the woodland closed in.",
+    shift:
+      "Their broad crowns suggest how much space surrounded them before the woodland closed in.",
+    humanReturn:
+      "Look across the water towards Torpa’s stone house before moving on to Hofsnäs. Pick out the oaks with branches spreading close to the ground.",
+    responsibility:
+      "Torpa is a separate exterior stop. Check seasonal trail conditions.",
+    evidence:
+      "The linked sources describe Torpanäset, Hofsnäs and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Independent visit.",
+    access: "Choose a signed short loop from Hofsnäs.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.vastsverige.com/en/svenljunga-tranemo/trails/hofsnas-nature-trails/?site=218500",
+      sources: [
+        {
+          title: "vastsverige.com · Torpanäset, Hofsnäs",
+          url: "https://www.vastsverige.com/en/svenljunga-tranemo/trails/hofsnas-nature-trails/?site=218500",
+          note: "Choose a signed short loop from Hofsnäs. Torpa is a separate exterior stop. Check seasonal trail conditions.",
+        },
+        {
+          title: "lansstyrelsen.se · Torpanäset, Hofsnäs",
+          url: "https://www.lansstyrelsen.se/vastra-gotaland/besoksmal/naturreservat/torpanaset.html",
+          note: "Their broad crowns suggest how much space surrounded them before the woodland closed in.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Sweden",
+    countrySlug: "sweden",
+    regionSlug: "limmared",
+  },
+  {
+    slug: "limmared-find-a-six-sided-church-across-tranemosjon",
+    field: "restore",
+    title: "Find a six-sided church across Tranemosjön",
+    place: "Tranemosjön, Tranemo",
+    summary:
+      "The unusual plan of Tranemo’s church makes it a useful point of reference along the water.",
+    kernel:
+      "Take the lakeside path and watch how the visible faces of the church change with your position.",
+    rootedness:
+      "The unusual plan of Tranemo’s church makes it a useful point of reference along the water.",
+    shift:
+      "The unusual plan of Tranemo’s church makes it a useful point of reference along the water.",
+    humanReturn:
+      "Take the lakeside path and watch how the visible faces of the church change with your position.",
+    responsibility: "Allow longer for the complete circuit.",
+    evidence:
+      "The linked sources describe Tranemosjön, Tranemo and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Use a short return section of the 5.5 km route.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.vastsverige.com/svenljunga-tranemo/produkter/tranemosjon-runt/",
+      sources: [
+        {
+          title: "vastsverige.com · Tranemosjön, Tranemo",
+          url: "https://www.vastsverige.com/svenljunga-tranemo/produkter/tranemosjon-runt/",
+          note: "Use a short return section of the 5.5 km route. Allow longer for the complete circuit.",
+        },
+        {
+          title: "vastsverige.com · Tranemosjön, Tranemo",
+          url: "https://www.vastsverige.com/svenljunga-tranemo/produkter/tranemo-kyrka/",
+          note: "The unusual plan of Tranemo’s church makes it a useful point of reference along the water.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Sweden",
+    countrySlug: "sweden",
+    regionSlug: "limmared",
+  },
+  {
+    slug: "tilburg-turn-above-tilburg-on-a-spiral-stair",
+    field: "move",
+    title: "Turn above Tilburg on a spiral stair",
+    place: "Kempentoren, Tilburg",
+    summary:
+      "The 37-metre Kempentoren makes the scale of Tilburg’s former railway land visible from inside the park.",
+    kernel:
+      "Follow the open staircase and locate the rail corridor each time you come round to the same side.",
+    rootedness:
+      "The 37-metre Kempentoren makes the scale of Tilburg’s former railway land visible from inside the park.",
+    shift:
+      "The 37-metre Kempentoren makes the scale of Tilburg’s former railway land visible from inside the park.",
+    humanReturn:
+      "Follow the open staircase and locate the rail corridor each time you come round to the same side.",
+    responsibility:
+      "Entry is cashless. Avoid the exposed climb if heights or stairs are a concern.",
+    evidence:
+      "The linked sources describe Kempentoren, Tilburg and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 30 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check weather and opening hours.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://spoorparktilburg.nl/parkpartners/kempentoren/",
+      sources: [
+        {
+          title: "spoorparktilburg.nl · Kempentoren, Tilburg",
+          url: "https://spoorparktilburg.nl/parkpartners/kempentoren/",
+          note: "Check weather and opening hours. Entry is cashless. Avoid the exposed climb if heights or stairs are a concern.",
+        },
+        {
+          title: "visitbrabant.com · Kempentoren, Tilburg",
+          url: "https://www.visitbrabant.com/nl/locaties/12525431/spoorpark-tilburg",
+          note: "The 37-metre Kempentoren makes the scale of Tilburg’s former railway land visible from inside the park.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "tilburg",
+  },
+  {
+    slug: "tilburg-find-the-locomotive-scale-inside-a-library",
+    field: "witness",
+    title: "Find the locomotive scale inside a library",
+    place: "LocHal, Tilburg",
+    summary:
+      "Tilburg’s LocHal keeps a railway workshop’s enormous volume in use as a library.",
+    kernel:
+      "Stand beside a reading desk and look up to see how far the old steel beams span beyond it.",
+    rootedness:
+      "Tilburg’s LocHal keeps a railway workshop’s enormous volume in use as a library.",
+    shift:
+      "Tilburg’s LocHal keeps a railway workshop’s enormous volume in use as a library.",
+    humanReturn:
+      "Stand beside a reading desk and look up to see how far the old steel beams span beyond it.",
+    responsibility:
+      "Work quietly around readers and leave reserved meeting rooms alone.",
+    evidence:
+      "The linked sources describe LocHal, Tilburg and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Check library hours and public zones.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.infointilburg.com/nl/location/lochal",
+      sources: [
+        {
+          title: "infointilburg.com · LocHal, Tilburg",
+          url: "https://www.infointilburg.com/nl/location/lochal",
+          note: "Check library hours and public zones. Work quietly around readers and leave reserved meeting rooms alone.",
+        },
+        {
+          title: "mecanoo.nl · LocHal, Tilburg",
+          url: "https://www.mecanoo.nl/Projects/project/221/LocHal-Library?d=0&t=1",
+          note: "Tilburg’s LocHal keeps a railway workshop’s enormous volume in use as a library.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "tilburg",
+  },
+  {
+    slug: "deruta-find-the-paired-windows-above-derutas-square",
+    field: "witness",
+    title: "Find the paired windows above Deruta’s square",
+    place: "Piazza dei Consoli, Deruta",
+    summary:
+      "The old centre sits uphill from many of the pottery outlets that visitors see first.",
+    kernel:
+      "Start where the street widens and trace the paired openings across the civic building.",
+    rootedness:
+      "The old centre sits uphill from many of the pottery outlets that visitors see first.",
+    shift:
+      "The old centre sits uphill from many of the pottery outlets that visitors see first.",
+    humanReturn:
+      "Start where the street widens and trace the paired openings across the civic building.",
+    responsibility:
+      "Allow for steep paving. The exterior route needs no palace ticket.",
+    evidence:
+      "The linked sources describe Piazza dei Consoli, Deruta and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 25 minutes.",
+    participation: "Independent visit.",
+    access: "Visit the square on foot.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://comune.deruta.pg.it/luoghi/2032436/borgo-storico",
+      sources: [
+        {
+          title: "comune.deruta.pg.it · Piazza dei Consoli, Deruta",
+          url: "https://comune.deruta.pg.it/luoghi/2032436/borgo-storico",
+          note: "Visit the square on foot. Allow for steep paving. The exterior route needs no palace ticket.",
+        },
+        {
+          title: "comune.deruta.pg.it · Piazza dei Consoli, Deruta",
+          url: "https://comune.deruta.pg.it/luoghi/2032434/pinacoteca-comunale",
+          note: "The old centre sits uphill from many of the pottery outlets that visitors see first.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Italy",
+    countrySlug: "italy",
+    regionSlug: "deruta",
+  },
+  {
+    slug: "deruta-read-a-rescue-story-on-a-ceramic-tile",
+    field: "witness",
+    title: "Read a rescue story on a ceramic tile",
+    place: "Madonna del Bagno, Casalina",
+    summary:
+      "The votive tiles at Madonna del Bagno put Deruta’s ceramic craft to a deeply personal use.",
+    kernel:
+      "Look for a painted scene in which a small gesture explains what danger someone survived.",
+    rootedness:
+      "The votive tiles at Madonna del Bagno put Deruta’s ceramic craft to a deeply personal use.",
+    shift:
+      "The votive tiles at Madonna del Bagno put Deruta’s ceramic craft to a deeply personal use.",
+    humanReturn:
+      "Look for a painted scene in which a small gesture explains what danger someone survived.",
+    responsibility: "Leave private messages and worshippers unphotographed.",
+    evidence:
+      "The linked sources describe Madonna del Bagno, Casalina and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Check the sanctuary’s midday break and services.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.madonnadelbagno.it/orario-e-celebrazioni/",
+      sources: [
+        {
+          title: "madonnadelbagno.it · Madonna del Bagno, Casalina",
+          url: "https://www.madonnadelbagno.it/orario-e-celebrazioni/",
+          note: "Check the sanctuary’s midday break and services. Leave private messages and worshippers unphotographed.",
+        },
+        {
+          title: "comune.deruta.pg.it · Madonna del Bagno, Casalina",
+          url: "https://comune.deruta.pg.it/luoghi/2032428/santuario-madonna-bagno",
+          note: "The votive tiles at Madonna del Bagno put Deruta’s ceramic craft to a deeply personal use.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Italy",
+    countrySlug: "italy",
+    regionSlug: "deruta",
+  },
+  {
+    slug: "easter-compton-walk-at-branch-height-in-bear-wood",
+    field: "nature",
+    title: "Walk at branch height in Bear Wood",
+    place: "Bear Wood, Bristol Zoo Project",
+    summary:
+      "The Bristol Zoo Project uses a surviving wood to explore species once found in British forests.",
+    kernel:
+      "Follow the raised path and compare what is visible on the woodland floor with the screen of leaves above.",
+    rootedness:
+      "The Bristol Zoo Project uses a surviving wood to explore species once found in British forests.",
+    shift:
+      "The Bristol Zoo Project uses a surviving wood to explore species once found in British forests.",
+    humanReturn:
+      "Follow the raised path and compare what is visible on the woodland floor with the screen of leaves above.",
+    responsibility:
+      "Check boardwalk access. No sightings, feeding or contact are promised.",
+    evidence:
+      "The linked sources describe Bear Wood, Bristol Zoo Project and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Reserve admission separately from surfing.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.visitbristol.info/things-to-do/bristol-zoo-project",
+      sources: [
+        {
+          title: "visitbristol.info · Bear Wood, Bristol Zoo Project",
+          url: "https://www.visitbristol.info/things-to-do/bristol-zoo-project",
+          note: "Reserve admission separately from surfing. Check boardwalk access. No sightings, feeding or contact are promised.",
+        },
+        {
+          title: "tdca.org.uk · Bear Wood, Bristol Zoo Project",
+          url: "https://www.tdca.org.uk/case-studies/bear-wood-the-wild-place-project-bristol-zoo/",
+          note: "The Bristol Zoo Project uses a surviving wood to explore species once found in British forests.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "easter-compton",
+  },
+  {
+    slug: "easter-compton-walk-the-aisle-of-the-last-concorde-to-fly",
+    field: "learn",
+    title: "Walk the aisle of the last Concorde to fly",
+    place: "Aerospace Bristol, Filton",
+    summary:
+      "The aircraft ended its flying life at Filton, where the Bristol aerospace industry helped build it.",
+    kernel:
+      "Compare the narrow cabin with the breadth of the wing visible from the hangar floor.",
+    rootedness:
+      "The aircraft ended its flying life at Filton, where the Bristol aerospace industry helped build it.",
+    shift:
+      "The aircraft ended its flying life at Filton, where the Bristol aerospace industry helped build it.",
+    humanReturn:
+      "Compare the narrow cabin with the breadth of the wing visible from the hangar floor.",
+    responsibility: "Boarding can be restricted.",
+    evidence:
+      "The linked sources describe Aerospace Bristol, Filton and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 90 minutes.",
+    participation: "Visit during public opening hours.",
+    access:
+      "Check Aerospace Bristol admission and onboard access, especially for mobility needs.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://aerospacebristol.org/opening-times",
+      sources: [
+        {
+          title: "aerospacebristol.org · Aerospace Bristol, Filton",
+          url: "https://aerospacebristol.org/opening-times",
+          note: "Check Aerospace Bristol admission and onboard access, especially for mobility needs. Boarding can be restricted.",
+        },
+        {
+          title: "aerospacebristol.org · Aerospace Bristol, Filton",
+          url: "https://aerospacebristol.org/visit",
+          note: "The aircraft ended its flying life at Filton, where the Bristol aerospace industry helped build it.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "easter-compton",
+  },
+  {
+    slug: "thalawathugoda-sit-at-water-level-beside-colombos-towers",
+    field: "restore",
+    title: "Sit at water level beside Colombo’s towers",
+    place: "Diyatha Uyana, Battaramulla",
+    summary:
+      "Diyatha Uyana brings a busy urban edge right up to the wetlands of Battaramulla.",
+    kernel:
+      "Find a public seat where leaves and the reflected skyline occupy the same strip of water.",
+    rootedness:
+      "Diyatha Uyana brings a busy urban edge right up to the wetlands of Battaramulla.",
+    shift:
+      "Diyatha Uyana brings a busy urban edge right up to the wetlands of Battaramulla.",
+    humanReturn:
+      "Find a public seat where leaves and the reflected skyline occupy the same strip of water.",
+    responsibility: "The visit does not depend on an aquarium or market.",
+    evidence:
+      "The linked sources describe Diyatha Uyana, Battaramulla and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Use the public lakeside paths during opening hours.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.lankapradeepa.com/2022/04/diyatha-uyana.html",
+      sources: [
+        {
+          title: "lankapradeepa.com · Diyatha Uyana, Battaramulla",
+          url: "https://www.lankapradeepa.com/2022/04/diyatha-uyana.html",
+          note: "Use the public lakeside paths during opening hours. The visit does not depend on an aquarium or market.",
+        },
+        {
+          title: "lonelyplanet.com · Diyatha Uyana, Battaramulla",
+          url: "https://www.lonelyplanet.com/points-of-interest/diyatha-uyana/1567799",
+          note: "Diyatha Uyana brings a busy urban edge right up to the wetlands of Battaramulla.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Sri Lanka",
+    countrySlug: "sri-lanka",
+    regionSlug: "thalawathugoda",
+  },
+  {
+    slug: "thalawathugoda-step-into-the-shade-of-independence-memorial-hall",
+    field: "witness",
+    title: "Step into the shade of Independence Memorial Hall",
+    place: "Independence Memorial Hall, Colombo",
+    summary:
+      "The commemorative hall draws on the open audience hall tradition of Kandy.",
+    kernel:
+      "Walk the outside line of columns and watch the shadow change as the roof comes over you.",
+    rootedness:
+      "The commemorative hall draws on the open audience hall tradition of Kandy.",
+    shift:
+      "The commemorative hall draws on the open audience hall tradition of Kandy.",
+    humanReturn:
+      "Walk the outside line of columns and watch the shadow change as the roof comes over you.",
+    responsibility: "The museum is a separate visit.",
+    evidence:
+      "The linked sources describe Independence Memorial Hall, Colombo and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access:
+      "Confirm access to the square and portico around official ceremonies.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.uda.gov.lk/uda-facilities/facility-10.html",
+      sources: [
+        {
+          title: "uda.gov.lk · Independence Memorial Hall, Colombo",
+          url: "https://www.uda.gov.lk/uda-facilities/facility-10.html",
+          note: "Confirm access to the square and portico around official ceremonies. The museum is a separate visit.",
+        },
+        {
+          title: "i-discoverasia.com · Independence Memorial Hall, Colombo",
+          url: "https://i-discoverasia.com/walks/cinnamon-gardens/locations/independence-memorial-hall/",
+          note: "The commemorative hall draws on the open audience hall tradition of Kandy.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Sri Lanka",
+    countrySlug: "sri-lanka",
+    regionSlug: "thalawathugoda",
+  },
+  {
+    slug: "bad-wildbad-meet-the-same-tree-at-two-heights",
+    field: "nature",
+    title: "Meet the same tree at two heights",
+    place: "Baumwipfelpfad Schwarzwald",
+    summary:
+      "The Black Forest walkway uses a gradual incline to move visitors through the layers of the Sommerberg.",
+    kernel:
+      "Follow the rising ramp and compare the texture of a trunk near its base with the thinner branches at eye level higher up.",
+    rootedness:
+      "The Black Forest walkway uses a gradual incline to move visitors through the layers of the Sommerberg.",
+    shift:
+      "The Black Forest walkway uses a gradual incline to move visitors through the layers of the Sommerberg.",
+    humanReturn:
+      "Follow the rising ramp and compare the texture of a trunk near its base with the thinner branches at eye level higher up.",
+    responsibility: "The slide has separate conditions.",
+    evidence:
+      "The linked sources describe Baumwipfelpfad Schwarzwald and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check admission, path status and last return transport.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.bad-wildbad.de/de/veranstaltungen/18306/",
+      sources: [
+        {
+          title: "bad-wildbad.de · Baumwipfelpfad Schwarzwald",
+          url: "https://www.bad-wildbad.de/de/veranstaltungen/18306/",
+          note: "Check admission, path status and last return transport. The slide has separate conditions.",
+        },
+        {
+          title: "treetop-walks.com · Baumwipfelpfad Schwarzwald",
+          url: "https://treetop-walks.com/schwarzwald/baumwipfelpfad/",
+          note: "The Black Forest walkway uses a gradual incline to move visitors through the layers of the Sommerberg.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "bad-wildbad",
+  },
+  {
+    slug: "bad-wildbad-feel-the-slope-reverse-on-the-wildline",
+    field: "move",
+    title: "Feel the slope reverse on the WildLine",
+    place: "WildLine, Bad Wildbad",
+    summary:
+      "The suspension bridge rises towards its centre, changing the usual profile of a crossing over a valley.",
+    kernel:
+      "Walk steadily towards the middle and notice when the deck starts to fall away again.",
+    rootedness:
+      "The suspension bridge rises towards its centre, changing the usual profile of a crossing over a valley.",
+    shift:
+      "The suspension bridge rises towards its centre, changing the usual profile of a crossing over a valley.",
+    humanReturn:
+      "Walk steadily towards the middle and notice when the deck starts to fall away again.",
+    responsibility: "Skip if moving decks or exposure are unsuitable.",
+    evidence:
+      "The linked sources describe WildLine, Bad Wildbad and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Confirm separate entry, wind restrictions and rules for children.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.bad-wildbad.de/de/wildline/",
+      sources: [
+        {
+          title: "bad-wildbad.de · WildLine, Bad Wildbad",
+          url: "https://www.bad-wildbad.de/de/wildline/",
+          note: "Confirm separate entry, wind restrictions and rules for children. Skip if moving decks or exposure are unsuitable.",
+        },
+        {
+          title: "bad-wildbad.de · WildLine, Bad Wildbad",
+          url: "https://www.bad-wildbad.de/de/freizeiteinrichtungen/wildline-id_561/",
+          note: "The suspension bridge rises towards its centre, changing the usual profile of a crossing over a valley.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "bad-wildbad",
+  },
+  {
+    slug: "bad-ragaz-look-for-the-chores-behind-heidis-story",
+    field: "witness",
+    title: "Look for the chores behind Heidi’s story",
+    place: "Heididorf, Maienfeld",
+    summary:
+      "Above Maienfeld the literary setting is interpreted through domestic life in an Alpine household.",
+    kernel:
+      "In the village house find an everyday tool and work out which part of the day required it.",
+    rootedness:
+      "Above Maienfeld the literary setting is interpreted through domestic life in an Alpine household.",
+    shift:
+      "Above Maienfeld the literary setting is interpreted through domestic life in an Alpine household.",
+    humanReturn:
+      "In the village house find an everyday tool and work out which part of the day required it.",
+    responsibility:
+      "This is an interpretation of fiction, not a documented childhood home.",
+    evidence:
+      "The linked sources describe Heididorf, Maienfeld and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check the seasonal calendar and ticketed buildings.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.heididorf.ch/oeffnungszeiten/",
+      sources: [
+        {
+          title: "heididorf.ch · Heididorf, Maienfeld",
+          url: "https://www.heididorf.ch/oeffnungszeiten/",
+          note: "Check the seasonal calendar and ticketed buildings. This is an interpretation of fiction, not a documented childhood home.",
+        },
+        {
+          title: "graubuenden.ch · Heididorf, Maienfeld",
+          url: "https://www.graubuenden.ch/en/attractions/heididorf-maienfeld-0?nordic-app=1",
+          note: "Above Maienfeld the literary setting is interpreted through domestic life in an Alpine household.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Switzerland",
+    countrySlug: "switzerland",
+    regionSlug: "bad-ragaz",
+  },
+  {
+    slug: "bad-ragaz-find-the-arch-across-the-tamina-from-the-trail",
+    field: "nature",
+    title: "Find the arch across the Tamina from the trail",
+    place: "Taminabrücke, Pfäfers",
+    summary:
+      "The road crosses the gorge high above the water that shaped the valley below.",
+    kernel:
+      "Choose a signed viewpoint on the Pfäfers to Wartenstein route and follow the arch down to its footing.",
+    rootedness:
+      "The road crosses the gorge high above the water that shaped the valley below.",
+    shift:
+      "The road crosses the gorge high above the water that shaped the valley below.",
+    humanReturn:
+      "Choose a signed viewpoint on the Pfäfers to Wartenstein route and follow the arch down to its footing.",
+    responsibility: "Use a short return section, never the road shoulder.",
+    evidence:
+      "The linked sources describe Taminabrücke, Pfäfers and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Check gradient, ice and trail closures.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.graubuenden.ch/en/attractions/tamina-bridge",
+      sources: [
+        {
+          title: "graubuenden.ch · Taminabrücke, Pfäfers",
+          url: "https://www.graubuenden.ch/en/attractions/tamina-bridge",
+          note: "Check gradient, ice and trail closures. Use a short return section, never the road shoulder.",
+        },
+        {
+          title: "graubuenden.ch · Taminabrücke, Pfäfers",
+          url: "https://www.graubuenden.ch/en/tours/pfafers-wartenstein-taminabrucke",
+          note: "The road crosses the gorge high above the water that shaped the valley below.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Switzerland",
+    countrySlug: "switzerland",
+    regionSlug: "bad-ragaz",
+  },
+  {
+    slug: "kinosaki-pick-out-bathhouse-roofs-from-the-ropeway",
+    field: "move",
+    title: "Pick out bathhouse roofs from the ropeway",
+    place: "Kinosaki Onsen Ropeway",
+    summary:
+      "The short ascent towards Mount Daishi reveals how the hot spring town fits into a narrow valley.",
+    kernel:
+      "Follow the canal from the cabin until the roofs merge into the rest of Kinosaki.",
+    rootedness:
+      "The short ascent towards Mount Daishi reveals how the hot spring town fits into a narrow valley.",
+    shift:
+      "The short ascent towards Mount Daishi reveals how the hot spring town fits into a narrow valley.",
+    humanReturn:
+      "Follow the canal from the cabin until the roofs merge into the rest of Kinosaki.",
+    responsibility: "Allow for steps at stations.",
+    evidence:
+      "The linked sources describe Kinosaki Onsen Ropeway and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Verify maintenance days, wind conditions and last descent.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.kinosaki-spa.gr.jp/en/news/30832/",
+      sources: [
+        {
+          title: "kinosaki-spa.gr.jp · Kinosaki Onsen Ropeway",
+          url: "https://www.kinosaki-spa.gr.jp/en/news/30832/",
+          note: "Verify maintenance days, wind conditions and last descent. Allow for steps at stations.",
+        },
+        {
+          title: "visitkinosaki.com · Kinosaki Onsen Ropeway",
+          url: "https://visitkinosaki.com/things-to-do/ropeway/",
+          note: "The short ascent towards Mount Daishi reveals how the hot spring town fits into a narrow valley.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "kinosaki",
+  },
+  {
+    slug: "kinosaki-compare-two-directions-of-cooling-stone",
+    field: "nature",
+    title: "Compare two directions of cooling stone",
+    place: "Genbudo Park, Toyooka",
+    summary:
+      "Cooling lava fractured into a pattern that now gives the Toyooka outcrop its distinctive geometry.",
+    kernel:
+      "Stand at the marked viewpoints for Genbudo and Seiryudo and follow the bends in the basalt columns.",
+    rootedness:
+      "Cooling lava fractured into a pattern that now gives the Toyooka outcrop its distinctive geometry.",
+    shift:
+      "Cooling lava fractured into a pattern that now gives the Toyooka outcrop its distinctive geometry.",
+    humanReturn:
+      "Stand at the marked viewpoints for Genbudo and Seiryudo and follow the bends in the basalt columns.",
+    responsibility:
+      "The December notice limits access to these two sites with last entry at 4.30pm. Stay outside barriers.",
+    evidence:
+      "The linked sources describe Genbudo Park, Toyooka and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check winter notices and return transport.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://genbudo-park.jp/",
+      sources: [
+        {
+          title: "genbudo-park.jp · Genbudo Park, Toyooka",
+          url: "https://genbudo-park.jp/",
+          note: "Check winter notices and return transport. The December notice limits access to these two sites with last entry at 4.30pm. Stay outside barriers.",
+        },
+        {
+          title: "visitkinosaki.com · Genbudo Park, Toyooka",
+          url: "https://visitkinosaki.com/things-to-do/genbudo-park/",
+          note: "Cooling lava fractured into a pattern that now gives the Toyooka outcrop its distinctive geometry.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "kinosaki",
+  },
+  {
+    slug: "saint-nazaire-read-a-submerged-world-from-two-dials",
+    field: "witness",
+    title: "Read a submerged world from two dials",
+    place: "Sous-marin Espadon, Saint-Nazaire",
+    summary:
+      "The retired submarine in Saint-Nazaire lets visitors see how tightly navigation and living space fitted together.",
+    kernel:
+      "Follow the audio route aboard Espadon and look for instruments that stood in for a view outside.",
+    rootedness:
+      "The retired submarine in Saint-Nazaire lets visitors see how tightly navigation and living space fitted together.",
+    shift:
+      "The retired submarine in Saint-Nazaire lets visitors see how tightly navigation and living space fitted together.",
+    humanReturn:
+      "Follow the audio route aboard Espadon and look for instruments that stood in for a view outside.",
+    responsibility:
+      "Check audio language and clearance through narrow openings and high thresholds.",
+    evidence:
+      "The linked sources describe Sous-marin Espadon, Saint-Nazaire and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Reserve a timed entry.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.saint-nazaire-tourisme.com/les-visites/les-sites-de-visite/espadon/",
+      sources: [
+        {
+          title:
+            "saint-nazaire-tourisme.com · Sous-marin Espadon, Saint-Nazaire",
+          url: "https://www.saint-nazaire-tourisme.com/les-visites/les-sites-de-visite/espadon/",
+          note: "Reserve a timed entry. Check audio language and clearance through narrow openings and high thresholds.",
+        },
+        {
+          title: "pornichet.fr · Sous-marin Espadon, Saint-Nazaire",
+          url: "https://www.pornichet.fr/le-sous-marin-espadon",
+          note: "The retired submarine in Saint-Nazaire lets visitors see how tightly navigation and living space fitted together.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "saint-nazaire",
+  },
+  {
+    slug: "saint-nazaire-find-monsieur-hulots-holiday-shoreline",
+    field: "witness",
+    title: "Find Monsieur Hulot’s holiday shoreline",
+    place: "Saint-Marc-sur-Mer, plage de Monsieur Hulot",
+    summary:
+      "Saint-Marc-sur-Mer supplied the seaside village for Jacques Tati’s holiday comedy.",
+    kernel:
+      "Use the film walk to match the buildings behind the beach to the angle of the promenade.",
+    rootedness:
+      "Saint-Marc-sur-Mer supplied the seaside village for Jacques Tati’s holiday comedy.",
+    shift:
+      "Saint-Marc-sur-Mer supplied the seaside village for Jacques Tati’s holiday comedy.",
+    humanReturn:
+      "Use the film walk to match the buildings behind the beach to the angle of the promenade.",
+    responsibility: "Respect hotel guests and private terraces.",
+    evidence:
+      "The linked sources describe Saint-Marc-sur-Mer, plage de Monsieur Hulot and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Use public paths and check the tide before going near the sand.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.saint-nazaire-tourisme.com/offres/sur-les-pas-de-m-hulot-saint-nazaire-fr-2501128/",
+      sources: [
+        {
+          title:
+            "saint-nazaire-tourisme.com · Saint-Marc-sur-Mer, plage de Monsieur Hulot",
+          url: "https://www.saint-nazaire-tourisme.com/offres/sur-les-pas-de-m-hulot-saint-nazaire-fr-2501128/",
+          note: "Use public paths and check the tide before going near the sand. Respect hotel guests and private terraces.",
+        },
+        {
+          title:
+            "saint-nazaire-tourisme.com · Saint-Marc-sur-Mer, plage de Monsieur Hulot",
+          url: "https://www.saint-nazaire-tourisme.com/offres/monsieur-hulot-decouvre-saint-marc-sur-mer-saint-nazaire-fr-3097620/",
+          note: "Saint-Marc-sur-Mer supplied the seaside village for Jacques Tati’s holiday comedy.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "saint-nazaire",
+  },
+  {
+    slug: "muharraq-sight-along-the-old-shore-from-arad-fort",
+    field: "witness",
+    title: "Sight along the old shore from Arad Fort",
+    place: "Arad Fort, Muharraq",
+    summary:
+      "Changing shorelines around Muharraq have altered the distance between its defences and the water.",
+    kernel:
+      "Compare the views from two open corners and look for the line the fort once protected.",
+    rootedness:
+      "Changing shorelines around Muharraq have altered the distance between its defences and the water.",
+    shift:
+      "Changing shorelines around Muharraq have altered the distance between its defences and the water.",
+    humanReturn:
+      "Compare the views from two open corners and look for the line the fort once protected.",
+    responsibility: "Avoid peak heat and keep off parapets.",
+    evidence:
+      "The linked sources describe Arad Fort, Muharraq and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check seasonal opening and exposed stair access.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.bahrain.com/en/arad-fort",
+      sources: [
+        {
+          title: "bahrain.com · Arad Fort, Muharraq",
+          url: "https://www.bahrain.com/en/arad-fort",
+          note: "Check seasonal opening and exposed stair access. Avoid peak heat and keep off parapets.",
+        },
+        {
+          title: "yourbahrain.com · Arad Fort, Muharraq",
+          url: "https://www.yourbahrain.com/arad-fort",
+          note: "Changing shorelines around Muharraq have altered the distance between its defences and the water.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Bahrain",
+    countrySlug: "bahrain",
+    regionSlug: "muharraq",
+  },
+  {
+    slug: "muharraq-find-the-mark-that-travelled-with-a-pot",
+    field: "witness",
+    title: "Find the mark that travelled with a pot",
+    place: "Bahrain National Museum, Manama",
+    summary:
+      "Small marks of ownership help explain Bahrain’s place in maritime exchange.",
+    kernel:
+      "In the Dilmun galleries compare the scale of a seal with that of a vessel used to move goods.",
+    rootedness:
+      "Small marks of ownership help explain Bahrain’s place in maritime exchange.",
+    shift:
+      "Small marks of ownership help explain Bahrain’s place in maritime exchange.",
+    humanReturn:
+      "In the Dilmun galleries compare the scale of a seal with that of a vessel used to move goods.",
+    responsibility: "Display rotations affect individual objects.",
+    evidence:
+      "The linked sources describe Bahrain National Museum, Manama and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access:
+      "Check museum admission and weekly closures before crossing to Manama.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.bahrain.com/en/bahrain-national-museum",
+      sources: [
+        {
+          title: "bahrain.com · Bahrain National Museum, Manama",
+          url: "https://www.bahrain.com/en/bahrain-national-museum",
+          note: "Check museum admission and weekly closures before crossing to Manama. Display rotations affect individual objects.",
+        },
+        {
+          title: "bahrain.bh · Bahrain National Museum, Manama",
+          url: "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1049",
+          note: "Small marks of ownership help explain Bahrain’s place in maritime exchange.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Bahrain",
+    countrySlug: "bahrain",
+    regionSlug: "muharraq",
+  },
+  {
+    slug: "corning-look-for-the-american-west-in-an-old-city-hall",
+    field: "witness",
+    title: "Look for the American West in an old city hall",
+    place: "The Rockwell Museum, Corning",
+    summary:
+      "Corning’s former civic building now houses competing accounts of the American experience.",
+    kernel:
+      "Choose two landscapes and compare whose presence the artists chose to show.",
+    rootedness:
+      "Corning’s former civic building now houses competing accounts of the American experience.",
+    shift:
+      "Corning’s former civic building now houses competing accounts of the American experience.",
+    humanReturn:
+      "Choose two landscapes and compare whose presence the artists chose to show.",
+    responsibility: "School activities and group programmes are separate.",
+    evidence:
+      "The linked sources describe The Rockwell Museum, Corning and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check individual tickets and current galleries.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://rockwellmuseum.org/visit/",
+      sources: [
+        {
+          title: "rockwellmuseum.org · The Rockwell Museum, Corning",
+          url: "https://rockwellmuseum.org/visit/",
+          note: "Check individual tickets and current galleries. School activities and group programmes are separate.",
+        },
+        {
+          title: "rockwellmuseum.org · The Rockwell Museum, Corning",
+          url: "https://rockwellmuseum.org/",
+          note: "Corning’s former civic building now houses competing accounts of the American experience.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "corning",
+  },
+  {
+    slug: "corning-read-market-street-above-the-signs",
+    field: "witness",
+    title: "Read Market Street above the signs",
+    place: "Market Street, Corning",
+    summary:
+      "The upper storeys preserve much of the character restored after flooding in Corning.",
+    kernel:
+      "Walk a block looking only at rooflines, then return to the same shops at pavement level.",
+    rootedness:
+      "The upper storeys preserve much of the character restored after flooding in Corning.",
+    shift:
+      "The upper storeys preserve much of the character restored after flooding in Corning.",
+    humanReturn:
+      "Walk a block looking only at rooflines, then return to the same shops at pavement level.",
+    responsibility: "Cross at marked junctions and avoid private stairs.",
+    evidence:
+      "The linked sources describe Market Street, Corning and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Use public sidewalks in daylight.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.fingerlakeswinecountry.com/travel-guide/small-town-travel-guide-corning-ny/",
+      sources: [
+        {
+          title: "fingerlakeswinecountry.com · Market Street, Corning",
+          url: "https://www.fingerlakeswinecountry.com/travel-guide/small-town-travel-guide-corning-ny/",
+          note: "Use public sidewalks in daylight. Cross at marked junctions and avoid private stairs.",
+        },
+        {
+          title: "planning.org · Market Street, Corning",
+          url: "https://planning.org/greatplaces/streets/2013/marketstreet.htm",
+          note: "The upper storeys preserve much of the character restored after flooding in Corning.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "corning",
+  },
+  {
+    slug: "lahti-look-for-the-old-factory-inside-sibelius-hall",
+    field: "witness",
+    title: "Look for the old factory inside Sibelius Hall",
+    place: "Sibelius Hall, Lahti",
+    summary:
+      "The concert complex keeps a fragment of Lahti’s industrial waterfront inside its new structure.",
+    kernel:
+      "From the public foyer trace the line where brick gives way to large timber supports.",
+    rootedness:
+      "The concert complex keeps a fragment of Lahti’s industrial waterfront inside its new structure.",
+    shift:
+      "The concert complex keeps a fragment of Lahti’s industrial waterfront inside its new structure.",
+    humanReturn:
+      "From the public foyer trace the line where brick gives way to large timber supports.",
+    responsibility: "Auditorium tours and concerts need separate tickets.",
+    evidence:
+      "The linked sources describe Sibelius Hall, Lahti and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 30 minutes.",
+    participation: "Independent visit.",
+    access: "Confirm public foyer hours before travelling.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.sibeliustalo.fi/sibeliustalo/kavijainfo/",
+      sources: [
+        {
+          title: "sibeliustalo.fi · Sibelius Hall, Lahti",
+          url: "https://www.sibeliustalo.fi/sibeliustalo/kavijainfo/",
+          note: "Confirm public foyer hours before travelling. Auditorium tours and concerts need separate tickets.",
+        },
+        {
+          title: "finnisharchitecture.fi · Sibelius Hall, Lahti",
+          url: "https://www.finnisharchitecture.fi/projects/sibelius-hall",
+          note: "The concert complex keeps a fragment of Lahti’s industrial waterfront inside its new structure.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Finland",
+    countrySlug: "finland",
+    regionSlug: "lahti",
+  },
+  {
+    slug: "lahti-follow-a-broadcast-back-into-a-radio-cabinet",
+    field: "learn",
+    title: "Follow a broadcast back into a radio cabinet",
+    place: "Radio and TV Museum Mastola",
+    summary:
+      "Mastola sits below the masts that made Lahti a familiar name on radio tuning scales.",
+    kernel:
+      "Compare the space occupied by an older receiver with the equipment used to send a signal.",
+    rootedness:
+      "Mastola sits below the masts that made Lahti a familiar name on radio tuning scales.",
+    shift:
+      "Mastola sits below the masts that made Lahti a familiar name on radio tuning scales.",
+    humanReturn:
+      "Compare the space occupied by an older receiver with the equipment used to send a signal.",
+    responsibility:
+      "Historic equipment is for viewing unless staff indicate otherwise.",
+    evidence:
+      "The linked sources describe Radio and TV Museum Mastola and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check museum hours and gallery access.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.lahdenmastola.fi/en/visit-us/arrival-and-accessibility/",
+      sources: [
+        {
+          title: "lahdenmastola.fi · Radio and TV Museum Mastola",
+          url: "https://www.lahdenmastola.fi/en/visit-us/arrival-and-accessibility/",
+          note: "Check museum hours and gallery access. Historic equipment is for viewing unless staff indicate otherwise.",
+        },
+        {
+          title: "lahdenmastola.fi · Radio and TV Museum Mastola",
+          url: "https://www.lahdenmastola.fi/en/",
+          note: "Mastola sits below the masts that made Lahti a familiar name on radio tuning scales.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Finland",
+    countrySlug: "finland",
+    regionSlug: "lahti",
+  },
+  {
+    slug: "goyang-compare-the-spines-of-two-living-barrels",
+    field: "nature",
+    title: "Compare the spines of two living barrels",
+    place: "Goyang Cactus Botanical Garden, Ilsan",
+    summary:
+      "A greenhouse beside Ilsan’s artificial lake houses plants adapted to an almost opposite water supply.",
+    kernel:
+      "Look down between the ribs of neighbouring cacti and compare how the spines shade their surfaces.",
+    rootedness:
+      "A greenhouse beside Ilsan’s artificial lake houses plants adapted to an almost opposite water supply.",
+    shift:
+      "A greenhouse beside Ilsan’s artificial lake houses plants adapted to an almost opposite water supply.",
+    humanReturn:
+      "Look down between the ribs of neighbouring cacti and compare how the spines shade their surfaces.",
+    responsibility: "Check holiday hours and keep hands away from spines.",
+    evidence:
+      "The linked sources describe Goyang Cactus Botanical Garden, Ilsan and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "The city lists 9.30am to 5.30pm except Monday.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.goyang.go.kr/park/park02/park02_3.jsp",
+      sources: [
+        {
+          title: "goyang.go.kr · Goyang Cactus Botanical Garden, Ilsan",
+          url: "https://www.goyang.go.kr/park/park02/park02_3.jsp",
+          note: "The city lists 9.30am to 5.30pm except Monday. Check holiday hours and keep hands away from spines.",
+        },
+        {
+          title: "goyangtca.or.kr · Goyang Cactus Botanical Garden, Ilsan",
+          url: "https://goyangtca.or.kr/en/info/know/picks/108",
+          note: "A greenhouse beside Ilsan’s artificial lake houses plants adapted to an almost opposite water supply.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "South Korea",
+    countrySlug: "south-korea",
+    regionSlug: "goyang",
+  },
+  {
+    slug: "goyang-follow-the-path-towards-a-royal-mound",
+    field: "witness",
+    title: "Follow the path towards a royal mound",
+    place: "Seooreung, Goyang",
+    summary:
+      "At Seooreung the layout of a Joseon royal burial site still directs the movement of visitors.",
+    kernel:
+      "Start at the ceremonial gate and notice how the approach divides before reaching the buildings.",
+    rootedness:
+      "At Seooreung the layout of a Joseon royal burial site still directs the movement of visitors.",
+    shift:
+      "At Seooreung the layout of a Joseon royal burial site still directs the movement of visitors.",
+    humanReturn:
+      "Start at the ceremonial gate and notice how the approach divides before reaching the buildings.",
+    responsibility:
+      "Use the permitted side of paths and never climb burial mounds.",
+    evidence:
+      "The linked sources describe Seooreung, Goyang and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Independent visit.",
+    access: "Check heritage admission and seasonal hours.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94927",
+      sources: [
+        {
+          title: "english.visitkorea.or.kr · Seooreung, Goyang",
+          url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94927",
+          note: "Check heritage admission and seasonal hours. Use the permitted side of paths and never climb burial mounds.",
+        },
+        {
+          title: "goyangtca.or.kr · Seooreung, Goyang",
+          url: "https://goyangtca.or.kr/en/spot/history/9",
+          note: "At Seooreung the layout of a Joseon royal burial site still directs the movement of visitors.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "South Korea",
+    countrySlug: "south-korea",
+    regionSlug: "goyang",
+  },
+  {
+    slug: "bundeena-watch-the-sheltered-bay-open-from-a-ferry",
+    field: "move",
+    title: "Watch the sheltered bay open from a ferry",
+    place: "Cronulla to Bundeena ferry",
+    summary:
+      "The working crossing connects Cronulla to Bundeena without the long road approach through the national park.",
+    kernel:
+      "Leave Gunnamatta Bay on the passenger service and look back as the moored boats give way to a broader channel.",
+    rootedness:
+      "The working crossing connects Cronulla to Bundeena without the long road approach through the national park.",
+    shift:
+      "The working crossing connects Cronulla to Bundeena without the long road approach through the national park.",
+    humanReturn:
+      "Leave Gunnamatta Bay on the passenger service and look back as the moored boats give way to a broader channel.",
+    responsibility: "Ignore times on the archived route page.",
+    evidence:
+      "The linked sources describe Cronulla to Bundeena ferry and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Visit during public opening hours.",
+    access:
+      "Check the operator’s current departures, cancellations, boarding access and last return.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.sutherlandshireaustralia.com.au/local-towns/bundeena/getting-to-bundeena/",
+      sources: [
+        {
+          title: "sutherlandshireaustralia.com.au · Cronulla to Bundeena ferry",
+          url: "https://www.sutherlandshireaustralia.com.au/local-towns/bundeena/getting-to-bundeena/",
+          note: "Check the operator’s current departures, cancellations, boarding access and last return. Ignore times on the archived route page.",
+        },
+        {
+          title: "cronullaferries.com.au · Cronulla to Bundeena ferry",
+          url: "https://cronullaferries.com.au/ferries-to-bundeena_old/",
+          note: "The working crossing connects Cronulla to Bundeena without the long road approach through the national park.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Australia",
+    countrySlug: "australia",
+    regionSlug: "bundeena",
+  },
+  {
+    slug: "bundeena-watch-a-tide-redraw-two-ocean-pools",
+    field: "witness",
+    title: "Watch a tide redraw two ocean pools",
+    place: "Cronulla Ocean Pools",
+    summary:
+      "Cronulla’s ocean pools hold a geometric edge against an irregular rock shelf.",
+    kernel:
+      "Stay on the dry promenade between the beaches and watch where a wave briefly erases the pool wall.",
+    rootedness:
+      "Cronulla’s ocean pools hold a geometric edge against an irregular rock shelf.",
+    shift:
+      "Cronulla’s ocean pools hold a geometric edge against an irregular rock shelf.",
+    humanReturn:
+      "Stay on the dry promenade between the beaches and watch where a wave briefly erases the pool wall.",
+    responsibility: "This is a shore walk without a water entry.",
+    evidence:
+      "The linked sources describe Cronulla Ocean Pools and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 30 minutes.",
+    participation: "Independent visit.",
+    access: "Check surf warnings and keep off wet rocks.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/cronulla-ocean-pools",
+      sources: [
+        {
+          title: "nsw.gov.au · Cronulla Ocean Pools",
+          url: "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/cronulla-ocean-pools",
+          note: "Check surf warnings and keep off wet rocks. This is a shore walk without a water entry.",
+        },
+        {
+          title: "visitsutherlandshire.com.au · Cronulla Ocean Pools",
+          url: "https://www.visitsutherlandshire.com.au/explore/our-beaches-waterways/ocean-pools-and-netted-baths/",
+          note: "Cronulla’s ocean pools hold a geometric edge against an irregular rock shelf.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Australia",
+    countrySlug: "australia",
+    regionSlug: "bundeena",
+  },
+  {
+    slug: "ticino-walk-out-of-a-lane-into-lake-maggiore-light",
+    field: "restore",
+    title: "Walk out of a lane into Lake Maggiore light",
+    place: "Ascona, Lungolago",
+    summary:
+      "Ascona’s waterfront puts a broad public space directly against the compressed streets of the village.",
+    kernel:
+      "Choose a narrow lane opening onto Piazza Giuseppe Motta and watch the view widen in the last few steps.",
+    rootedness:
+      "Ascona’s waterfront puts a broad public space directly against the compressed streets of the village.",
+    shift:
+      "Ascona’s waterfront puts a broad public space directly against the compressed streets of the village.",
+    humanReturn:
+      "Choose a narrow lane opening onto Piazza Giuseppe Motta and watch the view widen in the last few steps.",
+    responsibility: "No café purchase or boat ticket is required.",
+    evidence:
+      "The linked sources describe Ascona, Lungolago and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Use the public promenade in daylight.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.ticino.ch/it/destinazioni/villaggi/ascona",
+      sources: [
+        {
+          title: "ticino.ch · Ascona, Lungolago",
+          url: "https://www.ticino.ch/it/destinazioni/villaggi/ascona",
+          note: "Use the public promenade in daylight. No café purchase or boat ticket is required.",
+        },
+        {
+          title: "ascona-locarno.com · Ascona, Lungolago",
+          url: "https://www.ascona-locarno.com/it/commons/details/Ascona-il-borgo-affacciato-sul-lago/2803",
+          note: "Ascona’s waterfront puts a broad public space directly against the compressed streets of the village.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Switzerland",
+    countrySlug: "switzerland",
+    regionSlug: "ticino",
+  },
+  {
+    slug: "ticino-ride-above-the-roofs-of-locarno",
+    field: "move",
+    title: "Ride above the roofs of Locarno",
+    place: "Madonna del Sasso Locarno funicular",
+    summary:
+      "The funicular connects the lakeside city with the hillside near Madonna del Sasso.",
+    kernel:
+      "Face the lake and follow the retreating street grid as the carriage climbs to Orselina.",
+    rootedness:
+      "The funicular connects the lakeside city with the hillside near Madonna del Sasso.",
+    shift:
+      "The funicular connects the lakeside city with the hillside near Madonna del Sasso.",
+    humanReturn:
+      "Face the lake and follow the retreating street grid as the carriage climbs to Orselina.",
+    responsibility:
+      "The ride includes neither sanctuary entry nor the onward cable car.",
+    evidence:
+      "The linked sources describe Madonna del Sasso Locarno funicular and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Confirm service, maintenance breaks and return fares.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.funicolarelocarno.ch/orari-e-tariffe",
+      sources: [
+        {
+          title: "funicolarelocarno.ch · Madonna del Sasso Locarno funicular",
+          url: "https://www.funicolarelocarno.ch/orari-e-tariffe",
+          note: "Confirm service, maintenance breaks and return fares. The ride includes neither sanctuary entry nor the onward cable car.",
+        },
+        {
+          title: "ticino.ch · Madonna del Sasso Locarno funicular",
+          url: "https://www.ticino.ch/en/service/funicolare-locarno-madonna-del-sasso/f06c8eb5-d1bb-48f4-8fd0-e144dd1f1e6d",
+          note: "The funicular connects the lakeside city with the hillside near Madonna del Sasso.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Switzerland",
+    countrySlug: "switzerland",
+    regionSlug: "ticino",
+  },
+  {
+    slug: "hokkaido-trace-a-herring-catch-from-yard-to-storehouse",
+    field: "witness",
+    title: "Trace a herring catch from yard to storehouse",
+    place: "Former Fukuhara Herring Fishery, Yoichi",
+    summary:
+      "Before whisky became a reason to stop in Yoichi, herring shaped the working shoreline.",
+    kernel:
+      "Compare the scale of the work buildings with the rooms where people lived at the Fukuhara fishery.",
+    rootedness:
+      "Before whisky became a reason to stop in Yoichi, herring shaped the working shoreline.",
+    shift:
+      "Before whisky became a reason to stop in Yoichi, herring shaped the working shoreline.",
+    humanReturn:
+      "Compare the scale of the work buildings with the rooms where people lived at the Fukuhara fishery.",
+    responsibility:
+      "The city announces reopening on 10 April 2027. Verify the start date, Monday closures and holidays.",
+    evidence:
+      "The linked sources describe Former Fukuhara Herring Fishery, Yoichi and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Closed for winter.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.town.yoichi.hokkaido.jp/machi/syoukai/fukuharagyoba.html",
+      sources: [
+        {
+          title:
+            "town.yoichi.hokkaido.jp · Former Fukuhara Herring Fishery, Yoichi",
+          url: "https://www.town.yoichi.hokkaido.jp/machi/syoukai/fukuharagyoba.html",
+          note: "Closed for winter. The city announces reopening on 10 April 2027. Verify the start date, Monday closures and holidays.",
+        },
+        {
+          title:
+            "yoichi-kankoukyoukai.com · Former Fukuhara Herring Fishery, Yoichi",
+          url: "https://yoichi-kankoukyoukai.com/kankouspot/%E6%97%A7%E4%BD%99%E5%B8%82%E7%A6%8F%E5%8E%9F%E6%BC%81%E5%A0%B4/",
+          note: "Before whisky became a reason to stop in Yoichi, herring shaped the working shoreline.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "hokkaido",
+  },
+  {
+    slug: "hokkaido-match-a-market-fish-to-a-rice-bowl",
+    field: "taste",
+    title: "Match a market fish to a rice bowl",
+    place: "Sankaku Ichiba, Otaru",
+    summary:
+      "Sankaku Market brings fish sellers and breakfast counters together beside Otaru station.",
+    kernel:
+      "Walk the narrow aisle and pick out one ingredient you recognise on a kitchen menu before ordering.",
+    rootedness:
+      "Sankaku Market brings fish sellers and breakfast counters together beside Otaru station.",
+    shift:
+      "Sankaku Market brings fish sellers and breakfast counters together beside Otaru station.",
+    humanReturn:
+      "Walk the narrow aisle and pick out one ingredient you recognise on a kitchen menu before ordering.",
+    responsibility: "Allow time for the onward train.",
+    evidence:
+      "The linked sources describe Sankaku Ichiba, Otaru and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Order on site.",
+    access:
+      "Check individual kitchen hours, queues, raw ingredients and allergens.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl: "https://otaru.gr.jp/shop/otarusankakuichiba",
+      sources: [
+        {
+          title: "otaru.gr.jp · Sankaku Ichiba, Otaru",
+          url: "https://otaru.gr.jp/shop/otarusankakuichiba",
+          note: "Check individual kitchen hours, queues, raw ingredients and allergens. Allow time for the onward train.",
+        },
+        {
+          title: "visit-hokkaido.jp · Sankaku Ichiba, Otaru",
+          url: "https://www.visit-hokkaido.jp/en/spot/detail_10111.html",
+          note: "Sankaku Market brings fish sellers and breakfast counters together beside Otaru station.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "hokkaido",
+  },
+  {
+    slug: "karuizawa-find-the-separate-threads-of-shiraito-falls",
+    field: "nature",
+    title: "Find the separate threads of Shiraito Falls",
+    place: "Shiraito Falls, Karuizawa",
+    summary:
+      "Water appears across the broad face of the forest slope rather than pouring from one high lip.",
+    kernel:
+      "Follow the low cliff with your eyes to find where individual streams emerge from the rock.",
+    rootedness:
+      "Water appears across the broad face of the forest slope rather than pouring from one high lip.",
+    shift:
+      "Water appears across the broad face of the forest slope rather than pouring from one high lip.",
+    humanReturn:
+      "Follow the low cliff with your eyes to find where individual streams emerge from the rock.",
+    responsibility: "Expect slippery conditions in winter.",
+    evidence:
+      "The linked sources describe Shiraito Falls, Karuizawa and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Visit during public opening hours.",
+    access:
+      "Check the bus from Karuizawa, roughly 25 minutes each way, plus the walk.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.town.karuizawa.lg.jp/site/kanko/1193.html",
+      sources: [
+        {
+          title: "town.karuizawa.lg.jp · Shiraito Falls, Karuizawa",
+          url: "https://www.town.karuizawa.lg.jp/site/kanko/1193.html",
+          note: "Check the bus from Karuizawa, roughly 25 minutes each way, plus the walk. Expect slippery conditions in winter.",
+        },
+        {
+          title: "japan-guide.com · Shiraito Falls, Karuizawa",
+          url: "https://www.japan-guide.com/e/e6034.html",
+          note: "Water appears across the broad face of the forest slope rather than pouring from one high lip.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "karuizawa",
+  },
+  {
+    slug: "karuizawa-find-the-stillest-corner-of-kumoba-pond",
+    field: "restore",
+    title: "Find the stillest corner of Kumoba Pond",
+    place: "Kumoba Pond, Karuizawa",
+    summary:
+      "The small pond concentrates Karuizawa’s wooded landscape into a walk close to town.",
+    kernel:
+      "Walk until the reflection of the trees meets the real trunk without a visible ripple between them.",
+    rootedness:
+      "The small pond concentrates Karuizawa’s wooded landscape into a walk close to town.",
+    shift:
+      "The small pond concentrates Karuizawa’s wooded landscape into a walk close to town.",
+    humanReturn:
+      "Walk until the reflection of the trees meets the real trunk without a visible ripple between them.",
+    responsibility:
+      "Use public access points and avoid residential drives. Foliage varies by season.",
+    evidence:
+      "The linked sources describe Kumoba Pond, Karuizawa and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Check path conditions and local transport.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.town.karuizawa.lg.jp/page/2006.html",
+      sources: [
+        {
+          title: "town.karuizawa.lg.jp · Kumoba Pond, Karuizawa",
+          url: "https://www.town.karuizawa.lg.jp/page/2006.html",
+          note: "Check path conditions and local transport. Use public access points and avoid residential drives. Foliage varies by season.",
+        },
+        {
+          title: "karuizawa.co.jp · Kumoba Pond, Karuizawa",
+          url: "https://www.karuizawa.co.jp/topics/2026/10/post-1237.php",
+          note: "The small pond concentrates Karuizawa’s wooded landscape into a walk close to town.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "karuizawa",
+  },
+  {
+    slug: "teshima-follow-the-banks-of-karatos-rice-terraces",
+    field: "learn",
+    title: "Follow the banks of Karato’s rice terraces",
+    place: "Karato, Teshima",
+    summary: "The stepped paddies hold water on a slope facing the Inland Sea.",
+    kernel:
+      "From the roadside trace a narrow bank to the point where one field meets the level below.",
+    rootedness:
+      "The stepped paddies hold water on a slope facing the Inland Sea.",
+    shift: "The stepped paddies hold water on a slope facing the Inland Sea.",
+    humanReturn:
+      "From the roadside trace a narrow bank to the point where one field meets the level below.",
+    responsibility: "Never enter fields. Water and colour vary with the crop.",
+    evidence:
+      "The linked sources describe Karato, Teshima and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 30 minutes.",
+    participation: "Independent visit.",
+    access: "Stay on the public margin and give farm vehicles room.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.my-kagawa.jp/shimatabi/feature/shimatabi/teshima",
+      sources: [
+        {
+          title: "my-kagawa.jp · Karato, Teshima",
+          url: "https://www.my-kagawa.jp/shimatabi/feature/shimatabi/teshima",
+          note: "Stay on the public margin and give farm vehicles room. Never enter fields. Water and colour vary with the crop.",
+        },
+        {
+          title: "teshima-web.jp · Karato, Teshima",
+          url: "https://www.teshima-web.jp/karasu-rice-terraces/",
+          note: "The stepped paddies hold water on a slope facing the Inland Sea.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "teshima",
+  },
+  {
+    slug: "teshima-cycle-to-the-first-open-view-from-ieura",
+    field: "move",
+    title: "Cycle to the first open view from Ieura",
+    place: "Ieura, Teshima",
+    summary:
+      "The island’s short distances conceal substantial climbs between settlements.",
+    kernel:
+      "Start at the port and notice how long the sea disappears behind houses before the road opens again.",
+    rootedness:
+      "The island’s short distances conceal substantial climbs between settlements.",
+    shift:
+      "The island’s short distances conceal substantial climbs between settlements.",
+    humanReturn:
+      "Start at the port and notice how long the sea disappears behind houses before the road opens again.",
+    responsibility:
+      "Ask about electric assistance, road conditions and return times. Walk steep sections if necessary.",
+    evidence:
+      "The linked sources describe Ieura, Teshima and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Independent visit.",
+    access: "Reserve a bike and helmet ahead.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://teshimaespo.com/access/",
+      sources: [
+        {
+          title: "teshimaespo.com · Ieura, Teshima",
+          url: "https://teshimaespo.com/access/",
+          note: "Reserve a bike and helmet ahead. Ask about electric assistance, road conditions and return times. Walk steep sections if necessary.",
+        },
+        {
+          title: "teshimass.art · Ieura, Teshima",
+          url: "https://teshimass.art/en/",
+          note: "The island’s short distances conceal substantial climbs between settlements.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "teshima",
+  },
+  {
+    slug: "laguardia-follow-a-painted-figure-across-the-church-portal",
+    field: "learn",
+    title: "Follow a painted figure across the church portal",
+    place: "Santa María de los Reyes, Laguardia",
+    summary:
+      "The sheltered portal of Santa María de los Reyes preserves colour that outdoor stone often loses.",
+    kernel:
+      "With the guide pick one figure in the coloured stonework and follow the story into the next scene.",
+    rootedness:
+      "The sheltered portal of Santa María de los Reyes preserves colour that outdoor stone often loses.",
+    shift:
+      "The sheltered portal of Santa María de los Reyes preserves colour that outdoor stone often loses.",
+    humanReturn:
+      "With the guide pick one figure in the coloured stonework and follow the story into the next scene.",
+    responsibility:
+      "Book the guided opening through local tourism and confirm language, steps and worship restrictions.",
+    evidence:
+      "The linked sources describe Santa María de los Reyes, Laguardia and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access: "Santa María de los Reyes, Laguardia.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://alavaturismo.eus/es/iglesia-santa-maria-de-los-reyes",
+      sources: [
+        {
+          title: "alavaturismo.eus · Santa María de los Reyes, Laguardia",
+          url: "https://alavaturismo.eus/es/iglesia-santa-maria-de-los-reyes",
+          note: "Book the guided opening through local tourism and confirm language, steps and worship restrictions.",
+        },
+        {
+          title: "turismo.euskadi.eus · Santa María de los Reyes, Laguardia",
+          url: "https://turismo.euskadi.eus/es/patrimonio-cultural/iglesia-de-santa-maria-de-los-reyes/webtur00-content/es/",
+          note: "The sheltered portal of Santa María de los Reyes preserves colour that outdoor stone often loses.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Spain",
+    countrySlug: "spain",
+    regionSlug: "laguardia",
+  },
+  {
+    slug: "laguardia-find-the-street-between-two-foundations-at-la-hoya",
+    field: "witness",
+    title: "Find the street between two foundations at La Hoya",
+    place: "La Hoya, Laguardia",
+    summary:
+      "The settlement below Laguardia preserves a street plan from before Roman rule.",
+    kernel:
+      "Look for the interruption in a house wall that marks the way into a shared lane.",
+    rootedness:
+      "The settlement below Laguardia preserves a street plan from before Roman rule.",
+    shift:
+      "The settlement below Laguardia preserves a street plan from before Roman rule.",
+    humanReturn:
+      "Look for the interruption in a house wall that marks the way into a shared lane.",
+    responsibility:
+      "Recheck holidays and site conditions. Stay on the marked route.",
+    evidence:
+      "The linked sources describe La Hoya, Laguardia and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "The listed window is Thursday through Sunday from 11am to 2pm.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://web.araba.eus/es/patrimonio-arqueologico/yacimientos/la-hoya",
+      sources: [
+        {
+          title: "web.araba.eus · La Hoya, Laguardia",
+          url: "https://web.araba.eus/es/patrimonio-arqueologico/yacimientos/la-hoya",
+          note: "The listed window is Thursday through Sunday from 11am to 2pm. Recheck holidays and site conditions. Stay on the marked route.",
+        },
+        {
+          title: "euskadi.eus · La Hoya, Laguardia",
+          url: "https://www.euskadi.eus/gobierno-vasco/-/es/patrimonio-cultural/recinto-arqueologico-de-la-hoya/",
+          note: "The settlement below Laguardia preserves a street plan from before Roman rule.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Spain",
+    countrySlug: "spain",
+    regionSlug: "laguardia",
+  },
+  {
+    slug: "humlebaek-compare-a-dutch-sky-with-a-danish-one",
+    field: "learn",
+    title: "Compare a Dutch sky with a Danish one",
+    place: "Nivaagaards Malerisamling, Nivå",
+    summary:
+      "Nivaagaard places older European painting in a collection that also brings Danish artists into view.",
+    kernel:
+      "Choose two available landscapes and compare the amount of canvas given to sky and water.",
+    rootedness:
+      "Nivaagaard places older European painting in a collection that also brings Danish artists into view.",
+    shift:
+      "Nivaagaard places older European painting in a collection that also brings Danish artists into view.",
+    humanReturn:
+      "Choose two available landscapes and compare the amount of canvas given to sky and water.",
+    responsibility: "Closed Monday. Individual pictures can be on loan.",
+    evidence:
+      "The linked sources describe Nivaagaards Malerisamling, Nivå and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check the current hang and exhibition ticket.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://nivaagaard.dk/praktisk-info/",
+      sources: [
+        {
+          title: "nivaagaard.dk · Nivaagaards Malerisamling, Nivå",
+          url: "https://nivaagaard.dk/praktisk-info/",
+          note: "Check the current hang and exhibition ticket. Closed Monday. Individual pictures can be on loan.",
+        },
+        {
+          title: "nivaagaard.dk · Nivaagaards Malerisamling, Nivå",
+          url: "https://nivaagaard.dk/samlingen/",
+          note: "Nivaagaard places older European painting in a collection that also brings Danish artists into view.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Denmark",
+    countrySlug: "denmark",
+    regionSlug: "humlebaek",
+  },
+  {
+    slug: "humlebaek-walk-from-fishermens-houses-to-the-sound",
+    field: "witness",
+    title: "Walk from fishermen’s houses to the Sound",
+    place: "Sletten Havn, Humlebæk",
+    summary:
+      "Sletten keeps the scale of a fishing settlement on the same coast as Louisiana’s galleries.",
+    kernel:
+      "Follow the public waterfront out from the small houses and look back across the harbour entrance.",
+    rootedness:
+      "Sletten keeps the scale of a fishing settlement on the same coast as Louisiana’s galleries.",
+    shift:
+      "Sletten keeps the scale of a fishing settlement on the same coast as Louisiana’s galleries.",
+    humanReturn:
+      "Follow the public waterfront out from the small houses and look back across the harbour entrance.",
+    responsibility: "Leave working quays, vessels and private gardens alone.",
+    evidence:
+      "The linked sources describe Sletten Havn, Humlebæk and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Visit during daylight in settled weather.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.visitnorthzealand.com/north-zealand/explore/sletten-harbour-experience-the-maritime-atmosphere-gdk621012",
+      sources: [
+        {
+          title: "visitnorthzealand.com · Sletten Havn, Humlebæk",
+          url: "https://www.visitnorthzealand.com/north-zealand/explore/sletten-harbour-experience-the-maritime-atmosphere-gdk621012",
+          note: "Visit during daylight in settled weather. Leave working quays, vessels and private gardens alone.",
+        },
+        {
+          title: "havneguide.dk · Sletten Havn, Humlebæk",
+          url: "https://www.havneguide.dk/en/havn/sletten-havn",
+          note: "Sletten keeps the scale of a fishing settlement on the same coast as Louisiana’s galleries.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Denmark",
+    countrySlug: "denmark",
+    regionSlug: "humlebaek",
+  },
+  {
+    slug: "papenburg-read-a-shipbuilding-town-from-its-canal-bridges",
+    field: "witness",
+    title: "Read a shipbuilding town from its canal bridges",
+    place: "Hauptkanal, Papenburg",
+    summary:
+      "Papenburg’s centre preserves an older scale of shipping than the liners assembled in today’s yard.",
+    kernel:
+      "Pause at successive crossings and compare the shapes of the vessels moored along the Hauptkanal.",
+    rootedness:
+      "Papenburg’s centre preserves an older scale of shipping than the liners assembled in today’s yard.",
+    shift:
+      "Papenburg’s centre preserves an older scale of shipping than the liners assembled in today’s yard.",
+    humanReturn:
+      "Pause at successive crossings and compare the shapes of the vessels moored along the Hauptkanal.",
+    responsibility: "The walk includes no boarding.",
+    evidence:
+      "The linked sources describe Hauptkanal, Papenburg and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Use public banks and check bridge works.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://pages.et4.de/de/papenburg/streaming/detail/POI/p_100030607/innenstadt-papenburg",
+      sources: [
+        {
+          title: "pages.et4.de · Hauptkanal, Papenburg",
+          url: "https://pages.et4.de/de/papenburg/streaming/detail/POI/p_100030607/innenstadt-papenburg",
+          note: "Use public banks and check bridge works. The walk includes no boarding.",
+        },
+        {
+          title: "landesgartenschau-papenburg.de · Hauptkanal, Papenburg",
+          url: "https://www.landesgartenschau-papenburg.de/sehenswertes-papenburg.html",
+          note: "Papenburg’s centre preserves an older scale of shipping than the liners assembled in today’s yard.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "papenburg",
+  },
+  {
+    slug: "papenburg-turn-a-corner-in-the-clipped-garden-of-altenkamp",
+    field: "restore",
+    title: "Turn a corner in the clipped garden of Altenkamp",
+    place: "Gut Altenkamp, Aschendorf",
+    summary:
+      "The formal grounds at Aschendorf use living walls to divide open land into rooms.",
+    kernel:
+      "Follow a straight garden axis to its end and then turn alongside the tightly cut hedge.",
+    rootedness:
+      "The formal grounds at Aschendorf use living walls to divide open land into rooms.",
+    shift:
+      "The formal grounds at Aschendorf use living walls to divide open land into rooms.",
+    humanReturn:
+      "Follow a straight garden axis to its end and then turn alongside the tightly cut hedge.",
+    responsibility:
+      "Confirm gate times. The house and exhibitions are separate.",
+    evidence:
+      "The linked sources describe Gut Altenkamp, Aschendorf and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "The regional guide lists free garden access.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.emsland.com/poi/gartenanlage-gut-altenkamp",
+      sources: [
+        {
+          title: "emsland.com · Gut Altenkamp, Aschendorf",
+          url: "https://www.emsland.com/poi/gartenanlage-gut-altenkamp",
+          note: "The regional guide lists free garden access. Confirm gate times. The house and exhibitions are separate.",
+        },
+        {
+          title: "papenburg.de · Gut Altenkamp, Aschendorf",
+          url: "https://www.papenburg.de/gut-altenkamp",
+          note: "The formal grounds at Aschendorf use living walls to divide open land into rooms.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "papenburg",
+  },
+  {
+    slug: "dearborn-follow-a-family-possession-across-an-ocean",
+    field: "witness",
+    title: "Follow a family possession across an ocean",
+    place: "Arab American National Museum, Dearborn",
+    summary:
+      "Dearborn’s Arab American National Museum gives the history of migration the scale of household objects.",
+    kernel:
+      "Pick an object carried by a family and read what it was used for after arrival.",
+    rootedness:
+      "Dearborn’s Arab American National Museum gives the history of migration the scale of household objects.",
+    shift:
+      "Dearborn’s Arab American National Museum gives the history of migration the scale of household objects.",
+    humanReturn:
+      "Pick an object carried by a family and read what it was used for after arrival.",
+    responsibility: "Group tours need separate booking.",
+    evidence:
+      "The linked sources describe Arab American National Museum, Dearborn and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check regular Wednesday to Sunday admission and current displays.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://arabamericanmuseum.org/visit/",
+      sources: [
+        {
+          title:
+            "arabamericanmuseum.org · Arab American National Museum, Dearborn",
+          url: "https://arabamericanmuseum.org/visit/",
+          note: "Check regular Wednesday to Sunday admission and current displays. Group tours need separate booking.",
+        },
+        {
+          title:
+            "arabamericanmuseum.org · Arab American National Museum, Dearborn",
+          url: "https://arabamericanmuseum.org/tours/",
+          note: "Dearborn’s Arab American National Museum gives the history of migration the scale of household objects.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "dearborn",
+  },
+  {
+    slug: "dearborn-find-the-river-behind-fords-private-power-supply",
+    field: "witness",
+    title: "Find the river behind Ford’s private power supply",
+    place: "Fair Lane, Dearborn",
+    summary:
+      "At Fair Lane, Henry Ford applied engineering to the energy needs of his home.",
+    kernel:
+      "Follow an open estate path towards the Rouge and look for the relationship between water level and powerhouse.",
+    rootedness:
+      "At Fair Lane, Henry Ford applied engineering to the energy needs of his home.",
+    shift:
+      "At Fair Lane, Henry Ford applied engineering to the energy needs of his home.",
+    humanReturn:
+      "Follow an open estate path towards the Rouge and look for the relationship between water level and powerhouse.",
+    responsibility:
+      "House, garage and powerhouse interiors are excluded during restoration.",
+    evidence:
+      "The linked sources describe Fair Lane, Dearborn and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Check free grounds access and river conditions.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://henryfordfairlane.org/visitus",
+      sources: [
+        {
+          title: "henryfordfairlane.org · Fair Lane, Dearborn",
+          url: "https://henryfordfairlane.org/visitus",
+          note: "Check free grounds access and river conditions. House, garage and powerhouse interiors are excluded during restoration.",
+        },
+        {
+          title: "thehenryford.org · Fair Lane, Dearborn",
+          url: "https://www.thehenryford.org/collections/explore/artifact/126412",
+          note: "At Fair Lane, Henry Ford applied engineering to the energy needs of his home.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "dearborn",
+  },
+  {
+    slug: "san-martin-tilcajete-read-a-woven-belt-from-its-edges",
+    field: "learn",
+    title: "Read a woven belt from its edges",
+    place: "Santo Tomás Jalieza, Oaxaca",
+    summary:
+      "Santo Tomás Jalieza is a place to see the narrow, densely patterned work associated with backstrap looms.",
+    kernel:
+      "Compare the edges of two belts and ask a seller how the pattern changes where the weaver turns.",
+    rootedness:
+      "Santo Tomás Jalieza is a place to see the narrow, densely patterned work associated with backstrap looms.",
+    shift:
+      "Santo Tomás Jalieza is a place to see the narrow, densely patterned work associated with backstrap looms.",
+    humanReturn:
+      "Compare the edges of two belts and ask a seller how the pattern changes where the weaver turns.",
+    responsibility:
+      "A sale does not include instruction, portraits or access to a home workshop. Ask before handling.",
+    evidence:
+      "The linked sources describe Santo Tomás Jalieza, Oaxaca and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Use public market hours.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.oaxaca.travel/index.php/es/all-destinations-es/santo-tomas-jalieza",
+      sources: [
+        {
+          title: "oaxaca.travel · Santo Tomás Jalieza, Oaxaca",
+          url: "https://www.oaxaca.travel/index.php/es/all-destinations-es/santo-tomas-jalieza",
+          note: "Use public market hours. A sale does not include instruction, portraits or access to a home workshop. Ask before handling.",
+        },
+        {
+          title: "gob.mx · Santo Tomás Jalieza, Oaxaca",
+          url: "https://www.gob.mx/inpi/articulos/conoce-la-belleza-tejida-de-jalieza-oaxaca?idiom=es",
+          note: "Santo Tomás Jalieza is a place to see the narrow, densely patterned work associated with backstrap looms.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Mexico",
+    countrySlug: "mexico",
+    regionSlug: "san-martin-tilcajete",
+  },
+  {
+    slug: "san-martin-tilcajete-find-a-matte-line-on-black-clay",
+    field: "witness",
+    title: "Find a matte line on black clay",
+    place: "Museo Estatal de Arte Popular, San Bartolo Coyotepec",
+    summary:
+      "In San Bartolo Coyotepec a potter can build a pattern from contrasting finishes on the same clay.",
+    kernel:
+      "Move around an available vessel and look for the point where a polished surface stops catching the light.",
+    rootedness:
+      "In San Bartolo Coyotepec a potter can build a pattern from contrasting finishes on the same clay.",
+    shift:
+      "In San Bartolo Coyotepec a potter can build a pattern from contrasting finishes on the same clay.",
+    humanReturn:
+      "Move around an available vessel and look for the point where a polished surface stops catching the light.",
+    responsibility:
+      "The pictured vessels illustrate the craft, not a guaranteed display.",
+    evidence:
+      "The linked sources describe Museo Estatal de Arte Popular, San Bartolo Coyotepec and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 50 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Confirm MEAPO exhibition dates and the presence of barro negro.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://mexicoescultura.com/recinto/66761/museo-estatal-de-arte-contemporaneo-de-oaxaca-meapo-.html",
+      sources: [
+        {
+          title:
+            "mexicoescultura.com · Museo Estatal de Arte Popular, San Bartolo Coyotepec",
+          url: "https://mexicoescultura.com/recinto/66761/museo-estatal-de-arte-contemporaneo-de-oaxaca-meapo-.html",
+          note: "Confirm MEAPO exhibition dates and the presence of barro negro. The pictured vessels illustrate the craft, not a guaranteed display.",
+        },
+        {
+          title:
+            "oaxaca.travel · Museo Estatal de Arte Popular, San Bartolo Coyotepec",
+          url: "https://oaxaca.travel/index.php/es/all-destinations-es/san-bartolo-coyotepec",
+          note: "In San Bartolo Coyotepec a potter can build a pattern from contrasting finishes on the same clay.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Mexico",
+    countrySlug: "mexico",
+    regionSlug: "san-martin-tilcajete",
+  },
+  {
+    slug: "poitiers-look-down-into-an-early-baptismal-basin",
+    field: "witness",
+    title: "Look down into an early baptismal basin",
+    place: "Baptistère Saint-Jean, Poitiers",
+    summary:
+      "The surviving pool at Saint-Jean records a form of baptism that required room for immersion.",
+    kernel:
+      "Walk the permitted perimeter and compare the depth of the basin with the later fittings around it.",
+    rootedness:
+      "The surviving pool at Saint-Jean records a form of baptism that required room for immersion.",
+    shift:
+      "The surviving pool at Saint-Jean records a form of baptism that required room for immersion.",
+    humanReturn:
+      "Walk the permitted perimeter and compare the depth of the basin with the later fittings around it.",
+    responsibility: "Confirm holiday opening and accessible entry.",
+    evidence:
+      "The linked sources describe Baptistère Saint-Jean, Poitiers and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check the limited winter window, listed as 2pm to 4pm.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.visitpoitiers.fr/decouvrir/les-incontournables/baptistere-saint-jean/",
+      sources: [
+        {
+          title: "visitpoitiers.fr · Baptistère Saint-Jean, Poitiers",
+          url: "https://www.visitpoitiers.fr/decouvrir/les-incontournables/baptistere-saint-jean/",
+          note: "Check the limited winter window, listed as 2pm to 4pm. Confirm holiday opening and accessible entry.",
+        },
+        {
+          title: "grandpoitiers.fr · Baptistère Saint-Jean, Poitiers",
+          url: "https://www.grandpoitiers.fr/information-transversale/annuaire-des-equipements/baptistere-saint-jean-1-49704",
+          note: "The surviving pool at Saint-Jean records a form of baptism that required room for immersion.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "poitiers",
+  },
+  {
+    slug: "poitiers-stand-opposite-three-monumental-fireplaces",
+    field: "witness",
+    title: "Stand opposite three monumental fireplaces",
+    place: "Palais de Poitiers",
+    summary:
+      "The scale of the former palace at Poitiers becomes clear when three separate fires share one end wall.",
+    kernel:
+      "Look from the hearths up to the timber roof and count the bays across the hall.",
+    rootedness:
+      "The scale of the former palace at Poitiers becomes clear when three separate fires share one end wall.",
+    shift:
+      "The scale of the former palace at Poitiers becomes clear when three separate fires share one end wall.",
+    humanReturn:
+      "Look from the hearths up to the timber roof and count the bays across the hall.",
+    responsibility:
+      "Events can close the hall and towers require separate arrangements.",
+    evidence:
+      "The linked sources describe Palais de Poitiers and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Confirm public access to the Salle des pas perdus.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.grandpoitiers.fr/information-transversale/annuaire-des-equipements/le-palais-26-50343",
+      sources: [
+        {
+          title: "grandpoitiers.fr · Palais de Poitiers",
+          url: "https://www.grandpoitiers.fr/information-transversale/annuaire-des-equipements/le-palais-26-50343",
+          note: "Confirm public access to the Salle des pas perdus. Events can close the hall and towers require separate arrangements.",
+        },
+        {
+          title: "visitpoitiers.fr · Palais de Poitiers",
+          url: "https://www.visitpoitiers.fr/patrimoine-culturel/le-palais/",
+          note: "The scale of the former palace at Poitiers becomes clear when three separate fires share one end wall.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "poitiers",
+  },
+  {
+    slug: "vezac-climb-out-of-the-old-port-of-beynac",
+    field: "witness",
+    title: "Climb out of the old port of Beynac",
+    place: "Beynac-et-Cazenac, Dordogne",
+    summary:
+      "The route from the river to the upper village reveals the vertical organisation of trade along the Dordogne.",
+    kernel:
+      "Follow the stone lanes uphill and look back each time a gap opens between the roofs.",
+    rootedness:
+      "The route from the river to the upper village reveals the vertical organisation of trade along the Dordogne.",
+    shift:
+      "The route from the river to the upper village reveals the vertical organisation of trade along the Dordogne.",
+    humanReturn:
+      "Follow the stone lanes uphill and look back each time a gap opens between the roofs.",
+    responsibility: "Steep cobbles become slippery. Castle entry is separate.",
+    evidence:
+      "The linked sources describe Beynac-et-Cazenac, Dordogne and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Allow roughly 20 minutes uphill and time to descend.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.dordognetourisme.com/beynac-et-cazenac/",
+      sources: [
+        {
+          title: "dordognetourisme.com · Beynac-et-Cazenac, Dordogne",
+          url: "https://www.dordognetourisme.com/beynac-et-cazenac/",
+          note: "Allow roughly 20 minutes uphill and time to descend. Steep cobbles become slippery. Castle entry is separate.",
+        },
+        {
+          title: "dordogne-perigord-tourisme.fr · Beynac-et-Cazenac, Dordogne",
+          url: "https://www.dordogne-perigord-tourisme.fr/sinspirer/une-destination-aux-multiples-facettes/mille-et-un-chateaux/plus-beaux-chateaux-perigord-noir/chateau-beynac-epopee-perigord-noir/",
+          note: "The route from the river to the upper village reveals the vertical organisation of trade along the Dordogne.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "vezac",
+  },
+  {
+    slug: "vezac-look-up-at-la-roque-gageac-from-a-gabare",
+    field: "learn",
+    title: "Look up at La Roque-Gageac from a gabare",
+    place: "Gabares de La Roque-Gageac",
+    summary:
+      "The shape of the excursion boat recalls the shallow vessels that carried goods on the Dordogne.",
+    kernel:
+      "Watch from the low deck as the houses narrow to a strip between cliff and river.",
+    rootedness:
+      "The shape of the excursion boat recalls the shallow vessels that carried goods on the Dordogne.",
+    shift:
+      "The shape of the excursion boat recalls the shallow vessels that carried goods on the Dordogne.",
+    humanReturn:
+      "Watch from the low deck as the houses narrow to a strip between cliff and river.",
+    responsibility:
+      "The published 2027 season runs from late March to late October.",
+    evidence:
+      "The linked sources describe Gabares de La Roque-Gageac and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 50 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access:
+      "Confirm the 50-minute circuit, boarding, language and water level.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl:
+        "https://gabarres.com/tarifs-infos-pratiques-gabares-roque-gageac/",
+      sources: [
+        {
+          title: "gabarres.com · Gabares de La Roque-Gageac",
+          url: "https://gabarres.com/tarifs-infos-pratiques-gabares-roque-gageac/",
+          note: "Confirm the 50-minute circuit, boarding, language and water level. The published 2027 season runs from late March to late October.",
+        },
+        {
+          title: "dordogne-perigord-tourisme.fr · Gabares de La Roque-Gageac",
+          url: "https://www.dordogne-perigord-tourisme.fr/offres/boucle-des-gabarres-la-roque-gageac-fr-5917317/",
+          note: "The shape of the excursion boat recalls the shallow vessels that carried goods on the Dordogne.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "vezac",
+  },
+  {
+    slug: "otways-descend-through-tree-ferns-to-beauchamp-falls",
+    field: "nature",
+    title: "Descend through tree ferns to Beauchamp Falls",
+    place: "Beauchamp Falls, Otways",
+    summary:
+      "The walk down puts the crowns of tree ferns at eye level before you pass beneath them.",
+    kernel: "Listen for the drop before the track opens onto white water.",
+    rootedness:
+      "The walk down puts the crowns of tree ferns at eye level before you pass beneath them.",
+    shift:
+      "The walk down puts the crowns of tree ferns at eye level before you pass beneath them.",
+    humanReturn: "Listen for the drop before the track opens onto white water.",
+    responsibility: "Save energy for wet steps on the return climb.",
+    evidence:
+      "The linked sources describe Beauchamp Falls, Otways and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 90 minutes.",
+    participation: "Independent visit.",
+    access: "Check track closures and forest roads.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://visitgreatoceanroad.org.au/attractions/beauchamp-falls/",
+      sources: [
+        {
+          title: "visitgreatoceanroad.org.au · Beauchamp Falls, Otways",
+          url: "https://visitgreatoceanroad.org.au/attractions/beauchamp-falls/",
+          note: "Check track closures and forest roads. Save energy for wet steps on the return climb.",
+        },
+        {
+          title: "spiritoftasmania.com.au · Beauchamp Falls, Otways",
+          url: "https://www.spiritoftasmania.com.au/things-to-do/beauchamp-falls/",
+          note: "The walk down puts the crowns of tree ferns at eye level before you pass beneath them.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Australia",
+    countrySlug: "australia",
+    regionSlug: "otways",
+  },
+  {
+    slug: "otways-walk-between-the-redwoods-at-beech-forest",
+    field: "restore",
+    title: "Walk between the redwoods at Beech Forest",
+    place: "The Redwoods, Beech Forest",
+    summary:
+      "The regular spacing gives away a planted forest inside the Otways.",
+    kernel: "Look along one straight row, then turn towards the ferns.",
+    rootedness:
+      "The regular spacing gives away a planted forest inside the Otways.",
+    shift: "The regular spacing gives away a planted forest inside the Otways.",
+    humanReturn: "Look along one straight row, then turn towards the ferns.",
+    responsibility: "Keep to paths and leave the roots uncovered.",
+    evidence:
+      "The linked sources describe The Redwoods, Beech Forest and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Check forest road access.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://visitgreatoceanroad.org.au/visitotways/local-attractions/the-redwoods/",
+      sources: [
+        {
+          title: "visitgreatoceanroad.org.au · The Redwoods, Beech Forest",
+          url: "https://visitgreatoceanroad.org.au/visitotways/local-attractions/the-redwoods/",
+          note: "Check forest road access. Keep to paths and leave the roots uncovered.",
+        },
+        {
+          title: "colacotway.vic.gov.au · The Redwoods, Beech Forest",
+          url: "https://www.colacotway.vic.gov.au/Parks-Recreation/The-Redwoods",
+          note: "The regular spacing gives away a planted forest inside the Otways.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Australia",
+    countrySlug: "australia",
+    regionSlug: "otways",
+  },
+  {
+    slug: "shimamoto-descend-from-a-hillside-villa-into-andos-gallery",
+    field: "witness",
+    title: "Descend from a hillside villa into Ando’s gallery",
+    place: "Asahi Group Oyamazaki Villa Museum of Art",
+    summary:
+      "At Oyamazaki the extension changes the way daylight reaches the art.",
+    kernel:
+      "Follow the change from timber and garden views to enclosed concrete.",
+    rootedness:
+      "At Oyamazaki the extension changes the way daylight reaches the art.",
+    shift:
+      "At Oyamazaki the extension changes the way daylight reaches the art.",
+    humanReturn:
+      "Follow the change from timber and garden views to enclosed concrete.",
+    responsibility: "Check the calendar and arrive before last entry at 4pm.",
+    evidence:
+      "The linked sources describe Asahi Group Oyamazaki Villa Museum of Art and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Usually closed Mondays.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.town.oyamazaki.kyoto.jp/kanko/kankospot/2515.html",
+      sources: [
+        {
+          title:
+            "town.oyamazaki.kyoto.jp · Asahi Group Oyamazaki Villa Museum of Art",
+          url: "https://www.town.oyamazaki.kyoto.jp/kanko/kankospot/2515.html",
+          note: "Usually closed Mondays. Check the calendar and arrive before last entry at 4pm.",
+        },
+        {
+          title: "kyototourism.org · Asahi Group Oyamazaki Villa Museum of Art",
+          url: "https://www.kyototourism.org/en/sightseeing/562/",
+          note: "At Oyamazaki the extension changes the way daylight reaches the art.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "shimamoto",
+  },
+  {
+    slug: "shimamoto-watch-the-queue-for-water-at-minase-jingu",
+    field: "witness",
+    title: "Watch the queue for water at Minase Jingū",
+    place: "Minase Jingū, Shimamoto",
+    summary: "The shrine forecourt doubles as a neighbourhood water stop.",
+    kernel: "Notice the containers people bring to the spring.",
+    rootedness: "The shrine forecourt doubles as a neighbourhood water stop.",
+    shift: "The shrine forecourt doubles as a neighbourhood water stop.",
+    humanReturn: "Notice the containers people bring to the spring.",
+    responsibility: "Drinking quality is unverified.",
+    evidence:
+      "The linked sources describe Minase Jingū, Shimamoto and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 30 minutes.",
+    participation: "Independent visit.",
+    access: "Follow shrine rules and keep the queue clear.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.town.shimamoto.lg.jp/site/kankou/1423.html",
+      sources: [
+        {
+          title: "town.shimamoto.lg.jp · Minase Jingū, Shimamoto",
+          url: "https://www.town.shimamoto.lg.jp/site/kankou/1423.html",
+          note: "Follow shrine rules and keep the queue clear. Drinking quality is unverified.",
+        },
+        {
+          title: "minasejingu.jp · Minase Jingū, Shimamoto",
+          url: "https://minasejingu.jp/info.html",
+          note: "The shrine forecourt doubles as a neighbourhood water stop.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "shimamoto",
+  },
+  {
+    slug: "otake-cross-the-wooden-arches-of-kintai-bridge",
+    field: "move",
+    title: "Cross the wooden arches of Kintai Bridge",
+    place: "Kintai Bridge, Iwakuni",
+    summary:
+      "The profile that looks like a continuous wave from the riverbank breaks into distinct climbs on foot.",
+    kernel: "Feel the tread change on the steeper spans.",
+    rootedness:
+      "The profile that looks like a continuous wave from the riverbank breaks into distinct climbs on foot.",
+    shift:
+      "The profile that looks like a continuous wave from the riverbank breaks into distinct climbs on foot.",
+    humanReturn: "Feel the tread change on the steeper spans.",
+    responsibility: "Expect steps on the arches in Iwakuni.",
+    evidence:
+      "The linked sources describe Kintai Bridge, Iwakuni and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check crossing fees and weather restrictions.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://kintaikyo.iwakuni-city.net/en/summary.html",
+      sources: [
+        {
+          title: "kintaikyo.iwakuni-city.net · Kintai Bridge, Iwakuni",
+          url: "https://kintaikyo.iwakuni-city.net/en/summary.html",
+          note: "Check crossing fees and weather restrictions. Expect steps on the arches in Iwakuni.",
+        },
+        {
+          title: "japan.travel · Kintai Bridge, Iwakuni",
+          url: "https://www.japan.travel/en/spot/2191/",
+          note: "The profile that looks like a continuous wave from the riverbank breaks into distinct climbs on foot.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "otake",
+  },
+  {
+    slug: "otake-follow-the-long-gate-of-the-kagawa-residence",
+    field: "witness",
+    title: "Follow the long gate of the Kagawa residence",
+    place: "Kagawa-ke Nagayamon, Iwakuni",
+    summary:
+      "In Iwakuni the gatehouse forms a substantial stretch of the boundary itself.",
+    kernel:
+      "Stand to one side to see how far the roof runs beyond the opening.",
+    rootedness:
+      "In Iwakuni the gatehouse forms a substantial stretch of the boundary itself.",
+    shift:
+      "In Iwakuni the gatehouse forms a substantial stretch of the boundary itself.",
+    humanReturn:
+      "Stand to one side to see how far the roof runs beyond the opening.",
+    responsibility: "The house is outside this visit.",
+    evidence:
+      "The linked sources describe Kagawa-ke Nagayamon, Iwakuni and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 25 minutes.",
+    participation: "Independent visit.",
+    access: "View from public paths in Kikkō Park.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://dive-hiroshima.com/en/explore/2387/",
+      sources: [
+        {
+          title: "dive-hiroshima.com · Kagawa-ke Nagayamon, Iwakuni",
+          url: "https://dive-hiroshima.com/en/explore/2387/",
+          note: "View from public paths in Kikkō Park. The house is outside this visit.",
+        },
+        {
+          title: "japan-guide.com · Kagawa-ke Nagayamon, Iwakuni",
+          url: "https://www.japan-guide.com/e/e6179.html",
+          note: "In Iwakuni the gatehouse forms a substantial stretch of the boundary itself.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "otake",
+  },
+  {
+    slug: "fabriano-look-closely-at-fabrianos-painted-surfaces",
+    field: "learn",
+    title: "Look closely at Fabriano’s painted surfaces",
+    place: "Pinacoteca civica Bruno Molajoli",
+    summary:
+      "The Pinacoteca puts the town’s painters within walking distance of its papermaking workshops.",
+    kernel: "Compare a painted edge with the fibres of handmade paper.",
+    rootedness:
+      "The Pinacoteca puts the town’s painters within walking distance of its papermaking workshops.",
+    shift:
+      "The Pinacoteca puts the town’s painters within walking distance of its papermaking workshops.",
+    humanReturn: "Compare a painted edge with the fibres of handmade paper.",
+    responsibility:
+      "Check current rooms and admission at the Pinacoteca Bruno Molajoli.",
+    evidence:
+      "The linked sources describe Pinacoteca civica Bruno Molajoli and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Pinacoteca civica Bruno Molajoli.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.pinacotecafabriano.it/it/orari_e_prezzi.html",
+      sources: [
+        {
+          title: "pinacotecafabriano.it · Pinacoteca civica Bruno Molajoli",
+          url: "https://www.pinacotecafabriano.it/it/orari_e_prezzi.html",
+          note: "Check current rooms and admission at the Pinacoteca Bruno Molajoli.",
+        },
+        {
+          title: "comune.fabriano.an.it · Pinacoteca civica Bruno Molajoli",
+          url: "https://comune.fabriano.an.it/vivere-il-comune/luoghi/pinacoteca-civica-bruno-molajoli/",
+          note: "The Pinacoteca puts the town’s painters within walking distance of its papermaking workshops.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Italy",
+    countrySlug: "italy",
+    regionSlug: "fabriano",
+  },
+  {
+    slug: "fabriano-frame-fabrianos-fountain-inside-a-palace-arch",
+    field: "witness",
+    title: "Frame Fabriano’s fountain inside a palace arch",
+    place: "Piazza del Comune, Fabriano",
+    summary: "The palace leaves a route through the middle of the square.",
+    kernel:
+      "Walk around the Sturinalto fountain until the arch frames the next street.",
+    rootedness: "The palace leaves a route through the middle of the square.",
+    shift: "The palace leaves a route through the middle of the square.",
+    humanReturn:
+      "Walk around the Sturinalto fountain until the arch frames the next street.",
+    responsibility: "No palace entry is needed.",
+    evidence:
+      "The linked sources describe Piazza del Comune, Fabriano and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 25 minutes.",
+    participation: "Independent visit.",
+    access: "Stay on open public passages.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.italia.it/it/marche/ancona/fabriano",
+      sources: [
+        {
+          title: "italia.it · Piazza del Comune, Fabriano",
+          url: "https://www.italia.it/it/marche/ancona/fabriano",
+          note: "Stay on open public passages. No palace entry is needed.",
+        },
+        {
+          title: "comune.fabriano.an.it · Piazza del Comune, Fabriano",
+          url: "https://comune.fabriano.an.it/vivere-il-comune/luoghi/palazzo-del-podesta/",
+          note: "The palace leaves a route through the middle of the square.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Italy",
+    countrySlug: "italy",
+    regionSlug: "fabriano",
+  },
+  {
+    slug: "bali-find-the-busiest-corner-of-a-batuan-painting",
+    field: "witness",
+    title: "Find the busiest corner of a Batuan painting",
+    place: "Agung Rai Museum of Art, Ubud",
+    summary:
+      "Batuan painters can bring several moments into one crowded landscape.",
+    kernel: "Pick one figure and follow its gaze into the next scene.",
+    rootedness:
+      "Batuan painters can bring several moments into one crowded landscape.",
+    shift:
+      "Batuan painters can bring several moments into one crowded landscape.",
+    humanReturn: "Pick one figure and follow its gaze into the next scene.",
+    responsibility: "Workshops have separate arrangements.",
+    evidence:
+      "The linked sources describe Agung Rai Museum of Art, Ubud and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Ask which works are on view at ARMA.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.armamuseumubud.com/en",
+      sources: [
+        {
+          title: "armamuseumubud.com · Agung Rai Museum of Art, Ubud",
+          url: "https://www.armamuseumubud.com/en",
+          note: "Ask which works are on view at ARMA. Workshops have separate arrangements.",
+        },
+        {
+          title: "artsandculture.google.com · Agung Rai Museum of Art, Ubud",
+          url: "https://artsandculture.google.com/partner/arma-museum",
+          note: "Batuan painters can bring several moments into one crowded landscape.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Indonesia",
+    countrySlug: "indonesia",
+    regionSlug: "bali",
+  },
+  {
+    slug: "bali-compare-a-carved-mask-with-a-shadow-puppet-in-mas",
+    field: "learn",
+    title: "Compare a carved mask with a shadow puppet in Mas",
+    place: "Setia Darma House of Mask and Puppets, Mas",
+    summary:
+      "Setia Darma brings two ways of giving a character a face into one collection.",
+    kernel: "Look at each nose in profile and imagine its outline on a screen.",
+    rootedness:
+      "Setia Darma brings two ways of giving a character a face into one collection.",
+    shift:
+      "Setia Darma brings two ways of giving a character a face into one collection.",
+    humanReturn:
+      "Look at each nose in profile and imagine its outline on a screen.",
+    responsibility: "Performances have a separate programme.",
+    evidence:
+      "The linked sources describe Setia Darma House of Mask and Puppets, Mas and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Confirm daytime opening before 4pm.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.maskandpuppets.com/",
+      sources: [
+        {
+          title:
+            "maskandpuppets.com · Setia Darma House of Mask and Puppets, Mas",
+          url: "https://www.maskandpuppets.com/",
+          note: "Confirm daytime opening before 4pm. Performances have a separate programme.",
+        },
+        {
+          title:
+            "lonelyplanet.com · Setia Darma House of Mask and Puppets, Mas",
+          url: "https://www.lonelyplanet.com/points-of-interest/setia-darma-house-of-mask-and-puppets/1210199",
+          note: "Setia Darma brings two ways of giving a character a face into one collection.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Indonesia",
+    countrySlug: "indonesia",
+    regionSlug: "bali",
+  },
+  {
+    slug: "weil-am-rhein-walk-across-the-rhine-from-weil-to-huningue",
+    field: "move",
+    title: "Walk across the Rhine from Weil to Huningue",
+    place: "Dreiländerbrücke, Weil am Rhein",
+    summary:
+      "The Three Countries Bridge actually takes walkers across one border, from Germany to France.",
+    kernel: "Stop midway and turn towards the river traffic.",
+    rootedness:
+      "The Three Countries Bridge actually takes walkers across one border, from Germany to France.",
+    shift:
+      "The Three Countries Bridge actually takes walkers across one border, from Germany to France.",
+    humanReturn: "Stop midway and turn towards the river traffic.",
+    responsibility:
+      "Carry appropriate travel documents and check pedestrian access on both banks.",
+    evidence:
+      "The linked sources describe Dreiländerbrücke, Weil am Rhein and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Dreiländerbrücke, Weil am Rhein.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.visit.alsace/de/sit/252001901-die-dreilanderbrucke/",
+      sources: [
+        {
+          title: "visit.alsace · Dreiländerbrücke, Weil am Rhein",
+          url: "https://www.visit.alsace/de/sit/252001901-die-dreilanderbrucke/",
+          note: "Carry appropriate travel documents and check pedestrian access on both banks.",
+        },
+        {
+          title: "saintlouis-tourisme.fr · Dreiländerbrücke, Weil am Rhein",
+          url: "https://www.saintlouis-tourisme.fr/de/decouvrir/culture/architecture/passerelle-des-3-pays/",
+          note: "The Three Countries Bridge actually takes walkers across one border, from Germany to France.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "weil-am-rhein",
+  },
+  {
+    slug: "weil-am-rhein-find-where-a-park-becomes-a-roof-in-weil",
+    field: "witness",
+    title: "Find where a park becomes a roof in Weil",
+    place: "Dreiländergarten, Weil am Rhein",
+    summary:
+      "The pavilion makes the boundary between building and garden hard to place.",
+    kernel:
+      "Follow the slope beside Landscape Formation One and double back along the opposite side.",
+    rootedness:
+      "The pavilion makes the boundary between building and garden hard to place.",
+    shift:
+      "The pavilion makes the boundary between building and garden hard to place.",
+    humanReturn:
+      "Follow the slope beside Landscape Formation One and double back along the opposite side.",
+    responsibility: "Offices are outside the route.",
+    evidence:
+      "The linked sources describe Dreiländergarten, Weil am Rhein and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Use public paths in Dreiländergarten.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.weil-am-rhein.de/start/freizeit/parks%2Bund%2Bgruenanlagen/dreilaendergarten",
+      sources: [
+        {
+          title: "weil-am-rhein.de · Dreiländergarten, Weil am Rhein",
+          url: "https://www.weil-am-rhein.de/start/freizeit/parks%2Bund%2Bgruenanlagen/dreilaendergarten",
+          note: "Use public paths in Dreiländergarten. Offices are outside the route.",
+        },
+        {
+          title: "badische-weinstrasse.de · Dreiländergarten, Weil am Rhein",
+          url: "https://www.badische-weinstrasse.de/attraktionen/lf-one-landscape-formation-one-df00e1fe3b",
+          note: "The pavilion makes the boundary between building and garden hard to place.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Germany",
+    countrySlug: "germany",
+    regionSlug: "weil-am-rhein",
+  },
+  {
+    slug: "billund-read-the-packaging-in-an-old-railway-shop",
+    field: "learn",
+    title: "Read the packaging in an old railway shop",
+    place: "Bindeballe Købmandsgård",
+    summary:
+      "Bindeballe’s shop and museum show how goods travelled through a small railway settlement.",
+    kernel: "Compare a label on sale with one preserved on a shelf.",
+    rootedness:
+      "Bindeballe’s shop and museum show how goods travelled through a small railway settlement.",
+    shift:
+      "Bindeballe’s shop and museum show how goods travelled through a small railway settlement.",
+    humanReturn: "Compare a label on sale with one preserved on a shelf.",
+    responsibility: "Check shop and museum hours separately before travelling.",
+    evidence:
+      "The linked sources describe Bindeballe Købmandsgård and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Bindeballe Købmandsgård.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.visitvejle.com/vejle/plan-your-holidays/old-grocers-shop-bindeballe-kobmandsgard-gdk607942",
+      sources: [
+        {
+          title: "visitvejle.com · Bindeballe Købmandsgård",
+          url: "https://www.visitvejle.com/vejle/plan-your-holidays/old-grocers-shop-bindeballe-kobmandsgard-gdk607942",
+          note: "Check shop and museum hours separately before travelling.",
+        },
+        {
+          title: "visitdenmark.com · Bindeballe Købmandsgård",
+          url: "https://www.visitdenmark.com/denmark/plan-your-trip/bindeballe-station-gdk720818",
+          note: "Bindeballe’s shop and museum show how goods travelled through a small railway settlement.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Denmark",
+    countrySlug: "denmark",
+    regionSlug: "billund",
+  },
+  {
+    slug: "billund-compare-two-royal-messages-in-jelling",
+    field: "witness",
+    title: "Compare two royal messages in Jelling",
+    place: "Jelling stones",
+    summary:
+      "The difference in scale between the two monuments is easiest to see from the side.",
+    kernel:
+      "Walk around the stones to see how much surface each inscription occupies.",
+    rootedness:
+      "The difference in scale between the two monuments is easiest to see from the side.",
+    shift:
+      "The difference in scale between the two monuments is easiest to see from the side.",
+    humanReturn:
+      "Walk around the stones to see how much surface each inscription occupies.",
+    responsibility: "The visitor centre keeps separate hours.",
+    evidence:
+      "The linked sources describe Jelling stones and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Respect the churchyard.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://kongernesjelling.dk/en/experiences/jelling-stones",
+      sources: [
+        {
+          title: "kongernesjelling.dk · Jelling stones",
+          url: "https://kongernesjelling.dk/en/experiences/jelling-stones",
+          note: "Respect the churchyard. The visitor centre keeps separate hours.",
+        },
+        {
+          title: "kongernesjelling.dk · Jelling stones",
+          url: "https://kongernesjelling.dk/en",
+          note: "The difference in scale between the two monuments is easiest to see from the side.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Denmark",
+    countrySlug: "denmark",
+    regionSlug: "billund",
+  },
+  {
+    slug: "kaatsheuvel-follow-the-roestelberg-trail-across-shifting-sand",
+    field: "nature",
+    title: "Follow the Roestelberg trail across shifting sand",
+    place: "Loonse en Drunense Duinen",
+    summary:
+      "The Brabant landscape alternates between sheltered forest and exposed inland sand.",
+    kernel: "Look for the line where roots begin to hold the dunes still.",
+    rootedness:
+      "The Brabant landscape alternates between sheltered forest and exposed inland sand.",
+    shift:
+      "The Brabant landscape alternates between sheltered forest and exposed inland sand.",
+    humanReturn: "Look for the line where roots begin to hold the dunes still.",
+    responsibility: "Allow extra time on soft ground and check restrictions.",
+    evidence:
+      "The linked sources describe Loonse en Drunense Duinen and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 105 minutes.",
+    participation: "Independent visit.",
+    access: "Follow the marked 5.5 km route.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.natuurmonumenten.nl/natuurgebieden/loonse-en-drunense-duinen/route/wandelroute-roestelberg-bij-kaatsheuvel",
+      sources: [
+        {
+          title: "natuurmonumenten.nl · Loonse en Drunense Duinen",
+          url: "https://www.natuurmonumenten.nl/natuurgebieden/loonse-en-drunense-duinen/route/wandelroute-roestelberg-bij-kaatsheuvel",
+          note: "Follow the marked 5.5 km route. Allow extra time on soft ground and check restrictions.",
+        },
+        {
+          title: "visitbrabant.com · Loonse en Drunense Duinen",
+          url: "https://www.visitbrabant.com/nl/locaties/2558488508/de-loonse-en-drunense-duinen",
+          note: "The Brabant landscape alternates between sheltered forest and exposed inland sand.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "kaatsheuvel",
+  },
+  {
+    slug: "kaatsheuvel-follow-a-shoe-from-last-to-finished-shape",
+    field: "learn",
+    title: "Follow a shoe from last to finished shape",
+    place: "Schoenenkwartier, Waalwijk",
+    summary:
+      "Waalwijk’s collection makes the hidden form behind local leatherwork visible.",
+    kernel:
+      "Compare the solid model of a foot with the curve of a finished shoe.",
+    rootedness:
+      "Waalwijk’s collection makes the hidden form behind local leatherwork visible.",
+    shift:
+      "Waalwijk’s collection makes the hidden form behind local leatherwork visible.",
+    humanReturn:
+      "Compare the solid model of a foot with the curve of a finished shoe.",
+    responsibility: "Check museum hours and book any workshop separately.",
+    evidence:
+      "The linked sources describe Schoenenkwartier, Waalwijk and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Usually closed Mondays.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://schoenenkwartier.nl/openingstijden/",
+      sources: [
+        {
+          title: "schoenenkwartier.nl · Schoenenkwartier, Waalwijk",
+          url: "https://schoenenkwartier.nl/openingstijden/",
+          note: "Usually closed Mondays. Check museum hours and book any workshop separately.",
+        },
+        {
+          title: "museum.nl · Schoenenkwartier, Waalwijk",
+          url: "https://www.museum.nl/nl/het-schoenenkwartier",
+          note: "Waalwijk’s collection makes the hidden form behind local leatherwork visible.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "kaatsheuvel",
+  },
+  {
+    slug: "cornwall-trace-china-clays-route-to-sea-in-charlestown",
+    field: "witness",
+    title: "Trace china clay’s route to sea in Charlestown",
+    place: "Charlestown Harbour, Cornwall",
+    summary:
+      "The narrow basin brought shipping close to Cornwall’s inland clay industry.",
+    kernel: "Look down the length of the harbour from the public approach.",
+    rootedness:
+      "The narrow basin brought shipping close to Cornwall’s inland clay industry.",
+    shift:
+      "The narrow basin brought shipping close to Cornwall’s inland clay industry.",
+    humanReturn:
+      "Look down the length of the harbour from the public approach.",
+    responsibility: "Some harbour areas charge admission.",
+    evidence:
+      "The linked sources describe Charlestown Harbour, Cornwall and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Check quay access and keep clear of edges.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://charlestownharbour.com/visit/",
+      sources: [
+        {
+          title: "charlestownharbour.com · Charlestown Harbour, Cornwall",
+          url: "https://charlestownharbour.com/visit/",
+          note: "Check quay access and keep clear of edges. Some harbour areas charge admission.",
+        },
+        {
+          title: "visitcornwall.com · Charlestown Harbour, Cornwall",
+          url: "https://www.visitcornwall.com/destinations/charlestown",
+          note: "The narrow basin brought shipping close to Cornwall’s inland clay industry.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "cornwall",
+  },
+  {
+    slug: "cornwall-find-the-working-gardens-at-heligan",
+    field: "nature",
+    title: "Find the working gardens at Heligan",
+    place: "Lost Gardens of Heligan",
+    summary:
+      "Vegetable beds reveal the labour behind a Victorian estate garden.",
+    kernel: "Look for the walls that shelter crops and hold warmth.",
+    rootedness:
+      "Vegetable beds reveal the labour behind a Victorian estate garden.",
+    shift: "Vegetable beds reveal the labour behind a Victorian estate garden.",
+    humanReturn: "Look for the walls that shelter crops and hold warmth.",
+    responsibility: "The productive garden changes through the year.",
+    evidence:
+      "The linked sources describe Lost Gardens of Heligan and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 90 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check seasonal opening and paths.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.heligan.com/plan-your-visit/before-you-visit/opening-times/",
+      sources: [
+        {
+          title: "heligan.com · Lost Gardens of Heligan",
+          url: "https://www.heligan.com/plan-your-visit/before-you-visit/opening-times/",
+          note: "Check seasonal opening and paths. The productive garden changes through the year.",
+        },
+        {
+          title: "heligan.com · Lost Gardens of Heligan",
+          url: "https://www.heligan.com/explore-heligan/gardens/productive-gardens/",
+          note: "Vegetable beds reveal the labour behind a Victorian estate garden.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United Kingdom",
+    countrySlug: "united-kingdom",
+    regionSlug: "cornwall",
+  },
+  {
+    slug: "vals-walk-from-gadastatt-towards-the-frunt-chapel",
+    field: "move",
+    title: "Walk from Gadastatt towards the Frunt chapel",
+    place: "Gadastatt to Zerfreila via Frunt, Vals",
+    summary:
+      "The pyramid of the Zerfreilahorn gives the high route a fixed point above the water.",
+    kernel: "Watch for the first glimpse of the reservoir behind the chapel.",
+    rootedness:
+      "The pyramid of the Zerfreilahorn gives the high route a fixed point above the water.",
+    shift:
+      "The pyramid of the Zerfreilahorn gives the high route a fixed point above the water.",
+    humanReturn:
+      "Watch for the first glimpse of the reservoir behind the chapel.",
+    responsibility:
+      "Check trail, lift and return connections before setting out.",
+    evidence:
+      "The linked sources describe Gadastatt to Zerfreila via Frunt, Vals and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 150 minutes.",
+    participation: "Independent visit.",
+    access: "Allow about 2½ hours for 5.4 km.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://vals.ch/erleben/aktivitaeten/wandern-bergsteigen/panoramatour/",
+      sources: [
+        {
+          title: "vals.ch · Gadastatt to Zerfreila via Frunt, Vals",
+          url: "https://vals.ch/erleben/aktivitaeten/wandern-bergsteigen/panoramatour/",
+          note: "Allow about 2½ hours for 5.4 km. Check trail, lift and return connections before setting out.",
+        },
+        {
+          title: "graubuenden.ch · Gadastatt to Zerfreila via Frunt, Vals",
+          url: "https://www.graubuenden.ch/de/touren/panoramatour",
+          note: "The pyramid of the Zerfreilahorn gives the high route a fixed point above the water.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Switzerland",
+    countrySlug: "switzerland",
+    regionSlug: "vals",
+  },
+  {
+    slug: "vals-look-along-the-stone-roofs-of-vals",
+    field: "witness",
+    title: "Look along the stone roofs of Vals",
+    place: "Vals village",
+    summary:
+      "Local stone changes from massive blocks at street level to thin courses overhead.",
+    kernel: "Find an angle where several roofs overlap against the mountain.",
+    rootedness:
+      "Local stone changes from massive blocks at street level to thin courses overhead.",
+    shift:
+      "Local stone changes from massive blocks at street level to thin courses overhead.",
+    humanReturn:
+      "Find an angle where several roofs overlap against the mountain.",
+    responsibility:
+      "Stay on public streets in daylight and respect private homes.",
+    evidence:
+      "The linked sources describe Vals village and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Vals village.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://vals.ch/erkunden/architektur/",
+      sources: [
+        {
+          title: "vals.ch · Vals village",
+          url: "https://vals.ch/erkunden/architektur/",
+          note: "Stay on public streets in daylight and respect private homes.",
+        },
+        {
+          title: "vals.ch · Vals village",
+          url: "https://vals.ch/erkunden/ueber-vals/",
+          note: "Local stone changes from massive blocks at street level to thin courses overhead.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Switzerland",
+    countrySlug: "switzerland",
+    regionSlug: "vals",
+  },
+  {
+    slug: "bad-blumau-follow-the-volcanic-ridge-up-to-riegersburg",
+    field: "witness",
+    title: "Follow the volcanic ridge up to Riegersburg",
+    place: "Riegersburg, Styria",
+    summary: "The rock itself forms part of the fortress defences.",
+    kernel: "Look back at the approach from each successive gate.",
+    rootedness: "The rock itself forms part of the fortress defences.",
+    shift: "The rock itself forms part of the fortress defences.",
+    humanReturn: "Look back at the approach from each successive gate.",
+    responsibility: "Check slope access and admission.",
+    evidence:
+      "The linked sources describe Riegersburg, Styria and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 90 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "The operator lists 20 March for the 2027 season opening.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.dieriegersburg.at/preise-und-oeffnungszeiten/",
+      sources: [
+        {
+          title: "dieriegersburg.at · Riegersburg, Styria",
+          url: "https://www.dieriegersburg.at/preise-und-oeffnungszeiten/",
+          note: "The operator lists 20 March for the 2027 season opening. Check slope access and admission.",
+        },
+        {
+          title: "dieriegersburg.at · Riegersburg, Styria",
+          url: "https://www.dieriegersburg.at/faq/",
+          note: "The rock itself forms part of the fortress defences.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Austria",
+    countrySlug: "austria",
+    regionSlug: "bad-blumau",
+  },
+  {
+    slug: "bad-blumau-taste-cocoa-at-different-stages-in-bergl",
+    field: "taste",
+    title: "Taste cocoa at different stages in Bergl",
+    place: "Zotter, Bergl near Riegersburg",
+    summary:
+      "A tasting at Zotter makes the point where bitterness softens easier to identify.",
+    kernel: "Compare the roasted bean with a finished chocolate.",
+    rootedness:
+      "A tasting at Zotter makes the point where bitterness softens easier to identify.",
+    shift:
+      "A tasting at Zotter makes the point where bitterness softens easier to identify.",
+    humanReturn: "Compare the roasted bean with a finished chocolate.",
+    responsibility: "Allow about 90 minutes.",
+    evidence:
+      "The linked sources describe Zotter, Bergl near Riegersburg and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 90 minutes.",
+    participation: "Join the chocolate tasting route.",
+    access: "Reserve the chocolate tour and check allergens before tasting.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl:
+        "https://www.zotter.at/zotter-erlebniswelt/attraktionen/schoko-laden-theater",
+      sources: [
+        {
+          title: "zotter.at · Zotter, Bergl near Riegersburg",
+          url: "https://www.zotter.at/zotter-erlebniswelt/attraktionen/schoko-laden-theater",
+          note: "Reserve the chocolate tour and check allergens before tasting. Allow about 90 minutes.",
+        },
+        {
+          title: "graztourismus.at · Zotter, Bergl near Riegersburg",
+          url: "https://www.graztourismus.at/de/sightseeing-kultur/sehenswuerdigkeiten/zotter-erlebniswelt_shg_6038",
+          note: "A tasting at Zotter makes the point where bitterness softens easier to identify.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Austria",
+    countrySlug: "austria",
+    regionSlug: "bad-blumau",
+  },
+  {
+    slug: "ikeda-look-over-ikeda-from-the-castle-park",
+    field: "witness",
+    title: "Look over Ikeda from the castle park",
+    place: "Ikeda Castle Site Park",
+    summary:
+      "The park puts the former castle site back in sight of the town below.",
+    kernel:
+      "Trace the roofline beyond the trees from the reconstructed lookout.",
+    rootedness:
+      "The park puts the former castle site back in sight of the town below.",
+    shift:
+      "The park puts the former castle site back in sight of the town below.",
+    humanReturn:
+      "Trace the roofline beyond the trees from the reconstructed lookout.",
+    responsibility:
+      "Check seasonal park hours and tower access before climbing.",
+    evidence:
+      "The linked sources describe Ikeda Castle Site Park and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Ikeda Castle Site Park.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.city.ikeda.osaka.jp/soshiki/toshiseibibu/midorinosei/shisetsu/1415931764666.html",
+      sources: [
+        {
+          title: "city.ikeda.osaka.jp · Ikeda Castle Site Park",
+          url: "https://www.city.ikeda.osaka.jp/soshiki/toshiseibibu/midorinosei/shisetsu/1415931764666.html",
+          note: "Check seasonal park hours and tower access before climbing.",
+        },
+        {
+          title: "ikedashi-kanko.jp · Ikeda Castle Site Park",
+          url: "https://www.ikedashi-kanko.jp/spot/recommend-spot05",
+          note: "The park puts the former castle site back in sight of the town below.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "ikeda",
+  },
+  {
+    slug: "ikeda-see-how-a-seated-storyteller-changes-character",
+    field: "learn",
+    title: "See how a seated storyteller changes character",
+    place: "Rakugo Museum, Ikeda",
+    summary:
+      "In rakugo even a folded fan can stand in for several everyday objects.",
+    kernel: "Look for the shift in gaze as the speaker changes sides.",
+    rootedness:
+      "In rakugo even a folded fan can stand in for several everyday objects.",
+    shift:
+      "In rakugo even a folded fan can stand in for several everyday objects.",
+    humanReturn: "Look for the shift in gaze as the speaker changes sides.",
+    responsibility: "Japanese language. Live shows are separate.",
+    evidence:
+      "The linked sources describe Rakugo Museum, Ikeda and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 50 minutes.",
+    participation: "Visit during public opening hours.",
+    access:
+      "Free collection from 11am to 7pm, closed Tuesdays and over New Year.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.city.ikeda.osaka.jp/kanko_bunka/bunka/13221.html",
+      sources: [
+        {
+          title: "city.ikeda.osaka.jp · Rakugo Museum, Ikeda",
+          url: "https://www.city.ikeda.osaka.jp/kanko_bunka/bunka/13221.html",
+          note: "Free collection from 11am to 7pm, closed Tuesdays and over New Year. Japanese language. Live shows are separate.",
+        },
+        {
+          title: "ikedashi-kanko.jp · Rakugo Museum, Ikeda",
+          url: "https://www.ikedashi-kanko.jp/spot/recommend-spot04",
+          note: "In rakugo even a folded fan can stand in for several everyday objects.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Japan",
+    countrySlug: "japan",
+    regionSlug: "ikeda",
+  },
+  {
+    slug: "boulogne-billancourt-look-for-the-1930s-in-a-single-chair",
+    field: "learn",
+    title: "Look for the 1930s in a single chair",
+    place: "Musée des Années Trente",
+    summary:
+      "The Boulogne collection connects decorative objects to the rooms they were designed for.",
+    kernel: "Compare a piece of furniture with the interior around it.",
+    rootedness:
+      "The Boulogne collection connects decorative objects to the rooms they were designed for.",
+    shift:
+      "The Boulogne collection connects decorative objects to the rooms they were designed for.",
+    humanReturn: "Compare a piece of furniture with the interior around it.",
+    responsibility: "Displays can rotate.",
+    evidence:
+      "The linked sources describe Musée des Années Trente and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 65 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Confirm open galleries and museum hours.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://musees.boulognebillancourt.com/fr/horaires-tarifs-acces",
+      sources: [
+        {
+          title: "musees.boulognebillancourt.com · Musée des Années Trente",
+          url: "https://musees.boulognebillancourt.com/fr/horaires-tarifs-acces",
+          note: "Confirm open galleries and museum hours. Displays can rotate.",
+        },
+        {
+          title: "otbb.org · Musée des Années Trente",
+          url: "https://otbb.org/musee-des-annees-30/",
+          note: "The Boulogne collection connects decorative objects to the rooms they were designed for.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "boulogne-billancourt",
+  },
+  {
+    slug: "boulogne-billancourt-follow-a-bend-in-the-seine-from-a-concert-hall-roof",
+    field: "restore",
+    title: "Follow a bend in the Seine from a concert hall roof",
+    place: "Jardin Bellini, Île Seguin",
+    summary:
+      "The garden turns the roof of La Seine Musicale into a public viewpoint.",
+    kernel: "Walk around Jardin Bellini to see the island narrow beneath you.",
+    rootedness:
+      "The garden turns the roof of La Seine Musicale into a public viewpoint.",
+    shift:
+      "The garden turns the roof of La Seine Musicale into a public viewpoint.",
+    humanReturn:
+      "Walk around Jardin Bellini to see the island narrow beneath you.",
+    responsibility: "Check weather closures.",
+    evidence:
+      "The linked sources describe Jardin Bellini, Île Seguin and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Winter hours are Wednesday to Sunday from 11am to 5pm.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.laseinemusicale.com/le-jardin-bellini/",
+      sources: [
+        {
+          title: "laseinemusicale.com · Jardin Bellini, Île Seguin",
+          url: "https://www.laseinemusicale.com/le-jardin-bellini/",
+          note: "Winter hours are Wednesday to Sunday from 11am to 5pm. Check weather closures.",
+        },
+        {
+          title: "laseinemusicale.com · Jardin Bellini, Île Seguin",
+          url: "https://www.laseinemusicale.com/les-espaces/",
+          note: "The garden turns the roof of La Seine Musicale into a public viewpoint.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "France",
+    countrySlug: "france",
+    regionSlug: "boulogne-billancourt",
+  },
+  {
+    slug: "franeker-find-anna-maria-van-schurman-at-museum-martena",
+    field: "learn",
+    title: "Find Anna Maria van Schurman at Museum Martena",
+    place: "Museum Martena",
+    summary:
+      "A city mansion in Franeker gives a domestic scale to a history of learning.",
+    kernel: "Ask where the museum tells the scholar’s story.",
+    rootedness:
+      "A city mansion in Franeker gives a domestic scale to a history of learning.",
+    shift:
+      "A city mansion in Franeker gives a domestic scale to a history of learning.",
+    humanReturn: "Ask where the museum tells the scholar’s story.",
+    responsibility:
+      "Check seasonal Monday opening and the current display before visiting.",
+    evidence:
+      "The linked sources describe Museum Martena and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Museum Martena.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.museummartena.nl/bezoekinformatie-museum/openingstijden",
+      sources: [
+        {
+          title: "museummartena.nl · Museum Martena",
+          url: "https://www.museummartena.nl/bezoekinformatie-museum/openingstijden",
+          note: "Check seasonal Monday opening and the current display before visiting.",
+        },
+        {
+          title: "museummartena.nl · Museum Martena",
+          url: "https://www.museummartena.nl/collectie/anna-maria-van-schurmanzaal",
+          note: "A city mansion in Franeker gives a domestic scale to a history of learning.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "franeker",
+  },
+  {
+    slug: "franeker-count-the-window-bays-of-franekers-town-hall",
+    field: "witness",
+    title: "Count the window bays of Franeker’s town hall",
+    place: "Stadhuis Franeker",
+    summary:
+      "The Renaissance facade gives the civic square a rhythm quite unlike the nearby houses.",
+    kernel: "Follow the windows up to the point where the gable narrows.",
+    rootedness:
+      "The Renaissance facade gives the civic square a rhythm quite unlike the nearby houses.",
+    shift:
+      "The Renaissance facade gives the civic square a rhythm quite unlike the nearby houses.",
+    humanReturn: "Follow the windows up to the point where the gable narrows.",
+    responsibility: "Interior access depends on municipal arrangements.",
+    evidence:
+      "The linked sources describe Stadhuis Franeker and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 20 minutes.",
+    participation: "Independent visit.",
+    access: "Use the public square.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.waadhoeke.nl/stadhuis",
+      sources: [
+        {
+          title: "waadhoeke.nl · Stadhuis Franeker",
+          url: "https://www.waadhoeke.nl/stadhuis",
+          note: "Use the public square. Interior access depends on municipal arrangements.",
+        },
+        {
+          title: "friesland.nl · Stadhuis Franeker",
+          url: "https://www.friesland.nl/nl/locaties/3420303248/stadhuis-franeker",
+          note: "The Renaissance facade gives the civic square a rhythm quite unlike the nearby houses.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "franeker",
+  },
+  {
+    slug: "ponikla-find-the-skis-that-carried-people-across-the-mountains",
+    field: "learn",
+    title: "Find the skis that carried people across the mountains",
+    place: "Krkonošské muzeum, Jilemnice",
+    summary:
+      "Snow travel in the Krkonoše had a practical purpose before skiing became a sport.",
+    kernel:
+      "Compare the long wooden profiles with the equipment used for racing.",
+    rootedness:
+      "Snow travel in the Krkonoše had a practical purpose before skiing became a sport.",
+    shift:
+      "Snow travel in the Krkonoše had a practical purpose before skiing became a sport.",
+    humanReturn:
+      "Compare the long wooden profiles with the equipment used for racing.",
+    responsibility: "Avoid 31 December and 1 January.",
+    evidence:
+      "The linked sources describe Krkonošské muzeum, Jilemnice and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check castle museum hours.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.krnap.cz/navstevnici/muzea/krkonosske-muzeum-jilemnice/",
+      sources: [
+        {
+          title: "krnap.cz · Krkonošské muzeum, Jilemnice",
+          url: "https://www.krnap.cz/navstevnici/muzea/krkonosske-muzeum-jilemnice/",
+          note: "Check castle museum hours. Avoid 31 December and 1 January.",
+        },
+        {
+          title: "krkonose.eu · Krkonošské muzeum, Jilemnice",
+          url: "https://www.krkonose.eu/krkonosske-muzeum-jilemnice",
+          note: "Snow travel in the Krkonoše had a practical purpose before skiing became a sport.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Czechia",
+    countrySlug: "czechia",
+    regionSlug: "ponikla",
+  },
+  {
+    slug: "ponikla-look-down-the-staggered-houses-of-curious-lane",
+    field: "witness",
+    title: "Look down the staggered houses of Curious Lane",
+    place: "Zvědavá ulička, Jilemnice",
+    summary: "Each offset gives another timber house a view down the street.",
+    kernel:
+      "Stand at the end of Zvědavá ulička and see which windows peek past the next wall.",
+    rootedness:
+      "Each offset gives another timber house a view down the street.",
+    shift: "Each offset gives another timber house a view down the street.",
+    humanReturn:
+      "Stand at the end of Zvědavá ulička and see which windows peek past the next wall.",
+    responsibility: "Use the public road and keep out of occupied yards.",
+    evidence:
+      "The linked sources describe Zvědavá ulička, Jilemnice and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 25 minutes.",
+    participation: "Independent visit.",
+    access: "Zvědavá ulička, Jilemnice.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.krkonose.eu/zvedava-ulicka",
+      sources: [
+        {
+          title: "krkonose.eu · Zvědavá ulička, Jilemnice",
+          url: "https://www.krkonose.eu/zvedava-ulicka",
+          note: "Use the public road and keep out of occupied yards.",
+        },
+        {
+          title: "visitczechia.com · Zvědavá ulička, Jilemnice",
+          url: "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/folk-architecture-and-historic-settlements/a-krkonose-folk-architecture",
+          note: "Each offset gives another timber house a view down the street.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Czechia",
+    countrySlug: "czechia",
+    regionSlug: "ponikla",
+  },
+  {
+    slug: "central-walk-the-open-galleries-of-pmq",
+    field: "witness",
+    title: "Walk the open galleries of PMQ",
+    place: "PMQ, Aberdeen Street, Central",
+    summary:
+      "Former police quarters now give small design studios a common address on Aberdeen Street.",
+    kernel: "Look across the courtyard and pick out the repeated doorways.",
+    rootedness:
+      "Former police quarters now give small design studios a common address on Aberdeen Street.",
+    shift:
+      "Former police quarters now give small design studios a common address on Aberdeen Street.",
+    humanReturn:
+      "Look across the courtyard and pick out the repeated doorways.",
+    responsibility: "Open corridors do not imply access to every workspace.",
+    evidence:
+      "The linked sources describe PMQ, Aberdeen Street, Central and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 50 minutes.",
+    participation: "Independent visit.",
+    access: "Check individual studio hours.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.pmq.org.hk/the-site/feature-facilities/",
+      sources: [
+        {
+          title: "pmq.org.hk · PMQ, Aberdeen Street, Central",
+          url: "https://www.pmq.org.hk/the-site/feature-facilities/",
+          note: "Check individual studio hours. Open corridors do not imply access to every workspace.",
+        },
+        {
+          title: "discoverhongkong.com · PMQ, Aberdeen Street, Central",
+          url: "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-pmq.html",
+          note: "Former police quarters now give small design studios a common address on Aberdeen Street.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Hong Kong",
+    countrySlug: "hong-kong",
+    regionSlug: "central",
+  },
+  {
+    slug: "central-break-open-a-hong-kong-egg-tart-on-lyndhurst-terrace",
+    field: "taste",
+    title: "Break open a Hong Kong egg tart on Lyndhurst Terrace",
+    place: "Tai Cheong Bakery, Lyndhurst Terrace",
+    summary:
+      "At Tai Cheong the shell is as distinctive as the yellow centre of a daan taat.",
+    kernel: "Look at the thin line where custard meets crumbly pastry.",
+    rootedness:
+      "At Tai Cheong the shell is as distinctive as the yellow centre of a daan taat.",
+    shift:
+      "At Tai Cheong the shell is as distinctive as the yellow centre of a daan taat.",
+    humanReturn: "Look at the thin line where custard meets crumbly pastry.",
+    responsibility:
+      "Check the branch at 35 Lyndhurst Terrace for opening, availability and allergens.",
+    evidence:
+      "The linked sources describe Tai Cheong Bakery, Lyndhurst Terrace and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 20 minutes.",
+    participation: "Order on site.",
+    access: "Tai Cheong Bakery, Lyndhurst Terrace.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl:
+        "https://www.taoheung.com.hk/en/brands/tai_cheong/index_p_2.html",
+      sources: [
+        {
+          title: "taoheung.com.hk · Tai Cheong Bakery, Lyndhurst Terrace",
+          url: "https://www.taoheung.com.hk/en/brands/tai_cheong/index_p_2.html",
+          note: "Check the branch at 35 Lyndhurst Terrace for opening, availability and allergens.",
+        },
+        {
+          title: "discoverhongkong.com · Tai Cheong Bakery, Lyndhurst Terrace",
+          url: "https://www.discoverhongkong.com/eng/travel-guide/qts/shops-results/shops-details.id14845.tai-cheong-bakery.html",
+          note: "At Tai Cheong the shell is as distinctive as the yellow centre of a daan taat.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Hong Kong",
+    countrySlug: "hong-kong",
+    regionSlug: "central",
+  },
+  {
+    slug: "carcavelos-walk-from-oeiras-marina-towards-the-beach",
+    field: "move",
+    title: "Walk from Oeiras marina towards the beach",
+    place: "Passeio Marítimo de Oeiras, Praia da Torre",
+    summary:
+      "A change in the shoreline brings the fort into view from the water’s edge.",
+    kernel: "Follow the edge where the promenade bends around the rocks.",
+    rootedness:
+      "A change in the shoreline brings the fort into view from the water’s edge.",
+    shift:
+      "A change in the shoreline brings the fort into view from the water’s edge.",
+    humanReturn: "Follow the edge where the promenade bends around the rocks.",
+    responsibility: "The route includes neither fort entry nor swimming.",
+    evidence:
+      "The linked sources describe Passeio Marítimo de Oeiras, Praia da Torre and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Use open promenade sections.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.visitlisboa.com/pt-pt/locais/passeio-maritimo-de-oeiras",
+      sources: [
+        {
+          title: "visitlisboa.com · Passeio Marítimo de Oeiras, Praia da Torre",
+          url: "https://www.visitlisboa.com/pt-pt/locais/passeio-maritimo-de-oeiras",
+          note: "Use open promenade sections. The route includes neither fort entry nor swimming.",
+        },
+        {
+          title: "timeout.pt · Passeio Marítimo de Oeiras, Praia da Torre",
+          url: "https://www.timeout.pt/lisboa/pt/atraccoes/praia-da-torre",
+          note: "A change in the shoreline brings the fort into view from the water’s edge.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Portugal",
+    countrySlug: "portugal",
+    regionSlug: "carcavelos",
+  },
+  {
+    slug: "carcavelos-follow-the-water-through-the-palace-garden-in-oeiras",
+    field: "restore",
+    title: "Follow the water through the palace garden in Oeiras",
+    place: "Jardins do Palácio do Marquês de Pombal, Oeiras",
+    summary:
+      "The sculpted Cascata dos Poetas gives moving water a theatrical backdrop.",
+    kernel: "Trace the garden axis from the palace towards the cascade.",
+    rootedness:
+      "The sculpted Cascata dos Poetas gives moving water a theatrical backdrop.",
+    shift:
+      "The sculpted Cascata dos Poetas gives moving water a theatrical backdrop.",
+    humanReturn: "Trace the garden axis from the palace towards the cascade.",
+    responsibility: "Water flow can vary.",
+    evidence:
+      "The linked sources describe Jardins do Palácio do Marquês de Pombal, Oeiras and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 50 minutes.",
+    participation: "Independent visit.",
+    access: "Confirm garden opening and access to the cascade.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.visitlisboa.com/en/places/marques-de-pombal-palace",
+      sources: [
+        {
+          title:
+            "visitlisboa.com · Jardins do Palácio do Marquês de Pombal, Oeiras",
+          url: "https://www.visitlisboa.com/en/places/marques-de-pombal-palace",
+          note: "Confirm garden opening and access to the cascade. Water flow can vary.",
+        },
+        {
+          title: "tourgal.pt · Jardins do Palácio do Marquês de Pombal, Oeiras",
+          url: "https://tourgal.pt/pt/local-a-visitar/jardins-do-palacio-marques-de-pombal",
+          note: "The sculpted Cascata dos Poetas gives moving water a theatrical backdrop.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Portugal",
+    countrySlug: "portugal",
+    regionSlug: "carcavelos",
+  },
+  {
+    slug: "anzola-dellemilia-compare-two-lamborghini-rooflines-in-santagata",
+    field: "witness",
+    title: "Compare two Lamborghini rooflines in Sant’Agata",
+    place: "Museo Lamborghini Sant'Agata Bolognese",
+    summary:
+      "The museum makes decades of changes in a low silhouette visible in one room.",
+    kernel: "Stand side on to see where each windscreen meets the roof.",
+    rootedness:
+      "The museum makes decades of changes in a low silhouette visible in one room.",
+    shift:
+      "The museum makes decades of changes in a low silhouette visible in one room.",
+    humanReturn: "Stand side on to see where each windscreen meets the roof.",
+    responsibility: "A production line visit requires a separate booking.",
+    evidence:
+      "The linked sources describe Museo Lamborghini Sant'Agata Bolognese and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Confirm museum entry.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.lamborghini.com/it-en/museo?sword_list%255B0%255D=agata",
+      sources: [
+        {
+          title: "lamborghini.com · Museo Lamborghini Sant'Agata Bolognese",
+          url: "https://www.lamborghini.com/it-en/museo?sword_list%255B0%255D=agata",
+          note: "Confirm museum entry. A production line visit requires a separate booking.",
+        },
+        {
+          title: "bolognawelcome.com · Museo Lamborghini Sant'Agata Bolognese",
+          url: "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/museo-lamborghini-mudetec",
+          note: "The museum makes decades of changes in a low silhouette visible in one room.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Italy",
+    countrySlug: "italy",
+    regionSlug: "anzola-dellemilia",
+  },
+  {
+    slug: "anzola-dellemilia-trace-the-power-behind-bolognas-silk-mills",
+    field: "learn",
+    title: "Trace the power behind Bologna’s silk mills",
+    place: "Museo del Patrimonio Industriale, Bologna",
+    summary:
+      "The industrial museum puts the story of silk machinery inside an old brickworks.",
+    kernel: "Follow the transmission from moving water to spinning thread.",
+    rootedness:
+      "The industrial museum puts the story of silk machinery inside an old brickworks.",
+    shift:
+      "The industrial museum puts the story of silk machinery inside an old brickworks.",
+    humanReturn:
+      "Follow the transmission from moving water to spinning thread.",
+    responsibility: "Working demonstrations are not guaranteed.",
+    evidence:
+      "The linked sources describe Museo del Patrimonio Industriale, Bologna and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check public opening hours.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/museo-del-patrimonio-industriale-fornace-galotti",
+      sources: [
+        {
+          title:
+            "bolognawelcome.com · Museo del Patrimonio Industriale, Bologna",
+          url: "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/museo-del-patrimonio-industriale-fornace-galotti",
+          note: "Check public opening hours. Working demonstrations are not guaranteed.",
+        },
+        {
+          title: "bolognaestate.it · Museo del Patrimonio Industriale, Bologna",
+          url: "https://www.bolognaestate.it/objects/l-industria-bolognese-e-il-suo-museo-un-gioiello-da-scoprire_visita-al-museo-del-patrimonio-industriale",
+          note: "The industrial museum puts the story of silk machinery inside an old brickworks.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Italy",
+    countrySlug: "italy",
+    regionSlug: "anzola-dellemilia",
+  },
+  {
+    slug: "watergang-follow-the-wooden-fronts-of-broek-in-waterland",
+    field: "witness",
+    title: "Follow the wooden fronts of Broek in Waterland",
+    place: "Broek in Waterland wooden houses",
+    summary:
+      "Water determines which side of a house feels like the front here.",
+    kernel:
+      "Watch how a narrow strip of garden separates each house from the canal.",
+    rootedness:
+      "Water determines which side of a house feels like the front here.",
+    shift: "Water determines which side of a house feels like the front here.",
+    humanReturn:
+      "Watch how a narrow strip of garden separates each house from the canal.",
+    responsibility: "Keep residents and private gardens out of photographs.",
+    evidence:
+      "The linked sources describe Broek in Waterland wooden houses and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Stay on public paths.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.laagholland.com/nl/wat-te-doen/in-op-het-water/vaarroutes/2999603631/woudweerenroute",
+      sources: [
+        {
+          title: "laagholland.com · Broek in Waterland wooden houses",
+          url: "https://www.laagholland.com/nl/wat-te-doen/in-op-het-water/vaarroutes/2999603631/woudweerenroute",
+          note: "Stay on public paths. Keep residents and private gardens out of photographs.",
+        },
+        {
+          title: "laagholland.com · Broek in Waterland wooden houses",
+          url: "https://www.laagholland.com/nl/broek-in-waterland",
+          note: "Water determines which side of a house feels like the front here.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "watergang",
+  },
+  {
+    slug: "watergang-look-for-monnickendams-trading-past-under-the-tower",
+    field: "learn",
+    title: "Look for Monnickendam’s trading past under the tower",
+    place: "Monnickendam Waterlandsmuseum de Speeltoren",
+    summary:
+      "The Speeltoren marks the commercial centre of a former Zuiderzee port.",
+    kernel:
+      "Start with the tower from the street and follow the town story indoors.",
+    rootedness:
+      "The Speeltoren marks the commercial centre of a former Zuiderzee port.",
+    shift:
+      "The Speeltoren marks the commercial centre of a former Zuiderzee port.",
+    humanReturn:
+      "Start with the tower from the street and follow the town story indoors.",
+    responsibility:
+      "Check Waterlandsmuseum hours and confirm tower access separately.",
+    evidence:
+      "The linked sources describe Monnickendam Waterlandsmuseum de Speeltoren and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Monnickendam Waterlandsmuseum de Speeltoren.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.despeeltoren.nl/bezoek/openingstijden-prijzen/",
+      sources: [
+        {
+          title:
+            "despeeltoren.nl · Monnickendam Waterlandsmuseum de Speeltoren",
+          url: "https://www.despeeltoren.nl/bezoek/openingstijden-prijzen/",
+          note: "Check Waterlandsmuseum hours and confirm tower access separately.",
+        },
+        {
+          title:
+            "despeeltoren.nl · Monnickendam Waterlandsmuseum de Speeltoren",
+          url: "https://www.despeeltoren.nl/",
+          note: "The Speeltoren marks the commercial centre of a former Zuiderzee port.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "watergang",
+  },
+  {
+    slug: "baden-see-impressionist-paintings-at-the-scale-of-a-home",
+    field: "witness",
+    title: "See Impressionist paintings at the scale of a home",
+    place: "Museum Langmatt, Baden",
+    summary:
+      "At Langmatt an industrial family’s villa sets the viewing distance.",
+    kernel:
+      "Look from a painted landscape to the garden framed by the nearest window.",
+    rootedness:
+      "At Langmatt an industrial family’s villa sets the viewing distance.",
+    shift:
+      "At Langmatt an industrial family’s villa sets the viewing distance.",
+    humanReturn:
+      "Look from a painted landscape to the garden framed by the nearest window.",
+    responsibility:
+      "Check the villa calendar and distinguish collection access from special exhibitions.",
+    evidence:
+      "The linked sources describe Museum Langmatt, Baden and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 65 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Museum Langmatt, Baden.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.langmatt.ch/en/visiting-us",
+      sources: [
+        {
+          title: "langmatt.ch · Museum Langmatt, Baden",
+          url: "https://www.langmatt.ch/en/visiting-us",
+          note: "Check the villa calendar and distinguish collection access from special exhibitions.",
+        },
+        {
+          title: "langmatt.ch · Museum Langmatt, Baden",
+          url: "https://www.langmatt.ch/en/",
+          note: "At Langmatt an industrial family’s villa sets the viewing distance.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Switzerland",
+    countrySlug: "switzerland",
+    regionSlug: "baden",
+  },
+  {
+    slug: "baden-climb-above-the-bend-in-badens-river",
+    field: "move",
+    title: "Climb above the bend in Baden’s river",
+    place: "Ruine Stein, Baden",
+    summary:
+      "The ruins give the river bend a shape that disappears at street level.",
+    kernel:
+      "Follow the steps to Stein and pick out the old town between the roofs and the Limmat.",
+    rootedness:
+      "The ruins give the river bend a shape that disappears at street level.",
+    shift:
+      "The ruins give the river bend a shape that disappears at street level.",
+    humanReturn:
+      "Follow the steps to Stein and pick out the old town between the roofs and the Limmat.",
+    responsibility: "Chapel entry is separate.",
+    evidence:
+      "The linked sources describe Ruine Stein, Baden and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Use the outside stairs in dry conditions.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://aargautourismus.ch/de/map/poi/schloss-ruine-stein--id--plc_4kq_efbfjgca.html",
+      sources: [
+        {
+          title: "aargautourismus.ch · Ruine Stein, Baden",
+          url: "https://aargautourismus.ch/de/map/poi/schloss-ruine-stein--id--plc_4kq_efbfjgca.html",
+          note: "Use the outside stairs in dry conditions. Chapel entry is separate.",
+        },
+        {
+          title: "pastoralraum-aargauer-limmattal.ch · Ruine Stein, Baden",
+          url: "https://www.pastoralraum-aargauer-limmattal.ch/baden/kontakt/raumangebot/niklauskapelle-baden/",
+          note: "The ruins give the river bend a shape that disappears at street level.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Switzerland",
+    countrySlug: "switzerland",
+    regionSlug: "baden",
+  },
+  {
+    slug: "west-coast-read-the-shallows-of-langebaan-lagoon-from-seeberg",
+    field: "nature",
+    title: "Read the shallows of Langebaan Lagoon from Seeberg",
+    place: "Seeberg, West Coast National Park",
+    summary:
+      "The high viewpoint reveals channels invisible from a low bird hide.",
+    kernel:
+      "Compare the colours either side of the sandbanks from the granite rise.",
+    rootedness:
+      "The high viewpoint reveals channels invisible from a low bird hide.",
+    shift:
+      "The high viewpoint reveals channels invisible from a low bird hide.",
+    humanReturn:
+      "Compare the colours either side of the sandbanks from the granite rise.",
+    responsibility: "The 4.6 km trail from Langebaan needs a longer visit.",
+    evidence:
+      "The linked sources describe Seeberg, West Coast National Park and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Confirm road access and park fees.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.sanparks.org/parks/west-coast/what-to-do/activities/scenic-viewpoints",
+      sources: [
+        {
+          title: "sanparks.org · Seeberg, West Coast National Park",
+          url: "https://www.sanparks.org/parks/west-coast/what-to-do/activities/scenic-viewpoints",
+          note: "Confirm road access and park fees. The 4.6 km trail from Langebaan needs a longer visit.",
+        },
+        {
+          title:
+            "gobirding.birdlife.org.za · Seeberg, West Coast National Park",
+          url: "https://gobirding.birdlife.org.za/west-coast-national-park/",
+          note: "The high viewpoint reveals channels invisible from a low bird hide.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "South Africa",
+    countrySlug: "south-africa",
+    regionSlug: "west-coast",
+  },
+  {
+    slug: "west-coast-wait-at-mud-level-in-a-geelbek-hide",
+    field: "witness",
+    title: "Wait at mud level in a Geelbek hide",
+    place: "Geelbek, West Coast National Park",
+    summary:
+      "Two hides at Geelbek let visitors see feeding grounds from the edge of the lagoon.",
+    kernel: "Watch the first exposed strip of mud as the tide turns.",
+    rootedness:
+      "Two hides at Geelbek let visitors see feeding grounds from the edge of the lagoon.",
+    shift:
+      "Two hides at Geelbek let visitors see feeding grounds from the edge of the lagoon.",
+    humanReturn: "Watch the first exposed strip of mud as the tide turns.",
+    responsibility: "Stay quiet and keep away from birds. Sightings vary.",
+    evidence:
+      "The linked sources describe Geelbek, West Coast National Park and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check boardwalk conditions and tides.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.sanparks.org/parks/west-coast/what-to-do/activities/birding",
+      sources: [
+        {
+          title: "sanparks.org · Geelbek, West Coast National Park",
+          url: "https://www.sanparks.org/parks/west-coast/what-to-do/activities/birding",
+          note: "Check boardwalk conditions and tides. Stay quiet and keep away from birds. Sightings vary.",
+        },
+        {
+          title: "sanparks.org · Geelbek, West Coast National Park",
+          url: "https://www.sanparks.org/parks/west-coast/useful-information/people-with-disabilities",
+          note: "Two hides at Geelbek let visitors see feeding grounds from the edge of the lagoon.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "South Africa",
+    countrySlug: "south-africa",
+    regionSlug: "west-coast",
+  },
+  {
+    slug: "kavrepalanchok-follow-the-line-of-timber-under-indreshwars-eaves",
+    field: "witness",
+    title: "Follow the line of timber under Indreshwar’s eaves",
+    place: "Indreshwar, Panauti",
+    summary:
+      "The brackets carry the eye from the open square to the carved underside of the temple.",
+    kernel:
+      "Start at the edge of the courtyard and look where the columns meet the roof.",
+    rootedness:
+      "The brackets carry the eye from the open square to the carved underside of the temple.",
+    shift:
+      "The brackets carry the eye from the open square to the carved underside of the temple.",
+    humanReturn:
+      "Start at the edge of the courtyard and look where the columns meet the roof.",
+    responsibility: "Confirm museum admission separately.",
+    evidence:
+      "The linked sources describe Indreshwar, Panauti and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Respect worship and signs at the threshold.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.panauti.com.np/",
+      sources: [
+        {
+          title: "panauti.com.np · Indreshwar, Panauti",
+          url: "https://www.panauti.com.np/",
+          note: "Respect worship and signs at the threshold. Confirm museum admission separately.",
+        },
+        {
+          title: "english.onlinekhabar.com · Indreshwar, Panauti",
+          url: "https://english.onlinekhabar.com/3500-tourists-visit-panauti-museum.html",
+          note: "The brackets carry the eye from the open square to the carved underside of the temple.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Nepal",
+    countrySlug: "nepal",
+    regionSlug: "kavrepalanchok",
+  },
+  {
+    slug: "kavrepalanchok-pause-at-the-small-stupa-at-namo-buddha",
+    field: "restore",
+    title: "Pause at the small stupa at Namo Buddha",
+    place: "Namo Buddha, Kavre",
+    summary:
+      "The pilgrimage site has a much smaller centre than its skyline suggests.",
+    kernel: "Take time at the lower shrine before looking up to the monastery.",
+    rootedness:
+      "The pilgrimage site has a much smaller centre than its skyline suggests.",
+    shift:
+      "The pilgrimage site has a much smaller centre than its skyline suggests.",
+    humanReturn:
+      "Take time at the lower shrine before looking up to the monastery.",
+    responsibility: "Access to private rooms is excluded.",
+    evidence:
+      "The linked sources describe Namo Buddha, Kavre and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 55 minutes.",
+    participation: "Independent visit.",
+    access: "Follow local directions on worship and photography.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://ntb.gov.np/namobuddha--kavre-",
+      sources: [
+        {
+          title: "ntb.gov.np · Namo Buddha, Kavre",
+          url: "https://ntb.gov.np/namobuddha--kavre-",
+          note: "Follow local directions on worship and photography. Access to private rooms is excluded.",
+        },
+        {
+          title: "nepalroaming.com · Namo Buddha, Kavre",
+          url: "https://nepalroaming.com/namo-buddha-nepal-travel-guide/",
+          note: "The pilgrimage site has a much smaller centre than its skyline suggests.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Nepal",
+    countrySlug: "nepal",
+    regionSlug: "kavrepalanchok",
+  },
+  {
+    slug: "north-niue-follow-the-daylight-into-matapa-chasm",
+    field: "nature",
+    title: "Follow the daylight into Matapa Chasm",
+    place: "Matapa Chasm, Niue",
+    summary:
+      "The narrow cleft concentrates the light into a moving band of colour.",
+    kernel:
+      "Look up from the waterline to the sliver of sky above the rock walls.",
+    rootedness:
+      "The narrow cleft concentrates the light into a moving band of colour.",
+    shift:
+      "The narrow cleft concentrates the light into a moving band of colour.",
+    humanReturn:
+      "Look up from the waterline to the sliver of sky above the rock walls.",
+    responsibility:
+      "View from firm ground and stop if waves reach the approach.",
+    evidence:
+      "The linked sources describe Matapa Chasm, Niue and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Confirm track and sea conditions locally.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.niueisland.com/see-and-do/tracks-walks-and-caves",
+      sources: [
+        {
+          title: "niueisland.com · Matapa Chasm, Niue",
+          url: "https://www.niueisland.com/see-and-do/tracks-walks-and-caves",
+          note: "Confirm track and sea conditions locally. View from firm ground and stop if waves reach the approach.",
+        },
+        {
+          title: "niueisland.com · Matapa Chasm, Niue",
+          url: "https://www.niueisland.com/see-and-do/diving-and-snorkeling",
+          note: "The narrow cleft concentrates the light into a moving band of colour.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Niue",
+    countrySlug: "niue",
+    regionSlug: "north-niue",
+  },
+  {
+    slug: "north-niue-frame-one-talava-arch-inside-another",
+    field: "move",
+    title: "Frame one Talava arch inside another",
+    place: "Talava Arches, Niue",
+    summary:
+      "Niue’s raised limestone coast reveals a second arch through the first.",
+    kernel:
+      "From the sheltered opening look towards the span standing out at sea.",
+    rootedness:
+      "Niue’s raised limestone coast reveals a second arch through the first.",
+    shift:
+      "Niue’s raised limestone coast reveals a second arch through the first.",
+    humanReturn:
+      "From the sheltered opening look towards the span standing out at sea.",
+    responsibility: "Stay on the marked approach and avoid exposed reef.",
+    evidence:
+      "The linked sources describe Talava Arches, Niue and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 90 minutes.",
+    participation: "Independent visit.",
+    access: "Choose low tide, sturdy shoes and daylight.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.niueisland.com/see-and-do/tracks-walks-and-caves",
+      sources: [
+        {
+          title: "niueisland.com · Talava Arches, Niue",
+          url: "https://www.niueisland.com/see-and-do/tracks-walks-and-caves",
+          note: "Choose low tide, sturdy shoes and daylight. Stay on the marked approach and avoid exposed reef.",
+        },
+        {
+          title: "niuepocketguide.com · Talava Arches, Niue",
+          url: "https://niuepocketguide.com/8-best-sea-tracks-places-to-swim-in-niue-for-kids",
+          note: "Niue’s raised limestone coast reveals a second arch through the first.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Niue",
+    countrySlug: "niue",
+    regionSlug: "north-niue",
+  },
+  {
+    slug: "stann-creek-walk-the-river-path-at-cockscomb-basin",
+    field: "nature",
+    title: "Walk the River Path at Cockscomb Basin",
+    place: "River Path, Cockscomb Basin",
+    summary:
+      "The short riverside trail brings the forest edge close to the visitor centre.",
+    kernel:
+      "Stop where the canopy parts and listen for water moving under the leaves.",
+    rootedness:
+      "The short riverside trail brings the forest edge close to the visitor centre.",
+    shift:
+      "The short riverside trail brings the forest edge close to the visitor centre.",
+    humanReturn:
+      "Stop where the canopy parts and listen for water moving under the leaves.",
+    responsibility: "Arrange transport back before leaving.",
+    evidence:
+      "The linked sources describe River Path, Cockscomb Basin and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Ask staff about current trail conditions and entry requirements.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.travelbelize.org/attraction/cockscomb-basin-wildlife-sanctuary/",
+      sources: [
+        {
+          title: "travelbelize.org · River Path, Cockscomb Basin",
+          url: "https://www.travelbelize.org/attraction/cockscomb-basin-wildlife-sanctuary/",
+          note: "Ask staff about current trail conditions and entry requirements. Arrange transport back before leaving.",
+        },
+        {
+          title: "thoroughlytravel.com · River Path, Cockscomb Basin",
+          url: "https://www.thoroughlytravel.com/cockscomb-basin-wildlife-sanctuary/",
+          note: "The short riverside trail brings the forest edge close to the visitor centre.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Belize",
+    countrySlug: "belize",
+    regionSlug: "stann-creek",
+  },
+  {
+    slug: "stann-creek-ride-north-through-hopkins-beside-the-caribbean",
+    field: "move",
+    title: "Ride north through Hopkins beside the Caribbean",
+    place: "Hopkins seafront",
+    summary:
+      "The village stretches along a thin strip of coast, an easy shape to miss from one beach.",
+    kernel:
+      "Start at the central junction and look for the gaps where the sea comes back into view.",
+    rootedness:
+      "The village stretches along a thin strip of coast, an easy shape to miss from one beach.",
+    shift:
+      "The village stretches along a thin strip of coast, an easy shape to miss from one beach.",
+    humanReturn:
+      "Start at the central junction and look for the gaps where the sea comes back into view.",
+    responsibility: "Use public roads in daylight and allow for traffic.",
+    evidence:
+      "The linked sources describe Hopkins seafront and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Confirm bicycle hire, brakes and a helmet locally.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.hopkinsinn.bz/whattodoinhopkins.html",
+      sources: [
+        {
+          title: "hopkinsinn.bz · Hopkins seafront",
+          url: "https://www.hopkinsinn.bz/whattodoinhopkins.html",
+          note: "Confirm bicycle hire, brakes and a helmet locally. Use public roads in daylight and allow for traffic.",
+        },
+        {
+          title: "hopkinsbz.com · Hopkins seafront",
+          url: "https://hopkinsbz.com/2023/08/public-transportation-options-in-hopkins-belize/",
+          note: "The village stretches along a thin strip of coast, an easy shape to miss from one beach.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Belize",
+    countrySlug: "belize",
+    regionSlug: "stann-creek",
+  },
+  {
+    slug: "nyungwe-search-the-gisakura-canopy-for-colobus",
+    field: "nature",
+    title: "Search the Gisakura canopy for colobus",
+    place: "Gisakura, Nyungwe",
+    summary:
+      "A separate tracking departure at Gisakura starts close to the forest edge.",
+    kernel:
+      "Follow the guide’s gaze to the first branches that move against the wind.",
+    rootedness:
+      "A separate tracking departure at Gisakura starts close to the forest edge.",
+    shift:
+      "A separate tracking departure at Gisakura starts close to the forest edge.",
+    humanReturn:
+      "Follow the guide’s gaze to the first branches that move against the wind.",
+    responsibility: "Keep the required distance. Sightings vary.",
+    evidence:
+      "The linked sources describe Gisakura, Nyungwe and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 120 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access: "Book the permit and confirm meeting time at camp reception.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://visitnyungwe.org/day-visitors",
+      sources: [
+        {
+          title: "visitnyungwe.org · Gisakura, Nyungwe",
+          url: "https://visitnyungwe.org/day-visitors",
+          note: "Book the permit and confirm meeting time at camp reception. Keep the required distance. Sightings vary.",
+        },
+        {
+          title: "visitrwanda.com · Gisakura, Nyungwe",
+          url: "https://visitrwanda.com/interests/primate-tracking/",
+          note: "A separate tracking departure at Gisakura starts close to the forest edge.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Rwanda",
+    countrySlug: "rwanda",
+    regionSlug: "nyungwe",
+  },
+  {
+    slug: "nyungwe-cross-the-forest-canopy-from-uwinka",
+    field: "move",
+    title: "Cross the forest canopy from Uwinka",
+    place: "Canopy Walkway, Nyungwe",
+    summary:
+      "The walkway brings the upper layers of Nyungwe forest alongside the path.",
+    kernel:
+      "Watch the ground fall away as you step from the trail onto the suspension bridge.",
+    rootedness:
+      "The walkway brings the upper layers of Nyungwe forest alongside the path.",
+    shift:
+      "The walkway brings the upper layers of Nyungwe forest alongside the path.",
+    humanReturn:
+      "Watch the ground fall away as you step from the trail onto the suspension bridge.",
+    responsibility: "Expect a trail approach and exposed heights.",
+    evidence:
+      "The linked sources describe Canopy Walkway, Nyungwe and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 120 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access: "Confirm guided departure, age limits and weather at Uwinka.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://visitrwanda.com/interests/canopy-walkway/",
+      sources: [
+        {
+          title: "visitrwanda.com · Canopy Walkway, Nyungwe",
+          url: "https://visitrwanda.com/interests/canopy-walkway/",
+          note: "Confirm guided departure, age limits and weather at Uwinka. Expect a trail approach and exposed heights.",
+        },
+        {
+          title: "visitnyungwe.org · Canopy Walkway, Nyungwe",
+          url: "https://visitnyungwe.org/day-visitors",
+          note: "The walkway brings the upper layers of Nyungwe forest alongside the path.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Rwanda",
+    countrySlug: "rwanda",
+    regionSlug: "nyungwe",
+  },
+  {
+    slug: "south-carolina-lowcountry-look-beyond-the-house-at-snee-farm",
+    field: "learn",
+    title: "Look beyond the house at Snee Farm",
+    place: "Charles Pinckney National Historic Site, Mount Pleasant",
+    summary:
+      "The surviving landscape records only part of the work that sustained the plantation.",
+    kernel:
+      "Use the park account of enslaved labour to read the spaces between buildings.",
+    rootedness:
+      "The surviving landscape records only part of the work that sustained the plantation.",
+    shift:
+      "The surviving landscape records only part of the work that sustained the plantation.",
+    humanReturn:
+      "Use the park account of enslaved labour to read the spaces between buildings.",
+    responsibility: "Begin with the National Park Service interpretation.",
+    evidence:
+      "The linked sources describe Charles Pinckney National Historic Site, Mount Pleasant and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check park days and visitor centre access.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.nps.gov/chpi/planyourvisit/index.htm",
+      sources: [
+        {
+          title:
+            "nps.gov · Charles Pinckney National Historic Site, Mount Pleasant",
+          url: "https://www.nps.gov/chpi/planyourvisit/index.htm",
+          note: "Check park days and visitor centre access. Begin with the National Park Service interpretation.",
+        },
+        {
+          title:
+            "nps.gov · Charles Pinckney National Historic Site, Mount Pleasant",
+          url: "https://www.nps.gov/chpi/learn/historyculture/index.htm",
+          note: "The surviving landscape records only part of the work that sustained the plantation.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "south-carolina-lowcountry",
+  },
+  {
+    slug: "south-carolina-lowcountry-watch-the-nets-fold-against-the-boats-at-shem-creek",
+    field: "witness",
+    title: "Watch the nets fold against the boats at Shem Creek",
+    place: "Shem Creek Park, Mount Pleasant",
+    summary:
+      "The outriggers show how much width a shrimp boat needs away from its berth.",
+    kernel:
+      "Follow the boardwalk to where the marsh opens onto the working channel.",
+    rootedness:
+      "The outriggers show how much width a shrimp boat needs away from its berth.",
+    shift:
+      "The outriggers show how much width a shrimp boat needs away from its berth.",
+    humanReturn:
+      "Follow the boardwalk to where the marsh opens onto the working channel.",
+    responsibility: "Vessel movements vary and working docks are private.",
+    evidence:
+      "The linked sources describe Shem Creek Park, Mount Pleasant and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Independent visit.",
+    access: "Stay on the public boardwalk.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.tompsc.com/Facilities/Facility/Details/Shem-Creek-Park-36",
+      sources: [
+        {
+          title: "tompsc.com · Shem Creek Park, Mount Pleasant",
+          url: "https://www.tompsc.com/Facilities/Facility/Details/Shem-Creek-Park-36",
+          note: "Stay on the public boardwalk. Vessel movements vary and working docks are private.",
+        },
+        {
+          title:
+            "experiencemountpleasant.com · Shem Creek Park, Mount Pleasant",
+          url: "https://experiencemountpleasant.com/shem-creek-waterfront/",
+          note: "The outriggers show how much width a shrimp boat needs away from its berth.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "United States",
+    countrySlug: "united-states",
+    regionSlug: "south-carolina-lowcountry",
+  },
+  {
+    slug: "naryn-follow-naryn-by-ear-towards-asma",
+    field: "move",
+    title: "Follow Naryn by ear towards Asma",
+    place: "Naryn city audio walk",
+    summary:
+      "The river and slopes leave Naryn a narrow corridor to grow along.",
+    kernel: "Use the walking recording to follow the long axis of the town.",
+    rootedness:
+      "The river and slopes leave Naryn a narrow corridor to grow along.",
+    shift: "The river and slopes leave Naryn a narrow corridor to grow along.",
+    humanReturn:
+      "Use the walking recording to follow the long axis of the town.",
+    responsibility: "The panorama looks from south of the route.",
+    evidence:
+      "The linked sources describe Naryn city audio walk and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Independent visit.",
+    access: "Check recording availability and crossing access.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://izi.travel/en/8500-naryn-city-walking-tour/en",
+      sources: [
+        {
+          title: "izi.travel · Naryn city audio walk",
+          url: "https://izi.travel/en/8500-naryn-city-walking-tour/en",
+          note: "Check recording availability and crossing access. The panorama looks from south of the route.",
+        },
+        {
+          title: "silkadv.com · Naryn city audio walk",
+          url: "https://silkadv.com/en/content/pedestrian-bridge-asma-city-naryn",
+          note: "The river and slopes leave Naryn a narrow corridor to grow along.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Kyrgyzstan",
+    countrySlug: "kyrgyzstan",
+    regionSlug: "naryn",
+  },
+  {
+    slug: "naryn-fit-two-contrasting-pieces-of-felt-into-a-shyrdak",
+    field: "make",
+    title: "Fit two contrasting pieces of felt into a shyrdak",
+    place: "CBT Naryn",
+    summary:
+      "A small stitched sample shows how paired motifs spread across a Kyrgyz rug.",
+    kernel:
+      "Watch how the shape cut from one colour fits the opening left in another.",
+    rootedness:
+      "A small stitched sample shows how paired motifs spread across a Kyrgyz rug.",
+    shift:
+      "A small stitched sample shows how paired motifs spread across a Kyrgyz rug.",
+    humanReturn:
+      "Watch how the shape cut from one colour fits the opening left in another.",
+    responsibility:
+      "Sewing experience is required. Confirm language and materials for the hour.",
+    evidence:
+      "The linked sources describe CBT Naryn and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access: "Book with CBT Naryn.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://www.cbt-naryn.com/craft.html",
+      sources: [
+        {
+          title: "cbt-naryn.com · CBT Naryn",
+          url: "https://www.cbt-naryn.com/craft.html",
+          note: "Book with CBT Naryn. Sewing experience is required. Confirm language and materials for the hour.",
+        },
+        {
+          title: "ich.unesco.org · CBT Naryn",
+          url: "https://ich.unesco.org/en/USL/ala-kiyiz-and-shyrdak-art-of-kyrgyz-traditional-felt-carpets-00693",
+          note: "A small stitched sample shows how paired motifs spread across a Kyrgyz rug.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Kyrgyzstan",
+    countrySlug: "kyrgyzstan",
+    regionSlug: "naryn",
+  },
+  {
+    slug: "podpolanie-pick-out-narrow-fields-above-hrinova",
+    field: "nature",
+    title: "Pick out narrow fields above Hriňová",
+    place: "Javorinka, Hriňová",
+    summary:
+      "Small cultivated strips separate the scattered settlements of Podpoľanie.",
+    kernel:
+      "Look across the slopes from Javorinka near Kešovka and follow one terrace to its end.",
+    rootedness:
+      "Small cultivated strips separate the scattered settlements of Podpoľanie.",
+    shift:
+      "Small cultivated strips separate the scattered settlements of Podpoľanie.",
+    humanReturn:
+      "Look across the slopes from Javorinka near Kešovka and follow one terrace to its end.",
+    responsibility: "Stay out of cultivated land.",
+    evidence:
+      "The linked sources describe Javorinka, Hriňová and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Follow marked public approaches in clear weather.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.hrinova.sk/pre-turistov/prirodne-a-kulturne-pozoruhodnosti/panoramaticke-vyhlady/",
+      sources: [
+        {
+          title: "hrinova.sk · Javorinka, Hriňová",
+          url: "https://www.hrinova.sk/pre-turistov/prirodne-a-kulturne-pozoruhodnosti/panoramaticke-vyhlady/",
+          note: "Follow marked public approaches in clear weather. Stay out of cultivated land.",
+        },
+        {
+          title: "regionpodpolanie.sk · Javorinka, Hriňová",
+          url: "https://regionpodpolanie.sk/polozka/hrinovske-lazy/",
+          note: "Small cultivated strips separate the scattered settlements of Podpoľanie.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Slovakia",
+    countrySlug: "slovakia",
+    regionSlug: "podpolanie",
+  },
+  {
+    slug: "podpolanie-walk-through-the-old-defences-of-viglas",
+    field: "learn",
+    title: "Walk through the old defences of Vígľaš",
+    place: "Vígľaš, Zámok",
+    summary:
+      "The castle tour traces the limits of an earlier fortified residence.",
+    kernel: "Look for the change from enclosed passage to open courtyard.",
+    rootedness:
+      "The castle tour traces the limits of an earlier fortified residence.",
+    shift:
+      "The castle tour traces the limits of an earlier fortified residence.",
+    humanReturn: "Look for the change from enclosed passage to open courtyard.",
+    responsibility: "Later schedules differ between sources.",
+    evidence:
+      "The linked sources describe Vígľaš, Zámok and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access: "Confirm the 11am weekday tour and request a language ahead.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://zamokviglas.sk/prehliadka-zamku",
+      sources: [
+        {
+          title: "zamokviglas.sk · Vígľaš, Zámok",
+          url: "https://zamokviglas.sk/prehliadka-zamku",
+          note: "Confirm the 11am weekday tour and request a language ahead. Later schedules differ between sources.",
+        },
+        {
+          title: "grandviglas.com · Vígľaš, Zámok",
+          url: "https://www.grandviglas.com/zamok-viglas/prehliadky-zamku/",
+          note: "The castle tour traces the limits of an earlier fortified residence.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Slovakia",
+    countrySlug: "slovakia",
+    regionSlug: "podpolanie",
+  },
+  {
+    slug: "west-curacao-watch-a-wave-break-upwards-at-boka-pistol",
+    field: "nature",
+    title: "Watch a wave break upwards at Boka Pistol",
+    place: "Shete Boka National Park",
+    summary:
+      "A narrow channel on Curaçao’s north coast redirects the incoming water.",
+    kernel:
+      "Wait on the designated platform and follow the surge into the rock inlet.",
+    rootedness:
+      "A narrow channel on Curaçao’s north coast redirects the incoming water.",
+    shift:
+      "A narrow channel on Curaçao’s north coast redirects the incoming water.",
+    humanReturn:
+      "Wait on the designated platform and follow the surge into the rock inlet.",
+    responsibility:
+      "Stay behind barriers and skip the viewpoint in unsafe conditions.",
+    evidence:
+      "The linked sources describe Shete Boka National Park and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 40 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check park admission and closures.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.shetebokapark.org/nl_NL/opening-hours",
+      sources: [
+        {
+          title: "shetebokapark.org · Shete Boka National Park",
+          url: "https://www.shetebokapark.org/nl_NL/opening-hours",
+          note: "Check park admission and closures. Stay behind barriers and skip the viewpoint in unsafe conditions.",
+        },
+        {
+          title: "shetebokapark.org · Shete Boka National Park",
+          url: "https://www.shetebokapark.org/nl_NL/faq-regulations",
+          note: "A narrow channel on Curaçao’s north coast redirects the incoming water.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Curaçao",
+    countrySlug: "curacao",
+    regionSlug: "west-curacao",
+  },
+  {
+    slug: "west-curacao-trace-the-start-of-tulas-revolt-at-kenepa",
+    field: "learn",
+    title: "Trace the start of Tula’s revolt at Kenepa",
+    place: "Museo Tula, Landhuis Kenepa",
+    summary:
+      "The location anchors the history of resistance to slavery in Curaçao in a specific place.",
+    kernel:
+      "Read the museum account in the former plantation house before looking back at the grounds.",
+    rootedness:
+      "The location anchors the history of resistance to slavery in Curaçao in a specific place.",
+    shift:
+      "The location anchors the history of resistance to slavery in Curaçao in a specific place.",
+    humanReturn:
+      "Read the museum account in the former plantation house before looking back at the grounds.",
+    responsibility:
+      "Confirm day and language. Guided interpretation is separate.",
+    evidence:
+      "The linked sources describe Museo Tula, Landhuis Kenepa and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "The museum lists 10am to 2pm.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://fundashonmuseotula.com/?lang=en&page=contact",
+      sources: [
+        {
+          title: "fundashonmuseotula.com · Museo Tula, Landhuis Kenepa",
+          url: "https://fundashonmuseotula.com/?lang=en&page=contact",
+          note: "The museum lists 10am to 2pm. Confirm day and language. Guided interpretation is separate.",
+        },
+        {
+          title: "curacao.com · Museo Tula, Landhuis Kenepa",
+          url: "https://www.curacao.com/en/activity/museo-tula",
+          note: "The location anchors the history of resistance to slavery in Curaçao in a specific place.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Curaçao",
+    countrySlug: "curacao",
+    regionSlug: "west-curacao",
+  },
+  {
+    slug: "tongatapu-look-for-the-joints-in-haamonga-a-maui",
+    field: "witness",
+    title: "Look for the joints in Haʻamonga ʻa Maui",
+    place: "Haʻamonga ʻa Maui, Tongatapu",
+    summary:
+      "The fit of the stones can be studied without settling the debate over the monument’s purpose.",
+    kernel:
+      "Follow the upper stone to the points where it meets the two uprights.",
+    rootedness:
+      "The fit of the stones can be studied without settling the debate over the monument’s purpose.",
+    shift:
+      "The fit of the stones can be studied without settling the debate over the monument’s purpose.",
+    humanReturn:
+      "Follow the upper stone to the points where it meets the two uprights.",
+    responsibility: "Do not climb or touch the stones.",
+    evidence:
+      "The linked sources describe Haʻamonga ʻa Maui, Tongatapu and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 30 minutes.",
+    participation: "Independent visit.",
+    access: "Stay on permitted ground.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.tongatourism.travel/our-islands/tongatapu",
+      sources: [
+        {
+          title: "tongatourism.travel · Haʻamonga ʻa Maui, Tongatapu",
+          url: "https://www.tongatourism.travel/our-islands/tongatapu",
+          note: "Stay on permitted ground. Do not climb or touch the stones.",
+        },
+        {
+          title: "tongapocketguide.com · Haʻamonga ʻa Maui, Tongatapu",
+          url: "https://tongapocketguide.com/5-famous-places-in-tonga",
+          note: "The fit of the stones can be studied without settling the debate over the monument’s purpose.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Tonga",
+    countrySlug: "tonga",
+    regionSlug: "tongatapu",
+  },
+  {
+    slug: "tongatapu-buy-a-small-pile-of-fruit-at-talamahu-market",
+    field: "taste",
+    title: "Buy a small pile of fruit at Talamahu Market",
+    place: "Talamahu Market, Nukuʻalofa",
+    summary:
+      "The way produce is grouped tells you how a morning purchase works in Nukuʻalofa.",
+    kernel: "Ask whether the price covers one piece or the whole heap.",
+    rootedness:
+      "The way produce is grouped tells you how a morning purchase works in Nukuʻalofa.",
+    shift:
+      "The way produce is grouped tells you how a morning purchase works in Nukuʻalofa.",
+    humanReturn: "Ask whether the price covers one piece or the whole heap.",
+    responsibility: "Ask before photographing a stall.",
+    evidence:
+      "The linked sources describe Talamahu Market, Nukuʻalofa and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Order on site.",
+    access: "Check morning trading and skip Sunday.",
+    guideReview: {
+      scope: "public_hospitality",
+      accessUrl:
+        "https://www.lonelyplanet.com/points-of-interest/talamahu-market/1077187",
+      sources: [
+        {
+          title: "lonelyplanet.com · Talamahu Market, Nukuʻalofa",
+          url: "https://www.lonelyplanet.com/points-of-interest/talamahu-market/1077187",
+          note: "Check morning trading and skip Sunday. Ask before photographing a stall.",
+        },
+        {
+          title: "tongapocketguide.com · Talamahu Market, Nukuʻalofa",
+          url: "https://tongapocketguide.com/best-markets-in-tonga",
+          note: "The way produce is grouped tells you how a morning purchase works in Nukuʻalofa.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Tonga",
+    countrySlug: "tonga",
+    regionSlug: "tongatapu",
+  },
+  {
+    slug: "stefan-voda-follow-the-old-wells-towards-the-valley-at-talmaza",
+    field: "witness",
+    title: "Follow the old wells towards the valley at Talmaza",
+    place: "Talmaza, Lower Dniester",
+    summary:
+      "The change in level places the wells and cultivated slopes in the same landscape.",
+    kernel:
+      "Walk the village streets until the slope opens towards the lower Dniester.",
+    rootedness:
+      "The change in level places the wells and cultivated slopes in the same landscape.",
+    shift:
+      "The change in level places the wells and cultivated slopes in the same landscape.",
+    humanReturn:
+      "Walk the village streets until the slope opens towards the lower Dniester.",
+    responsibility: "Avoid private plots and check local travel conditions.",
+    evidence:
+      "The linked sources describe Talmaza, Lower Dniester and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Use public streets in daylight.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://lower-dniester.org/halls/26?lang=en",
+      sources: [
+        {
+          title: "lower-dniester.org · Talmaza, Lower Dniester",
+          url: "https://lower-dniester.org/halls/26?lang=en",
+          note: "Use public streets in daylight. Avoid private plots and check local travel conditions.",
+        },
+        {
+          title: "antrec.md · Talmaza, Lower Dniester",
+          url: "https://antrec.md/index.php/en/discover-moldova/238-gospodaria-viticola-talmaza",
+          note: "The change in level places the wells and cultivated slopes in the same landscape.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Moldova",
+    countrySlug: "moldova",
+    regionSlug: "stefan-voda",
+  },
+  {
+    slug: "stefan-voda-follow-harvested-grapes-into-the-cellar-at-purcari",
+    field: "learn",
+    title: "Follow harvested grapes into the cellar at Purcari",
+    place: "Château Purcari, Ștefan Vodă",
+    summary:
+      "A cellar visit gives a second perspective on vineyard work in Ștefan Vodă.",
+    kernel:
+      "Ask where the fruit is sorted and how the next stage changes the juice.",
+    rootedness:
+      "A cellar visit gives a second perspective on vineyard work in Ștefan Vodă.",
+    shift:
+      "A cellar visit gives a second perspective on vineyard work in Ștefan Vodă.",
+    humanReturn:
+      "Ask where the fruit is sorted and how the next stage changes the juice.",
+    responsibility: "Use a designated driver.",
+    evidence:
+      "The linked sources describe Château Purcari, Ștefan Vodă and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Join a scheduled visit or session.",
+    access:
+      "Reserve separately and check language, duration and tasting inclusions.",
+    guideReview: {
+      scope: "public_programme",
+      accessUrl: "https://www.chateau-purcari.com/tours/",
+      sources: [
+        {
+          title: "chateau-purcari.com · Château Purcari, Ștefan Vodă",
+          url: "https://www.chateau-purcari.com/tours/",
+          note: "Reserve separately and check language, duration and tasting inclusions. Use a designated driver.",
+        },
+        {
+          title: "turism.gov.md · Château Purcari, Ștefan Vodă",
+          url: "https://turism.gov.md/ro/obiective_turistice/chateau-purcari/",
+          note: "A cellar visit gives a second perspective on vineyard work in Ștefan Vodă.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Moldova",
+    countrySlug: "moldova",
+    regionSlug: "stefan-voda",
+  },
+  {
+    slug: "outaouais-look-for-old-shopfronts-on-promenade-du-portage",
+    field: "witness",
+    title: "Look for old shopfronts on Promenade du Portage",
+    place: "Promenade du Portage, Gatineau",
+    summary: "The smaller facades still give a sense of the scale of old Hull.",
+    kernel:
+      "Walk between Eddy and Laval and compare the width of the ground floor openings.",
+    rootedness:
+      "The smaller facades still give a sense of the scale of old Hull.",
+    shift: "The smaller facades still give a sense of the scale of old Hull.",
+    humanReturn:
+      "Walk between Eddy and Laval and compare the width of the ground floor openings.",
+    responsibility:
+      "Use public sidewalks and follow diversions around any closed sections.",
+    evidence:
+      "The linked sources describe Promenade du Portage, Gatineau and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 35 minutes.",
+    participation: "Independent visit.",
+    access: "Promenade du Portage, Gatineau.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=93113&methode=consulter&type=bien",
+      sources: [
+        {
+          title:
+            "patrimoine-culturel.gouv.qc.ca · Promenade du Portage, Gatineau",
+          url: "https://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=93113&methode=consulter&type=bien",
+          note: "Use public sidewalks and follow diversions around any closed sections.",
+        },
+        {
+          title: "baladodecouverte.com · Promenade du Portage, Gatineau",
+          url: "https://baladodecouverte.com/circuits/1408/le-sentier-culturel-de-gatineau",
+          note: "The smaller facades still give a sense of the scale of old Hull.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Canada",
+    countrySlug: "canada",
+    regionSlug: "outaouais",
+  },
+  {
+    slug: "outaouais-follow-douglas-cardinals-curves-from-the-river",
+    field: "witness",
+    title: "Follow Douglas Cardinal’s curves from the river",
+    place: "Canadian Museum of History, Gatineau",
+    summary:
+      "The Canadian Museum of History changes profile with each bend in the approach.",
+    kernel:
+      "Study the museum from the bank before following the walls towards the entrance.",
+    rootedness:
+      "The Canadian Museum of History changes profile with each bend in the approach.",
+    shift:
+      "The Canadian Museum of History changes profile with each bend in the approach.",
+    humanReturn:
+      "Study the museum from the bank before following the walls towards the entrance.",
+    responsibility: "The riverside view depends on path conditions.",
+    evidence:
+      "The linked sources describe Canadian Museum of History, Gatineau and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 90 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check museum tickets and open galleries.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl:
+        "https://www.historymuseum.ca/visit-us/architecture-and-grounds",
+      sources: [
+        {
+          title: "historymuseum.ca · Canadian Museum of History, Gatineau",
+          url: "https://www.historymuseum.ca/visit-us/architecture-and-grounds",
+          note: "Check museum tickets and open galleries. The riverside view depends on path conditions.",
+        },
+        {
+          title: "museedelhistoire.ca · Canadian Museum of History, Gatineau",
+          url: "https://www.museedelhistoire.ca/expositions/la-grande-galerie",
+          note: "The Canadian Museum of History changes profile with each bend in the approach.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Canada",
+    countrySlug: "canada",
+    regionSlug: "outaouais",
+  },
+  {
+    slug: "wadden-sea-look-for-the-old-sea-inside-lauwersmeer",
+    field: "nature",
+    title: "Look for the old sea inside Lauwersmeer",
+    place: "Lauwersmeer National Park",
+    summary:
+      "A former sea inlet has become a lake with new habitats along its margins.",
+    kernel: "Watch where open water gives way to reeds beside the shore.",
+    rootedness:
+      "A former sea inlet has become a lake with new habitats along its margins.",
+    shift:
+      "A former sea inlet has become a lake with new habitats along its margins.",
+    humanReturn: "Watch where open water gives way to reeds beside the shore.",
+    responsibility: "Use marked paths and keep clear of nesting areas.",
+    evidence:
+      "The linked sources describe Lauwersmeer National Park and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Check public trail access and seasonal closures.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl:
+        "https://www.staatsbosbeheer.nl/uit-in-de-natuur/locaties/lauwersmeer/toegankelijkheid",
+      sources: [
+        {
+          title: "staatsbosbeheer.nl · Lauwersmeer National Park",
+          url: "https://www.staatsbosbeheer.nl/uit-in-de-natuur/locaties/lauwersmeer/toegankelijkheid",
+          note: "Check public trail access and seasonal closures. Use marked paths and keep clear of nesting areas.",
+        },
+        {
+          title: "visitwadden.nl · Lauwersmeer National Park",
+          url: "https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/1215863687/nationaal-park-lauwersmeer-1",
+          note: "A former sea inlet has become a lake with new habitats along its margins.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "wadden-sea",
+  },
+  {
+    slug: "wadden-sea-step-inside-the-fishing-houses-of-moddergat",
+    field: "learn",
+    title: "Step inside the fishing houses of Moddergat",
+    place: "Museum ’t Fiskershúske, Moddergat",
+    summary: "The houses at ’t Fiskershúske bring the fishing economy indoors.",
+    kernel: "Look for where work gear and domestic belongings share a room.",
+    rootedness:
+      "The houses at ’t Fiskershúske bring the fishing economy indoors.",
+    shift: "The houses at ’t Fiskershúske bring the fishing economy indoors.",
+    humanReturn:
+      "Look for where work gear and domestic belongings share a room.",
+    responsibility:
+      "Confirm seasonal opening and access to the historic interiors before leaving the coast.",
+    evidence:
+      "The linked sources describe Museum ’t Fiskershúske, Moddergat and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 55 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Museum ’t Fiskershúske, Moddergat.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.museummoddergat.nl/",
+      sources: [
+        {
+          title: "museummoddergat.nl · Museum ’t Fiskershúske, Moddergat",
+          url: "https://www.museummoddergat.nl/",
+          note: "Confirm seasonal opening and access to the historic interiors before leaving the coast.",
+        },
+        {
+          title: "museummoddergat.nl · Museum ’t Fiskershúske, Moddergat",
+          url: "https://www.museummoddergat.nl/expositie/t-fiskershuske/",
+          note: "The houses at ’t Fiskershúske bring the fishing economy indoors.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Netherlands",
+    countrySlug: "netherlands",
+    regionSlug: "wadden-sea",
+  },
+  {
+    slug: "oostduinkerke-trace-the-waterways-from-westfront-nieuwpoort",
+    field: "learn",
+    title: "Trace the waterways from Westfront Nieuwpoort",
+    place: "Westfront, Nieuwpoort",
+    summary:
+      "The geometry of the waterways helps explain how flooding became a wartime defence.",
+    kernel:
+      "Follow the channels towards the sluices from the observation level.",
+    rootedness:
+      "The geometry of the waterways helps explain how flooding became a wartime defence.",
+    shift:
+      "The geometry of the waterways helps explain how flooding became a wartime defence.",
+    humanReturn:
+      "Follow the channels towards the sluices from the observation level.",
+    responsibility: "Visibility varies with weather.",
+    evidence:
+      "The linked sources describe Westfront, Nieuwpoort and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 60 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check visitor centre and viewpoint access separately.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.nieuwpoort.be/westfront-nieuwpoort",
+      sources: [
+        {
+          title: "nieuwpoort.be · Westfront, Nieuwpoort",
+          url: "https://www.nieuwpoort.be/westfront-nieuwpoort",
+          note: "Check visitor centre and viewpoint access separately. Visibility varies with weather.",
+        },
+        {
+          title: "nieuwpoort.be · Westfront, Nieuwpoort",
+          url: "https://www.nieuwpoort.be/sluizencomplex-de-ganzepoot",
+          note: "The geometry of the waterways helps explain how flooding became a wartime defence.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Belgium",
+    countrySlug: "belgium",
+    regionSlug: "oostduinkerke",
+  },
+  {
+    slug: "oostduinkerke-follow-drinking-water-into-the-dunes-at-doornpanne",
+    field: "nature",
+    title: "Follow drinking water into the dunes at Doornpanne",
+    place: "Doornpanne visitor centre",
+    summary: "The coastal dunes form part of a working water supply system.",
+    kernel:
+      "Look for the low ground between the ridges where water can filter through sand.",
+    rootedness: "The coastal dunes form part of a working water supply system.",
+    shift: "The coastal dunes form part of a working water supply system.",
+    humanReturn:
+      "Look for the low ground between the ridges where water can filter through sand.",
+    responsibility: "Keep out of protected areas.",
+    evidence:
+      "The linked sources describe Doornpanne visitor centre and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 50 minutes.",
+    participation: "Independent visit.",
+    access:
+      "Check visitor centre opening and follow the permitted public route.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://www.aquaduin.be/nl/bezoekerscentrum-de-doornpanne",
+      sources: [
+        {
+          title: "aquaduin.be · Doornpanne visitor centre",
+          url: "https://www.aquaduin.be/nl/bezoekerscentrum-de-doornpanne",
+          note: "Check visitor centre opening and follow the permitted public route. Keep out of protected areas.",
+        },
+        {
+          title: "aquaduin.be · Doornpanne visitor centre",
+          url: "https://www.aquaduin.be/nl/bezoekerscentrum-de-doornpanne/over-ons/onze-natuurgebieden/de-doornpanne",
+          note: "The coastal dunes form part of a working water supply system.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Belgium",
+    countrySlug: "belgium",
+    regionSlug: "oostduinkerke",
+  },
+  {
+    slug: "ribe-marshes-find-the-last-roof-in-ribe-from-the-cathedral-tower",
+    field: "move",
+    title: "Find the last roof in Ribe from the cathedral tower",
+    place: "Ribe Cathedral",
+    summary:
+      "The view sets the compact medieval town against the breadth of the marsh.",
+    kernel:
+      "Look for the point where the red roofs give way to flat grassland.",
+    rootedness:
+      "The view sets the compact medieval town against the breadth of the marsh.",
+    shift:
+      "The view sets the compact medieval town against the breadth of the marsh.",
+    humanReturn:
+      "Look for the point where the red roofs give way to flat grassland.",
+    responsibility: "High winds can limit access.",
+    evidence:
+      "The linked sources describe Ribe Cathedral and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check tower opening, stairs and service times.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.ribe-domkirke.dk/ribe-domsogn/aabningstider",
+      sources: [
+        {
+          title: "ribe-domkirke.dk · Ribe Cathedral",
+          url: "https://www.ribe-domkirke.dk/ribe-domsogn/aabningstider",
+          note: "Check tower opening, stairs and service times. High winds can limit access.",
+        },
+        {
+          title: "ribe-domkirke.dk · Ribe Cathedral",
+          url: "https://www.ribe-domkirke.dk/visit/welcome",
+          note: "The view sets the compact medieval town against the breadth of the marsh.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Denmark",
+    countrySlug: "denmark",
+    regionSlug: "ribe-marshes",
+  },
+  {
+    slug: "ribe-marshes-follow-the-thatch-down-a-wall-at-the-wadden-sea-centre",
+    field: "learn",
+    title: "Follow the thatch down a wall at the Wadden Sea Centre",
+    place: "Vadehavscentret, Vester Vedsted",
+    summary:
+      "Reeds bring the texture of the surrounding marsh into the building itself.",
+    kernel:
+      "Stand beneath the eaves and see where the roof material turns the corner.",
+    rootedness:
+      "Reeds bring the texture of the surrounding marsh into the building itself.",
+    shift:
+      "Reeds bring the texture of the surrounding marsh into the building itself.",
+    humanReturn:
+      "Stand beneath the eaves and see where the roof material turns the corner.",
+    responsibility: "Outdoor excursions require separate arrangements.",
+    evidence:
+      "The linked sources describe Vadehavscentret, Vester Vedsted and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 75 minutes.",
+    participation: "Visit during public opening hours.",
+    access: "Check exhibition hours.",
+    guideReview: {
+      scope: "public_admission",
+      accessUrl: "https://www.vadehavscentret.dk/en/info/opening-hours/",
+      sources: [
+        {
+          title: "vadehavscentret.dk · Vadehavscentret, Vester Vedsted",
+          url: "https://www.vadehavscentret.dk/en/info/opening-hours/",
+          note: "Check exhibition hours. Outdoor excursions require separate arrangements.",
+        },
+        {
+          title: "dac.dk · Vadehavscentret, Vester Vedsted",
+          url: "https://dac.dk/en/magazine/places/wadden-sea-centre-in-ribe-389",
+          note: "Reeds bring the texture of the surrounding marsh into the building itself.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Denmark",
+    countrySlug: "denmark",
+    regionSlug: "ribe-marshes",
+  },
+  {
+    slug: "gegharkunik-turn-towards-lake-sevan-on-the-sevanavank-steps",
+    field: "move",
+    title: "Turn towards Lake Sevan on the Sevanavank steps",
+    place: "Sevanavank, Sevan",
+    summary: "The peninsula’s narrow connection is easiest to see from above.",
+    kernel:
+      "Pause on the climb and watch the shoreline separate the churches from the mainland.",
+    rootedness:
+      "The peninsula’s narrow connection is easiest to see from above.",
+    shift: "The peninsula’s narrow connection is easiest to see from above.",
+    humanReturn:
+      "Pause on the climb and watch the shoreline separate the churches from the mainland.",
+    responsibility: "Respect services and local photography rules.",
+    evidence:
+      "The linked sources describe Sevanavank, Sevan and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "Expect steps and winter ice.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://sevan-park.am/en/2019/05/17/sevanavank/",
+      sources: [
+        {
+          title: "sevan-park.am · Sevanavank, Sevan",
+          url: "https://sevan-park.am/en/2019/05/17/sevanavank/",
+          note: "Expect steps and winter ice. Respect services and local photography rules.",
+        },
+        {
+          title: "armenia.travel · Sevanavank, Sevan",
+          url: "https://armenia.travel/articles/what-to-do-in-lake-sevan/",
+          note: "The peninsula’s narrow connection is easiest to see from above.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Armenia",
+    countrySlug: "armenia",
+    regionSlug: "gegharkunik",
+  },
+  {
+    slug: "gegharkunik-compare-two-carved-crosses-at-noratus",
+    field: "witness",
+    title: "Compare two carved crosses at Noratus",
+    place: "Noratus, Gegharkunik",
+    summary:
+      "Small variations in the khachkars reveal individual decisions within a shared tradition.",
+    kernel:
+      "Find the same leaf or knot on two stones and follow the cuts in different directions.",
+    rootedness:
+      "Small variations in the khachkars reveal individual decisions within a shared tradition.",
+    shift:
+      "Small variations in the khachkars reveal individual decisions within a shared tradition.",
+    humanReturn:
+      "Find the same leaf or knot on two stones and follow the cuts in different directions.",
+    responsibility: "Give mourners space and leave the stones untouched.",
+    evidence:
+      "The linked sources describe Noratus, Gegharkunik and its setting. EA has not visited or confirmed availability for a particular date.",
+    duration: "EA suggests 45 minutes.",
+    participation: "Independent visit.",
+    access: "This is a cemetery.",
+    guideReview: {
+      scope: "public_observation",
+      accessUrl: "https://sevan-park.am/en/2019/05/17/noratus-cemetery/",
+      sources: [
+        {
+          title: "sevan-park.am · Noratus, Gegharkunik",
+          url: "https://sevan-park.am/en/2019/05/17/noratus-cemetery/",
+          note: "This is a cemetery. Give mourners space and leave the stones untouched.",
+        },
+        {
+          title: "visitarmenia.travel · Noratus, Gegharkunik",
+          url: "https://visitarmenia.travel/en/sights/37",
+          note: "Small variations in the khachkars reveal individual decisions within a shared tradition.",
+        },
+      ],
+      reviewBy: "2027-02-20",
+      basis: "public_sources",
+      requiresSpecialPermission: false,
+      checkedOn: "2026-12-27",
+    },
+    country: "Armenia",
+    countrySlug: "armenia",
+    regionSlug: "gegharkunik",
+  },
 ];
 export const guideBatch85: PublicExperience[] = records.map((guide) => ({
   ...guide,

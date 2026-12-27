@@ -42,8 +42,8 @@ test("Arcachon stays a bay-wide chapter regardless of guide order or a more spec
   }
 });
 
-test("guide set contains 1458 distinct, sourced public experiences, not Selected or demo records", () => {
-  assert.equal(publicGuides.length, 1458);
+test("guide set contains 1668 distinct, sourced public experiences, not Selected or demo records", () => {
+  assert.equal(publicGuides.length, 1668);
   assert.equal(
     new Set(publicGuides.map((p) => p.id)).size,
     publicGuides.length,
