@@ -18,8 +18,10 @@ export function DiscoveryPair({
       <div className="duet-heading">
         <p className="eyebrow">
           {exclude ? "Stay in" : "Two sides of"} {pair.city}
+          {pair.secondDay === 2 && " · Two days"}
         </p>
         <h2>{pair.line}</h2>
+        <p className="duet-tip">{pair.tip}</p>
       </div>
       <div className="duet-photos">
         {pair.stops
@@ -33,11 +35,7 @@ export function DiscoveryPair({
                     <Photo
                       src={s.image!}
                       alt={s.imageAlt}
-                      sizes={
-                        exclude
-                          ? "(max-width:760px) 100vw, 50vw"
-                          : "(max-width:760px) 48vw, 33vw"
-                      }
+                      sizes="(max-width:740px) 95vw, (max-width:980px) 46vw, 32vw"
                     />
                   </div>
                   <h3>{s.title}</h3>

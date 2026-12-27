@@ -164,7 +164,7 @@ try {
     await check(page, "surprise-empty", width);
 
     // Use an explicit saved anchor so the return filter has a deterministic local scope.
-    await visit(page, "/experiences/cut-a-line-that-catches-the-light");
+    await visit(page, "/experiences/tokyo-origami-kaikan-mini");
     const save = page
       .locator(".detail-start-actions .experience-actions button")
       .first();

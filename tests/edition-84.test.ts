@@ -65,27 +65,84 @@ test("All 200 screened guides retain their sources, interests and image credits"
     assert.equal(m.rightsBasis, "documented_license");
   }
 });
-import { discoveryPairs, companion } from "../src/lib/discovery-pairs";
+import {
+  discoveryPairs,
+  dailyPair,
+  companion,
+} from "../src/lib/discovery-pairs";
 import { sharedTripFragment } from "../src/lib/trip";
 test("Editorial pairs need both guides, work in either direction and share no notes", () => {
   const pairs = discoveryPairs(publicGuides);
-  assert.equal(pairs.length, 22);
-  for (const { stops } of pairs) {
+  assert.equal(pairs.length, 106);
+  assert.equal(
+    new Set(pairs.flatMap((p) => p.stops.map((x) => x.slug))).size,
+    pairs.length * 2,
+  );
+
+  for (const { stops, tip, secondDay } of pairs) {
+    assert.ok(tip.trim().length > 30);
+    assert.ok(secondDay === 1 || secondDay === 2);
     const [a, b] = stops;
     assert.notEqual(a.id, b.id);
+    assert.notEqual(a.image, b.image);
+    assert.equal(companion(a, [a, { ...b, image: a.image }]), undefined);
     assert.equal(a.regionSlug, b.regionSlug);
     assert.equal(companion(a, stops)?.item.id, b.id);
     assert.equal(companion(b, stops)?.item.id, a.id);
     assert.equal(companion(a, [a]), undefined);
     assert.equal(
       sharedTripFragment(
-        stops.map(({ id }) => ({ id, day: 1, note: "private" })),
+        stops.map(({ id }, index) => ({
+          id,
+          day: index ? secondDay : 1,
+          note: "private",
+        })),
       ),
-      "1:" + a.id + ",1:" + b.id,
+      "1:" + a.id + "," + secondDay + ":" + b.id,
     );
   }
 });
 test("Two evening performances in Yogyakarta are offered on different days", () => {
   const p = discoveryPairs(publicGuides).find((x) => x.city === "Yogyakarta");
   assert.equal(p?.secondDay, 2);
+});
+
+test("No automatic pairing by proximity, inactive guides never fill an editorial slot", () => {
+  const pairs = discoveryPairs(publicGuides);
+  const [a, b] = pairs[0].stops;
+  assert.equal(
+    companion(a, [a, { ...b, slug: "other-local-guide" }]),
+    undefined,
+  );
+  assert.equal(
+    companion(a, [a, { ...b, regionSlug: "other-area" }]),
+    undefined,
+  );
+  assert.equal(companion(a, [a, { ...b, status: "paused" }]), undefined);
+  assert.equal(companion(a, [a, { ...b, image: "" }]), undefined);
+  assert.equal(
+    dailyPair(publicGuides, "2026-12-27", () => false),
+    undefined,
+  );
+  const p = dailyPair(publicGuides, "2026-12-27")!;
+  const next = dailyPair(publicGuides, "2026-12-28")!;
+  assert.notEqual(p.line, next.line);
+  assert.equal(
+    dailyPair(publicGuides, "2026-12-27", (g) => g.id !== p.stops[0].id)?.line,
+    next.line,
+  );
+});
+
+test("Pair order and practical notes reflect the visits", () => {
+  const pairs = discoveryPairs(publicGuides);
+  const miami = pairs.find((p) => p.city === "Miami")!;
+  assert.match(miami.stops[0].title, /cafecito/);
+  assert.match(miami.stops[1].title, /salsa/);
+  const hanoi = pairs.find((p) => p.line.includes("Bát Tràng"))!;
+  assert.match(hanoi.line, /Old Quarter/);
+  assert.match(hanoi.tip, /Hàng Gai/);
+  assert.ok(!pairs.some((p) => p.city === "Nantes"));
+  for (const [i, pair] of pairs.entries()) {
+    assert.notEqual(pair.city, pairs[(i + 1) % pairs.length].city);
+  }
 });

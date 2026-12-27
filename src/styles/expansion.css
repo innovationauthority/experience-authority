@@ -176,7 +176,8 @@
 .compass-browser .results-line:focus {
   outline: none;
 }
-.place-card-grid {
+.place-card-grid,
+.place-city-starts:not(.country-city-starts) .place-city-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 48px 28px;
@@ -387,7 +388,8 @@
   .finder-filters {
     grid-template-columns: 1fr 1fr;
   }
-  .place-card-grid {
+  .place-card-grid,
+  .place-city-starts:not(.country-city-starts) .place-city-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .place-essay {
@@ -436,7 +438,8 @@
   .compass-starters nav {
     grid-template-columns: 1fr;
   }
-  .place-card-grid {
+  .place-card-grid,
+  .place-city-starts:not(.country-city-starts) .place-city-grid {
     grid-template-columns: 1fr;
     gap: 36px;
   }

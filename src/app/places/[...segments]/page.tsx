@@ -1,5 +1,5 @@
 import { DiscoveryPair } from "@/components/discovery-pair";
-import { discoveryPairs } from "@/lib/discovery-pairs";
+import { dailyPair } from "@/lib/discovery-pairs";
 import { DestinationTimeLinks } from "@/components/destination-time-links";
 import { cityChoices } from "@/lib/city-choices";
 import { resolveCityEdits } from "@/lib/city-edits";
@@ -128,7 +128,9 @@ export default async function Place({ params }: Props) {
   const openingChapter = region ? chapters[0] : undefined;
   const timedEdit = openingChapter && cityChoices(openingChapter);
   const featuredDay = openingChapter?.publishedOn ? openingChapter : undefined;
-  const duo = region ? discoveryPairs(items)[0] : undefined;
+  const duo = region
+    ? dailyPair(items, new Date().toISOString().slice(0, 10))
+    : undefined;
   const localEdits = region
     ? resolveCityEdits(orderedExperiences).filter(
         (edit) =>
@@ -326,7 +328,7 @@ export default async function Place({ params }: Props) {
                           src={media.src}
                           position={cityPhotography[chapter.slug]?.position}
                           alt={media.alt}
-                          sizes="(max-width: 700px) 45vw, 33vw"
+                          sizes="(max-width: 600px) 100vw, (max-width: 850px) 48vw, 33vw"
                         />
                       </Link>
                     </div>

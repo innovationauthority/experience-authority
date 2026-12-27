@@ -1,5 +1,5 @@
 import { DiscoveryPair } from "@/components/discovery-pair";
-import { discoveryPairs } from "@/lib/discovery-pairs";
+import { dailyPair } from "@/lib/discovery-pairs";
 import { connection } from "next/server";
 import { fitsHour } from "@/lib/visit-time";
 import Link from "next/link";
@@ -92,11 +92,7 @@ export default async function Home() {
   const cover = homeCovers.find((row) => row.slug === lead?.slug);
   if (lead) reserve(lead);
   companions.forEach(reserve);
-  const doubles = discoveryPairs(experiences.filter(free));
-  const duo =
-    doubles[
-      Math.floor(Date.parse(today) / 86400000) % Math.max(1, doubles.length)
-    ];
+  const duo = dailyPair(experiences, today, free);
   duo?.stops.forEach(reserve);
 
   const portraits = portraitDestinations(experiences.filter(isDiscoverable));
@@ -106,7 +102,13 @@ export default async function Home() {
   const cityCards: CityCard[] = [];
   const bySlug = new Map(experiences.map((item) => [item.slug, item]));
   const frontPlaces = new Set(
-    [lead, ...companions, day?.photoItem, discovery?.item].flatMap((item) =>
+    [
+      lead,
+      ...companions,
+      day?.photoItem,
+      discovery?.item,
+      ...(duo?.stops ?? []),
+    ].flatMap((item) =>
       item ? [item.countrySlug + "/" + item.regionSlug] : [],
     ),
   );
@@ -121,11 +123,11 @@ export default async function Home() {
       frontPlaces.add(card.chapter.country + "/" + region);
   }
   for (const city of order) {
-    if (cityCards.length === 4) break;
+    if (cityCards.length === 3) break;
     if (placeIsFree(city.chapter)) addCity(city);
   }
   for (const chapter of chapters) {
-    if (cityCards.length === 4) break;
+    if (cityCards.length === 3) break;
     if (!placeIsFree(chapter)) continue;
     const item = chapter.stops.map((stop) => stop.item).find(free);
     const media = item && guideMediaFor(item.id);
@@ -235,7 +237,7 @@ export default async function Home() {
               <Photo
                 src={dayPhoto.src}
                 alt={dayPhoto.alt}
-                sizes="(max-width:740px) 100vw, 54vw"
+                sizes="(max-width:740px) 40vw, 31vw"
               />
             </Link>
             <ImageCredit preview media={dayPhoto} />
@@ -295,7 +297,7 @@ export default async function Home() {
                         src={media.src}
                         position={media.position}
                         alt={media.alt}
-                        sizes="(max-width:980px) 45vw, 23vw"
+                        sizes="(max-width:740px) 40vw, 31vw"
                       />
                     </Link>
                     <ImageCredit preview media={media} />
@@ -328,7 +330,7 @@ export default async function Home() {
               <Photo
                 src={discoveryMedia.src}
                 alt={discoveryMedia.alt}
-                sizes="(max-width:740px) 94vw, 24vw"
+                sizes="(max-width:740px) 40vw, 31vw"
               />
             </Link>
             <ImageCredit preview media={discoveryMedia} />

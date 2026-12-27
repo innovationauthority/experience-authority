@@ -169,7 +169,17 @@ export default async function Experience({ params, searchParams }: Props) {
   const interest = browseInterests.find((entry) =>
     matchesInterest(item, entry),
   );
-  const connections = connectedExperiences(item, getExperiences());
+  const duo = companion(item, getExperiences());
+  const connections = duo
+    ? [
+        ...connectedExperiences(item, [duo.item]),
+        ...connectedExperiences(
+          item,
+          getExperiences().filter((other) => other.id !== duo.item.id),
+          2,
+        ),
+      ]
+    : connectedExperiences(item, getExperiences());
   const chapter = resolveCityChapters(getExperiences()).find((chapter) =>
     chapter.stops.some((stop) => stop.slug === item.slug),
   );
@@ -178,14 +188,6 @@ export default async function Experience({ params, searchParams }: Props) {
     item.regionSlug && connections.every((c) => c.scope === "same_area")
       ? connections[0]
       : undefined;
-  const duo = companion(item, getExperiences());
-  const localPair =
-    duo ??
-    connections.find(
-      (connection) =>
-        connection.scope === "same_area" ||
-        connection.scope === "connected_area",
-    );
   return (
     <div className="experience-page">
       {structuredData && <StructuredData data={structuredData} />}
@@ -513,31 +515,27 @@ export default async function Experience({ params, searchParams }: Props) {
               </div>
             ))}
           </div>
-          {localPair && (
+          {duo && (
             <div className="local-pair-save">
               <div>
-                <p className="eyebrow">Start with a pair</p>
-                <h3>{duo?.line ?? "What to do nearby"}</h3>
+                <p className="eyebrow">
+                  Two sides of {duo.pair.city}
+                  {duo.pair.secondDay === 2 && " · Two days"}
+                </p>
+                <h3>{duo.line}</h3>
+                <p>{duo.pair.tip}</p>
                 <p>
-                  Keep this guide together with{" "}
                   <Link
                     className="text-link"
-                    href={`/experiences/${localPair.item.slug}`}
+                    href={`/experiences/${duo.item.slug}`}
                   >
-                    {localPair.item.title}
+                    {duo.item.title} ↗
                   </Link>
-                  . Arrange your days in Passport, with separate bookings and
-                  travel to check.
                 </p>
               </div>
               <SaveJourney
-                secondDay={duo?.pair.secondDay}
-                ids={
-                  duo?.pair.stops.map((s) => s.id) ?? [
-                    item.id,
-                    localPair.item.id,
-                  ]
-                }
+                secondDay={duo.pair.secondDay}
+                ids={duo.pair.stops.map((s) => s.id)}
               />
             </div>
           )}
