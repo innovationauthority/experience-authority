@@ -338,24 +338,35 @@ const records: Omit<
       "Check the last return and any changes to service before boarding.",
     evidence:
       "Public information from scottishcanals.co.uk and visitfalkirk.com. Check availability directly for your date.",
-    duration: "EA suggests about 60 minutes, excluding queues.",
+    duration:
+      "The boat trip takes about an hour. Add check-in time and allow separately for any walk.",
     participation: "Passenger journey.",
     access:
-      "Reserve a Falkirk Wheel boat trip. Check which route runs that day. No EA booking is required or offered.",
+      "The visitor centre closes from 25 to 28 December 2026 and again from 1 January until March 2027. Check the live sailing calendar before travelling. In daylight, follow the signs towards Rough Castle Roman fort and look for the defensive ditch in the grass. The fort is free year-round. Check path conditions separately.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
-        "https://scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel/?token=nNKErB9XK2OO_chqskBHwaUXvbW2b5rf&x-craft-live-preview=6085ab2e29505e67f5aa2c1bdd3e1b0e60eb0ab3d3e3db6757b8e9a69fe90f40tomjebrmao",
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
       sources: [
         {
           title: "Falkirk Wheel · Falkirk",
-          url: "https://scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel/?token=nNKErB9XK2OO_chqskBHwaUXvbW2b5rf&x-craft-live-preview=6085ab2e29505e67f5aa2c1bdd3e1b0e60eb0ab3d3e3db6757b8e9a69fe90f40tomjebrmao",
+          url: "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
           note: "Reserve a Falkirk Wheel boat trip. Check which route runs that day.",
         },
         {
           title: "visitfalkirk.com · Falkirk Wheel",
           url: "https://visitfalkirk.com/businessdirectory/the-falkirk-wheel/",
           note: "Falkirk Wheel · The Falkirk Wheel - Visit Falkirk (visitfalkirk.com)",
+        },
+        {
+          title: "Historic Scotland · Rough Castle",
+          url: "https://www.historicenvironment.scot/visit/all/antonine-wall-rough-castle/plan-your-visit/",
+          note: "Year-round access and site information.",
+        },
+        {
+          title: "Countryfile · The Wheel and the Antonine Wall",
+          url: "https://www.countryfile.com/go-outdoors/walks/falkirk-wheel-scotland",
+          note: "Signed paths to the fort and the woodland route.",
         },
       ],
       reviewBy: "2027-02-24",
@@ -382,24 +393,34 @@ const records: Omit<
     responsibility:
       "Ask before handling tools or photographing anyone at work.",
     evidence:
-      "Public information from visitwaterford.com and discoverireland.ie. Check availability directly for your date.",
+      "The factory publishes its own timetable. The Medieval Museum is a separate visit with its own admission.",
     duration: "EA suggests about 60 minutes, excluding queues.",
     participation: "Observe the work from the visitor area.",
     access:
-      "Reserve a public factory tour and check the working schedule. Observe from the visitor route. No EA booking is required or offered.",
+      "Factory tours resume on 4 January 2027. Choose a timed tour and confirm which processes are running. Afterwards, walk from The Mall into the Viking Triangle to the Medieval Museum. Compare the flash of cut crystal with the gold thread in the vestments. Check museum hours and admission separately.",
     guideReview: {
       scope: "public_admission",
-      accessUrl: "https://visitwaterford.com/activities/house-of-waterford",
+      accessUrl: "https://www.houseofwaterford.com/content/opening-hours",
       sources: [
         {
-          title: "Waterford Crystal · Waterford",
-          url: "https://visitwaterford.com/activities/house-of-waterford",
-          note: "Reserve a public factory tour and check the working schedule. Observe from the visitor route.",
+          title: "House of Waterford · Opening hours",
+          url: "https://www.houseofwaterford.com/content/opening-hours",
+          note: "Factory tours and retail hours differ. Tours resume on 4 January 2027.",
         },
         {
           title: "discoverireland.ie · Waterford Crystal",
           url: "https://www.discoverireland.ie/waterford/house-of-waterford",
           note: "Waterford Crystal · Visit House of Waterford with Discover Ireland (discoverireland.ie)",
+        },
+        {
+          title: "House of Waterford · Timed tour",
+          url: "https://www.houseofwaterford.com/content/timed-tour-ticket",
+          note: "The guided visit takes around 50 minutes.",
+        },
+        {
+          title: "Waterford Treasures · Medieval Museum",
+          url: "https://waterfordtreasures.com/museum/medieval-museum/",
+          note: "Opening times and the cloth-of-gold vestments.",
         },
       ],
       reviewBy: "2027-02-24",

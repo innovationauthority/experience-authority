@@ -134,7 +134,6 @@ export const discoveryBatch77: Record<string, DiscoveryProfile> = {
   },
   "bangkok-jay-fai-crab-omelette-wok": {
     modes: ["at-table"],
-    time: "short",
     keywords: ["Jay Fai crab omelette", "Bangkok", "Thailand"],
   },
   "find-buenos-airess-bodegon-in-a-palermo-milanesa": {

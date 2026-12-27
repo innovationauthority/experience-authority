@@ -61,7 +61,8 @@ export function FrontShortcuts({
               }).format(new Date(date + "T12:00:00Z"))}
             </time>
           )}{" "}
-          · {today} {title && <span className="daily-brief">/ {title}</span>}{" "}
+          <span className="daily-where">· {today}</span>{" "}
+          {title && <span className="daily-brief">{title}</span>}{" "}
           <ArrowRight size={16} aria-hidden="true" />
         </Link>
       )}

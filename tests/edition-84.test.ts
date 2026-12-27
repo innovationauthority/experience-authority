@@ -23,6 +23,7 @@ test("All 200 screened guides retain their sources, interests and image credits"
     fileHash: string;
     primary: string;
     secondary: string;
+    additionalSources?: string[];
     originalSize: number[];
     overlap: string[];
   }>;
@@ -63,7 +64,7 @@ test("All 200 screened guides retain their sources, interests and image credits"
     );
     assert.deepEqual(
       g.guideReview?.sources.map((s) => s.url),
-      [x.primary, x.secondary],
+      [x.primary, x.secondary, ...(x.additionalSources ?? [])],
     );
     assert.notEqual(x.primary.split("?")[0], x.secondary.split("?")[0]);
     assert.ok(x.originalSize[0] >= 1200 && x.originalSize[1] > 0);

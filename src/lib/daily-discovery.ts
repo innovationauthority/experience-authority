@@ -1147,10 +1147,54 @@ const decemberRevision: Discovery = {
     "Which building in your city has had an equally unexpected second life?",
 };
 
-export const publishedDiscoveries = dailyDiscoveries.map((entry) =>
-  entry.date === decemberRevision.date
-    ? decemberRevision
-    : (modernDiscoveries.find((edit) => edit.date === entry.date) ?? entry),
+const winterFeatures: readonly Discovery[] = [
+  {
+    date: "2026-12-29",
+    slug: "kanazawa-look-for-the-ropes-holding-kanazawas-pines-above-the-snow",
+    title: "The trees have winter rigging.",
+    angle:
+      "Start above the pond at Kenroku-en in Kanazawa. The straight lines descending from a pole are ropes that help carry the weight of snow on the branches. Follow one to its end. The shape of the pine explains why the lines are different lengths.",
+    notice:
+      "Look from the public paths. The ropes are seasonal and a snowy morning is never guaranteed.",
+    question: "Which branches would carry the most weight?",
+  },
+  {
+    date: "2027-01-04",
+    slug: "salvador-compare-two-black-eyed-pea-preparations",
+    title: "One bean, two textures.",
+    angle:
+      "In Salvador’s Rio Vermelho, look for a stall serving both acarajé and abará. Black-eyed peas are the starting point for each. One goes into hot dendê oil and the other steams in a leaf. Break them open and compare the edges first.",
+    notice:
+      "Ask what goes into the batter and the filling, especially if you avoid shrimp. Ask before photographing the stall.",
+    question: "What does the leaf do that the oil cannot?",
+  },
+  {
+    date: "2027-01-10",
+    slug: "antwerp-watch-loose-letters-become-a-printed-page",
+    title: "A page in pieces.",
+    angle:
+      "A printer’s case at Plantin-Moretus in Antwerp holds the parts of a page before there is a sentence to read. Look at how much space each letter gets. Now picture reaching for the same letter hundreds of times in a day.",
+    notice:
+      "Check demonstration times separately. Watch from the visitor area and leave the type to the printer.",
+    question: "Which letter would you keep closest to hand?",
+  },
+  {
+    date: "2027-01-16",
+    slug: "oslo-compare-two-polar-ships-on-the-same-oslo-waterfront",
+    title: "A passage measured in planks.",
+    angle:
+      "At Oslo’s Fram Museum, give the smaller polar vessel Gjøa a few minutes of your own. Stand far enough back to take in the hull, then walk its length. Imagine fitting the work of navigating the Northwest Passage into that space.",
+    notice:
+      "Check access to the Gjøa building before travelling. Stay on the marked visitor route.",
+    question: "What would you have left ashore?",
+  },
+];
+export const publishedDiscoveries = dailyDiscoveries.map(
+  (entry) =>
+    winterFeatures.find((edit) => edit.date === entry.date) ??
+    (entry.date === decemberRevision.date
+      ? decemberRevision
+      : (modernDiscoveries.find((edit) => edit.date === entry.date) ?? entry)),
 );
 
 export function availableDiscoveries(

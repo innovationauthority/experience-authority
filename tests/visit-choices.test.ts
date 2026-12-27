@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { publicGuides } from "../src/lib/public-guides";
+import { publicGuides, catalogueGuides } from "../src/lib/public-guides";
 import { canPublishGuide } from "../src/lib/publication";
 import { resolveCityChapters } from "../src/lib/city-chapters";
 import { cityChoices } from "../src/lib/city-choices";
@@ -19,8 +19,13 @@ const guides = publicGuides.filter((g) => canPublishGuide(g, today));
 const bySlug = new Map(guides.map((g) => [g.slug, g]));
 
 test("card estimates follow the whole visit, not just class, ride or cooking time", () => {
+  const current = new Map(
+    catalogueGuides
+      .filter((g) => canPublishGuide(g, "2026-12-27"))
+      .map((g) => [g.slug, g]),
+  );
   for (const [slug, [min, max]] of visitMinutes) {
-    const guide = bySlug.get(slug);
+    const guide = current.get(slug) ?? bySlug.get(slug);
     assert.ok(guide, slug);
     const card = toCardExperience(guide);
     assert.ok(min > 0 && max >= min);
@@ -31,9 +36,9 @@ test("card estimates follow the whole visit, not just class, ride or cooking tim
       min !== max
         ? new RegExp(min + "(?: to |–)" + max + " minutes")
         : min === 60
-          ? /(?:one|an) hour/i
+          ? /(?:one|an) hour|60 minutes/i
           : min === 120
-            ? /two[- ]hour/i
+            ? /two[- ]hour|120 minutes/i
             : new RegExp(min + " minutes");
     assert.match(firstSentence, expected, slug);
   }

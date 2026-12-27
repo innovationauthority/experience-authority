@@ -1,4 +1,5 @@
 "use client";
+import { sensitiveRequest } from "@/lib/normalize-search";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -15,6 +16,7 @@ import { trackEaEvent } from "@/lib/analytics";
 export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
   const [entries, setEntries] = useState<SearchEntry[]>();
   const [failed, setFailed] = useState(false);
+  const [intent, setIntent] = useState(false);
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(-1);
@@ -25,6 +27,7 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
   useEffect(() => {
     const field = input.current;
     if (field && field === document.activeElement) {
+      setIntent(true);
       setQuery(field.value);
       setOpen(true);
     }
@@ -40,7 +43,7 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
     [index, query, startingPoints],
   );
   useEffect(() => {
-    if (!open || entries) return;
+    if (!intent || entries) return;
     const controller = new AbortController();
     setFailed(false);
     fetch("/api/home-search", { signal: controller.signal })
@@ -54,10 +57,13 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
         setStartingPoints(selectHomeStartingPoints(items));
       })
       .catch(() => {
-        if (!controller.signal.aborted) setFailed(true);
+        if (!controller.signal.aborted) {
+          setFailed(true);
+          setIntent(false);
+        }
       });
     return () => controller.abort();
-  }, [open, entries]);
+  }, [intent, entries]);
   useEffect(() => {
     if (!open) return;
     function outside(event: PointerEvent) {
@@ -73,6 +79,7 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
         ?.scrollIntoView({ block: "nearest" });
   }, [open, active]);
   function show() {
+    setIntent(true);
     if (open) return;
     closeMenu();
     if (entries && !query.trim())
@@ -126,6 +133,7 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
               open && active >= 0 ? "home-search-result-" + active : undefined
             }
             aria-autocomplete="list"
+            onPointerEnter={() => setIntent(true)}
             onClick={show}
             onFocus={show}
             onChange={(e) => {
@@ -232,7 +240,9 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
                     ? "Suggestions are unavailable. Press Enter to search all guides."
                     : !entries
                       ? "Loading suggestions…"
-                      : "Try a different place or activity, or search all guides."}
+                      : sensitiveRequest.test(query)
+                        ? "We couldn’t verify every requirement. Check directly with the venue."
+                        : "Try a different place or activity, or search all guides."}
                 </div>
               )}
             </div>

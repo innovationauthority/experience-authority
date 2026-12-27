@@ -347,3 +347,103 @@
   display: inline-block;
   padding-block: 14px;
 }
+
+.daily-brief::before {
+  content: "/ ";
+}
+@media (max-width: 740px) {
+  .front-page .front-shortcuts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+  .front-page .front-shortcuts a[href="/today"] {
+    display: flex;
+    align-items: baseline;
+    line-height: 1.35;
+  }
+  .front-page .front-shortcuts a[href="/today"] :is(time, svg),
+  .front-shortcuts a:has(.daily-brief) .daily-where {
+    display: none;
+  }
+  .front-shortcuts .daily-brief {
+    display: inline;
+    font-weight: 400;
+    text-wrap: pretty;
+  }
+  .trip-entry .trip-day {
+    max-width: none;
+    white-space: nowrap;
+    justify-content: flex-start;
+  }
+  .trip-entry .trip-day input {
+    width: 5rem;
+    min-height: 44px;
+  }
+}
+.trip-overview {
+  border-block: 1px solid var(--ea-line);
+  padding: 12px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: start;
+  gap: 8px 20px;
+}
+.trip-overview ol {
+  padding-left: 1.5em;
+  margin: 0;
+  max-width: 58ch;
+  line-height: 1.3;
+}
+.trip-overview a {
+  display: inline-block;
+  padding: 8px 0;
+  text-underline-offset: 4px;
+}
+.trip-overview a:hover {
+  text-decoration: underline;
+}
+.trip-entry[id],
+#share-plan {
+  scroll-margin-top: 100px;
+}
+.credit-search input {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  min-height: 48px;
+  font: inherit;
+  border: 1px solid currentColor;
+  background: white;
+  color: var(--ea-night);
+  padding: 8px 12px;
+}
+.credit-search [role="status"] {
+  font-size: 15px;
+}
+#guide-credits li[hidden] {
+  display: none;
+}
+
+.trip-overview li a {
+  display: block;
+}
+.trip-overview li::marker {
+  font-weight: 700;
+}
+.trip-overview {
+  scroll-margin-top: 94px;
+}
+@media (min-width: 761px) {
+  .trip-entries .trip-entry {
+    grid-template-columns: 102px minmax(0, 1fr);
+  }
+  .trip-entry .trip-day {
+    white-space: nowrap;
+    font-size: 14px;
+  }
+  .trip-day input {
+    max-width: 80px;
+  }
+}

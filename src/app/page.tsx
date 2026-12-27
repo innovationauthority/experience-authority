@@ -23,7 +23,7 @@ import {
   orderExperienceDirectory,
   selectHomeHero,
 } from "@/lib/home-curation";
-import { homeCovers } from "@/lib/home-covers";
+import { allHomeCovers as homeCovers } from "@/lib/home-covers";
 import { guideMediaFor } from "@/lib/media";
 import { publishedEditorialPathways as editorialPathways } from "@/lib/editorial-pathways";
 import { getExperiences } from "@/lib/data";

@@ -2,9 +2,12 @@ import {
   normalizeSearch,
   activityVocabulary,
   searchTerms,
-  variants,
+  tokens,
+  termMatches,
+  searchDuration,
 } from "./normalize-search";
 
+import { fitsHour, fitsTwoHours } from "./visit-time";
 export type SearchEntry = {
   slug: string;
   title: string;
@@ -52,12 +55,18 @@ export function searchIndex(entries: SearchEntry[]) {
     return {
       item,
       identity,
-      text:
+      words: tokens(
         identity +
-        " " +
-        normalizeSearch(
-          [item.area, item.keywords, activityVocabulary[item.slug]].join(" "),
-        ),
+          " " +
+          normalizeSearch(
+            [
+              item.slug,
+              item.area,
+              item.keywords,
+              activityVocabulary[item.slug],
+            ].join(" "),
+          ),
+      ),
     };
   });
   return { areas, guides };
@@ -73,14 +82,9 @@ export function searchSuggestions(
     value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const word = (v: string) =>
     new RegExp(`(^|[^a-z0-9])${escape(v)}([^a-z0-9]|$)`, "i");
-  const terms = searchTerms(needle);
-  if (!terms.length) return [];
-  const allWords = terms.map((term) => {
-    const exact = word(term);
-    const variant = Object.hasOwn(variants, term) && word(variants[term]);
-    return (text: string) =>
-      exact.test(text) || (variant && variant.test(text));
-  });
+  const { time, text } = searchDuration(needle);
+  const terms = searchTerms(text);
+  if (!terms.length && !time) return [];
   const phrase = word(needle);
   const localScore = (place: string, area?: string) => {
     const name = normalizeSearch(place.split(",")[0]).trim();
@@ -90,9 +94,22 @@ export function searchSuggestions(
     return 0;
   };
   const matches = index.guides
-    .flatMap(({ item, identity, text }) => {
-      const full = allWords.every((matches) => matches(text));
-      if (!full && !text.includes(needle)) return [];
+    .flatMap(({ item, identity, words }) => {
+      if (
+        time &&
+        !(time === "hour" ? fitsHour(item.slug) : fitsTwoHours(item.slug))
+      )
+        return [];
+      const full = terms.every((term) => termMatches(words, term));
+      if (
+        !full &&
+        !(
+          terms.length === 1 &&
+          needle.length >= 3 &&
+          identity.split(" ").some((w) => w.startsWith(needle))
+        )
+      )
+        return [];
       return [
         {
           item,
@@ -135,10 +152,10 @@ export function searchSuggestions(
   const exactPlaces = places.filter(({ score }) => score >= 40);
   return [
     ...exactPlaces,
-    ...(exactPlaces.length ? [] : places),
+
     ...matches
       .filter((m) => m.score >= 20 || matches[0].score < 20)
       .map((m) => m.item),
-    ...places.filter(({ score }) => exactPlaces.length && score < 40),
+    ...places.filter(({ score }) => score < 40),
   ].slice(0, 5);
 }

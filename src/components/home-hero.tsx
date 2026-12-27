@@ -3,7 +3,7 @@ import { ViewTransition } from "react";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { photoFocus } from "@/lib/photo-focus";
-import { homeCovers } from "@/lib/home-covers";
+import { allHomeCovers as homeCovers } from "@/lib/home-covers";
 import { guideMediaFor } from "@/lib/media";
 import { imageSource } from "@/lib/image-revisions";
 import { homeCoverPhotoSizes } from "@/lib/image-sizing";
@@ -85,7 +85,7 @@ export function HomeHero({
           </Link>
           {pairCity ? (
             <Link className="lead-plan" href={href + "#local-pair"}>
-              Two sides of {pairCity}&nbsp;↗
+              See both stops&nbsp;↗
             </Link>
           ) : planHref ? (
             <Link className="lead-plan" href={planHref}>

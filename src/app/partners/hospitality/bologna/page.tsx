@@ -23,8 +23,9 @@ export default function GuestGuide() {
               <p className="eyebrow">Sample guest guide / Italy</p>
               <h1>Bologna, at your pace.</h1>
               <p>
-                Ask a cheesemonger what another year does to Parmigiano. Find
-                the tools that shaped a violin. Or make a day of both.
+                Compare a folded piadina with a sealed crescione at the market.
+                See how a violin takes shape at the music museum. Choose one
+                stop or follow the full day.
               </p>
             </div>
             <Cover

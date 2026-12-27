@@ -1,4 +1,5 @@
 "use client";
+import { sensitiveRequest } from "@/lib/normalize-search";
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
@@ -507,6 +508,12 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
       {!matches.length ? (
         <div className="finder-empty">
           <h3>No guide matches these filters.</h3>
+          {sensitiveRequest.test(query.q ?? "") && (
+            <p>
+              We couldn’t verify every requirement. Check directly with the
+              venue.
+            </p>
+          )}
           {correction ? (
             <button
               type="button"

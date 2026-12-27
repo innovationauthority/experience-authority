@@ -73,7 +73,10 @@ export default function Partners() {
         <div>
           <h2>Which city do you have in mind?</h2>
           <p>
-            Tell us who you reach and where you would like to share the guide.
+            Start with one city, one guest link and a printable QR code. We
+            agree the language, distribution channels, image permissions and
+            review dates before launch. Tell us where guests will find the
+            guide.
           </p>
           <a
             className="text-link"

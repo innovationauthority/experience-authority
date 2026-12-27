@@ -11,10 +11,12 @@ export function cardPlanning(item: PublicExperience) {
   if (item.demo || item.status !== "public_guide") return null;
   const profile = discoveryProfiles[item.slug];
   const time =
-    visitTimeLabel(item.slug) ??
-    (item.slug === "istanbul-nardis-jazz"
-      ? "Evening concert"
-      : timeFits.find((choice) => choice.value === profile?.time)?.label);
+    item.slug === "bangkok-jay-fai-crab-omelette-wok"
+      ? "Allow for a queue"
+      : (visitTimeLabel(item.slug) ??
+        (item.slug === "istanbul-nardis-jazz"
+          ? "Evening concert"
+          : timeFits.find((choice) => choice.value === profile?.time)?.label));
   const mode = participationModes.find(
     (choice) => choice.value === profile?.modes[0],
   )?.label;

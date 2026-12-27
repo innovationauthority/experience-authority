@@ -284,10 +284,10 @@ const routes: Route[] = [
   ],
   [
     "Alboraya",
-    "Walk out beside the fields of Alboraya before dipping a farton into cold horchata.",
+    "A walk through Alboraya, then a glass of horchata.",
     "alboraya-follow-the-carraixet-out-of-the-fields",
     "dip-a-farton-into-alborayas-horchata",
-    "Use the signed huerta route and check the Alboraya branch you want before planning the return.",
+    "Follow the signed huerta route. Check the branch and your way back, then order a fartón, a long sweet bun for dipping.",
   ],
   [
     "Kanazawa",

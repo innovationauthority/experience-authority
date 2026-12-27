@@ -464,7 +464,8 @@ export const homeCovers = [
     title: "What pulls a cable car?",
     place: "San Francisco",
     position: "50% 50%",
-    description: "Ride a San Francisco cable car. At the museum on Mason Street, watch the giant wheels that keep the cables moving.",
+    description:
+      "Ride a San Francisco cable car. At the museum on Mason Street, watch the giant wheels that keep the cables moving.",
     time: null,
     related: [
       {
@@ -691,7 +692,8 @@ export const homeCovers = [
     title: "The library that looks up.",
     place: "Rio de Janeiro",
     position: "50% 50%",
-    description: "Step off a busy street in Rio and follow the bookshelves up to the skylight at the Real Gabinete.",
+    description:
+      "Step off a busy street in Rio and follow the bookshelves up to the skylight at the Real Gabinete.",
     time: null,
     related: [
       {
@@ -728,7 +730,8 @@ export const homeCovers = [
     title: "An organ fills the dark.",
     place: "Montréal",
     position: "50% 50%",
-    description: "Listen for the Casavant organ during AURA at Notre-Dame. As the light moves, follow one arch from the pews to the vault.",
+    description:
+      "Listen for the Casavant organ during AURA at Notre-Dame. As the light moves, follow one arch from the pews to the vault.",
     time: null,
     related: [
       {
@@ -765,7 +768,8 @@ export const homeCovers = [
     title: "Sunday turns electric.",
     place: "Oslo",
     position: "50% 50%",
-    description: "At BLÅ, the Frank Znort Quartet plays two different Sundays in one. Listen for the change between the acoustic and electric sets.",
+    description:
+      "At BLÅ, the Frank Znort Quartet plays two different Sundays in one. Listen for the change between the acoustic and electric sets.",
     time: null,
     related: [
       {
@@ -931,3 +935,52 @@ export const homeCovers = [
     ],
   },
 ] as const;
+
+// One-off dated covers. Unavailable guides fall back to the regular schedule.
+export const datedCovers = [
+  {
+    date: "2026-12-30",
+    slug: "san-francisco-watch-the-wheels-pulling-san-franciscos-cable-cars",
+    place: "San Francisco",
+    title: "The wheels under San Francisco.",
+    description:
+      "Watch the cables turn from the museum deck. Out on the street, look for the slot that connects each car to the machinery below.",
+    position: "50% 49%",
+    related: [],
+    time: null,
+  },
+  {
+    date: "2027-01-05",
+    slug: "lima-walk-between-the-pots-in-limas-open-storerooms",
+    place: "Lima",
+    title: "A museum behind the museum.",
+    description:
+      "Walk between rows of pots in Museo Larco’s open storerooms. Pick one face, then look for the small changes in the next dozen.",
+    position: "50% 50%",
+    related: [],
+    time: null,
+  },
+  {
+    date: "2027-01-11",
+    slug: "stockholm-watch-hot-glass-take-shape-at-skansen",
+    place: "Stockholm",
+    title: "A shape held in motion.",
+    description:
+      "Watch the glassworkers at Skansen turn a blowpipe. Follow one piece long enough to see how they keep it from sagging.",
+    position: "50% 44%",
+    related: [],
+    time: null,
+  },
+  {
+    date: "2027-01-17",
+    slug: "wuppertal-follow-the-wupper-from-a-train-hanging-over-the-river",
+    place: "Wuppertal",
+    title: "A train above the river.",
+    description:
+      "Ride the Schwebebahn over the Wupper. Look down as the river bends and see how a railway fits into a valley already full of streets.",
+    position: "50% 51%",
+    related: [],
+    time: null,
+  },
+] as const;
+export const allHomeCovers = [...homeCovers, ...datedCovers];

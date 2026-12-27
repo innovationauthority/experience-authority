@@ -391,6 +391,11 @@ export default async function Place({ params }: Props) {
       {items.length ? (
         <DestinationBrowser
           items={cards.map(toCardExperience)}
+          seen={[
+            ...(openingChapter?.stops.map((stop) => stop.item.slug) ?? []),
+            ...(duo?.stops.map((stop) => stop.slug) ?? []),
+            ...(!portrait && openingMedia ? [openingItem.slug] : []),
+          ]}
           categories={categories}
           basePath={`/places/${segments.join("/")}`}
         />

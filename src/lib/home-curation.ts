@@ -8,7 +8,7 @@ import { guideMediaFor } from "./media";
 import { recentGuideReleases } from "./releases";
 import { collectionOpening } from "./collection-opening";
 
-import { homeCovers } from "./home-covers";
+import { homeCovers, datedCovers } from "./home-covers";
 
 export const heroGuideRotations = homeCovers.map(
   ({ slug, related }) => [slug, ...related.map((item) => item.slug)] as const,
@@ -127,7 +127,15 @@ export function selectHomeHero(
     )
       selected.push(item);
   };
-  if (leadEdition) for (const slug of leadEdition) consider(bySlug.get(slug));
+  const day =
+    typeof date === "string"
+      ? date.slice(0, 10)
+      : date.toISOString().slice(0, 10);
+  const special = datedCovers.find((cover) => cover.date === day);
+  if (special) consider(bySlug.get(special.slug));
+  if (leadEdition)
+    for (const slug of leadEdition.slice(selected.length))
+      consider(bySlug.get(slug));
   for (const row of editions) {
     if (selected.length === 3) break;
     for (const slug of row.slice(1)) consider(bySlug.get(slug));

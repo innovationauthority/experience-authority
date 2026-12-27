@@ -11,7 +11,13 @@ import {
   discoveryProfiles,
   timeFits as profileTimes,
 } from "./discovery-profiles";
-import { searchTerms, activityVocabulary, variants } from "./normalize-search";
+import {
+  searchTerms,
+  activityVocabulary,
+  termMatches,
+  tokens,
+  searchDuration,
+} from "./normalize-search";
 import { fitsHour, fitsTwoHours } from "./visit-time";
 
 export const timeFits = [
@@ -156,19 +162,15 @@ export function topicAndArea(items: FinderItem[], query: FinderQuery) {
   return { topic, name: area.name };
 }
 
-export function matchesFinder(item: FinderItem, query: FinderQuery) {
-  const input = (query.q ?? "").trim();
-  const duration = input.match(/\b(1|one|an|2|two)\s*(?:hours?|hrs?|h)\b/i);
-  const requested =
-    duration && (/^(2|two)$/i.test(duration[1]) ? "two-hours" : "hour");
-  if (requested && !matchesTime(item.slug, requested)) return false;
-  const search = duration ? input.replace(duration[0], " ").trim() : input;
-  const isNewYorkCityAlias = search.toLowerCase() === "nyc";
+const tokenCache = new WeakMap<FinderItem, Set<string>>();
+function finderTokens(item: FinderItem) {
+  const cached = tokenCache.get(item);
+  if (cached) return cached;
   const profile = discoveryProfiles[item.slug];
-  const interest = interestForSlug(query.interest);
   const haystack = normalizeSearch(
     [
       item.title,
+      item.slug,
       item.summary,
       item.place,
       item.regionSlug
@@ -181,22 +183,29 @@ export function matchesFinder(item: FinderItem, query: FinderQuery) {
       ...(profile?.keywords ?? []),
     ].join(" "),
   );
-  const words = searchTerms(search);
-  const indexed = new Set(haystack.match(/[\p{L}\p{N}]+/gu) ?? []);
-  const terms = words;
+  const index = tokens(haystack);
+  tokenCache.set(item, index);
+  return index;
+}
+export function matchesFinder(item: FinderItem, query: FinderQuery) {
+  if (
+    (query.place && query.place !== item.countrySlug) ||
+    (query.region && query.region !== item.regionSlug)
+  )
+    return false;
+  const input = (query.q ?? "").trim();
+  const { time: requested, text: search } = searchDuration(input);
+  if (requested && !matchesTime(item.slug, requested)) return false;
+  const isNewYorkCityAlias = search.toLowerCase() === "nyc";
+  const profile = discoveryProfiles[item.slug];
+  const interest = interestForSlug(query.interest);
+  const words = search ? searchTerms(search) : [];
+  const indexed = words.length ? finderTokens(item) : undefined;
   return (
     (isNewYorkCityAlias
       ? item.regionSlug === "new-york-city"
-      : terms.every(
-          (term) =>
-            indexed.has(term) ||
-            indexed.has(variants[term]) ||
-            indexed.has(term + "s") ||
-            (term.length > 4 && haystack.includes(term)),
-        )) &&
+      : !indexed || words.every((term) => termMatches(indexed, term))) &&
     (!interest || matchesInterest(item, interest)) &&
-    (!query.place || item.countrySlug === query.place) &&
-    (!query.region || item.regionSlug === query.region) &&
     (!query.field || item.field === query.field) &&
     (!query.mode ||
       Boolean(profile?.modes.some((mode) => mode === query.mode))) &&

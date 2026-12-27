@@ -7,7 +7,11 @@ import type { SearchEntry } from "@/lib/home-search";
 
 // The browser fetches this public index on demand. Keystrokes and Passport
 // contents stay on the device. Only explicit submissions navigate to Compass.
-export function GET() {
+// This projection has no per-user fields. Rebuild on the UTC publication
+// boundary and on each deployment. Never cache browser requests or queries.
+let lastIndex: { day: string; body: string } | undefined;
+function indexFor(day: string) {
+  if (lastIndex?.day === day) return lastIndex.body;
   const entries: SearchEntry[] = getExperiences().map(
     ({
       slug,
@@ -41,8 +45,14 @@ export function GET() {
         : {}),
     }),
   );
-  return Response.json(entries, {
+  const body = JSON.stringify(entries);
+  lastIndex = { day, body };
+  return body;
+}
+export function GET() {
+  return new Response(indexFor(new Date().toISOString().slice(0, 10)), {
     headers: {
+      "Content-Type": "application/json; charset=utf-8",
       "Cache-Control": "private, no-store",
       "X-Robots-Tag": "noindex",
     },

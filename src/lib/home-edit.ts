@@ -63,6 +63,132 @@ export const homeInterestCoverSlugs = [
 
 /** These short lists should read exactly as labelled. Explore retains the
  * broader cross-interest matches (e.g. a tea tasting with a hands-on part). */
+// Reviewed at thumbnail size, one row per primary interest. Interleave
+// subjects for the editorial row so consecutive days vary in character.
+const additions = [
+  [
+    "lima-walk-between-the-pots-in-limas-open-storerooms",
+    "amsterdam-hear-the-story-of-tuschinski-before-the-screen-lights-up",
+    "gaziantep-follow-a-roman-floor-uphill-from-the-euphrates",
+    "istanbul-find-two-different-ways-of-turning-medusa-into-a-column-base",
+    "paris-follow-monets-horizon-around-two-oval-rooms",
+    "oslo-compare-two-polar-ships-on-the-same-oslo-waterfront",
+    "alexandria-look-across-the-terraces-of-alexandrias-reading-room",
+    "marrakech-find-a-students-view-of-the-courtyard",
+    "buenos-aires-browse-a-buenos-aires-bookshop-from-the-theatre-boxes",
+    "palermo-listen-for-an-echo-inside-palermos-opera-house",
+    "las-vegas-read-las-vegas-through-the-signs-that-survived-it",
+    "bogota-follow-a-gold-object-from-wax-model-to-offering",
+    "jakarta-follow-a-contemporary-exhibition-at-jakartas-macan",
+    "cairo-find-the-two-children-behind-ramesses-ii",
+    "kuala-lumpur-compare-mosque-domes-at-eye-level",
+  ],
+  [
+    "san-francisco-watch-the-wheels-pulling-san-franciscos-cable-cars",
+    "milwaukee-watch-milwaukees-museum-fold-its-wings",
+    "bengaluru-work-out-how-a-zipper-moves-in-bengalurus-engine-hall",
+    "abu-dhabi-follow-the-shifting-patches-of-daylight-under-the-louvre-abu-dhabi-dome",
+    "doha-frame-dohas-skyline-twice-at-the-museum-of-islamic-art",
+    "washington-dc-look-into-the-library-of-congress-from-the-visitors-gallery",
+    "brussels-ride-the-escalator-between-two-atoms",
+    "bordeaux-catch-a-bordeaux-street-lifting-into-the-air",
+    "gateshead-walk-the-curve-of-gatesheads-tilting-footbridge",
+    "houston-find-the-scars-of-re-entry-on-an-apollo-cabin",
+    "melbourne-collect-moving-images-with-acmis-lens",
+    "paris-watch-a-pendulum-mark-the-turn-of-the-earth",
+    "cairo-read-the-nile-on-a-marble-column",
+  ],
+  [
+    "new-orleans-try-chicory-coffee-alongside-a-hot-beignet",
+    "lisbon-taste-a-belem-tart-while-its-pastry-still-flakes",
+    "montreal-catch-a-warm-bagel-on-montreals-saint-viateur",
+    "rio-de-janeiro-take-coffee-between-the-mirrors-of-old-rio",
+    "salvador-compare-two-black-eyed-pea-preparations",
+    "san-francisco-watch-a-san-francisco-sourdough-loaf-take-shape",
+    "new-york-city-share-a-coal-oven-pie-on-spring-street-in-manhattan",
+    "cape-town-taste-a-cape-wine-twice-with-one-bite-of-chocolate",
+  ],
+  [
+    "antwerp-watch-loose-letters-become-a-printed-page",
+    "kyoto-weave-a-small-strip-of-nishijin-cloth",
+    "lyon-watch-a-pattern-rise-thread-by-thread-in-croix-rousse",
+    "sevres-follow-porcelain-through-two-working-ateliers-at-sevres",
+    "carson-see-a-printing-press-at-work-in-carson",
+    "jaipur-watch-a-jaipur-printer-register-the-next-block",
+    "stockholm-watch-hot-glass-take-shape-at-skansen",
+  ],
+  [
+    "budapest-listen-for-the-rack-on-budapests-climb-into-the-buda-hills",
+    "hamburg-walk-under-the-elbe-between-the-old-lift-shafts",
+    "los-angeles-ride-a-city-block-up-bunker-hill",
+    "wuppertal-follow-the-wupper-from-a-train-hanging-over-the-river",
+    "christchurch-read-christchurch-from-a-heritage-tram-window",
+    "lima-walk-through-a-tunnel-of-water-after-dark",
+    "paris-follow-the-corridor-to-the-paris-clay-at-roland-garros",
+    "basel-cross-the-rhine-by-current-alone",
+    "sarajevo-ride-above-sarajevo-to-the-edge-of-the-trebevic-woods",
+  ],
+  [
+    "fukuoka-climb-a-hillside-built-into-a-fukuoka-office-block",
+    "prizren-climb-from-shadervan-square-to-the-walls-above-prizren",
+    "kanazawa-look-for-the-ropes-holding-kanazawas-pines-above-the-snow",
+    "krakow-walk-the-spiral-of-krakows-hand-built-mound",
+    "palermo-walk-around-the-tree-that-grew-its-own-columns",
+    "penang-watch-the-hillside-close-around-the-train-on-penang-hill",
+    "cape-town-let-the-rotating-floor-reveal-cape-town-below",
+    "brussels-walk-a-beech-avenue-at-the-edge-of-brussels",
+    "london-watch-birds-on-a-working-london-water-supply",
+    "madeira-see-how-a-steep-madeira-garden-draws-a-pattern",
+    "belfast-walk-from-a-glass-palm-house-to-a-sunken-forest",
+    "oslo-find-the-plants-of-a-viking-household",
+    "phoenix-wait-for-a-landing-in-a-phoenix-butterfly-pavilion",
+    "taichung-read-a-tidal-flat-from-the-gaomei-boardwalk",
+    "san-francisco-descend-towards-the-serpentine-cliffs-above-marshalls-beach",
+    "bogota-book-a-morning-walk-above-bogotas-chapinero",
+    "dubai-look-for-feeding-waders-from-dubais-flamingo-hide",
+    "miami-cycle-from-the-canal-to-the-shark-valley-tower",
+    "adelaide-look-for-the-lines-ice-left-above-hallett-cove",
+    "san-francisco-step-from-a-tropical-pool-into-cool-mountain-air",
+    "cape-coast-cross-a-gap-in-the-canopy-at-kakum",
+    "barcelona-walk-among-tall-cacti-above-barcelonas-port",
+    "abu-dhabi-watch-the-tide-between-the-roots-at-jubail",
+  ],
+  [
+    "yogyakarta-follow-the-ramayana-through-dance-at-prambanan",
+    "oslo-go-behind-the-public-foyer-of-oslos-opera-house",
+    "auckland-hear-a-hall-change-colour-with-one-organ-stop",
+    "wellington-hear-a-wellington-orchestra-from-a-seat-beside-the-stage",
+    "manchester-hear-a-manchester-band-at-close-range-on-swan-street",
+    "los-angeles-listen-beneath-the-splayed-organ-pipes-of-disney-hall",
+    "madrid-hear-a-madrid-stage-switch-between-speech-and-song",
+    "glasgow-follow-glasgows-neon-sign-onto-the-barrowland-dance-floor",
+    "yokohama-meet-lucy-the-pipe-organ-on-yokohamas-waterfront",
+    "seattle-hear-a-jazz-set-from-a-table-in-belltown",
+    "kyoto-listen-for-the-koto-before-the-stage-changes-in-gion",
+    "mexico-city-watch-couples-hold-a-pause-in-a-mexico-city-danzon",
+    "mumbai-hear-live-music-behind-a-restored-mumbai-proscenium",
+    "muscat-look-for-the-moving-parts-of-muscats-opera-house",
+  ],
+  [
+    "zurich-climb-through-the-steel-frame-of-zurichs-vertical-garden",
+    "shanghai-let-a-rockery-interrupt-the-city-in-shanghais-yu-garden",
+    "stockholm-pause-by-the-japanese-pond-at-stockholms-bergius-garden",
+    "warsaw-follow-the-water-around-warsaws-island-palace",
+    "berlin-swim-in-neukollns-vaulted-municipal-baths",
+    "bordeaux-wait-for-bordeauxs-square-to-disappear-into-mist",
+    "tokyo-wait-for-a-stone-arch-to-turn-into-a-circle",
+    "glasgow-stand-beneath-the-tree-ferns-in-glasgows-kibble-palace",
+    "zurich-trade-a-zurich-swimming-deck-for-a-winter-sauna",
+    "wellington-follow-the-cool-gullies-of-wellington-botanic-garden",
+    "sydney-watch-the-swell-from-inside-wylies-baths",
+    "taipei-leave-the-last-hour-in-beitou-for-tea",
+    "doha-follow-the-shade-through-dohas-oxygen-park",
+  ],
+];
+const editorialQueue = Array.from(
+  { length: Math.max(...additions.map((r) => r.length)) },
+  (_, i) => additions.flatMap((row) => (row[i] ? [row[i]] : [])),
+).flat();
 const reviewedPhotos = new Map<string, number>(
   [
     [
@@ -200,7 +326,11 @@ const reviewedPhotos = new Map<string, number>(
       "let-a-live-show-fill-wiltons-music-hall",
       "watch-a-stage-made-of-water",
     ],
-  ].flatMap((row) => row.map((slug, i) => [slug, i] as const)),
+  ]
+    .concat(additions)
+    .flatMap((row, idx) =>
+      row.map((slug, i) => [slug, i + (idx >= 8 ? 32 : 0)] as const),
+    ),
 );
 
 // Start with the same reviewed queue every day. Advance at least two
@@ -227,7 +357,7 @@ export function homeInterestPicks(
   const queue = reviewed.filter(
     (item) => (reviewedPhotos.get(item.slug)! - day) % 2 === 0,
   );
-  const step = Math.floor(day / 2) * 3;
+  const step = Math.floor(day / 2) * 4;
   const offset = queue.length
     ? ((step % queue.length) + queue.length) % queue.length
     : 0;
@@ -266,7 +396,17 @@ export function selectHomeEdit(
   const images = new Set(excludedImages);
   const bySlug = new Map(items.map((item) => [item.slug, item]));
   const offset = (((dayNumber(date) % 3) + 3) % 3) * 3;
+  const day = dayNumber(date) - dayNumber("2026-12-27");
+  const start = (day * 5) % editorialQueue.length;
+  const fresh =
+    day < 0
+      ? []
+      : [
+          ...editorialQueue.slice(start),
+          ...editorialQueue.slice(0, start),
+        ].slice(0, 5);
   const order = [
+    ...fresh,
     ...homeEditSlugs.slice(offset),
     ...homeEditSlugs.slice(0, offset),
   ];

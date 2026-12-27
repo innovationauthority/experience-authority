@@ -14,10 +14,12 @@ import type { CardExperience } from "@/lib/catalog-projections";
 import { ExperienceCardView } from "./experience-card";
 export function DestinationBrowser({
   items,
+  seen = [],
   categories,
   basePath,
 }: {
   items: CardExperience[];
+  seen?: string[];
   categories: { slug: string; name: string; count: number }[];
   basePath: string;
 }) {
@@ -54,6 +56,12 @@ export function DestinationBrowser({
       (!mode || profile?.modes.some((value) => value === mode))
     );
   });
+  if (!interest && !time && !mode && seen.length) {
+    const featured = new Set(seen);
+    visible.sort(
+      (a, b) => Number(featured.has(a.slug)) - Number(featured.has(b.slug)),
+    );
+  }
   const availableTimes = timeFits.filter(
     (fit) =>
       fit.value === time ||

@@ -1,3 +1,4 @@
+import { CreditSearch } from "@/components/credit-search";
 import { notFound } from "next/navigation";
 import { publisher } from "@/lib/publisher";
 import Link from "next/link";
@@ -160,7 +161,8 @@ export default async function Page({ params, searchParams }: Props) {
                 ))}
               </ul>
               <h3>Compass guides.</h3>
-              <ul>
+              <CreditSearch />
+              <ul id="guide-credits">
                 {publicGuideMedia.map((media) => (
                   <li id={`media-${media.guideId}`} key={media.guideId}>
                     <a href={media.sourceUrl} target="_blank" rel="noreferrer">

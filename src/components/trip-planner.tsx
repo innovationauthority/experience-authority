@@ -211,6 +211,7 @@ export function TripPlanner({
   const days = [
     ...new Set([...trip.entries.map((entry) => entry.day), activeDay]),
   ].sort((a, b) => a - b);
+  const dayEntries = trip.entries.filter((entry) => entry.day === activeDay);
   const localIdeas = journeySuggestions(trip, items, activeDay);
   const suggested = items.find((item) => item.id === suggestedItemId);
   if ((!ready || !passportReady) && (suggested || proposal))
@@ -625,6 +626,30 @@ export function TripPlanner({
           ))}
         </div>
       )}
+      {dayEntries.length > 1 && (
+        <nav
+          id="your-plan-stops"
+          tabIndex={-1}
+          className="trip-overview"
+          aria-label="Day at a glance"
+        >
+          <ol>
+            {dayEntries.map((entry) => (
+              <li key={entry.id}>
+                <a href={"#stop-" + entry.id}>
+                  {items.find((item) => item.id === entry.id)?.title ??
+                    "Guide currently unavailable"}
+                </a>
+              </li>
+            ))}
+          </ol>
+          {sharedStops && (
+            <a className="text-link" href="#share-plan">
+              Share this plan ↓
+            </a>
+          )}
+        </nav>
+      )}
       {proposalMessage && (
         <p id="trip-proposal-result" role="status">
           {proposalMessage}
@@ -632,7 +657,7 @@ export function TripPlanner({
       )}
       <ol
         className="trip-entries"
-        id="your-plan-stops"
+        id={dayEntries.length > 1 ? undefined : "your-plan-stops"}
         aria-label="Your planned experiences"
         tabIndex={-1}
       >
@@ -644,6 +669,8 @@ export function TripPlanner({
             return (
               <li
                 key={entry.id}
+                id={"stop-" + entry.id}
+                tabIndex={-1}
                 className="trip-entry"
                 data-active={entry.day === activeDay}
               >
@@ -872,7 +899,7 @@ export function TripPlanner({
               }
             />
           </label>
-          <div className="trip-export">
+          <div className="trip-export" id="share-plan" tabIndex={-1}>
             {sharedStops && (
               <ShareButton
                 title="A journey through Experience Authority"
