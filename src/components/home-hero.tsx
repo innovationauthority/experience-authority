@@ -111,8 +111,7 @@ export function HomeHero({
               src={imageSource(media.src)}
               alt={media.alt}
               fill
-              fetchPriority="high"
-              loading="eager"
+              preload
               sizes={homeCoverPhotoSizes(media.src)}
               style={{
                 objectPosition:

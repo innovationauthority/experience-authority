@@ -447,3 +447,26 @@
     max-width: 80px;
   }
 }
+
+.ea-local-note {
+  margin: 24px 0;
+  padding: 16px 0 16px 20px;
+  border-left: 3px solid var(--ea-vermilion);
+  max-width: 62ch;
+}
+.ea-local-note h3 {
+  font-size: 20px;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+.ea-local-note p {
+  font-size: 17px;
+  line-height: 1.48;
+  margin: 0;
+  text-wrap: pretty;
+}
+.ea-local-note .text-link {
+  margin-top: 10px;
+  font-size: 15px;
+}

@@ -61,6 +61,7 @@ export function searchIndex(entries: SearchEntry[]) {
           normalizeSearch(
             [
               item.slug,
+              item.href?.split("/")[3],
               item.area,
               item.keywords,
               activityVocabulary[item.slug],

@@ -1,3 +1,4 @@
+import { LocalNote } from "@/components/local-note";
 import { companion } from "@/lib/discovery-pairs";
 import { ViewTransition } from "react";
 import Link from "next/link";
@@ -382,6 +383,7 @@ export default async function Experience({ params, searchParams }: Props) {
                 </div>
               )}
             </section>
+            <LocalNote slug={item.slug} />
             {duo && (
               <div className="local-pair-save" id="local-pair">
                 <div>

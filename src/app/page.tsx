@@ -1,3 +1,5 @@
+import { photoFocus } from "@/lib/photo-focus";
+import { imageSource } from "@/lib/image-revisions";
 import { DiscoveryPair } from "@/components/discovery-pair";
 import { dailyPair, companion } from "@/lib/discovery-pairs";
 import { connection } from "next/server";
@@ -65,15 +67,15 @@ function frontCard(item: PublicExperience): FrontCard {
     category,
     planning,
     media,
-    image,
+    image: image ? imageSource(image) : null,
+    focus: image ? photoFocus[image] : undefined,
   };
 }
 
-export default async function Home() {
-  // Render the day and the chosen interest in the same response, before hydration.
-  await connection();
+// A deployment has one public editorial selection per UTC day. Keep only
+// the prepared data here. Search, Passport and the response nonce stay request-specific.
+function prepareEdition(today: string) {
   const experiences = getExperiences();
-  const today = new Date().toISOString().slice(0, 10);
   const chapters = resolveCityChapters(experiences);
   const day = selectHomeDay(chapters, today);
   const dayPhoto = day && guideMediaFor(day.photoItem.id);
@@ -227,6 +229,44 @@ export default async function Home() {
         : "/plan?destination=" +
           encodeURIComponent(lead.countrySlug + "/" + lead.regionSlug)
       : undefined;
+  return {
+    lead,
+    localPlan,
+    localPair,
+    discovery,
+    groups,
+    duo,
+    day,
+    dayPhoto,
+    cityCards,
+    showDiscovery,
+    discoveryMedia,
+    homePathways,
+    shortVisits: experiences.some((item) => fitsHour(item.slug)),
+  };
+}
+let edition:
+  { date: string; data: ReturnType<typeof prepareEdition> } | undefined;
+export default async function Home() {
+  await connection();
+  const today = new Date().toISOString().slice(0, 10);
+  if (edition?.date !== today)
+    edition = { date: today, data: prepareEdition(today) };
+  const {
+    lead,
+    localPlan,
+    localPair,
+    discovery,
+    groups,
+    duo,
+    day,
+    dayPhoto,
+    cityCards,
+    showDiscovery,
+    discoveryMedia,
+    homePathways,
+    shortVisits,
+  } = edition.data;
   return (
     <div className="front-page front-width">
       <HomeHero
@@ -243,10 +283,7 @@ export default async function Home() {
             : undefined
         }
       />
-      <HomeBrowse
-        groups={groups}
-        shortVisits={experiences.some((item) => fitsHour(item.slug))}
-      />
+      <HomeBrowse groups={groups} shortVisits={shortVisits} />
       {duo && <DiscoveryPair pair={duo} />}
       {day && dayPhoto && (
         <section

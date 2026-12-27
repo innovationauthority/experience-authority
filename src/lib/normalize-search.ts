@@ -67,6 +67,89 @@ const questionWords = new Set([
 // Only add terms supported by a specific public programme. Preserve
 // qualifiers such as age, free entry, language and accessibility in searches.
 export const activityVocabulary: Record<string, string> = {
+  "falkirk-go-up-a-canal-without-climbing-a-staircase-of-locks":
+    "rotating boat lift canals",
+  "waterford-watch-the-first-cut-change-a-waterford-crystal-blank":
+    "crystal factory glass cutting",
+  "genoa-ride-sideways-before-the-lift-goes-up":
+    "horizontal lift elevator ascensore",
+  "hannover-walk-the-symmetry-of-hanovers-great-garden":
+    "Hannover Hanover Baroque garden Herrenhausen",
+  "zaandam-see-a-wooden-shoe-copied-from-a-turning-model":
+    "clog making clogs wooden shoes",
+  "wuppertal-follow-the-wupper-from-a-train-hanging-over-the-river":
+    "suspension railway suspended train schwebebahn",
+  "ottawa-follow-the-making-of-a-collectors-coin": "mint tour coins",
+  "hakone-see-the-steam-vents-from-above-the-hakone-valley":
+    "volcanic steam ropeway",
+  "manchester-hear-a-manchester-band-at-close-range-on-swan-street":
+    "live music concert venue gigs",
+  "hague-find-where-the-real-sand-ends-in-a-painted-seaside-town":
+    "panorama painting Scheveningen",
+  "alexandria-look-across-the-terraces-of-alexandrias-reading-room":
+    "library Bibliotheca reading room",
+  "christchurch-read-christchurch-from-a-heritage-tram-window":
+    "tram ride tramway",
+  "casablanca-trace-the-join-between-wood-and-plaster":
+    "mosque architecture woodwork",
+  "sevres-follow-porcelain-through-two-working-ateliers-at-sevres":
+    "porcelain workshops ateliers",
+  "sinsheim-compare-two-rival-supersonic-cabins":
+    "Concorde supersonic aircraft",
+  "dortmund-face-dortmunds-standing-terrace-in-an-empty-stadium":
+    "football stadium soccer",
+  "tin-shui-wai-take-a-seat-in-a-bird-hide-on-hong-kongs-wetland-edge":
+    "birdwatching bird hide",
+  "sheffield-follow-a-sheffield-blade-from-one-little-workshop-to-the-next":
+    "steel workshops knives cutlery",
+  "houston-find-the-scars-of-re-entry-on-an-apollo-cabin":
+    "Apollo 17 capsule spacecraft",
+  "new-lanark-count-spindles-on-a-cotton-frame-above-the-clyde":
+    "cotton mill industrial heritage",
+  "phoenix-wait-for-a-landing-in-a-phoenix-butterfly-pavilion":
+    "butterflies butterfly garden",
+  "durban-find-where-one-banyan-ends": "banyan tree botanical garden",
+  "taste-the-difference-a-barrel-battery-makes-in-spilamberto":
+    "traditional balsamic vinegar aceto balsamico",
+  "learn-the-start-of-a-cape-breton-fiddle-phrase-in-judique":
+    "fiddle music interactive exhibit",
+  "try-blowing-glass-at-limmareds-working-glasshouse":
+    "glassblowing blow glass",
+  "put-a-painted-motif-on-a-ceramic-piece-in-deruta":
+    "ceramic painting pottery",
+  "watch-one-wooden-ring-become-a-line-of-toy-animals-in-seiffen":
+    "wooden toys woodturning",
+  "catch-a-first-inland-wave-outside-bristol": "surf lesson surfing",
+  "move-between-thermal-pools-beneath-bad-wildbads-historic-halls":
+    "thermal baths",
+  "make-an-evening-walk-between-kinosakis-public-baths": "onsen public baths",
+  "kotohira-knead-sanuki-udon": "udon making noodles",
+  "muharraq-pearling-path-houses": "pearl trade pearling history",
+  "karuizawa-tombo-no-yu-forest-bath": "hot springs onsen",
+  "papenburg-meyer-shipbuilding-view": "shipyard shipbuilding",
+  "tilcajete-paint-wooden-nahual": "wood painting carving",
+  "shimamoto-yamazaki-monozukuri": "whisky distillery whiskey tasting",
+  "otake-simose-movable-galleries": "moving architecture museum galleries",
+  "wales-bounce-below": "underground trampolines slate mine",
+  "fabriano-paper-sheet": "papermaking handmade paper",
+  "compare-buildings-on-foot-at-the-vitra-campus":
+    "architecture tour buildings design walk",
+  "bathe-among-hundertwassers-curves-in-styria":
+    "Hundertwasser spa thermal baths",
+  "change-landscapes-without-leaving-albert-kahns-garden": "Japanese garden",
+  "taste-what-changes-inside-a-spoonful": "gelato tasting ice cream",
+  "paddle-below-waterlands-low-bridges": "canoeing canoe paddle",
+  "give-baden-three-hours-of-warm-water": "thermal baths",
+  "read-the-veld-with-a-san-guide": "San culture tracking walk",
+  "stay-where-the-town-knows-your-host": "homestay community",
+  "pick-the-leaf-before-the-cup": "tea picking plantation",
+  "coil-the-lowcountry-one-stitch-at-a-time": "basket weaving sweetgrass",
+  "raise-a-room-from-a-circle": "yurt building installation",
+  "let-the-drum-recover-its-history": "tambu music drum history",
+  "when-the-sap-starts-to-run": "maple syrup sugar shack",
+  "when-the-sky-moves-as-one": "starling murmuration birds",
+  "the-pour-before-the-glass": "cider pouring sidra",
+
   "trace-the-glass-wall-around-brnos-onyx-living-room":
     "architecture modern modernism modernist Mies van der Rohe villa tugendhat",
   "san-francisco-watch-the-wheels-pulling-san-franciscos-cable-cars":

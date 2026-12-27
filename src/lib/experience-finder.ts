@@ -171,6 +171,7 @@ function finderTokens(item: FinderItem) {
     [
       item.title,
       item.slug,
+      item.regionSlug,
       item.summary,
       item.place,
       item.regionSlug

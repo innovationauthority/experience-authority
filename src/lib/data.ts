@@ -190,16 +190,26 @@ function makeDemo(seed: Seed): PublicExperience {
   };
 }
 // Reuse the eligibility check within one render, never across publication dates.
+// Source records ship with the deployment. Eligibility changes at UTC midnight.
+// Cache the public projection only. Never share request or Passport state.
+let publicSnapshot: { day: string; items: PublicExperience[] } | undefined;
 const checkedExperiences = cache(function (): PublicExperience[] {
-  return (demoMode ? seeds.map(makeDemo) : catalogueGuides).flatMap((p) => {
-    const dto = toPublicExperience({
-      id: p.id,
-      status: p.status,
-      publicCopy: p,
-      protectedPublicCopy: p.status === "protected_visibility" ? p : undefined,
-    });
-    return dto ? [dto] : [];
-  });
+  const day = new Date().toISOString().slice(0, 10);
+  if (!demoMode && publicSnapshot?.day === day) return publicSnapshot.items;
+  const items = (demoMode ? seeds.map(makeDemo) : catalogueGuides).flatMap(
+    (p) => {
+      const dto = toPublicExperience({
+        id: p.id,
+        status: p.status,
+        publicCopy: p,
+        protectedPublicCopy:
+          p.status === "protected_visibility" ? p : undefined,
+      });
+      return dto ? [dto] : [];
+    },
+  );
+  if (!demoMode) publicSnapshot = { day, items };
+  return items;
 });
 export function getExperiences(): PublicExperience[] {
   return checkedExperiences().slice();

@@ -1,12 +1,12 @@
 "use client";
 import { useRef, useState, ViewTransition } from "react";
 import { getImageProps } from "next/image";
-import { imageSource } from "@/lib/image-revisions";
+import NextImage from "next/image";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, Plus } from "lucide-react";
 import type { CardExperience } from "@/lib/catalog-projections";
-import { ImageCredit, Photo } from "./editorial-ui";
+import { ImageCredit } from "./photo-credit";
 import { ExperienceActions } from "./passport-provider";
 
 export type FrontCard = Pick<
@@ -19,7 +19,7 @@ export type FrontCard = Pick<
   | "media"
   | "image"
   | "planning"
->;
+> & { focus?: string };
 export type HomeBrowseGroup = {
   slug: string;
   name: string;
@@ -43,7 +43,7 @@ function photoSizes() {
 async function warmPicture(item: FrontCard) {
   if (!item.image) return;
   const { props } = getImageProps({
-    src: imageSource(item.image),
+    src: item.image,
     fill: true,
     alt: "",
     sizes: photoSizes(),
@@ -88,11 +88,15 @@ function Pick({
               default="none"
               share="ea-guide-photo"
             >
-              <Photo
+              <NextImage
+                fill
+                className="editorial-photo"
                 src={item.image}
                 alt=""
                 sizes={photoSizes()}
-                position={pickPositions[item.slug]}
+                style={{
+                  objectPosition: pickPositions[item.slug] ?? item.focus,
+                }}
               />
             </ViewTransition>
           )}

@@ -1,3 +1,4 @@
+import { LocalNote } from "@/components/local-note";
 import { DiscoveryPair } from "@/components/discovery-pair";
 import { dailyPair } from "@/lib/discovery-pairs";
 import { DestinationTimeLinks } from "@/components/destination-time-links";
@@ -277,6 +278,7 @@ export default async function Place({ params }: Props) {
                 →
               </Link>
             </div>
+            {singleGuide && <LocalNote slug={singleGuide.slug} />}
             <Link
               className="text-link"
               href={
