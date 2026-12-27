@@ -85,6 +85,9 @@ test("the guest page requires a complete day and the two documented cover licenc
   const sample = bolognaSample(guides, today)!;
   assert.equal(sample.market.media.licenseName, "CC BY-SA 4.0");
   assert.equal(sample.music.media.licenseName, "CC BY-SA 3.0");
+  function after(date: string) {
+    return new Date(Date.parse(date) + 86400000).toISOString().slice(0, 10);
+  }
   for (const stop of sample.chapter.stops) {
     assert.equal(
       bolognaSample(
@@ -104,6 +107,18 @@ test("the guest page requires a complete day and the two documented cover licenc
       undefined,
     );
     assert.equal(visitAccess(item, "2027-01-25"), undefined);
+    assert.equal(
+      visitAccess(item, after(item.guideReview!.reviewBy)),
+      undefined,
+    );
   }
-  assert.equal(bolognaSample(guides, "2027-01-25"), undefined);
+  assert.equal(
+    bolognaSample(
+      guides,
+      after(
+        sample.chapter.stops.map((s) => s.item.guideReview!.reviewBy).sort()[0],
+      ),
+    ),
+    undefined,
+  );
 });

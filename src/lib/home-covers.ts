@@ -195,16 +195,16 @@ export const homeCovers = [
   },
   {
     slug: "trace-the-glass-wall-around-brnos-onyx-living-room",
-    title: "A room divided by light.",
+    title: "Brno, above and below.",
     place: "Brno",
     position: "53% 50%",
     description:
-      "On a tour of Villa Tugendhat, follow the edge of the onyx wall. A few steps change what you can see of the garden.",
+      "Look through the glass walls of Villa Tugendhat. Then step beneath Yellow Hill into a forest of brick arches.",
     time: "Guided visit",
     related: [
       {
-        slug: "dublin-guinness-storehouse-grain-to-glass",
-        title: "Follow roasted barley to a glass of Guinness",
+        slug: "bangkok-jay-fai-crab-omelette-wok",
+        title: "Watch a crab omelette take shape in a wok",
       },
       {
         slug: "find-a-garden-inside-seouls-old-waterworks",
@@ -460,12 +460,11 @@ export const homeCovers = [
     ],
   },
   {
-    slug: "read-nubia-before-the-sail-opens",
-    title: "Aswan from the water",
-    place: "Aswan",
+    slug: "ride-san-francisco-at-the-grip-operators-pace",
+    title: "What pulls a cable car?",
+    place: "San Francisco",
     position: "50% 50%",
-    description:
-      "Before the sail fills, look back at the landing and the streets behind it. The view changes as a felucca leaves the bank.",
+    description: "Ride a San Francisco cable car. At the museum on Mason Street, watch the giant wheels that keep the cables moving.",
     time: null,
     related: [
       {
@@ -688,12 +687,11 @@ export const homeCovers = [
     ],
   },
   {
-    slug: "read-lake-lucerne-from-a-working-passenger-boat",
-    title: "Lake Lucerne from deck level",
-    place: "Lucerne",
+    slug: "pause-beneath-rios-towering-library-shelves",
+    title: "The library that looks up.",
+    place: "Rio de Janeiro",
     position: "50% 50%",
-    description:
-      "Watch the route of a passenger boat bring a mountain close, then turn the shore into a line behind you.",
+    description: "Step off a busy street in Rio and follow the bookshelves up to the skylight at the Real Gabinete.",
     time: null,
     related: [
       {
@@ -726,12 +724,11 @@ export const homeCovers = [
     ],
   },
   {
-    slug: "let-the-ice-change-a-penang-spoonful",
-    title: "A spoonful of Penang cendol",
-    place: "George Town",
+    slug: "montreal-aura-notre-dame-light-and-organ",
+    title: "An organ fills the dark.",
+    place: "Montréal",
     position: "50% 50%",
-    description:
-      "Try the ice before it melts. Notice how the texture and sweetness change by the time you reach the last spoonful.",
+    description: "Listen for the Casavant organ during AURA at Notre-Dame. As the light moves, follow one arch from the pews to the vault.",
     time: null,
     related: [
       {
@@ -764,12 +761,11 @@ export const homeCovers = [
     ],
   },
   {
-    slug: "read-a-wall-of-words-before-they-print",
-    title: "A wall of type in Taipei",
-    place: "Taipei",
+    slug: "oslo-bla-frank-znort-sunday",
+    title: "Sunday turns electric.",
+    place: "Oslo",
     position: "50% 50%",
-    description:
-      "Stand back from the cabinet of characters before looking for one piece of type. The small compartments tell you a lot about the work of setting a page.",
+    description: "At BLÅ, the Frank Znort Quartet plays two different Sundays in one. Listen for the change between the acoustic and electric sets.",
     time: null,
     related: [
       {

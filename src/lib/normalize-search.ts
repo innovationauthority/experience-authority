@@ -41,6 +41,7 @@ const questionWords = new Set([
 // Only add terms supported by a specific public programme. Preserve
 // qualifiers such as age, free entry, language and accessibility in searches.
 export const activityVocabulary: Record<string, string> = {
+  "trace-the-glass-wall-around-brnos-onyx-living-room": "architecture modernism modernist Mies van der Rohe villa tugendhat",
   "london-ronnie-scotts-main-club": "live jazz concert listen",
   "mexico-city-zinco-basement-jazz": "live jazz concert listen",
   "tokyo-kakimori-ink": "make mix ink workshop",

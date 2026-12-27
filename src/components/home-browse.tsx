@@ -193,7 +193,8 @@ export function HomeBrowse({
         <h2 id="where-next">Where next?</h2>
         <label className="front-choice">
           <span aria-hidden="true">
-            {groups.find((entry) => entry.slug === pending)?.name ?? group.name}
+            {groups.find((entry) => entry.slug === pending)?.name ??
+              (group.slug === "edit" ? "Interests" : group.name)}
           </span>
           <ChevronDown size={16} aria-hidden="true" />
           <select

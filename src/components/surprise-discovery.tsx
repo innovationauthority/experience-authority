@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Shuffle } from "lucide-react";
 import { nextDiscovery } from "@/lib/discovery-choices";
@@ -29,6 +29,14 @@ export function SurpriseDiscovery({
   const match = matches.find(({ item }) => item.slug === seen.at(-1));
   const current = match?.item;
 
+  const started = useRef(false);
+  useEffect(() => {
+    if (ready && items.length && !started.current) {
+      started.current = true;
+      discover();
+    }
+  }, [ready, items.length]);
+
   function discover() {
     const next = nextDiscovery(items, seen, Object.keys(data.saved));
     if (!next) return;
@@ -45,16 +53,7 @@ export function SurpriseDiscovery({
       aria-label="An unexpected way in"
     >
       <div className="surprise-invitation">
-        <p className="eyebrow">A little room for the unexpected</p>
-        <h2>
-          {current
-            ? "Could this be your next story?"
-            : "Find something you didn't know to look for."}
-        </h2>
-        <p>
-          One photographed, source-checked guide at a time. Your filters still
-          apply. Keep what catches your attention.
-        </p>
+        {current && <h2>One to try in {current.place.split(",")[0]}</h2>}
         <button
           className="button button-dark"
           type="button"
@@ -68,7 +67,7 @@ export function SurpriseDiscovery({
             ? items.length === 1
               ? "The only match for these filters"
               : "Show me another"
-            : "Find my first discovery"}
+            : "Finding a discovery…"}
         </button>
         {!items.length && (
           <p role="status">
@@ -80,7 +79,7 @@ export function SurpriseDiscovery({
       <p className="sr-only" role="status" aria-live="polite">
         {current
           ? `${current.title}. ${current.place}.`
-          : "Choose your first discovery."}
+          : "Finding a discovery…"}
       </p>
       {match && (
         <div className="surprise-card">

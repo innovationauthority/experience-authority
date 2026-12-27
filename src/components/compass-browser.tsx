@@ -20,6 +20,7 @@ import {
   matchesInterest,
 } from "@/lib/catalog";
 import {
+  suggestedCity,
   nearbySearchArea,
   topicAndArea,
   matchesFinder,
@@ -74,7 +75,9 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
     useState<Record<string, SurpriseDetails>>();
   const [surpriseError, setSurpriseError] = useState(false);
   const [surpriseAttempt, setSurpriseAttempt] = useState(0);
+  const [endVisible, setEndVisible] = useState(false);
   const [pastFilters, setPastFilters] = useState(false);
+  const endRef = useRef<HTMLDivElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
   const filterButton = useRef<HTMLButtonElement>(null);
   const searchInput = useRef<HTMLInputElement>(null);
@@ -90,7 +93,15 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
       );
     });
     observer.observe(form);
-    return () => observer.disconnect();
+    // Retire the floating control before it can cover consent or footer actions.
+    const end = new IntersectionObserver(([entry]) =>
+      setEndVisible(entry.boundingClientRect.top < window.innerHeight),
+    );
+    if (endRef.current) end.observe(endRef.current);
+    return () => {
+      observer.disconnect();
+      end.disconnect();
+    };
   }, []);
 
   useEffect(() => {
@@ -127,6 +138,7 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
     () => orderFinderMatches(items, query),
     [items, query],
   );
+  const correction = matches.length ? undefined : suggestedCity(items, query);
   const nearby = matches.length ? undefined : nearbySearchArea(items, query);
   const limit = finderLimit(shown);
   const visible = matches.slice(0, limit);
@@ -375,7 +387,7 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
         </div>
         <input type="hidden" name="field" value={field} />
       </form>
-      {pastFilters && (
+      {pastFilters && !endVisible && (
         <button
           className="compass-filters-jump"
           type="button"
@@ -495,7 +507,16 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
       {!matches.length ? (
         <div className="finder-empty">
           <h3>No guide matches these filters.</h3>
-          {nearby ? (
+          {correction ? (
+            <button
+              type="button"
+              className="button button-dark"
+              onClick={() => change({ q: correction }, true)}
+            >
+              Search for {correction} instead{" "}
+              <ArrowRight size={17} aria-hidden="true" />
+            </button>
+          ) : nearby ? (
             <Link
               className="button button-dark"
               href={`/places/${nearby.place}/${nearby.region}`}
@@ -631,6 +652,7 @@ export function CompassBrowser({ items }: { items: CardExperience[] }) {
           </button>
         </div>
       )}
+      <div ref={endRef} aria-hidden="true" style={{ height: 1 }} />
     </div>
   );
 }

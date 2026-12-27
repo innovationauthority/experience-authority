@@ -1,3 +1,4 @@
+import { hasDayPlan } from "@/lib/home-edit";
 import { currentGuideId } from "@/lib/guide-replacements";
 import { visitAccess } from "@/lib/visit-access";
 import { cityChoices } from "@/lib/city-choices";
@@ -101,7 +102,9 @@ export default async function PlanPage({
           slug: selectedChapter.slug,
           name: selectedChapter.name,
           dayTitle:
-            selectedChapter.singleDay || cityChoices(selectedChapter)
+            selectedChapter.singleDay ||
+            hasDayPlan(selectedChapter.slug) ||
+            cityChoices(selectedChapter)
               ? `One day in ${selectedChapter.name}`
               : undefined,
           pace: selectedChapter.pace,

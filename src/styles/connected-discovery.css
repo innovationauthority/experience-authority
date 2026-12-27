@@ -177,15 +177,16 @@
   font-size: var(--ea-type-body-small);
 }
 .local-pair-save {
+  scroll-margin-top: 24px;
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
-  gap: 28px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
   padding: 28px;
   margin-top: 32px;
   background: var(--ea-white);
   border: 1px solid var(--ea-line);
 }
-.local-pair-save h3 {
+.local-pair-save h2 {
   margin: 12px 0;
   font-size: clamp(1.65rem, 2.5vw, 2.2rem);
 }
@@ -233,5 +234,68 @@
 @media (max-width: 420px) {
   .local-planning-filters {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .surprise-discovery.has-discovery {
+    gap: 16px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .surprise-invitation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .surprise-invitation h2 {
+    margin: 0;
+    font-size: 1.28rem;
+  }
+  .surprise-invitation > button {
+    margin: 0;
+    flex-shrink: 0;
+    font-size: 0.86rem;
+    padding-inline: 12px;
+    max-width: 60%;
+  }
+}
+
+.local-pair-save > div > p + p {
+  margin-top: 12px;
+}
+.local-pair-save .text-link {
+  border-bottom: none;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 700px) {
+  .journey-actions.pair-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+  }
+  .pair-actions > .button-dark {
+    grid-row: 1;
+    grid-column: 1/-1;
+  }
+  .pair-actions :is(.button, .share-control) {
+    width: 100%;
+    min-width: 0;
+  }
+  .pair-actions .button {
+    justify-content: center;
+    padding-inline: 6px;
+    min-height: 48px;
+  }
+  .pair-actions > :is(small, p),
+  .pair-actions .share-control:has(textarea) {
+    grid-column: 1/-1;
+  }
+  .pair-actions .button svg {
+    flex-shrink: 0;
   }
 }

@@ -1,3 +1,4 @@
+import { guideReviewHistory } from "../src/lib/guide-review-history";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { catalogueGuides } from "../src/lib/public-guides";
@@ -52,12 +53,14 @@ test("December reviews are eligible with bounded expiry and direct public source
   for (const [slug, change] of Object.entries(winterReviews)) {
     const item = current.find((g) => g.slug === slug)!;
     assert.ok(item, slug);
-    assert.deepEqual(item.guideReview, change.guideReview);
-    const review = item.guideReview!;
+    const review = [item.guideReview, ...(guideReviewHistory[slug] ?? [])].find(
+      (r) => r?.checkedOn === today,
+    )!;
+    assert.deepEqual(review, change.guideReview);
     assert.equal(review.checkedOn, today);
     assert.ok(
       !canPublishGuide(
-        item,
+        { ...item, guideReview: review },
         new Date(Date.parse(review.reviewBy) + 86400000)
           .toISOString()
           .slice(0, 10),

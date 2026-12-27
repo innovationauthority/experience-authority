@@ -292,7 +292,15 @@ export function TripPlanner({
       {proposal && (
         <details
           className={`trip-proposal-fold${proposal.dayTitle && !hasDraft ? " trip-ready-day" : ""}`}
-          open={!hasDraft}
+          open={
+            !hasDraft ||
+            Boolean(
+              proposal.dayTitle &&
+              proposal.choices.some(
+                (c) => !trip.entries.some((e) => e.id === c.id),
+              ),
+            )
+          }
         >
           <summary>
             {proposal.destinationHref
@@ -336,7 +344,7 @@ export function TripPlanner({
             </div>
             {proposal.dayTitle && !choosingStops && (
               <div className="trip-proposal-actions">
-                {proposal.choices.every(
+                {proposal.choices.some(
                   (choice) =>
                     !trip.entries.some((entry) => entry.id === choice.id),
                 ) && (
@@ -352,7 +360,12 @@ export function TripPlanner({
                       )
                     }
                   >
-                    Add all {proposal.choices.length} stops to day {activeDay}
+                    {proposal.choices.some((choice) =>
+                      trip.entries.some((e) => e.id === choice.id),
+                    )
+                      ? "Add remaining stops"
+                      : "Add all " + proposal.choices.length + " stops"}{" "}
+                    to day {activeDay}
                   </button>
                 )}
                 <button

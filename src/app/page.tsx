@@ -1,5 +1,5 @@
 import { DiscoveryPair } from "@/components/discovery-pair";
-import { dailyPair } from "@/lib/discovery-pairs";
+import { dailyPair, companion } from "@/lib/discovery-pairs";
 import { connection } from "next/server";
 import { fitsHour } from "@/lib/visit-time";
 import Link from "next/link";
@@ -37,6 +37,7 @@ import {
   selectHomeEdit,
   selectFrontPicks,
   selectHomeDay,
+  rotatingCities,
   homeInterestCoverSlugs,
   homeInterestPicks,
 } from "@/lib/home-edit";
@@ -122,6 +123,25 @@ export default async function Home() {
     for (const region of card.chapter.regions)
       frontPlaces.add(card.chapter.country + "/" + region);
   }
+  // Show one dedicated city portrait beside photographs from two complete local days.
+  for (const city of order) {
+    if (placeIsFree(city.chapter)) {
+      addCity(city);
+      break;
+    }
+  }
+  for (const { chapter, photo } of rotatingCities(chapters, today)) {
+    if (cityCards.length === 3) break;
+    if (!placeIsFree(chapter) || !free(photo)) continue;
+    const media = guideMediaFor(photo.id);
+    if (!media) continue;
+    reserve(photo);
+    addCity({
+      chapter,
+      media,
+      count: chapterDestinationCount(chapter, experiences),
+    });
+  }
   for (const city of order) {
     if (cityCards.length === 3) break;
     if (placeIsFree(city.chapter)) addCity(city);
@@ -192,10 +212,11 @@ export default async function Home() {
       slug: interest.slug,
       name: interest.name,
       href: "/explore?interest=" + interest.slug,
-      items: homeInterestPicks(pool, interest).map(card),
+      items: homeInterestPicks(pool, interest, today).map(card),
     })),
   ].filter((group) => group.items.length > 0);
 
+  const localPair = lead && companion(lead, experiences);
   const sameDay =
     lead &&
     chapters.find((c) => c.stops.some((stop) => stop.item.id === lead.id));
@@ -208,7 +229,11 @@ export default async function Home() {
       : undefined;
   return (
     <div className="front-page front-width">
-      <HomeHero item={lead} planHref={localPlan} />
+      <HomeHero
+        item={lead}
+        planHref={localPlan}
+        pairCity={localPair?.pair.city}
+      />
       <FrontShortcuts
         title={discovery?.title}
         date={discovery?.date}

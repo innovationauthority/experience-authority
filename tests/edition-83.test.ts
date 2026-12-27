@@ -45,7 +45,16 @@ test("All 83 screened guides retain their sources, interests and image credits",
     const g = guideBatch83.find((g) => g.slug === x.slug),
       m = mediaBatch83.find((m) => m.guideId === x.slug);
     assert.ok(g && m && canPublishGuide(g, "2026-12-24"), x.ref);
-    assert.ok(publicGuides.includes(g) && discoveryProfiles[g.slug], g.slug);
+    assert.ok(
+      publicGuides.some(
+        (entry) =>
+          entry.slug === g.slug &&
+          entry.id === g.id &&
+          entry.image === g.image &&
+          canPublishGuide(entry, "2026-12-27"),
+      ) && discoveryProfiles[g.slug],
+      g.slug,
+    );
     assert.ok(
       browseInterests.some(
         (a) => a.name === x.category && matchesInterest(g, a),

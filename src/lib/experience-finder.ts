@@ -97,6 +97,41 @@ export function nearbySearchArea(items: FinderItem[], query: FinderQuery) {
   if (candidates.size === 1) return candidates.values().next().value;
 }
 
+// Only offer a correction. Never silently change a destination or remove a qualifier.
+export function suggestedCity(items: FinderItem[], query: FinderQuery) {
+  const word = normalizeSearch(query.q ?? "").trim();
+  if (!/^[\p{L}]{4,32}$/u.test(word)) return;
+  const names = new Set<string>();
+  for (const item of items) {
+    if (
+      !item.regionSlug ||
+      (query.place && query.place !== item.countrySlug) ||
+      (query.region && query.region !== item.regionSlug)
+    )
+      continue;
+    const name = regionDisplayName(
+      item.countrySlug,
+      item.regionSlug,
+      item.place,
+    );
+    const candidate = normalizeSearch(name);
+    if (candidate === word || Math.abs(candidate.length - word.length) > 1)
+      continue;
+    let i = 0;
+    while (candidate[i] === word[i]) i++;
+    if (
+      candidate.slice(i + 1) === word.slice(i) ||
+      candidate.slice(i) === word.slice(i + 1) ||
+      candidate.slice(i + 1) === word.slice(i + 1) ||
+      (candidate[i] === word[i + 1] &&
+        candidate[i + 1] === word[i] &&
+        candidate.slice(i + 2) === word.slice(i + 2))
+    )
+      names.add(name);
+  }
+  if (names.size === 1) return [...names][0];
+}
+
 // Split only exact two-part searches. Free text and qualifiers stay intact.
 export function topicAndArea(items: FinderItem[], query: FinderQuery) {
   const words = searchTerms(query.q ?? "");
@@ -122,7 +157,12 @@ export function topicAndArea(items: FinderItem[], query: FinderQuery) {
 }
 
 export function matchesFinder(item: FinderItem, query: FinderQuery) {
-  const search = (query.q ?? "").trim();
+  const input = (query.q ?? "").trim();
+  const duration = input.match(/\b(1|one|an|2|two)\s*(?:hours?|hrs?|h)\b/i);
+  const requested =
+    duration && (/^(2|two)$/i.test(duration[1]) ? "two-hours" : "hour");
+  if (requested && !matchesTime(item.slug, requested)) return false;
+  const search = duration ? input.replace(duration[0], " ").trim() : input;
   const isNewYorkCityAlias = search.toLowerCase() === "nyc";
   const profile = discoveryProfiles[item.slug];
   const interest = interestForSlug(query.interest);
@@ -190,7 +230,15 @@ export function orderFinderMatches<T extends FinderItem>(
             : 0;
     return { item, score };
   });
-  return ranked.sort((a, b) => b.score - a.score).map(({ item }) => item);
+  // A named destination wins over unrelated text fragments (Porto vs Porto Novo).
+  const local = ranked.some(({ score }) => score === 3);
+  return ranked
+    .filter(
+      ({ score, item }) =>
+        !local || score === 3 || normalizeSearch(item.country) === needle,
+    )
+    .sort((a, b) => b.score - a.score)
+    .map(({ item }) => item);
 }
 
 const finderKeys = [

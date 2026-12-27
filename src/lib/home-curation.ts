@@ -103,7 +103,12 @@ export function selectHomeHero(
     ...heroGuideRotations.slice(offset),
     ...heroGuideRotations.slice(0, offset),
   ];
+  // Do not borrow tomorrow’s scheduled lead when today's is already in Today.
   const scheduled = editions.find(([slug]) => bySlug.has(slug));
+  const leadEdition =
+    scheduled !== editions[0]
+      ? (editions.slice(2).find(([slug]) => bySlug.has(slug)) ?? scheduled)
+      : scheduled;
   const selected: PublicExperience[] = [];
   const interest = (item: PublicExperience) =>
     browseInterests.find((group) => matchesInterest(item, group))?.slug ??
@@ -122,7 +127,7 @@ export function selectHomeHero(
     )
       selected.push(item);
   };
-  if (scheduled) for (const slug of scheduled) consider(bySlug.get(slug));
+  if (leadEdition) for (const slug of leadEdition) consider(bySlug.get(slug));
   for (const row of editions) {
     if (selected.length === 3) break;
     for (const slug of row.slice(1)) consider(bySlug.get(slug));

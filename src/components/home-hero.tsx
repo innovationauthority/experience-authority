@@ -15,9 +15,11 @@ import { ExperienceActions } from "./passport-provider";
 export function HomeHero({
   item,
   planHref,
+  pairCity,
 }: {
   item?: PublicExperience;
   planHref?: string;
+  pairCity?: string;
 }) {
   const media = item && guideMediaFor(item.id);
   if (!item || !media)
@@ -30,7 +32,11 @@ export function HomeHero({
       </section>
     );
   const cover = homeCovers.find((row) => row.slug === item.slug);
-  const title = cover?.title ?? item.title;
+  const needsCompanion =
+    !pairCity &&
+    (item.slug === "trace-the-glass-wall-around-brnos-onyx-living-room" ||
+      item.slug === "ride-san-francisco-at-the-grip-operators-pace");
+  const title = needsCompanion ? item.title : (cover?.title ?? item.title);
   const href = "/experiences/" + item.slug + "?from=%2F%23home-title";
   const destination = ["/places", item.countrySlug, item.regionSlug]
     .filter(Boolean)
@@ -66,14 +72,22 @@ export function HomeHero({
           >
             <Link href={href}>{title}</Link>
           </h1>
-          <p>{cover?.description ?? item.summary}</p>
+          <p>
+            {needsCompanion
+              ? item.summary
+              : (cover?.description ?? item.summary)}
+          </p>
         </div>
         <div className="front-open">
           <Link className="front-link" href={href}>
             Open the guide{" "}
             <ArrowRight size={29} strokeWidth={1.5} aria-hidden="true" />
           </Link>
-          {planHref ? (
+          {pairCity ? (
+            <Link className="lead-plan" href={href + "#local-pair"}>
+              Two sides of {pairCity}&nbsp;↗
+            </Link>
+          ) : planHref ? (
             <Link className="lead-plan" href={planHref}>
               Plan a day in {area}&nbsp;↗
             </Link>

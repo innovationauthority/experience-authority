@@ -382,6 +382,30 @@ export default async function Experience({ params, searchParams }: Props) {
                 </div>
               )}
             </section>
+            {duo && (
+              <div className="local-pair-save" id="local-pair">
+                <div>
+                  <p className="eyebrow">
+                    Two sides of {duo.pair.city}
+                    {duo.pair.secondDay === 2 && " · Two days"}
+                  </p>
+                  <h2>{duo.line}</h2>
+                  <p>{duo.pair.tip}</p>
+                  <p>
+                    <Link
+                      className="text-link"
+                      href={`/experiences/${duo.item.slug}`}
+                    >
+                      {duo.item.title} ↗
+                    </Link>
+                  </p>
+                </div>
+                <SaveJourney
+                  secondDay={duo.pair.secondDay}
+                  ids={duo.pair.stops.map((s) => s.id)}
+                />
+              </div>
+            )}
             <section className="story-section" id="why-here">
               <h2>Why here</h2>
               <p>{item.rootedness}</p>
@@ -515,30 +539,6 @@ export default async function Experience({ params, searchParams }: Props) {
               </div>
             ))}
           </div>
-          {duo && (
-            <div className="local-pair-save">
-              <div>
-                <p className="eyebrow">
-                  Two sides of {duo.pair.city}
-                  {duo.pair.secondDay === 2 && " · Two days"}
-                </p>
-                <h3>{duo.line}</h3>
-                <p>{duo.pair.tip}</p>
-                <p>
-                  <Link
-                    className="text-link"
-                    href={`/experiences/${duo.item.slug}`}
-                  >
-                    {duo.item.title} ↗
-                  </Link>
-                </p>
-              </div>
-              <SaveJourney
-                secondDay={duo.pair.secondDay}
-                ids={duo.pair.stops.map((s) => s.id)}
-              />
-            </div>
-          )}
           {chapter && (
             <p className="chapter-jumps">
               <Link
