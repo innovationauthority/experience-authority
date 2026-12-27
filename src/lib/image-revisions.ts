@@ -1,6 +1,36 @@
 /** Content hashes keep replaced photographs consistent across responsive image caches.
  * The media test requires an update when an original file changes. */
 export const imageRevisions: Record<string, string> = {
+  "/images/guides/ottawa-break-a-hot-pastry-at-the-edge-of-byward-market.jpg": "d4d3dadfc45d",
+  "/images/guides/ottawa-climb-the-canal-in-eight-steps-above-the-ottawa-river.jpg": "d68c2d247437",
+  "/images/guides/genoa-walk-the-length-of-a-genoese-galley.jpg": "b9e0b1339749",
+  "/images/guides/genoa-find-the-seam-between-a-painted-ceiling-and-a-real-room.jpg": "c67edf119079",
+  "/images/guides/nishinomiya-trace-the-turns-beyond-the-gate-of-nishinomiya-shrine.jpg": "6f943515f400",
+  "/images/guides/nishinomiya-find-osaka-bay-between-the-masts.jpg": "8e2aca6f9438",
+  "/images/guides/mornington-peninsula-walk-the-distance-between-the-quarantine-buildings.jpg": "34b00902fa9f",
+  "/images/guides/mornington-peninsula-watch-the-swell-break-against-black-rock-at-cape-schanck.jpg": "e878b6d0204c",
+  "/images/guides/ironbridge-stand-inside-a-roofless-line-of-arches.jpg": "9f9e5d58f732",
+  "/images/guides/ironbridge-find-a-carpenters-joint-in-an-iron-bridge.jpg": "9e4d56b8ff78",
+  "/images/guides/hanmer-springs-climb-the-zigzags-above-hanmer-springs.jpg": "de48f3458e64",
+  "/images/guides/hanmer-springs-see-where-the-waiau-narrows-to-a-bridge.jpg": "8dcb0db5d488",
+  "/images/guides/asturias-find-the-old-cuts-in-the-crowns-of-el-tragamon.jpg": "51cd8fbc12f1",
+  "/images/guides/asturias-read-the-tide-by-the-staircases-of-san-lorenzo.jpg": "47be1e6044ac",
+  "/images/guides/ilhavo-follow-the-catch-through-a-cod-trawler.jpg": "451a8fac5ea2",
+  "/images/guides/ilhavo-find-the-painting-on-a-working-boat.jpg": "97847b352867",
+  "/images/guides/hannover-find-the-straight-shore-and-the-wandering-one.jpg": "37a94f7f40b6",
+  "/images/guides/wadi-rum-frame-a-strip-of-sky-beneath-um-fruth.jpg": "b22efa70a084",
+  "/images/guides/wadi-rum-draw-a-turn-in-the-red-sand-of-wadi-rum.jpg": "5e05520af406",
+  "/images/guides/blaenau-ffestiniog-build-a-breakfast-beside-the-slate-railway.jpg": "e1cefd0959b9",
+  "/images/guides/blaenau-ffestiniog-read-a-quarry-town-in-the-pavement.jpg": "8b41b710097e",
+  "/images/guides/kagawa-climb-the-785-steps-to-the-main-hall-at-kotohira.jpg": "ef064c3674ef",
+  "/images/guides/kagawa-find-the-machinery-that-makes-it-snow-on-a-kabuki-stage.jpg": "317bdbb5c49c",
+  "/images/guides/seiffen-walk-around-the-church-that-fits-on-a-mantelpiece.jpg": "227433a4d935",
+  "/images/guides/seiffen-follow-one-figure-up-a-christmas-pyramid.jpg": "db1a8f5b3612",
+  "/images/guides/malvern-walk-from-one-side-of-the-malvern-hills-to-the-other.jpg": "9e8681eb55e9",
+  "/images/guides/malvern-look-for-a-ring-of-blue-stars-in-malvern-s-medieval-glass.jpg": "5a06be505ce0",
+  "/images/guides/hannover-find-the-collage-that-grew-into-a-room.jpg": "48f688b141b9",
+  "/images/guides/falkirk-read-a-country-house-from-its-kitchen.jpg": "c08923afcd44",
+  "/images/guides/falkirk-step-inside-the-horse-that-bows-over-the-canal.jpg": "d429ea0dcf93",
   "/images/guides/jaipur-watch-a-jaipur-printer-register-the-next-block.jpg":
     "8c63b8e098d0",
   "/images/guides/basel-cross-the-rhine-by-current-alone.jpg": "f1ca4024bb58",
@@ -2019,7 +2049,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "d76af763813b";
+export const imageEdition = "1e03e13ca38e";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

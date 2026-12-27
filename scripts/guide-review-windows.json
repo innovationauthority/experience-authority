@@ -8554,5 +8554,185 @@
     "reviewBy": "2026-12-11",
     "countrySlug": "grenada",
     "regionSlug": "saint-patrick"
+  },
+  "/experiences/falkirk-step-inside-the-horse-that-bows-over-the-canal": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "falkirk"
+  },
+  "/experiences/falkirk-read-a-country-house-from-its-kitchen": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "falkirk"
+  },
+  "/experiences/hannover-find-the-collage-that-grew-into-a-room": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "germany",
+    "regionSlug": "hannover"
+  },
+  "/experiences/malvern-look-for-a-ring-of-blue-stars-in-malvern-s-medieval-glass": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "malvern"
+  },
+  "/experiences/malvern-walk-from-one-side-of-the-malvern-hills-to-the-other": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "malvern"
+  },
+  "/experiences/seiffen-follow-one-figure-up-a-christmas-pyramid": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "germany",
+    "regionSlug": "seiffen"
+  },
+  "/experiences/seiffen-walk-around-the-church-that-fits-on-a-mantelpiece": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "germany",
+    "regionSlug": "seiffen"
+  },
+  "/experiences/kagawa-find-the-machinery-that-makes-it-snow-on-a-kabuki-stage": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "kagawa"
+  },
+  "/experiences/kagawa-climb-the-785-steps-to-the-main-hall-at-kotohira": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "kagawa"
+  },
+  "/experiences/blaenau-ffestiniog-read-a-quarry-town-in-the-pavement": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "blaenau-ffestiniog"
+  },
+  "/experiences/blaenau-ffestiniog-build-a-breakfast-beside-the-slate-railway": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "blaenau-ffestiniog"
+  },
+  "/experiences/wadi-rum-draw-a-turn-in-the-red-sand-of-wadi-rum": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "jordan",
+    "regionSlug": "wadi-rum"
+  },
+  "/experiences/wadi-rum-frame-a-strip-of-sky-beneath-um-fruth": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "jordan",
+    "regionSlug": "wadi-rum"
+  },
+  "/experiences/hannover-find-the-straight-shore-and-the-wandering-one": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "germany",
+    "regionSlug": "hannover"
+  },
+  "/experiences/ilhavo-find-the-painting-on-a-working-boat": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "portugal",
+    "regionSlug": "ilhavo"
+  },
+  "/experiences/ilhavo-follow-the-catch-through-a-cod-trawler": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "portugal",
+    "regionSlug": "ilhavo"
+  },
+  "/experiences/asturias-read-the-tide-by-the-staircases-of-san-lorenzo": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "spain",
+    "regionSlug": "asturias"
+  },
+  "/experiences/asturias-find-the-old-cuts-in-the-crowns-of-el-tragamon": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "spain",
+    "regionSlug": "asturias"
+  },
+  "/experiences/hanmer-springs-see-where-the-waiau-narrows-to-a-bridge": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "new-zealand",
+    "regionSlug": "hanmer-springs"
+  },
+  "/experiences/hanmer-springs-climb-the-zigzags-above-hanmer-springs": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "new-zealand",
+    "regionSlug": "hanmer-springs"
+  },
+  "/experiences/ironbridge-find-a-carpenters-joint-in-an-iron-bridge": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "ironbridge"
+  },
+  "/experiences/ironbridge-stand-inside-a-roofless-line-of-arches": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "united-kingdom",
+    "regionSlug": "ironbridge"
+  },
+  "/experiences/mornington-peninsula-watch-the-swell-break-against-black-rock-at-cape-schanck": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "australia",
+    "regionSlug": "mornington-peninsula"
+  },
+  "/experiences/mornington-peninsula-walk-the-distance-between-the-quarantine-buildings": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "australia",
+    "regionSlug": "mornington-peninsula"
+  },
+  "/experiences/nishinomiya-find-osaka-bay-between-the-masts": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "nishinomiya"
+  },
+  "/experiences/nishinomiya-trace-the-turns-beyond-the-gate-of-nishinomiya-shrine": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "japan",
+    "regionSlug": "nishinomiya"
+  },
+  "/experiences/genoa-find-the-seam-between-a-painted-ceiling-and-a-real-room": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "italy",
+    "regionSlug": "genoa"
+  },
+  "/experiences/genoa-walk-the-length-of-a-genoese-galley": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "italy",
+    "regionSlug": "genoa"
+  },
+  "/experiences/ottawa-climb-the-canal-in-eight-steps-above-the-ottawa-river": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "canada",
+    "regionSlug": "ottawa"
+  },
+  "/experiences/ottawa-break-a-hot-pastry-at-the-edge-of-byward-market": {
+    "availableFrom": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "countrySlug": "canada",
+    "regionSlug": "ottawa"
   }
 }

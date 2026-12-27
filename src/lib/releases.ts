@@ -1,3 +1,4 @@
+import { discoveryBatch85 } from "./discovery-batch-85";
 import { edition76 } from "./discovery-batch-76";
 import { edition77 } from "./discovery-batch-77";
 import { discoveryBatch69 } from "./discovery-batch-69";
@@ -36,6 +37,7 @@ export const guideReleases = [
   {
     date: "2026-12-27",
     slugs: [
+      ...Object.keys(discoveryBatch85),
       "san-francisco-watch-the-wheels-pulling-san-franciscos-cable-cars",
       "hanoi-finish-hanois-turmeric-fish-with-dill-at-the-table",
       "fukuoka-climb-a-hillside-built-into-a-fukuoka-office-block",

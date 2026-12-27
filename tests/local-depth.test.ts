@@ -15,10 +15,10 @@ test("each single-guide area has its own editorial prompt and independent stops 
     areas.set(key, [...(areas.get(key) ?? []), g.slug]);
   }
   const singles = [...areas.values()].filter((row) => row.length === 1).flat();
-  assert.equal(singles.length, 120);
+  assert.equal(singles.length, 105);
   assert.equal(
     new Set(singles.map((slug) => localNotes[slug]?.text)).size,
-    120,
+    105,
   );
   for (const slug of singles) {
     const note = localNotes[slug];
@@ -46,7 +46,12 @@ test("local names survive both search paths without granting unsupported access"
     ["bristol", "Bristol swimming"],
     ["deruta", "Deruta ceramic painting"],
   ]) {
-    const guide = guides.find((g) => g.regionSlug === region)!;
+    const guide = guides.find(
+      (g) =>
+        g.regionSlug === region &&
+        (region !== "genoa" ||
+          g.slug === "genoa-ride-sideways-before-the-lift-goes-up"),
+    )!;
     assert.ok(guide && matchesFinder(guide, { q }), q);
     assert.equal(searchSuggestions(index, q)[0]?.slug, guide.slug, q);
     for (const prefix of [

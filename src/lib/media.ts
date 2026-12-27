@@ -1,3 +1,4 @@
+import { mediaBatch85 } from "./media-batch-85";
 import { mediaBatch84 } from "./media-batch-84";
 import { mediaBatch83 } from "./media-batch-83";
 import { mediaBatch82 } from "./media-batch-82";
@@ -95,6 +96,7 @@ export type GuideMedia = {
 };
 
 export const publicGuideMedia: readonly GuideMedia[] = [
+  ...mediaBatch85,
   ...mediaBatch84,
   ...mediaBatch83,
   ...mediaBatch82,

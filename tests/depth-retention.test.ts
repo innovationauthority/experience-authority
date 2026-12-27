@@ -19,7 +19,7 @@ import { localDayChapters } from "../src/lib/local-day-chapters";
 
 test("Complete local chapters offer real contrasting experiences and planning constraints", () => {
   const resolved = resolveCityChapters(publicGuides);
-  assert.equal(resolved.length, 179);
+  assert.equal(resolved.length, 194);
   for (const chapter of resolved) {
     assert.ok(chapter.stops.length >= 2);
     assert.equal(
