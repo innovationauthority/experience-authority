@@ -42,7 +42,7 @@ export type PlanExperience = Pick<
 };
 export type PassportExperience = CardExperience &
   PlanExperience &
-  Pick<PublicExperience, "shift" | "access" | "evidence">;
+  Pick<PublicExperience, "shift" | "access"> & { evidence?: string };
 
 /** Explicit projections keep long-form guides and the rights ledger off private
  * workspaces. Pass only already-public items from getExperiences(). No saved IDs
@@ -142,6 +142,7 @@ export function toPassportExperience(
     ...toPlanExperience(item),
     shift: item.shift,
     access: item.access,
-    evidence: item.evidence,
+    // Reviewed guides already display the review date in Passport comparisons.
+    ...(item.guideReview ? {} : { evidence: item.evidence }),
   };
 }

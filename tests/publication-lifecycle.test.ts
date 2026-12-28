@@ -123,6 +123,20 @@ test("workspace and card projections exclude long-form copy and source ledgers",
   );
 });
 
+test("Passport preserves source credits and sends evidence only for undated comparisons", () => {
+  const guide = { ...publicGuides[0], evidence: "Test evidence" };
+  assert.ok(guide.guideReview);
+  const reviewed = toPassportExperience(guide);
+  assert.ok(!Object.hasOwn(reviewed, "evidence"));
+  assert.equal(reviewed.guideReview?.checkedOn, guide.guideReview.checkedOn);
+  assert.equal(reviewed.guideReview?.accessUrl, guide.guideReview.accessUrl);
+  assert.deepEqual(reviewed.photo, toPlanExperience(guide).photo);
+  assert.deepEqual(reviewed.media, toCardExperience(guide).media);
+  const other = toPassportExperience({ ...guide, guideReview: undefined });
+  assert.equal(other.evidence, "Test evidence");
+  assert.equal(guide.evidence, "Test evidence");
+});
+
 test("EA keeps its own website entity and identifies its legal publisher", () => {
   const graph = websiteStructuredData()["@graph"];
   const legal = publisherStructuredData();
