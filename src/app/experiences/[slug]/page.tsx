@@ -414,11 +414,11 @@ export default async function Experience({ params, searchParams }: Props) {
                 <p>{item.rootedness}</p>
               </section>
             )}
-            {item.shift !== item.summary && (
+            {item.shift !== item.summary && item.shift !== item.rootedness && (
               <details className="story-section">
                 <summary>What might stay with you</summary>
                 <p>{item.shift}</p>
-                <p>{item.humanReturn}</p>
+                {item.humanReturn !== item.kernel && <p>{item.humanReturn}</p>}
               </details>
             )}
 
@@ -460,7 +460,13 @@ export default async function Experience({ params, searchParams }: Props) {
                         {source.title} <span aria-hidden="true">↗</span>
                         <span className="sr-only"> (opens a new tab)</span>
                       </a>
-                      <p>{source.note}</p>
+                      {![
+                        item.summary,
+                        item.rootedness,
+                        item.kernel,
+                        item.access,
+                        item.access + " " + item.responsibility,
+                      ].includes(source.note) && <p>{source.note}</p>}
                     </li>
                   ))}
                 </ol>

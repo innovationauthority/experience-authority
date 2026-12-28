@@ -24,24 +24,24 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "falkirk-read-a-country-house-from-its-kitchen",
-    title: "Callendar House across the lawn in Falkirk",
+    title: "Evening light on the turrets of Callendar House in Falkirk",
     src: "/images/guides/falkirk-read-a-country-house-from-its-kitchen.jpg",
-    alt: "Callendar House across the lawn in Falkirk.",
-    photographer: "Bewahrerderwerte",
+    alt: "Evening light on the turrets of Callendar House in Falkirk.",
+    photographer: "Colin Park",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:2018_07_07_Schottland_(52)_Callendar_House.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:Callendar_House%2C_Callendar_Park%2C_Falkirk_-_geograph.org.uk_-_7032938.jpg",
+    licenseName: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "Callendar House across the lawn in Falkirk. Web copy resized with responsive display crops.",
+      "Evening light on the turrets of Callendar House in Falkirk. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "Callendar House across the lawn in Falkirk. Web copy resized with responsive display crops.",
+        "Evening light on the turrets of Callendar House in Falkirk. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -158,24 +158,24 @@ export const mediaBatch85: GuideMedia[] = [
   {
     guideId: "genoa-walk-the-length-of-a-genoese-galley",
     title:
-      "The glazed waterfront façade of the Galata maritime museum in Genoa",
+      "Boats moored in the Darsena outside the Galata maritime museum in Genoa",
     src: "/images/guides/genoa-walk-the-length-of-a-genoese-galley.jpg",
-    alt: "The glazed waterfront façade of the Galata maritime museum in Genoa.",
-    photographer: "Superchilum",
+    alt: "Boats moored in the Darsena outside the Galata maritime museum in Genoa.",
+    photographer: "Twice25",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Galata_Museo_del_Mare.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:Genova-Sottomarino_Nazario_Sauro.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "The glazed waterfront façade of the Galata maritime museum in Genoa. Web copy resized with responsive display crops.",
+      "Boats moored in the Darsena outside the Galata maritime museum in Genoa. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "The glazed waterfront façade of the Galata maritime museum in Genoa. Web copy resized with responsive display crops.",
+        "Boats moored in the Darsena outside the Galata maritime museum in Genoa. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -442,24 +442,25 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "wuppertal-look-for-an-industrial-city-in-its-paintings",
-    title: "The old Elberfeld town hall housing the museum",
+    title:
+      "Light spilling from the Von der Heydt Museum onto Turmhof in Wuppertal",
     src: "/images/guides/wuppertal-look-for-an-industrial-city-in-its-paintings.jpg",
-    alt: "The old Elberfeld town hall housing the museum.",
-    photographer: "Ökologix",
+    alt: "Light spilling from the Von der Heydt Museum onto Turmhof in Wuppertal.",
+    photographer: "Arnoldius",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Von_der_Heydt-Museum.JPG",
-    licenseName: "CC BY-SA 3.0 de",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "https://commons.wikimedia.org/wiki/File:Wuppertal_museum_v._d._Heydt_south_side.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "The old Elberfeld town hall housing the museum. Web copy resized with responsive display crops.",
+      "Light spilling from the Von der Heydt Museum onto Turmhof in Wuppertal. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "The old Elberfeld town hall housing the museum. Web copy resized with responsive display crops.",
+        "Light spilling from the Von der Heydt Museum onto Turmhof in Wuppertal. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -509,24 +510,25 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "ottawa-break-a-hot-pastry-at-the-edge-of-byward-market",
-    title: "An earlier view of the BeaverTails stand at ByWard Market",
+    title:
+      "Three BeaverTails pastries with different toppings, illustrating the pastry rather than the current kiosk menu",
     src: "/images/guides/ottawa-break-a-hot-pastry-at-the-edge-of-byward-market.jpg",
-    alt: "An earlier view of the BeaverTails stand at ByWard Market.",
-    photographer: "Reading Tom from Reading, UK",
+    alt: "Three BeaverTails pastries with different toppings, illustrating the pastry rather than the current kiosk menu.",
+    photographer: "BeaverTails",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Beaver_Tails_(2934797345).jpg",
-    licenseName: "CC BY 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+      "https://commons.wikimedia.org/wiki/File:Three_BeaverTails_pastry_flavours.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "An earlier view of the BeaverTails stand at ByWard Market. Web copy resized with responsive display crops.",
+      "Three BeaverTails pastries with different toppings, illustrating the pastry rather than the current kiosk menu. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "An earlier view of the BeaverTails stand at ByWard Market. Web copy resized with responsive display crops.",
+        "Three BeaverTails pastries with different toppings, illustrating the pastry rather than the current kiosk menu. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -575,24 +577,25 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "manchester-follow-daylight-along-a-gothic-reading-desk",
-    title: "Exterior of the John Rylands Library in Manchester",
+    title:
+      "Daylight through the tall windows of the John Rylands Library reading room in Manchester",
     src: "/images/guides/manchester-follow-daylight-along-a-gothic-reading-desk.jpg",
-    alt: "Exterior of the John Rylands Library in Manchester.",
-    photographer: "Burkhard Mücke",
+    alt: "Daylight through the tall windows of the John Rylands Library reading room in Manchester.",
+    photographer: "Mdbeckwith",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:2025-06-07_John_Rylands_Library_01.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:The_John_Rylands_Library_Interior.jpg",
+    licenseName: "CC BY 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "Exterior of the John Rylands Library in Manchester. Web copy resized with responsive display crops.",
+      "Daylight through the tall windows of the John Rylands Library reading room in Manchester. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "Exterior of the John Rylands Library in Manchester. Web copy resized with responsive display crops.",
+        "Daylight through the tall windows of the John Rylands Library reading room in Manchester. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -683,24 +686,24 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "alexandria-follow-one-material-through-alexandrias-history",
-    title: "The former palace of Alexandria National Museum",
+    title: "Figural mosaic at Alexandria National Museum",
     src: "/images/guides/alexandria-follow-one-material-through-alexandrias-history.jpg",
-    alt: "The former palace of Alexandria National Museum.",
-    photographer: "Néfermaât",
+    alt: "Figural mosaic at Alexandria National Museum.",
+    photographer: "Following Hadrian",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:GD-EG-Alex-Mus%C3%A9eNat040.JPG",
-    licenseName: "CC BY-SA 2.5",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5",
+      "https://commons.wikimedia.org/wiki/File:Alexandria_National_Museum%2C_Egypt.jpg",
+    licenseName: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "The former palace of Alexandria National Museum. Web copy resized with responsive display crops.",
+      "Figural mosaic at Alexandria National Museum. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "The former palace of Alexandria National Museum. Web copy resized with responsive display crops.",
+        "Figural mosaic at Alexandria National Museum. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -1473,24 +1476,25 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "san-diego-listen-to-a-pipe-organ-in-the-open-air",
-    title: "The open-air Spreckels Organ Pavilion",
+    title:
+      "The illuminated Spreckels Organ Pavilion during San Diego’s Summer Organ Festival",
     src: "/images/guides/san-diego-listen-to-a-pipe-organ-in-the-open-air.jpg",
-    alt: "The open-air Spreckels Organ Pavilion.",
-    photographer: "Another Believer",
+    alt: "The illuminated Spreckels Organ Pavilion during San Diego’s Summer Organ Festival.",
+    photographer: "BellVideo",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:San_Diego,_2016_-_307.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:Summer_Festival_Spreckels_Organ_Pavilion_San_Diego.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "The open-air Spreckels Organ Pavilion. Web copy resized with responsive display crops.",
+      "The illuminated Spreckels Organ Pavilion during San Diego’s Summer Organ Festival. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "The open-air Spreckels Organ Pavilion. Web copy resized with responsive display crops.",
+        "The illuminated Spreckels Organ Pavilion during San Diego’s Summer Organ Festival. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -1560,24 +1564,25 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "phoenix-play-back-a-sound-from-the-instrument-galleries",
-    title: "The exterior of Phoenix’s Musical Instrument Museum",
+    title:
+      "Percussion instruments on display at the Musical Instrument Museum in Phoenix in 2011",
     src: "/images/guides/phoenix-play-back-a-sound-from-the-instrument-galleries.jpg",
-    alt: "The exterior of Phoenix’s Musical Instrument Museum.",
-    photographer: "Marine 69-71",
+    alt: "Percussion instruments on display at the Musical Instrument Museum in Phoenix in 2011.",
+    photographer: "Tashaila Nichole Meyers & User:Argon233",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Phoenix-Musical_Instrument_Museum-2.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:MIM_PHX_2011-04-26_0197_edited.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "The exterior of Phoenix’s Musical Instrument Museum. Web copy resized with responsive display crops.",
+      "Percussion instruments on display at the Musical Instrument Museum in Phoenix in 2011. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "The exterior of Phoenix’s Musical Instrument Museum. Web copy resized with responsive display crops.",
+        "Percussion instruments on display at the Musical Instrument Museum in Phoenix in 2011. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -1735,24 +1740,24 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "guadalajara-order-carne-en-su-jugo-at-san-juan-de-dios",
-    title: "A busy aisle in San Juan de Dios market",
+    title:
+      "Carne en su jugo with beans and fresh garnishes, an illustration of the dish rather than a specific stall",
     src: "/images/guides/guadalajara-order-carne-en-su-jugo-at-san-juan-de-dios.jpg",
-    alt: "A busy aisle in San Juan de Dios market.",
-    photographer: "Christian Frausto Bernal from Tepic, Nayarit, MEXICO",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:MercadodeSanJuandeDios.jpg",
-    licenseName: "CC BY-SA 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    alt: "Carne en su jugo with beans and fresh garnishes, an illustration of the dish rather than a specific stall.",
+    photographer: "Photo.MarioVG",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Carne_en_su_Jugo.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "A busy aisle in San Juan de Dios market. Web copy resized with responsive display crops.",
+      "Carne en su jugo with beans and fresh garnishes, an illustration of the dish rather than a specific stall. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "A busy aisle in San Juan de Dios market. Web copy resized with responsive display crops.",
+        "Carne en su jugo with beans and fresh garnishes, an illustration of the dish rather than a specific stall. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -2043,23 +2048,24 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "chemnitz-match-the-windows-to-the-furniture-at-villa-esche",
-    title: "Villa Esche seen through its garden",
+    title: "The covered veranda of Villa Esche in Chemnitz",
     src: "/images/guides/chemnitz-match-the-windows-to-the-furniture-at-villa-esche.jpg",
-    alt: "Villa Esche seen through its garden.",
-    photographer: "Derbrauni",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Villa_Esche_05.jpg",
-    licenseName: "CC BY 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+    alt: "The covered veranda of Villa Esche in Chemnitz.",
+    photographer: "Steffen Mokosch",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Villa_Esche_Chemnitz_Ground_floor_veranda.jpg",
+    licenseName: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "Villa Esche seen through its garden. Web copy resized with responsive display crops.",
+      "The covered veranda of Villa Esche in Chemnitz. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "Villa Esche seen through its garden. Web copy resized with responsive display crops.",
+        "The covered veranda of Villa Esche in Chemnitz. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -2588,24 +2594,25 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "kagawa-find-the-machinery-that-makes-it-snow-on-a-kabuki-stage",
-    title: "The timber frontage of Kanamaruza in Kotohira",
+    title:
+      "Paper lanterns and timber stairs inside Kanamaruza theatre in Kotohira",
     src: "/images/guides/kagawa-find-the-machinery-that-makes-it-snow-on-a-kabuki-stage.jpg",
-    alt: "The timber frontage of Kanamaruza in Kotohira.",
-    photographer: "Dokudami",
+    alt: "Paper lanterns and timber stairs inside Kanamaruza theatre in Kotohira.",
+    photographer: "Dunphasizer from United Kingdom",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Kanamaruza_20191125_01.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:Kotohira_Kabuki_Theatre_%2845282883445%29.jpg",
+    licenseName: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "The timber frontage of Kanamaruza in Kotohira. Web copy resized with responsive display crops.",
+      "Paper lanterns and timber stairs inside Kanamaruza theatre in Kotohira. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "The timber frontage of Kanamaruza in Kotohira. Web copy resized with responsive display crops.",
+        "Paper lanterns and timber stairs inside Kanamaruza theatre in Kotohira. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -2763,23 +2770,23 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "lahti-look-for-the-old-factory-inside-sibelius-hall",
-    title: "Brick and glass at Sibelius Hall",
+    title: "The glass facade of Sibelius Hall in Lahti against a blue sky",
     src: "/images/guides/lahti-look-for-the-old-factory-inside-sibelius-hall.jpg",
-    alt: "Brick and glass at Sibelius Hall.",
+    alt: "The glass facade of Sibelius Hall in Lahti against a blue sky.",
     photographer: "Tiia Monto",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Sibelius_hall.jpg",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Sibeliustalo_2.jpg",
     licenseName: "CC BY-SA 3.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "Brick and glass at Sibelius Hall. Web copy resized with responsive display crops.",
+      "The glass facade of Sibelius Hall in Lahti against a blue sky. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "Brick and glass at Sibelius Hall. Web copy resized with responsive display crops.",
+        "The glass facade of Sibelius Hall in Lahti against a blue sky. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -3660,46 +3667,47 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "blaenau-ffestiniog-build-a-breakfast-beside-the-slate-railway",
-    title: "Hills above the reservoir at Tanygrisiau seen from the railway",
+    title:
+      "The steam locomotive Merddin Emrys at Tanygrisiau station on the Ffestiniog Railway",
     src: "/images/guides/blaenau-ffestiniog-build-a-breakfast-beside-the-slate-railway.jpg",
-    alt: "Hills above the reservoir at Tanygrisiau seen from the railway.",
-    photographer: "Richard Szwejkowski",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Snowdonia250612_103C_(7456169270).jpg",
-    licenseName: "CC BY-SA 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    alt: "The steam locomotive Merddin Emrys at Tanygrisiau station on the Ffestiniog Railway.",
+    photographer: "Mike Buck",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:FR_TYG_ME.JPG",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "Hills above the reservoir at Tanygrisiau seen from the railway. Web copy resized with responsive display crops.",
+      "The steam locomotive Merddin Emrys at Tanygrisiau station on the Ffestiniog Railway. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "Hills above the reservoir at Tanygrisiau seen from the railway. Web copy resized with responsive display crops.",
+        "The steam locomotive Merddin Emrys at Tanygrisiau station on the Ffestiniog Railway. Resized for the web with responsive display crops.",
     },
   },
   {
     guideId: "fabriano-look-closely-at-fabrianos-painted-surfaces",
-    title: "The arcaded facade of the gallery in Fabriano",
+    title:
+      "Brick arches around the courtyard of the Pinacoteca Civica Bruno Molajoli in Fabriano",
     src: "/images/guides/fabriano-look-closely-at-fabrianos-painted-surfaces.jpg",
-    alt: "The arcaded facade of the gallery in Fabriano.",
+    alt: "Brick arches around the courtyard of the Pinacoteca Civica Bruno Molajoli in Fabriano.",
     photographer: "Theluoz",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Facciata_Spedale_Santa_Maria_del_Buon_Ges%C3%B9.JPG",
+      "https://commons.wikimedia.org/wiki/File:Chiostro_interno_Spedale_Santa_Maria_del_Buon_Ges%C3%B9.JPG",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "The arcaded facade of the gallery in Fabriano. Web copy resized with responsive display crops.",
+      "Brick arches around the courtyard of the Pinacoteca Civica Bruno Molajoli in Fabriano. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "The arcaded facade of the gallery in Fabriano. Web copy resized with responsive display crops.",
+        "Brick arches around the courtyard of the Pinacoteca Civica Bruno Molajoli in Fabriano. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -3879,24 +3887,24 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "kaatsheuvel-follow-a-shoe-from-last-to-finished-shape",
-    title: "Brick arches outside Schoenenkwartier in Waalwijk",
+    title: "Industrial machinery inside the Schoenenkwartier in Waalwijk",
     src: "/images/guides/kaatsheuvel-follow-a-shoe-from-last-to-finished-shape.jpg",
-    alt: "Brick arches outside Schoenenkwartier in Waalwijk.",
+    alt: "Industrial machinery inside the Schoenenkwartier in Waalwijk.",
     photographer: "G.Lanting",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Schoenenkwartier_P1650394.jpg",
+      "https://commons.wikimedia.org/wiki/File:Interior_of_Schoenenkwartier_P1650408.jpg",
     licenseName: "CC BY 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by/4.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "Brick arches outside Schoenenkwartier in Waalwijk. Web copy resized with responsive display crops.",
+      "Industrial machinery inside the Schoenenkwartier in Waalwijk. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "Brick arches outside Schoenenkwartier in Waalwijk. Web copy resized with responsive display crops.",
+        "Industrial machinery inside the Schoenenkwartier in Waalwijk. Resized for the web with responsive display crops.",
     },
   },
   {
@@ -3923,24 +3931,25 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "cornwall-find-the-working-gardens-at-heligan",
-    title: "Flowering shrubs along a garden path at Heligan",
+    title:
+      "A straight path between cultivated beds in the kitchen garden at Heligan",
     src: "/images/guides/cornwall-find-the-working-gardens-at-heligan.jpg",
-    alt: "Flowering shrubs along a garden path at Heligan.",
-    photographer: "Daderot",
+    alt: "A straight path between cultivated beds in the kitchen garden at Heligan.",
+    photographer: "Jonathan Hutchins",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Lost_Gardens_of_Heligan_-_Cornwall%2C_England_-_DSC02746.jpg",
-    licenseName: "CC0",
-    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "https://commons.wikimedia.org/wiki/File:Lost_Gardens_of_Heligan%2C_kitchen_garden_-_geograph.org.uk_-_5222425.jpg",
+    licenseName: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-28",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "Flowering shrubs along a garden path at Heligan. Web copy resized with responsive display crops.",
+      "A straight path between cultivated beds in the kitchen garden at Heligan. Resized for the web with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
       rationale:
-        "Flowering shrubs along a garden path at Heligan. Web copy resized with responsive display crops.",
+        "A straight path between cultivated beds in the kitchen garden at Heligan. Resized for the web with responsive display crops.",
     },
   },
   {

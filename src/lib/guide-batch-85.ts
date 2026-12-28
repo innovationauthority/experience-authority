@@ -27,14 +27,19 @@ const records: Omit<
     countrySlug: "united-kingdom",
     regionSlug: "falkirk",
     evidence:
-      "The Helix and Andy Scott. The sculptor explains the working horses and the canal setting. Desk research only. Confirm arrangements before travelling.",
+      "Visit Falkirk describes access inside one horse. Andy Scott explains the canal setting. EA has not checked the tour in person.",
     guideReview: {
       scope: "public_programme",
       sources: [
         {
-          title: "The Helix",
-          url: "https://www.thehelix.co.uk/kelpies-tour/",
-          note: "Tour format, duration and advance booking.",
+          url: "https://visitfalkirk.com/businessdirectory/the-kelpies/",
+          title: "Visit Falkirk · The Kelpies",
+          note: "Location and visitor information at The Helix.",
+        },
+        {
+          url: "https://visitfalkirk.com/itineraries/the-heart-of-falkirk/",
+          title: "Visit Falkirk · The Heart of Falkirk",
+          note: "The guided tour includes access inside one horse.",
         },
         {
           title: "Andy Scott",
@@ -42,8 +47,8 @@ const records: Omit<
           note: "The sculptor explains the working horses and the canal setting.",
         },
       ],
-      accessUrl: "https://www.thehelix.co.uk/kelpies-tour/",
-      checkedOn: "2026-12-27",
+      accessUrl: "https://visitfalkirk.com/businessdirectory/the-kelpies/",
+      checkedOn: "2026-12-28",
       reviewBy: "2027-02-20",
       basis: "public_sources",
       requiresSpecialPermission: false,
@@ -66,20 +71,20 @@ const records: Omit<
     duration: "EA suggests 45 to 60 minutes.",
     participation: "Explore independently.",
     access:
-      "Check the weekly calendar and kitchen access before travelling. Entry to the house is free and the usual closing day is Tuesday. Ask about lift availability if needed.",
+      "Check opening days, admission charges and kitchen access with Callendar House before travelling. Ask about the lift if you need step-free access.",
     slug: "falkirk-read-a-country-house-from-its-kitchen",
     country: "United Kingdom",
     countrySlug: "united-kingdom",
     regionSlug: "falkirk",
     evidence:
-      "Falkirk Council leisure service and Falkirk Council. Setting in the designed landscape of Callendar Park. Desk research only. Confirm arrangements before travelling.",
+      "Visit Falkirk lists the Georgian kitchen and the council describes the estate. Confirm kitchen activities and any charges directly with the house.",
     guideReview: {
       scope: "public_admission",
       sources: [
         {
-          title: "Falkirk Council leisure service",
-          url: "https://www.falkirkleisureandculture.org/venues/callendar-house/",
-          note: "House admission, kitchen and accessibility.",
+          url: "https://visitfalkirk.com/businessdirectory/callendar-house-park/",
+          title: "Visit Falkirk · Callendar House and Park",
+          note: "Georgian kitchen, location and visitor contact. Check fees directly with the house.",
         },
         {
           title: "Falkirk Council",
@@ -88,8 +93,8 @@ const records: Omit<
         },
       ],
       accessUrl:
-        "https://www.falkirkleisureandculture.org/venues/callendar-house/",
-      checkedOn: "2026-12-27",
+        "https://visitfalkirk.com/businessdirectory/callendar-house-park/",
+      checkedOn: "2026-12-28",
       reviewBy: "2027-02-20",
       basis: "public_sources",
       requiresSpecialPermission: false,
@@ -391,7 +396,7 @@ const records: Omit<
       "This is a demanding return climb on stone steps. Allow daylight, avoid slippery conditions and give worshippers space.",
     evidence:
       "Kagawa tourism gives the step count to the main hall. No ritual participation or access beyond public areas is assumed.",
-    duration: "EA suggests Two to three hours including the descent.",
+    duration: "EA suggests 120 to 180 minutes including the descent.",
     participation: "Explore independently.",
     access:
       "Check shrine notices before leaving. Entry for worship is free. Museum buildings have their own hours and fees. Ask the shrine about assistance if stairs are a barrier.",
@@ -484,7 +489,7 @@ const records: Omit<
     responsibility:
       "Keep away from the track and water’s edge. Ask the kitchen about allergens before ordering.",
     evidence:
-      "The café lists all-day breakfasts and the regional visitor guide locates it by the reservoir. The photograph is taken from the railway. No table view or passing train is assured.",
+      "The café lists all-day breakfasts and the regional visitor guide locates it by the reservoir. The photograph shows the nearby station. No table view or passing train is assured.",
     duration: "EA suggests 45 to 60 minutes.",
     participation: "Order at the café.",
     access:
@@ -502,7 +507,7 @@ const records: Omit<
         {
           title: "visitsnowdonia.info · Lakeside Café, Tanygrisiau",
           url: "https://www.visitsnowdonia.info/lakeside-cafe",
-          note: "The café lists all-day breakfasts and the regional visitor guide locates it by the reservoir. The photograph is taken from the railway. No table view or passing train is assured.",
+          note: "The café lists all-day breakfasts and the regional visitor guide locates it by the reservoir. The photograph shows the nearby station. No table view or passing train is assured.",
         },
       ],
       reviewBy: "2027-02-20",
@@ -530,7 +535,7 @@ const records: Omit<
       "Confirm instruction, equipment, age limits and heat conditions first. Follow the guide’s route and leave undisturbed slopes alone.",
     evidence:
       "The organiser lists two hours on enquiry. A short sandboarding stop on a vehicle tour is a different offer. The image shows the terrain.",
-    duration: "Allow Two hours for the listed session.",
+    duration: "Allow two hours for the listed session.",
     participation: "Join a guided activity.",
     access:
       "Request the separate sandboarding session and agree a meeting point and return with the guide. Confirm a beginner option before paying.",
@@ -577,7 +582,7 @@ const records: Omit<
       "Remain on the ground, follow protected-area rules and avoid standing under climbers.",
     evidence:
       "One operator names the bridge on its half-day itinerary. A second describes the formation. Stops can change with conditions.",
-    duration: "Allow Half a day for the vehicle circuit.",
+    duration: "Allow half a day for the vehicle circuit.",
     participation: "Join a guided activity.",
     access:
       "Reserve a guided route explicitly including Um Fruth. Confirm the return time, park entry and seating arrangements. Check the camp itinerary for duplication first.",
@@ -1366,7 +1371,7 @@ const records: Omit<
     responsibility:
       "Check ingredients, shared fryers and allergens. Keep the queue clear.",
     evidence:
-      "The location listing identifies the kiosk. The archive photograph shows an earlier appearance of the stand.",
+      "The location listing identifies the kiosk. The photograph illustrates three toppings. The kiosk menu can change.",
     duration: "EA suggests 15 to 25 minutes.",
     participation: "Order at the café.",
     access:
@@ -1383,7 +1388,7 @@ const records: Omit<
         {
           title: "ottawatourism.ca · BeaverTails, ByWard Market",
           url: "https://ottawatourism.ca/en/ottawa-insider/a-taste-of-canadiana-in-ottawa",
-          note: "The location listing identifies the kiosk. The archive photograph shows an earlier appearance of the stand.",
+          note: "The location listing identifies the kiosk. The photograph illustrates three toppings. The kiosk menu can change.",
         },
       ],
       reviewBy: "2027-02-20",
@@ -1398,24 +1403,24 @@ const records: Omit<
   {
     slug: "waterford-find-the-prison-inside-a-viking-tower",
     field: "witness",
-    title: "Find the prison inside a Viking tower",
+    title: "Climb past a prison cell in Reginald’s Tower",
     place: "Reginald's Tower",
     summary:
-      "Waterford reused the riverside tower long after its Viking defences lost their purpose.",
+      "On the spiral stair, a nineteenth-century prison cell interrupts the story of Viking Waterford.",
     kernel:
-      "Climb the spiral stair and look for the point where a defensive wall becomes a cell.",
+      "Start on the quay and take in the thickness of the round tower. On the way up to the Viking displays, pause where the remains of a cell fit into the climb.",
     rootedness:
-      "Waterford reused the riverside tower long after its Viking defences lost their purpose.",
+      "The Vikings built a wooden fort here. The Anglo-Normans built the stone tower, which later served as a mint and a store for weapons.",
     shift:
-      "Waterford reused the riverside tower long after its Viking defences lost their purpose.",
-    humanReturn:
-      "Climb the spiral stair and look for the point where a defensive wall becomes a cell.",
+      "The most recent use of the tower may be the hardest to imagine. A family once lived here.",
+    humanReturn: "Which detail would tell you this had ever been a home?",
     responsibility: "The upper floors involve narrow turns.",
     evidence:
-      "The linked sources describe Reginald's Tower and its setting. EA has not visited or confirmed availability for a particular date.",
+      "Heritage Ireland gives the winter schedule and identifies the cell. The museum describes the Viking collection. EA has not assessed the stairs in person.",
     duration: "EA suggests 40 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check tower admission and stair access.",
+    access:
+      "Closed until 6 January 2027. In winter, visit Wednesday to Sunday from 9.30am. Last admission is at 4.15pm. Check the tower notice before setting out.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -1424,12 +1429,12 @@ const records: Omit<
         {
           title: "heritageireland.ie · Reginald's Tower",
           url: "https://heritageireland.ie/visit/places-to-visit/reginalds-tower/",
-          note: "Check tower admission and stair access. The upper floors involve narrow turns.",
+          note: "The state heritage service distinguishes the wooden fort from the stone tower and posts winter admission dates.",
         },
         {
           title: "waterfordtreasures.com · Reginald's Tower",
           url: "https://waterfordtreasures.com/museum/reginalds-tower/",
-          note: "Waterford reused the riverside tower long after its Viking defences lost their purpose.",
+          note: "The museum describes the Viking objects displayed inside the tower.",
         },
       ],
       reviewBy: "2027-02-20",
@@ -1447,7 +1452,7 @@ const records: Omit<
     title: "Catch the gold in a medieval stitch",
     place: "Medieval Museum, Waterford",
     summary:
-      "Metal thread gave Waterford’s fifteenth-century church garments a brilliance that changes with the viewer.",
+      "A step to the left can make a gold figure disappear into the cloth.",
     kernel:
       "Move sideways in front of the vestments and watch which threads light up first.",
     rootedness:
@@ -1492,7 +1497,7 @@ const records: Omit<
     title: "Pull up a stool for a Milwaukee fish fry",
     place: "St. Paul Fish Company, Milwaukee Public Market",
     summary:
-      "The public market brings a Wisconsin Friday supper tradition to a Third Ward counter.",
+      "At a counter in the Third Ward, a Friday night in Wisconsin fits on a lunch tray.",
     kernel:
       "Break through the crust while the fish is hot and try the first bite before adding anything.",
     rootedness:
@@ -1540,7 +1545,7 @@ const records: Omit<
     title: "Look behind the reception rooms at Pabst Mansion",
     place: "Pabst Mansion",
     summary:
-      "The brewing family’s house depended on a second pattern of movement almost invisible to guests.",
+      "There are two houses here. One was designed to be seen, the other to keep the first one running.",
     kernel:
       "Trace the distance from a room made for entertaining to the nearest service door.",
     rootedness:
@@ -1584,8 +1589,7 @@ const records: Omit<
     field: "witness",
     title: "Stand where the prison wings meet",
     place: "Cork City Gaol",
-    summary:
-      "The radial layout of Cork City Gaol made sightlines an instrument of supervision.",
+    summary: "How many doors can you see without turning your head?",
     kernel:
       "From the centre look along each gallery and find the doors visible from a single position.",
     rootedness:
@@ -1630,7 +1634,7 @@ const records: Omit<
     title: "Line up Cork’s cathedral spires from the fort",
     place: "Elizabeth Fort, Cork",
     summary:
-      "Elizabeth Fort guarded the southern approach to a city built low along the Lee.",
+      "The best map of Cork’s low ground might be the one you see over a battlement.",
     kernel:
       "Walk the open rampart and use the cathedral to orient yourself above the falling streets.",
     rootedness:
@@ -1675,8 +1679,7 @@ const records: Omit<
     field: "learn",
     title: "Follow colour through a windmill",
     place: "De Kat, Zaanse Schans",
-    summary:
-      "At De Kat the Zaan’s industrial wind power turns raw material into painters’ colour.",
+    summary: "A Dutch windmill can give a painter a whole palette.",
     kernel:
       "Find the pigment barrels and trace the drive from the sails down to the grinding stones.",
     rootedness:
@@ -1723,7 +1726,7 @@ const records: Omit<
     title: "Find a wooden cottage inside its own museum",
     place: "Czaar Peterhuisje",
     summary:
-      "The modest shipworker’s house where Peter the Great lodged in Zaandam acquired an entire protective building.",
+      "In Zaandam, a building shelters a much smaller building with a surprisingly famous lodger.",
     kernel:
       "Stand between the two buildings and look up to see where the older roof stops.",
     rootedness:
@@ -1769,7 +1772,7 @@ const records: Omit<
     title: "Follow the Huangpu around a miniature Shanghai",
     place: "Shanghai Urban Planning Exhibition Center",
     summary:
-      "The city model compresses the distance between Shanghai’s older core and the towers across the water.",
+      "Find a bend in the Huangpu indoors. Then go outside and see how much city fits inside that curve.",
     kernel:
       "Use the bend in the river to locate the old town, then try to pick out a street you know.",
     rootedness:
@@ -1815,7 +1818,7 @@ const records: Omit<
     title: "Hear a melody change hands on the Bund",
     place: "Jazz Bar, Fairmont Peace Hotel",
     summary:
-      "The Peace Hotel’s Old Jazz Band keeps a strand of Shanghai ballroom music audible in a hotel bar.",
+      "Spend a set listening for the moment a hotel bar starts to sound like a ballroom.",
     kernel:
       "Follow the last few notes of one solo into the next instrument’s first phrase.",
     rootedness:
@@ -1861,8 +1864,7 @@ const records: Omit<
     field: "witness",
     title: "Compare two versions of afternoon light",
     place: "Museum Barberini",
-    summary:
-      "Potsdam’s reconstructed riverside palace houses a collection especially rich in French Impressionism.",
+    summary: "Try to tell the time of day from the shadows in two paintings.",
     kernel:
       "Choose two Impressionist landscapes and compare the colour of the shadows before looking at the labels.",
     rootedness:
@@ -1908,7 +1910,7 @@ const records: Omit<
     title: "Climb through the vines at Sanssouci",
     place: "Sanssouci",
     summary:
-      "The slope below Frederick’s palace was built as a terraced vineyard, with cultivation folded into the architecture.",
+      "Before you look up at the palace, look along a single row of vines.",
     kernel:
       "Follow the central axis up the terraces and turn at each landing to watch the garden widen.",
     rootedness:
@@ -1954,7 +1956,7 @@ const records: Omit<
     title: "Look for an industrial city in its paintings",
     place: "Von der Heydt-Museum",
     summary:
-      "Elberfeld’s former seat of government became a gallery shaped by the valley’s collecting families.",
+      "Inside Elberfeld’s old town hall, try to see the city through its collectors’ eyes.",
     kernel:
       "Choose a street scene and compare its colours with the façades outside the old town hall.",
     rootedness:
@@ -2000,7 +2002,7 @@ const records: Omit<
     title: "Cycle from a viaduct into a railway tunnel",
     place: "Nordbahntrasse, Wuppertal",
     summary:
-      "Freight trains needed a level line across Wuppertal’s steep neighbourhoods. Cyclists inherited it.",
+      "A railway engineer has already done the hardest part of this cycle ride.",
     kernel:
       "Pick a signed section near Mirke and notice how little the gradient changes as the ground drops away.",
     rootedness:
@@ -2045,7 +2047,7 @@ const records: Omit<
     title: "Compare Lake Ashi with a painted landscape",
     place: "Narukawa Art Museum",
     summary:
-      "The museum sets modern Japanese painting against a broad view across Hakone’s crater lake.",
+      "At Lake Ashi, the view beyond the glass deserves as much time as the paintings.",
     kernel:
       "Look through the lounge window before choosing a landscape in the galleries. Compare where each horizon sits.",
     rootedness:
@@ -2090,7 +2092,7 @@ const records: Omit<
     title: "See how a road could be watched from the lake",
     place: "Hakone Checkpoint",
     summary:
-      "The reconstructed checkpoint recalls the controls on travel along the Tōkaidō through Hakone.",
+      "What would an official have seen before a traveller even reached the gate?",
     kernel:
       "Trace the old road between the gates and find where a guard could see both land and water.",
     rootedness:
@@ -2136,21 +2138,21 @@ const records: Omit<
     title: "Follow daylight along a Gothic reading desk",
     place: "John Rylands Library",
     summary:
-      "Manchester’s John Rylands Library borrowed the scale of a church for the practical work of reading.",
+      "In the Historic Reading Room, the windows are as much a part of the desk as the woodwork.",
     kernel:
       "Look for the brightest seat in the historic reading room and follow the light back to its window.",
     rootedness:
-      "Manchester’s John Rylands Library borrowed the scale of a church for the practical work of reading.",
-    shift:
-      "Manchester’s John Rylands Library borrowed the scale of a church for the practical work of reading.",
+      "Enriqueta Rylands founded the library in memory of her husband John. The building brings the scale of a Gothic church to a public reading room on Deansgate.",
+    shift: "The best seat changes with the light.",
     humanReturn:
-      "Look for the brightest seat in the historic reading room and follow the light back to its window.",
+      "Where would you put a book to keep your writing hand from casting a shadow?",
     responsibility: "Respect readers and any limits on photography.",
     evidence:
-      "The linked sources describe John Rylands Library and its setting. EA has not visited or confirmed availability for a particular date.",
+      "The university gives two slightly different holiday windows. EA uses the later end date for visitors. Reading appointments have a separate timetable.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Check free visitor hours and room closures.",
+    access:
+      "Plan a public visit after 6 January 2027. The 4 January reopening is for registered readers by appointment. Usual free entry is Wednesday to Saturday, 10am to 5pm, with last entry at 4.40pm. Check room access on the day.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.library.manchester.ac.uk/rylands/visit/",
@@ -2158,12 +2160,17 @@ const records: Omit<
         {
           title: "library.manchester.ac.uk · John Rylands Library",
           url: "https://www.library.manchester.ac.uk/rylands/visit/",
-          note: "Check free visitor hours and room closures. Respect readers and any limits on photography.",
+          note: "Free public visiting days, opening hours and last entry.",
         },
         {
           title: "library.manchester.ac.uk · John Rylands Library",
           url: "https://www.library.manchester.ac.uk/rylands/visit/plan-your-visit/",
-          note: "Manchester’s John Rylands Library borrowed the scale of a church for the practical work of reading.",
+          note: "The university lists holiday closures and distinguishes reader appointments from general visiting.",
+        },
+        {
+          title: "University of Manchester · Library history",
+          url: "https://www.library.manchester.ac.uk/rylands/about/our-history/",
+          note: "The founding of the library and its opening to the public.",
         },
       ],
       reviewBy: "2027-02-20",
@@ -2181,7 +2188,7 @@ const records: Omit<
     title: "Put together supper under a former meat-market roof",
     place: "Mackie Mayor, Manchester",
     summary:
-      "The old Smithfield market building still gathers independent food traders under one span.",
+      "One roof, several kitchens. Agree on a table before anyone decides what to eat.",
     kernel:
       "Take a lap before ordering and compare the kitchens you can reach from one communal table.",
     rootedness:
@@ -2226,7 +2233,7 @@ const records: Omit<
     title: "Try to walk an impossible staircase",
     place: "Escher in Het Paleis",
     summary:
-      "A former royal palace in The Hague provides real stairs against which to test the artist’s invented ones.",
+      "Walk up a real staircase before trying to make sense of one of Escher’s.",
     kernel:
       "Pick a route through an Escher print and follow every landing until the levels stop agreeing.",
     rootedness:
@@ -2272,7 +2279,7 @@ const records: Omit<
     title: "Step down into a sculpture museum in the dunes",
     place: "Museum Beelden aan Zee",
     summary:
-      "Beelden aan Zee fits galleries into the dune behind the busy Scheveningen seafront.",
+      "Leave the promenade and look for the museum tucked into the sand.",
     kernel:
       "From the promenade look for the entrance, then trace the return of daylight around the sculptures.",
     rootedness:
@@ -2317,7 +2324,7 @@ const records: Omit<
     title: "Compare two seas from the walls of Qaitbay",
     place: "Qaitbay Citadel",
     summary:
-      "At the end of the former island of Pharos the citadel marks a turning point on Alexandria’s waterfront.",
+      "Stand at the turn of the harbour and look along the line a ship would have to take.",
     kernel:
       "Find an opening facing the harbour and another facing open water. Compare the surface on each side.",
     rootedness:
@@ -2362,7 +2369,7 @@ const records: Omit<
     title: "Follow one material through Alexandria’s history",
     place: "Alexandria National Museum",
     summary:
-      "A former private palace holds a collection spanning successive versions of the Mediterranean city.",
+      "Choose one object small enough to hold and follow it back to the Alexandria that made it.",
     kernel:
       "Pick glass, stone or metal and look for it in objects from two different periods.",
     rootedness:
@@ -2408,7 +2415,7 @@ const records: Omit<
     title: "Count the colours on New Regent Street",
     place: "New Regent Street, Christchurch",
     summary:
-      "The Spanish Mission shopfronts were planned as an ensemble in Christchurch’s centre.",
+      "Two neighbouring shopfronts are enough to spot the rules behind a whole street.",
     kernel:
       "Compare two adjacent upper façades before stepping back to see the repeated pattern down the street.",
     rootedness:
@@ -2453,7 +2460,7 @@ const records: Omit<
     title: "Step into another climate by the Avon",
     place: "Christchurch Botanic Gardens",
     summary:
-      "Christchurch’s garden uses glass to sustain plants that could hardly share a border outdoors.",
+      "A few steps through a glass door can change the climate of a Christchurch walk.",
     kernel:
       "Walk in from the riverside planting and pause just inside an open conservatory to feel the change in humidity.",
     rootedness:
@@ -2497,8 +2504,7 @@ const records: Omit<
     field: "restore",
     title: "Walk a ruler-straight line of palms",
     place: "Parc de la Ligue Arabe, Casablanca",
-    summary:
-      "The park makes an unusually long green corridor through central Casablanca.",
+    summary: "Follow one line of shade through the middle of Casablanca.",
     kernel:
       "Follow the water channels towards the former cathedral and notice where shade begins to cross the central axis.",
     rootedness:
@@ -2515,24 +2521,23 @@ const records: Omit<
     access: "Use public paths during opening hours.",
     guideReview: {
       scope: "public_observation",
-      accessUrl:
-        "https://www.madein.city/casablanca/fr/places/parc-de-la-ligue-arabe-p37mb3txnm88yp9leib1xhdf/",
+      accessUrl: "https://visitcasablanca.ma/en/pois/parc-de-la-ligue-arabe/",
       sources: [
+        {
+          url: "https://visitcasablanca.ma/en/pois/parc-de-la-ligue-arabe/",
+          title: "Visit Casablanca · Parc de la Ligue Arabe",
+          note: "Location and layout of the central park.",
+        },
         {
           title: "madein.city · Parc de la Ligue Arabe, Casablanca",
           url: "https://www.madein.city/casablanca/fr/places/parc-de-la-ligue-arabe-p37mb3txnm88yp9leib1xhdf/",
           note: "Use public paths during opening hours. The walk does not require access to the former cathedral.",
         },
-        {
-          title: "les-tresors-du-maroc.fr · Parc de la Ligue Arabe, Casablanca",
-          url: "https://les-tresors-du-maroc.fr/que-voir-a-casablanca/",
-          note: "The park makes an unusually long green corridor through central Casablanca.",
-        },
       ],
       reviewBy: "2027-02-20",
       basis: "public_sources",
       requiresSpecialPermission: false,
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
     },
     country: "Morocco",
     countrySlug: "morocco",
@@ -2544,7 +2549,7 @@ const records: Omit<
     title: "Compare the arches around Mohammed V Square",
     place: "Place Mohammed V, Casablanca",
     summary:
-      "Casablanca’s civic buildings brought local decorative craft into a formal administrative square.",
+      "Step back for the shape of the square, then get close enough to see the work around a doorway.",
     kernel:
       "Use the fountain as a pivot and look for the same curve framed by different geometric borders.",
     rootedness:
@@ -2590,22 +2595,22 @@ const records: Omit<
     title: "Find where a garden becomes a library roof",
     place: "Ogród Biblioteki Uniwersyteckiej, Warszawa",
     summary:
-      "At Warsaw University Library a planted roof connects the reading rooms visually with the Vistula side of town.",
+      "A planted slope carries your eye from ground level to the roof of Warsaw University Library.",
     kernel:
       "From the lower planting look for the slope that seems to carry the garden up the building.",
     rootedness:
       "At Warsaw University Library a planted roof connects the reading rooms visually with the Vistula side of town.",
     shift:
-      "At Warsaw University Library a planted roof connects the reading rooms visually with the Vistula side of town.",
-    humanReturn:
-      "From the lower planting look for the slope that seems to carry the garden up the building.",
+      "A change in elevation turns a garden path into a view over the city.",
+    humanReturn: "From below, where does the building seem to begin?",
     responsibility:
       "The upper garden closes for winter, normally November through March. Stay on open paths.",
     evidence:
       "The linked sources describe Ogród Biblioteki Uniwersyteckiej, Warszawa and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Check seasonal hours.",
+    access:
+      "Free garden entry. The roof is closed from November through March. In winter use the lower garden between 8am and 3pm and check the library notice for exceptions.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -2614,12 +2619,12 @@ const records: Omit<
         {
           title: "buw.uw.edu.pl · Ogród Biblioteki Uniwersyteckiej, Warszawa",
           url: "https://www.buw.uw.edu.pl/o-nas/o-bibliotece/budynek-i-ogrod/",
-          note: "Check seasonal hours. The upper garden closes for winter, normally November through March. Stay on open paths.",
+          note: "The university publishes separate seasonal access rules for the garden and roof.",
         },
         {
           title: "go2warsaw.pl · Ogród Biblioteki Uniwersyteckiej, Warszawa",
           url: "https://go2warsaw.pl/en/warsaw-is-awash-with-greenery/",
-          note: "At Warsaw University Library a planted roof connects the reading rooms visually with the Vistula side of town.",
+          note: "City tourism describes green spaces across Warsaw.",
         },
       ],
       reviewBy: "2027-02-20",
@@ -2637,7 +2642,7 @@ const records: Omit<
     title: "Watch two photographs become one deep street",
     place: "Fotoplastikon Warszawski",
     summary:
-      "Warsaw’s Fotoplastikon gives several people different views of the same rotating photographic programme.",
+      "In Warsaw you can still take a seat at a machine that gives a flat photograph depth.",
     kernel:
       "Take a seat around the wooden drum and wait for the next pair of images to click into place.",
     rootedness:
@@ -2682,7 +2687,7 @@ const records: Omit<
     title: "Find the first personal detail on a jeepney",
     place: "Sarao Motors, Las Piñas",
     summary:
-      "The Sarao works in Las Piñas helped make the jeepney a canvas for its owner’s choices.",
+      "A jeepney has room for a great deal of personality between its headlights.",
     kernel:
       "From the visitor area compare the repeated metal body with the first piece of decoration that belongs to one vehicle alone.",
     rootedness:
@@ -2728,7 +2733,7 @@ const records: Omit<
     title: "Choose a fish and negotiate its trip to the pan",
     place: "Seaside Dampa, Pasay",
     summary:
-      "Pasay’s dampa separates buying seafood from paying someone to prepare it.",
+      "Your first decision is what to buy. Your second is what you want the kitchen to do with it.",
     kernel:
       "Agree on weight and price with the market seller, then ask a nearby kitchen how it would cook the catch.",
     rootedness:
@@ -2773,8 +2778,7 @@ const records: Omit<
     field: "witness",
     title: "Look back at Clifton from the far tower",
     place: "Clifton Suspension Bridge",
-    summary:
-      "Bristol’s suspension bridge relies on the rock beyond the towers as much as the span above the Avon.",
+    summary: "Follow a suspension chain until it disappears into the hillside.",
     kernel:
       "Cross on the pedestrian path and turn on the Leigh Woods side to see how the chains descend into the hillside.",
     rootedness:
@@ -2818,8 +2822,7 @@ const records: Omit<
     field: "learn",
     title: "Stand where the waterline should be",
     place: "SS Great Britain, Bristol",
-    summary:
-      "The dry dock in Bristol exposes the part of Brunel’s steamship that once did its work out of sight.",
+    summary: "Stand beneath the hull of an ocean liner without getting wet.",
     kernel:
       "Descend beside the hull and look towards the propeller from below the ship’s working waterline.",
     rootedness:
@@ -2864,8 +2867,7 @@ const records: Omit<
     field: "witness",
     title: "Listen for the rooms in Jorge Amado’s stories",
     place: "A Casa do Rio Vermelho",
-    summary:
-      "Jorge Amado and Zélia Gattai made this Rio Vermelho address both a home and a meeting place.",
+    summary: "Look past the books for what two writers chose to live with.",
     kernel:
       "Choose one room and match a detail from the projections to an object in the house.",
     rootedness:
@@ -2911,7 +2913,7 @@ const records: Omit<
     title: "Hear Salvador change from district to district",
     place: "Cidade da Música da Bahia",
     summary:
-      "Cidade da Música da Bahia maps a city through sounds made in very different streets and gathering places.",
+      "Pick a sound you want to hear again and find the part of Salvador it comes from.",
     kernel:
       "Pick two neighbourhoods at the listening stations and follow the percussion through both recordings.",
     rootedness:
@@ -2958,7 +2960,7 @@ const records: Omit<
     title: "Read a royal hall through its marble headstones",
     place: "Tourbet El Bey, Tunis",
     summary:
-      "Tourbet El Bey gathers generations of Tunis’s ruling household into a sequence of burial rooms.",
+      "In a city of busy lanes, a succession of quiet rooms holds a family history.",
     kernel:
       "From the edge of the chamber compare the carved tops of the tombs with the domes overhead.",
     rootedness:
@@ -3005,7 +3007,7 @@ const records: Omit<
     title: "Take tea on the mats of Sidi Bou Saïd",
     place: "Café des Nattes, Sidi Bou Saïd",
     summary:
-      "The mats gave Café des Nattes its name. This is the village café at the top of the main street.",
+      "Order a drink in Sidi Bou Saïd and look down for the detail that named the café.",
     kernel:
       "Climb the steps and look at the woven surfaces along the walls before ordering tea.",
     rootedness:
@@ -3051,7 +3053,7 @@ const records: Omit<
     title: "Look down the old axis of Meudon",
     place: "Terrasse de l’Observatoire, Meudon",
     summary:
-      "The observatory occupies the heights of a royal estate with a commanding view of the Seine valley.",
+      "Find the point where the slope falls away and the view takes over.",
     kernel:
       "Stand on the public terrace and follow the long line of the former gardens towards the city beyond.",
     rootedness:
@@ -3097,8 +3099,7 @@ const records: Omit<
     field: "witness",
     title: "Walk the drop behind a great cascade",
     place: "Domaine national de Saint-Cloud",
-    summary:
-      "At Saint-Cloud the hillside above the Seine is part of the engineering of the formal garden.",
+    summary: "A hillside does much of the work in this garden’s water display.",
     kernel:
       "Descend between terraces and turn back to see how much height the water has to lose.",
     rootedness:
@@ -3143,8 +3144,7 @@ const records: Omit<
     field: "nature",
     title: "Wait for a butterfly to fold its colours away",
     place: "Victoria Butterfly Gardens",
-    summary:
-      "The indoor habitat at Brentwood Bay lets visitors observe tropical species through a Vancouver Island winter.",
+    summary: "Wait beside one leaf long enough to see what lands on it.",
     kernel:
       "Watch one resting insect until it opens its wings. Compare the pattern above with the camouflage below.",
     rootedness:
@@ -3190,7 +3190,7 @@ const records: Omit<
     title: "Find the industrial shoreline of Tod Inlet",
     place: "Tod Inlet",
     summary:
-      "The quiet shore retains traces of the cement works connected to the quarry at nearby Butchart Gardens.",
+      "A walk through trees ends at the remains of a working waterfront.",
     kernel:
       "Follow the forest trail towards the inlet and look for straight edges among the trees at the water.",
     rootedness:
@@ -3236,7 +3236,7 @@ const records: Omit<
     title: "Count vineyard rows from an eight-sided tower",
     place: "Burg Steinsberg",
     summary:
-      "Steinsberg’s octagonal tower rises above a vineyard landscape shaped by the hill itself.",
+      "How many turns does it take to walk around a tower with eight sides?",
     kernel:
       "Circle the keep and compare how the rows run across each slope below.",
     rootedness:
@@ -3283,7 +3283,7 @@ const records: Omit<
     title: "Float beneath the glass roof of Palmenparadies",
     place: "Palmenparadies, Sinsheim",
     summary:
-      "Sinsheim’s bathing hall builds a sheltered palm garden around a warm lagoon.",
+      "Take an afternoon under palms without leaving the hills around Sinsheim.",
     kernel:
       "From the water follow the roof ribs over the palms to the point where the panels meet.",
     rootedness:
@@ -3329,7 +3329,7 @@ const records: Omit<
     title: "Ask what came in at the sea urchin counter",
     place: "Quality Seafood, Redondo Beach",
     summary:
-      "At Redondo Beach the fish market and the place to eat share the pier.",
+      "Ask what arrived at the pier before deciding whether today is a sea urchin day.",
     kernel:
       "Ask which urchins are available and how the counter prepares them. Compare the five orange sections in an opened shell.",
     rootedness:
@@ -3375,7 +3375,7 @@ const records: Omit<
     title: "Read a working ranch from its courtyard",
     place: "Dominguez Rancho Adobe Museum",
     summary:
-      "The adobe at Rancho Dominguez preserves an earlier pattern of land use in the Los Angeles basin.",
+      "Step inside a surviving piece of the ranch that once stretched across this part of Los Angeles County.",
     kernel:
       "On a house tour trace the route from the shaded veranda to the rooms where daily work happened.",
     rootedness:
@@ -3421,7 +3421,7 @@ const records: Omit<
     title: "Look out from a former beer store",
     place: "Dortmunder U",
     summary:
-      "The U on Dortmund’s skyline survived the conversion of a beer complex into a cultural centre.",
+      "Start with a letter high above Dortmund and follow it into a former brewery.",
     kernel:
       "Follow the old brewery building upwards and pick out the rail lines from the highest open public level.",
     rootedness:
@@ -3466,7 +3466,7 @@ const records: Omit<
     title: "Find a steel converter beside a lake",
     place: "Phoenix-See",
     summary:
-      "Phoenix-See occupies ground once given over to steel production in Hörde.",
+      "Walk along a waterline that would have looked quite out of place in the steelworks.",
     kernel:
       "Walk the harbour edge until the Thomasbirne comes into view. Imagine the vessel tipping towards the works floor.",
     rootedness:
@@ -3512,7 +3512,7 @@ const records: Omit<
     title: "Follow the trail to the old police station",
     place: "Ping Shan Heritage Trail",
     summary:
-      "Ping Shan puts clan buildings and a colonial police post on the same walking map.",
+      "Read the same stretch of hillside from the village lane and from the police station.",
     kernel:
       "Take a section of the marked heritage trail and look back from the former station towards the villages below.",
     rootedness:
@@ -3559,7 +3559,7 @@ const records: Omit<
     title: "Follow the carved roofline around Tai Fu Tai",
     place: "Tai Fu Tai Mansion",
     summary:
-      "The mansion in San Tin made status visible in the transition from plain open ground to richly finished rooms.",
+      "Notice how many thresholds separate the street from a family’s formal rooms.",
     kernel:
       "Compare the open courtyard with the decorated shelter just inside the entrance.",
     rootedness:
@@ -3606,7 +3606,7 @@ const records: Omit<
     title: "Step under Sheffield’s timber canopy",
     place: "Sheffield Winter Garden",
     summary:
-      "The Winter Garden turns a route through central Sheffield into a sheltered growing space.",
+      "A shortcut through the centre of Sheffield can take you under a canopy of leaves.",
     kernel:
       "Walk from the street into the planted hall and notice how quickly the noise and air change.",
     rootedness:
@@ -3652,7 +3652,7 @@ const records: Omit<
     title: "Trace the curve of a Victorian glasshouse",
     place: "Sheffield Botanical Gardens",
     summary:
-      "The botanical gardens use a long glazed sweep to link growing spaces across the slope.",
+      "Walk the length of the glass and notice what changes from one growing space to the next.",
     kernel:
       "Walk the length of the pavilions outside before comparing the planting under glass.",
     rootedness:
@@ -3696,8 +3696,7 @@ const records: Omit<
     field: "witness",
     title: "Catch a fossil skeleton mid-stride",
     place: "Morian Hall of Paleontology, Houston",
-    summary:
-      "Houston’s Morian Hall stages fossil mounts in motion, making posture part of the interpretation.",
+    summary: "Try to work out which foot a dinosaur would put down next.",
     kernel:
       "Pick a raised foot and follow the angle of the hips to see where the animal’s weight would fall.",
     rootedness:
@@ -3742,7 +3741,7 @@ const records: Omit<
     title: "Listen to the spaces between concrete columns",
     place: "Buffalo Bayou Park Cistern",
     summary:
-      "Buffalo Bayou Park’s former drinking water reservoir carries sound through a grid of columns.",
+      "In a room built to hold water, listen to how long a single sound stays in the air.",
     kernel:
       "On a guided visit listen to the last syllable of the guide’s voice after the group falls silent.",
     rootedness:
@@ -3788,7 +3787,7 @@ const records: Omit<
     title: "Find the industrial North East in a gallery",
     place: "Laing Art Gallery, Newcastle",
     summary:
-      "The Laing brings decorative craft into the same account of Tyneside as painting and industry.",
+      "Look for the industrial North East in a piece of glass as well as in a landscape.",
     kernel:
       "Choose a work in Northern Spirit and look for the local trade behind its materials or subject.",
     rootedness:
@@ -3833,7 +3832,7 @@ const records: Omit<
     title: "Look for Newcastle Brown Ale under a pastry lid",
     place: "Grainger Market, Newcastle",
     summary:
-      "Grainger Market brings a beer associated with the city into the lunch trade.",
+      "A familiar Newcastle drink turns up in an unexpected part of lunch.",
     kernel:
       "Ask a pie seller whether the beef and local ale filling is on today, then find a seat under the market roof.",
     rootedness:
@@ -3878,7 +3877,7 @@ const records: Omit<
     title: "Look for a pilot’s view past the Spirit’s nose",
     place: "San Diego Air & Space Museum",
     summary:
-      "San Diego built the original Spirit of St Louis. The museum’s replica makes the unusual forward view easier to understand.",
+      "Look for what a pilot could see from the cockpit of a plane built to cross the Atlantic.",
     kernel:
       "Stand beside the replica and trace a sightline from the cockpit towards the front of the aircraft.",
     rootedness:
@@ -3922,8 +3921,7 @@ const records: Omit<
     field: "witness",
     title: "Listen to a pipe organ in the open air",
     place: "Spreckels Organ Pavilion",
-    summary:
-      "Balboa Park makes a concert instrument usually enclosed by stone walls part of an outdoor public space.",
+    summary: "Hear the lowest note of an organ travel across an open square.",
     kernel:
       "Take a bench in the pavilion and hear how the lowest notes travel beyond the seating.",
     rootedness:
@@ -3968,8 +3966,7 @@ const records: Omit<
     field: "nature",
     title: "Walk upstream to Corra Linn",
     place: "Falls of Clyde, Corra Linn",
-    summary:
-      "The Clyde’s changing level helps explain why cotton machinery once crowded this stretch of valley.",
+    summary: "Follow the mill’s power supply upstream until you can hear it.",
     kernel:
       "Follow the signed path from the mill towards the sound of the falls. Watch how the river narrows before dropping.",
     rootedness:
@@ -4015,7 +4012,7 @@ const records: Omit<
     title: "Follow the old burgh along Lanark High Street",
     place: "The Tolbooth and High Street, Lanark",
     summary:
-      "Lanark’s burgh history predates the planned mill settlement down the hill.",
+      "Walk uphill from the planned mill village to the much older town that gave it a name.",
     kernel:
       "Use the heritage map at the Tolbooth to locate the sites associated with William Wallace between today’s shops.",
     rootedness:
@@ -4063,7 +4060,7 @@ const records: Omit<
     title: "Approach Hole-in-the-Rock from behind",
     place: "Hole-in-the-Rock, Papago Park",
     summary:
-      "The eroded chamber in Papago Park turns a short climb into a frame for Phoenix.",
+      "Give the opening in the rock a minute to turn the city into a picture.",
     kernel:
       "Follow the official trail around the sandstone and wait for the skyline to appear in the opening.",
     rootedness:
@@ -4110,7 +4107,7 @@ const records: Omit<
     title: "Play back a sound from the instrument galleries",
     place: "Musical Instrument Museum (Phoenix)",
     summary:
-      "Phoenix’s instrument museum connects objects in cases to recordings of the people who play them.",
+      "Pick an instrument you have never heard and listen before reading its label.",
     kernel:
       "Listen to one filmed performance and find a related instrument visitors can try in the Experience Gallery.",
     rootedness:
@@ -4155,7 +4152,7 @@ const records: Omit<
     title: "Try one roasted nut two ways",
     place: "Q’s Nuts, Boston Public Market",
     summary:
-      "A family roaster sells its changing combinations at Boston Public Market.",
+      "Ask the roaster which flavour makes the most unexpected partner for a nut.",
     kernel:
       "Ask which nut is available in both a sweet and a savoury batch. Compare the first crunch before the seasoning takes over.",
     rootedness:
@@ -4200,8 +4197,7 @@ const records: Omit<
     field: "witness",
     title: "Find Trinity Church twice in Copley Square",
     place: "Trinity Church, Copley Square",
-    summary:
-      "The contrast between Richardson’s masonry and the mirrored façade puts two eras of Boston on one square.",
+    summary: "In Copley Square you can see a stone church twice from one spot.",
     kernel:
       "Line up the stone church with its reflection in the glass tower before walking inside.",
     rootedness:
@@ -4246,7 +4242,7 @@ const records: Omit<
     title: "Join three dinosaur footprints into a stride",
     place: "Dinosaur Ridge",
     summary:
-      "A tilted layer at Dinosaur Ridge preserves movement across what was once level ground.",
+      "A dinosaur walked across level ground. Why do the footprints climb a hillside today?",
     kernel:
       "On the exposed bed find three consecutive prints and compare the distance between left and right steps.",
     rootedness:
@@ -4258,29 +4254,30 @@ const records: Omit<
     responsibility: "Never step on tracks.",
     evidence:
       "The linked sources describe Dinosaur Ridge and its setting. EA has not visited or confirmed availability for a particular date.",
-    duration: "EA suggests 75 minutes.",
-    participation: "Join a scheduled visit or session.",
+    duration: "Allow 90 to 120 minutes for the guided walk.",
+    participation: "Join a scheduled shuttle and guided walk.",
     access:
-      "Choose a scheduled bus or guided option and confirm stops and mobility access.",
+      "Check the walking tour calendar before setting out. The guide takes a shuttle with the group, then walks 1.5 miles back on a paved route. Designed for ages 10 and up. Confirm mobility needs with the visitor centre.",
     guideReview: {
       scope: "public_programme",
-      accessUrl: "https://dinoridge.org/visit-dinosaur-ridge/hours-directions/",
+      accessUrl:
+        "https://dinoridge.org/visit-dinosaur-ridge/public-tours/walking-tour-of-dinosaur-ridge/",
       sources: [
         {
-          title: "dinoridge.org · Dinosaur Ridge",
-          url: "https://dinoridge.org/visit-dinosaur-ridge/hours-directions/",
-          note: "Choose a scheduled bus or guided option and confirm stops and mobility access. Never step on tracks.",
+          url: "https://dinoridge.org/visit-dinosaur-ridge/public-tours/walking-tour-of-dinosaur-ridge/",
+          title: "Dinosaur Ridge · guided walking tour",
+          note: "The 1.5-mile paved route starts with a shuttle. Check dates and age guidance.",
         },
         {
-          title: "dinoridge.org · Dinosaur Ridge",
-          url: "https://dinoridge.org/visit-dinosaur-ridge/public-tours/walking-tour-of-dinosaur-ridge/",
-          note: "A tilted layer at Dinosaur Ridge preserves movement across what was once level ground.",
+          url: "https://www.colorado.com/businesses/dinosaur-ridge",
+          title: "Colorado Tourism Office · Dinosaur Ridge",
+          note: "Visitor centre location, telephone and site context.",
         },
       ],
       reviewBy: "2027-02-20",
       basis: "public_sources",
       requiresSpecialPermission: false,
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
     },
     country: "United States",
     countrySlug: "united-states",
@@ -4292,7 +4289,7 @@ const records: Omit<
     title: "Watch the foothills rise behind Bear Creek Lake",
     place: "Bear Creek Lake Park, Lakewood",
     summary:
-      "The Lakewood reservoir puts a strip of flat water right against the first folds of the Front Range.",
+      "Use the flat line of the lake to pick out the first folds of the foothills.",
     kernel:
       "Choose a short open trail and compare the skyline from the shore and a little higher up.",
     rootedness:
@@ -4338,7 +4335,7 @@ const records: Omit<
     title: "Make breakfast from the stalls at Halės",
     place: "Halės turgus, Vilnius",
     summary:
-      "The steel-roofed market serves the stretch of Vilnius between the railway station and the old town.",
+      "On the walk from the station to the old town, leave room for breakfast under a steel roof.",
     kernel:
       "Follow the produce aisles until the first counters serving prepared food. Ask what has just come out warm.",
     rootedness:
@@ -4384,7 +4381,7 @@ const records: Omit<
     title: "Find a writer’s portrait made of metal",
     place: "Literatų gatvė, Vilnius",
     summary:
-      "Literatų Street remembers people connected to Lithuanian writing through individual works embedded in the masonry.",
+      "A writer’s memorial in Vilnius can be small enough to miss at arm’s length.",
     kernel:
       "Choose one small object set into the wall and look for the name that explains its shape.",
     rootedness:
@@ -4431,7 +4428,7 @@ const records: Omit<
     title: "Change the direction of Orozco’s falling figure",
     place: "Museo Cabañas, Guadalajara",
     summary:
-      "Orozco painted the curved surfaces of a former Guadalajara hospice, giving the viewer’s position an unusually active role.",
+      "Stand beneath the dome and see what happens to a painted figure when you move.",
     kernel:
       "Look up from two sides of the chapel and see when the figure in flames seems to turn.",
     rootedness:
@@ -4477,7 +4474,7 @@ const records: Omit<
     title: "Order carne en su jugo at San Juan de Dios",
     place: "Mercado San Juan de Dios, Guadalajara",
     summary:
-      "This Jalisco beef dish makes the cooking juices the centre of the bowl.",
+      "At lunch in Guadalajara, pay as much attention to the broth as to the beef.",
     kernel:
       "Ask a cook which accompaniments go into the broth and which stay on the side. Taste before adding them.",
     rootedness:
@@ -4525,7 +4522,7 @@ const records: Omit<
     title: "Read a weekend house from the garden",
     place: "Casa Kubitschek, Belo Horizonte",
     summary:
-      "Pampulha’s modernism took a domestic turn at the house built for Juscelino Kubitschek.",
+      "See how a lakeside architect’s grand gestures work at the scale of a living room.",
     kernel:
       "Stand outside the living space and find the point where the roof starts to frame the planting.",
     rootedness:
@@ -4571,7 +4568,7 @@ const records: Omit<
     title: "Match a mineral to a metal",
     place: "MM Gerdau, Belo Horizonte",
     summary:
-      "In the capital of Minas Gerais the collection brings the state’s mining history inside a former government building.",
+      "Choose a mineral and follow it as far as a finished piece of metal.",
     kernel:
       "Pick a specimen and seek out its processed counterpart in the metals displays.",
     rootedness:
@@ -4616,7 +4613,7 @@ const records: Omit<
     title: "Ask for a Durban curry blend by dish",
     place: "Victoria Street Market, Durban",
     summary:
-      "The spice counters at Victoria Street Market keep Durban’s Indian Ocean food connections in everyday use.",
+      "Ask a spice seller which blend they would put into the dish you want to cook.",
     kernel:
       "Tell a spice merchant what you intend to cook and ask how the mix would change for a different main ingredient.",
     rootedness:
@@ -4662,7 +4659,7 @@ const records: Omit<
     title: "Walk through the ribs of uMhlanga Pier",
     place: "uMhlanga Pier",
     summary:
-      "The pier turns part of the coast’s drainage infrastructure into a public walk above the surf.",
+      "Walk above the surf on a structure with a second job beneath your feet.",
     kernel:
       "Follow the arching forms out towards the point where the beach disappears from your peripheral vision.",
     rootedness:
@@ -4707,7 +4704,7 @@ const records: Omit<
     title: "Enter Hondarribia beneath its coat of arms",
     place: "Puerta de Santa María, Hondarribia",
     summary:
-      "Santa María compresses the transition between open ground and the old walled streets into a single doorway.",
+      "Turn around just inside the gate to see what arriving in Hondarribia used to mean.",
     kernel:
       "Walk under the arch into Calle Mayor and turn around to compare the town side with the outer face.",
     rootedness:
@@ -4753,7 +4750,7 @@ const records: Omit<
     title: "Find the fort hidden in Jaizkibel",
     place: "Fuerte de Guadalupe, Jaizkibel",
     summary:
-      "Guadalupe was built to blend into high ground overlooking the borderlands near Hondarribia.",
+      "Look for the place where a hillside starts to behave like a fortress.",
     kernel:
       "Follow a guide alongside the ditch and look for the earth above the storage rooms.",
     rootedness:
@@ -4800,7 +4797,7 @@ const records: Omit<
     title: "Follow the still inside a former convent",
     place: "Distillerie Twelve, Laguiole",
     summary:
-      "Twelve moved a distilling operation into the upper village of Laguiole beneath Saint-Matthieu.",
+      "Follow the copper pipework through rooms once used for a very different purpose.",
     kernel:
       "Ask the guide to trace the path from the heated vessel to the point where the spirit runs clear.",
     rootedness:
@@ -4845,8 +4842,7 @@ const records: Omit<
     field: "witness",
     title: "Climb above the shopfronts of Laguiole",
     place: "Esplanade de l’église, Laguiole",
-    summary:
-      "The climb reveals how tightly the old village gathered on higher ground above the Aubrac pastures.",
+    summary: "The climb to the church makes a compact village easier to read.",
     kernel:
       "Walk to the church esplanade and look back towards the lower roofs and countryside beyond.",
     rootedness:
@@ -4892,7 +4888,8 @@ const records: Omit<
     field: "witness",
     title: "Read the old boundary of Spilamberto",
     place: "Rocca Rangoni, Spilamberto",
-    summary: "Rocca Rangoni marked the edge of a settlement on the Panaro.",
+    summary:
+      "Find the line where an ordinary town walk meets the edge of a stronghold.",
     kernel:
       "Follow the open garden path beside the fortress and look for the point where defensive masonry meets town streets.",
     rootedness: "Rocca Rangoni marked the edge of a settlement on the Panaro.",
@@ -4934,8 +4931,7 @@ const records: Omit<
     field: "witness",
     title: "Follow a painted story over the chapel vault",
     place: "Rocca di Vignola",
-    summary:
-      "The Contrari family chapel gives Vignola’s fortified residence an unexpectedly intricate painted interior.",
+    summary: "Leave the heavy walls behind for a painted story overhead.",
     kernel:
       "Choose one figure and follow its gaze across the ribs into the next panel.",
     rootedness:
@@ -4979,8 +4975,7 @@ const records: Omit<
     field: "witness",
     title: "Look for a watchmaker’s light between two streets",
     place: "Urbanisme horloger, La Chaux-de-Fonds",
-    summary:
-      "The regular plan of La Chaux-de-Fonds helped distribute daylight to watchmaking workspaces.",
+    summary: "Measure the width of a street in hours of useful daylight.",
     kernel:
       "Walk two parallel blocks and compare the width and position of the upper windows.",
     rootedness:
@@ -5027,7 +5022,7 @@ const records: Omit<
     title: "Follow daylight into the art museum",
     place: "Musée des beaux-arts, La Chaux-de-Fonds",
     summary:
-      "The purpose-built museum offers another answer to a local question about getting even light indoors.",
+      "After a walk past watchmakers’ windows, see what a gallery does with the same light.",
     kernel:
       "Pause in the first gallery and locate the light source before choosing a painting to study.",
     rootedness:
@@ -5072,7 +5067,7 @@ const records: Omit<
     title: "Look for an Otto Dix face in a former bank",
     place: "Museum Gunzenhauser, Chemnitz",
     summary:
-      "The Gunzenhauser collection brought a substantial body of Dix’s work into a converted Chemnitz savings bank.",
+      "A former savings bank is a good place to come face to face with an Otto Dix portrait.",
     kernel:
       "Find a portrait in the current selection and study the hands before returning to the eyes.",
     rootedness:
@@ -5087,7 +5082,8 @@ const records: Omit<
       "The linked sources describe Museum Gunzenhauser, Chemnitz and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Museum Gunzenhauser, Chemnitz.",
+    access:
+      "At Falkeplatz choose a Tuesday to Sunday. From 2027 the usual hours are 11am to 5pm. Confirm which Dix works are hanging and check holidays.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -5119,7 +5115,7 @@ const records: Omit<
     title: "Match the windows to the furniture at Villa Esche",
     place: "Villa Esche",
     summary:
-      "Henry van de Velde designed the Chemnitz textile manufacturer’s home as a continuous composition.",
+      "Find a line in a window frame and see how far it travels into the furniture.",
     kernel:
       "Choose a curve in the joinery and follow its relatives through the furnishings and garden view.",
     rootedness:
@@ -5165,7 +5161,7 @@ const records: Omit<
     title: "Locate the old castle above the weaving town",
     place: "Le Chapitre, Aubusson",
     summary:
-      "The former stronghold offers a plan of Aubusson that disappears once you return to its narrow streets.",
+      "Take in the town from the old castle site before losing the view in its lanes.",
     kernel:
       "Climb to Le Chapitre and use the fragments of wall to frame the roofs beside the Creuse.",
     rootedness:
@@ -5211,7 +5207,7 @@ const records: Omit<
     title: "Trace the dyers’ route to water",
     place: "Pont de la Terrade, Aubusson",
     summary:
-      "The Terrade quarter links Aubusson’s weaving trade to the water its dyers needed.",
+      "From the bridge, imagine getting a workshop’s worth of dyed yarn back up the bank.",
     kernel:
       "Look from the bridge towards the riverside houses and count how few steps separate a workshop wall from the current.",
     rootedness:
@@ -5258,7 +5254,7 @@ const records: Omit<
     title: "Look along the ridges from Ajloun Castle",
     place: "Ajloun Castle",
     summary:
-      "The castle’s high position made distant routes through northern Jordan visible to its defenders.",
+      "Choose a ridge in the distance and follow it until the road drops out of sight.",
     kernel:
       "From an open terrace follow the valleys until the wooded slopes give way to cultivated ground.",
     rootedness:
@@ -5303,7 +5299,7 @@ const records: Omit<
     title: "Watch an oval become a straight street",
     place: "Oval Plaza, Jerash",
     summary:
-      "Jerash’s Oval Plaza joins two different directions in the ancient city without a sharp corner.",
+      "Walk from the curve of a colonnade into the straight line of a Roman street.",
     kernel:
       "Walk the curve of the colonnade until the columns align with the long street beyond.",
     rootedness:
@@ -5349,7 +5345,7 @@ const records: Omit<
     title: "Follow the copper pipes at Glenora",
     place: "Glenora, Glenville",
     summary:
-      "A working malt distillery in the Cape Breton valley gives a familiar island connection with Scotland a different expression.",
+      "Follow a single copper bend to see how a Cape Breton still fits into its building.",
     kernel:
       "Ask where vapour leaves the still and where it becomes liquid again.",
     rootedness:
@@ -5394,7 +5390,7 @@ const records: Omit<
     title: "Look for the shelter of Port Hood Island",
     place: "Port Hood Station Provincial Park",
     summary:
-      "The island changes the way waves reach this stretch of Cape Breton’s west coast.",
+      "The shape of the waves gives away the position of an island offshore.",
     kernel:
       "From the end of the boardwalk compare the water facing the island with the more exposed reach of shore.",
     rootedness:
@@ -5441,7 +5437,7 @@ const records: Omit<
     title: "Find the open-grown oaks of Torpanäset",
     place: "Torpanäset, Hofsnäs",
     summary:
-      "Their broad crowns suggest how much space surrounded them before the woodland closed in.",
+      "Look for the tree that seems to have grown in a much more open landscape.",
     kernel:
       "Look across the water towards Torpa’s stone house before moving on to Hofsnäs. Pick out the oaks with branches spreading close to the ground.",
     rootedness:
@@ -5488,7 +5484,7 @@ const records: Omit<
     title: "Find a six-sided church across Tranemosjön",
     place: "Tranemosjön, Tranemo",
     summary:
-      "The unusual plan of Tranemo’s church makes it a useful point of reference along the water.",
+      "Keep the church in view as you walk and see how its outline changes across the lake.",
     kernel:
       "Take the lakeside path and watch how the visible faces of the church change with your position.",
     rootedness:
@@ -5534,7 +5530,7 @@ const records: Omit<
     title: "Turn above Tilburg on a spiral stair",
     place: "Kempentoren, Tilburg",
     summary:
-      "The 37-metre Kempentoren makes the scale of Tilburg’s former railway land visible from inside the park.",
+      "A climb in Spoorpark gives you a quick lesson in the size of Tilburg.",
     kernel:
       "Follow the open staircase and locate the rail corridor each time you come round to the same side.",
     rootedness:
@@ -5580,7 +5576,7 @@ const records: Omit<
     title: "Find the locomotive scale inside a library",
     place: "LocHal, Tilburg",
     summary:
-      "Tilburg’s LocHal keeps a railway workshop’s enormous volume in use as a library.",
+      "Find a quiet reading spot in a room large enough for locomotives.",
     kernel:
       "Stand beside a reading desk and look up to see how far the old steel beams span beyond it.",
     rootedness:
@@ -5626,7 +5622,7 @@ const records: Omit<
     title: "Find the paired windows above Deruta’s square",
     place: "Piazza dei Consoli, Deruta",
     summary:
-      "The old centre sits uphill from many of the pottery outlets that visitors see first.",
+      "Start above the workshops and see where pottery enters the public life of the town.",
     kernel:
       "Start where the street widens and trace the paired openings across the civic building.",
     rootedness:
@@ -5672,7 +5668,7 @@ const records: Omit<
     title: "Read a rescue story on a ceramic tile",
     place: "Madonna del Bagno, Casalina",
     summary:
-      "The votive tiles at Madonna del Bagno put Deruta’s ceramic craft to a deeply personal use.",
+      "On one small tile, a moment of danger and a rescue share the same frame.",
     kernel:
       "Look for a painted scene in which a small gesture explains what danger someone survived.",
     rootedness:
@@ -5717,7 +5713,7 @@ const records: Omit<
     title: "Walk at branch height in Bear Wood",
     place: "Bear Wood, Bristol Zoo Project",
     summary:
-      "The Bristol Zoo Project uses a surviving wood to explore species once found in British forests.",
+      "Look for signs of the animals that once shared British woodland with people.",
     kernel:
       "Follow the raised path and compare what is visible on the woodland floor with the screen of leaves above.",
     rootedness:
@@ -5764,7 +5760,7 @@ const records: Omit<
     title: "Walk the aisle of the last Concorde to fly",
     place: "Aerospace Bristol, Filton",
     summary:
-      "The aircraft ended its flying life at Filton, where the Bristol aerospace industry helped build it.",
+      "Stand under Concorde at the airfield where its last flight ended.",
     kernel:
       "Compare the narrow cabin with the breadth of the wing visible from the hangar floor.",
     rootedness:
@@ -5809,8 +5805,7 @@ const records: Omit<
     field: "restore",
     title: "Sit at water level beside Colombo’s towers",
     place: "Diyatha Uyana, Battaramulla",
-    summary:
-      "Diyatha Uyana brings a busy urban edge right up to the wetlands of Battaramulla.",
+    summary: "Listen for the change in pace where the city meets the water.",
     kernel:
       "Find a public seat where leaves and the reflected skyline occupy the same strip of water.",
     rootedness:
@@ -5835,15 +5830,15 @@ const records: Omit<
           note: "Use the public lakeside paths during opening hours. The visit does not depend on an aquarium or market.",
         },
         {
-          title: "lonelyplanet.com · Diyatha Uyana, Battaramulla",
-          url: "https://www.lonelyplanet.com/points-of-interest/diyatha-uyana/1567799",
-          note: "Diyatha Uyana brings a busy urban edge right up to the wetlands of Battaramulla.",
+          url: "https://www.attractionsinsrilanka.com/travel-directory/diyatha-uyana/",
+          title: "Attractions in Sri Lanka · Diyatha Uyana",
+          note: "Location of the park beside the lake in Battaramulla.",
         },
       ],
       reviewBy: "2027-02-20",
       basis: "public_sources",
       requiresSpecialPermission: false,
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
     },
     country: "Sri Lanka",
     countrySlug: "sri-lanka",
@@ -5855,7 +5850,7 @@ const records: Omit<
     title: "Step into the shade of Independence Memorial Hall",
     place: "Independence Memorial Hall, Colombo",
     summary:
-      "The commemorative hall draws on the open audience hall tradition of Kandy.",
+      "Step into the shade and follow a row of pillars all the way to the light.",
     kernel:
       "Walk the outside line of columns and watch the shadow change as the roof comes over you.",
     rootedness:
@@ -5901,7 +5896,7 @@ const records: Omit<
     title: "Meet the same tree at two heights",
     place: "Baumwipfelpfad Schwarzwald",
     summary:
-      "The Black Forest walkway uses a gradual incline to move visitors through the layers of the Sommerberg.",
+      "Notice the first moment you are looking into the crown of a tree.",
     kernel:
       "Follow the rising ramp and compare the texture of a trunk near its base with the thinner branches at eye level higher up.",
     rootedness:
@@ -5946,7 +5941,7 @@ const records: Omit<
     title: "Feel the slope reverse on the WildLine",
     place: "WildLine, Bad Wildbad",
     summary:
-      "The suspension bridge rises towards its centre, changing the usual profile of a crossing over a valley.",
+      "Halfway across, the bridge itself changes how much of the other side you can see.",
     kernel:
       "Walk steadily towards the middle and notice when the deck starts to fall away again.",
     rootedness:
@@ -5991,7 +5986,7 @@ const records: Omit<
     title: "Look for the chores behind Heidi’s story",
     place: "Heididorf, Maienfeld",
     summary:
-      "Above Maienfeld the literary setting is interpreted through domestic life in an Alpine household.",
+      "Look for the work a child would have done before setting off into the mountains.",
     kernel:
       "In the village house find an everyday tool and work out which part of the day required it.",
     rootedness:
@@ -6037,7 +6032,7 @@ const records: Omit<
     title: "Find the arch across the Tamina from the trail",
     place: "Taminabrücke, Pfäfers",
     summary:
-      "The road crosses the gorge high above the water that shaped the valley below.",
+      "Find the point on the path where you can see the full sweep of the arch.",
     kernel:
       "Choose a signed viewpoint on the Pfäfers to Wartenstein route and follow the arch down to its footing.",
     rootedness:
@@ -6082,7 +6077,7 @@ const records: Omit<
     title: "Pick out bathhouse roofs from the ropeway",
     place: "Kinosaki Onsen Ropeway",
     summary:
-      "The short ascent towards Mount Daishi reveals how the hot spring town fits into a narrow valley.",
+      "From the ropeway, follow the line of the canal through the roofs of the bath town.",
     kernel:
       "Follow the canal from the cabin until the roofs merge into the rest of Kinosaki.",
     rootedness:
@@ -6126,8 +6121,7 @@ const records: Omit<
     field: "nature",
     title: "Compare two directions of cooling stone",
     place: "Genbudo Park, Toyooka",
-    summary:
-      "Cooling lava fractured into a pattern that now gives the Toyooka outcrop its distinctive geometry.",
+    summary: "Compare the angle of two sets of stone columns in the same park.",
     kernel:
       "Stand at the marked viewpoints for Genbudo and Seiryudo and follow the bends in the basalt columns.",
     rootedness:
@@ -6173,7 +6167,7 @@ const records: Omit<
     title: "Read a submerged world from two dials",
     place: "Sous-marin Espadon, Saint-Nazaire",
     summary:
-      "The retired submarine in Saint-Nazaire lets visitors see how tightly navigation and living space fitted together.",
+      "Try to imagine two crew members passing each other in the narrowest passage.",
     kernel:
       "Follow the audio route aboard Espadon and look for instruments that stood in for a view outside.",
     rootedness:
@@ -6221,7 +6215,7 @@ const records: Omit<
     title: "Find Monsieur Hulot’s holiday shoreline",
     place: "Saint-Marc-sur-Mer, plage de Monsieur Hulot",
     summary:
-      "Saint-Marc-sur-Mer supplied the seaside village for Jacques Tati’s holiday comedy.",
+      "Stand on the beach and try to frame a scene from a Jacques Tati holiday.",
     kernel:
       "Use the film walk to match the buildings behind the beach to the angle of the promenade.",
     rootedness:
@@ -6269,7 +6263,7 @@ const records: Omit<
     title: "Sight along the old shore from Arad Fort",
     place: "Arad Fort, Muharraq",
     summary:
-      "Changing shorelines around Muharraq have altered the distance between its defences and the water.",
+      "Face the water from a corner of the fort and try to place the older shoreline.",
     kernel:
       "Compare the views from two open corners and look for the line the fort once protected.",
     rootedness:
@@ -6314,7 +6308,7 @@ const records: Omit<
     title: "Find the mark that travelled with a pot",
     place: "Bahrain National Museum, Manama",
     summary:
-      "Small marks of ownership help explain Bahrain’s place in maritime exchange.",
+      "A mark small enough to press into clay could travel a very long way.",
     kernel:
       "In the Dilmun galleries compare the scale of a seal with that of a vessel used to move goods.",
     rootedness:
@@ -6340,15 +6334,15 @@ const records: Omit<
           note: "Check museum admission and weekly closures before crossing to Manama. Display rotations affect individual objects.",
         },
         {
-          title: "bahrain.bh · Bahrain National Museum, Manama",
-          url: "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1049",
-          note: "Small marks of ownership help explain Bahrain’s place in maritime exchange.",
+          url: "https://whc.unesco.org/en/list/1192/",
+          title: "UNESCO · the ancient harbour of Dilmun",
+          note: "Archaeological context for Bahrain’s trade connections. This is a separate site from the museum.",
         },
       ],
       reviewBy: "2027-02-20",
       basis: "public_sources",
       requiresSpecialPermission: false,
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
     },
     country: "Bahrain",
     countrySlug: "bahrain",
@@ -6360,7 +6354,7 @@ const records: Omit<
     title: "Look for the American West in an old city hall",
     place: "The Rockwell Museum, Corning",
     summary:
-      "Corning’s former civic building now houses competing accounts of the American experience.",
+      "See how two artists choose to tell different stories about the American West.",
     kernel:
       "Choose two landscapes and compare whose presence the artists chose to show.",
     rootedness:
@@ -6405,7 +6399,7 @@ const records: Omit<
     title: "Read Market Street above the signs",
     place: "Market Street, Corning",
     summary:
-      "The upper storeys preserve much of the character restored after flooding in Corning.",
+      "Look above the shop signs for the street that earlier generations of shoppers knew.",
     kernel:
       "Walk a block looking only at rooflines, then return to the same shops at pavement level.",
     rootedness:
@@ -6451,7 +6445,7 @@ const records: Omit<
     title: "Look for the old factory inside Sibelius Hall",
     place: "Sibelius Hall, Lahti",
     summary:
-      "The concert complex keeps a fragment of Lahti’s industrial waterfront inside its new structure.",
+      "Look for the old industrial building inside a concert hall made for music.",
     kernel:
       "From the public foyer trace the line where brick gives way to large timber supports.",
     rootedness:
@@ -6496,7 +6490,7 @@ const records: Omit<
     title: "Follow a broadcast back into a radio cabinet",
     place: "Radio and TV Museum Mastola",
     summary:
-      "Mastola sits below the masts that made Lahti a familiar name on radio tuning scales.",
+      "Follow a signal from the masts outside into the back of a radio set.",
     kernel:
       "Compare the space occupied by an older receiver with the equipment used to send a signal.",
     rootedness:
@@ -6543,7 +6537,7 @@ const records: Omit<
     title: "Compare the spines of two living barrels",
     place: "Goyang Cactus Botanical Garden, Ilsan",
     summary:
-      "A greenhouse beside Ilsan’s artificial lake houses plants adapted to an almost opposite water supply.",
+      "Two almost identical round plants look remarkably different up close.",
     kernel:
       "Look down between the ribs of neighbouring cacti and compare how the spines shade their surfaces.",
     rootedness:
@@ -6588,7 +6582,7 @@ const records: Omit<
     title: "Follow the path towards a royal mound",
     place: "Seooreung, Goyang",
     summary:
-      "At Seooreung the layout of a Joseon royal burial site still directs the movement of visitors.",
+      "Watch how the path tells you when to slow down on the approach to a royal tomb.",
     kernel:
       "Start at the ceremonial gate and notice how the approach divides before reaching the buildings.",
     rootedness:
@@ -6635,36 +6629,36 @@ const records: Omit<
     title: "Watch the sheltered bay open from a ferry",
     place: "Cronulla to Bundeena ferry",
     summary:
-      "The working crossing connects Cronulla to Bundeena without the long road approach through the national park.",
+      "Take the passenger ferry from Cronulla and watch the moorings of Gunnamatta Bay give way to Port Hacking.",
     kernel:
-      "Leave Gunnamatta Bay on the passenger service and look back as the moored boats give way to a broader channel.",
+      "Before boarding, find the last sailing back from Bundeena. As the ferry pulls away, look for the point where the gaps between boats give you a clear view of the opposite shore.",
     rootedness:
-      "The working crossing connects Cronulla to Bundeena without the long road approach through the national park.",
-    shift:
-      "The working crossing connects Cronulla to Bundeena without the long road approach through the national park.",
+      "This short water link takes passengers between Cronulla and the edge of Royal National Park without a long detour by road.",
+    shift: "The shape of the inlet makes more sense once you cross it.",
     humanReturn:
-      "Leave Gunnamatta Bay on the passenger service and look back as the moored boats give way to a broader channel.",
-    responsibility: "Ignore times on the archived route page.",
+      "Which landmark would tell you that you were nearly back in Cronulla?",
+    responsibility:
+      "Confirm boarding access and service alerts directly. Leave time to return to the wharf after walking.",
     evidence:
-      "The linked sources describe Cronulla to Bundeena ferry and its setting. EA has not visited or confirmed availability for a particular date.",
-    duration: "EA suggests 35 minutes.",
-    participation: "Visit during public opening hours.",
+      "Transport for NSW lists the passenger route. EA’s allowance excludes waiting and the return crossing. Check services for the day you travel.",
+    duration: "EA suggests 35 minutes for one leg, excluding the wait.",
+    participation: "Scheduled ferry passenger.",
     access:
-      "Check the operator’s current departures, cancellations, boarding access and last return.",
+      "Check both directions on the Transport for NSW timetable. Confirm the final departure from Bundeena before leaving Cronulla.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
-        "https://www.sutherlandshireaustralia.com.au/local-towns/bundeena/getting-to-bundeena/",
+        "https://transportnsw.info/routes/details/cronulla-ferries/bunc/04bun-c",
       sources: [
         {
-          title: "sutherlandshireaustralia.com.au · Cronulla to Bundeena ferry",
-          url: "https://www.sutherlandshireaustralia.com.au/local-towns/bundeena/getting-to-bundeena/",
-          note: "Check the operator’s current departures, cancellations, boarding access and last return. Ignore times on the archived route page.",
+          title: "Transport for NSW · Cronulla Bundeena Ferry",
+          url: "https://transportnsw.info/routes/details/cronulla-ferries/bunc/04bun-c",
+          note: "Select a travel date and direction for the current timetable.",
         },
         {
-          title: "cronullaferries.com.au · Cronulla to Bundeena ferry",
-          url: "https://cronullaferries.com.au/ferries-to-bundeena_old/",
-          note: "The working crossing connects Cronulla to Bundeena without the long road approach through the national park.",
+          title: "Sutherland Shire · Getting to Bundeena",
+          url: "https://www.sutherlandshireaustralia.com.au/local-towns/bundeena/getting-to-bundeena/",
+          note: "Local context for the ferry and road approaches to Bundeena.",
         },
       ],
       reviewBy: "2027-02-20",
@@ -6682,7 +6676,7 @@ const records: Omit<
     title: "Watch a tide redraw two ocean pools",
     place: "Cronulla Ocean Pools",
     summary:
-      "Cronulla’s ocean pools hold a geometric edge against an irregular rock shelf.",
+      "Wait for a wave to erase the boundary between the pool and the ocean.",
     kernel:
       "Stay on the dry promenade between the beaches and watch where a wave briefly erases the pool wall.",
     rootedness:
@@ -6727,8 +6721,7 @@ const records: Omit<
     field: "restore",
     title: "Walk out of a lane into Lake Maggiore light",
     place: "Ascona, Lungolago",
-    summary:
-      "Ascona’s waterfront puts a broad public space directly against the compressed streets of the village.",
+    summary: "A narrow lane ends in a sudden expanse of lake and sky.",
     kernel:
       "Choose a narrow lane opening onto Piazza Giuseppe Motta and watch the view widen in the last few steps.",
     rootedness:
@@ -6773,7 +6766,7 @@ const records: Omit<
     title: "Ride above the roofs of Locarno",
     place: "Madonna del Sasso Locarno funicular",
     summary:
-      "The funicular connects the lakeside city with the hillside near Madonna del Sasso.",
+      "Start at lake level and watch the town arrange itself below the carriage.",
     kernel:
       "Face the lake and follow the retreating street grid as the carriage climbs to Orselina.",
     rootedness:
@@ -6819,7 +6812,7 @@ const records: Omit<
     title: "Trace a herring catch from yard to storehouse",
     place: "Former Fukuhara Herring Fishery, Yoichi",
     summary:
-      "Before whisky became a reason to stop in Yoichi, herring shaped the working shoreline.",
+      "Follow the path of a catch through the buildings that once made herring a livelihood.",
     kernel:
       "Compare the scale of the work buildings with the rooms where people lived at the Fukuhara fishery.",
     rootedness:
@@ -6834,7 +6827,8 @@ const records: Omit<
       "The linked sources describe Former Fukuhara Herring Fishery, Yoichi and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Closed for winter.",
+    access:
+      "Closed through 9 April 2027. The town plans to reopen on 10 April. Check Monday and post-holiday closures before arranging the train from Otaru.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -6868,7 +6862,7 @@ const records: Omit<
     title: "Match a market fish to a rice bowl",
     place: "Sankaku Ichiba, Otaru",
     summary:
-      "Sankaku Market brings fish sellers and breakfast counters together beside Otaru station.",
+      "Choose breakfast by walking past the fish counters on the way to the kitchen.",
     kernel:
       "Walk the narrow aisle and pick out one ingredient you recognise on a kitchen menu before ordering.",
     rootedness:
@@ -6914,7 +6908,7 @@ const records: Omit<
     title: "Find the separate threads of Shiraito Falls",
     place: "Shiraito Falls, Karuizawa",
     summary:
-      "Water appears across the broad face of the forest slope rather than pouring from one high lip.",
+      "Look for the source of a waterfall that seems to start everywhere at once.",
     kernel:
       "Follow the low cliff with your eyes to find where individual streams emerge from the rock.",
     rootedness:
@@ -6960,7 +6954,7 @@ const records: Omit<
     title: "Find the stillest corner of Kumoba Pond",
     place: "Kumoba Pond, Karuizawa",
     summary:
-      "The small pond concentrates Karuizawa’s wooded landscape into a walk close to town.",
+      "Choose a branch and wait for its reflection to settle back into place.",
     kernel:
       "Walk until the reflection of the trees meets the real trunk without a visible ripple between them.",
     rootedness:
@@ -7005,7 +6999,7 @@ const records: Omit<
     field: "learn",
     title: "Follow the banks of Karato’s rice terraces",
     place: "Karato, Teshima",
-    summary: "The stepped paddies hold water on a slope facing the Inland Sea.",
+    summary: "Trace a single line of water across a hillside of rice fields.",
     kernel:
       "From the roadside trace a narrow bank to the point where one field meets the level below.",
     rootedness:
@@ -7049,7 +7043,7 @@ const records: Omit<
     title: "Cycle to the first open view from Ieura",
     place: "Ieura, Teshima",
     summary:
-      "The island’s short distances conceal substantial climbs between settlements.",
+      "The distance on the island map tells you very little about the climb ahead.",
     kernel:
       "Start at the port and notice how long the sea disappears behind houses before the road opens again.",
     rootedness:
@@ -7095,7 +7089,7 @@ const records: Omit<
     title: "Follow a painted figure across the church portal",
     place: "Santa María de los Reyes, Laguardia",
     summary:
-      "The sheltered portal of Santa María de los Reyes preserves colour that outdoor stone often loses.",
+      "Stand under a sheltered doorway and see just how colourful carved stone can be.",
     kernel:
       "With the guide pick one figure in the coloured stonework and follow the story into the next scene.",
     rootedness:
@@ -7110,7 +7104,8 @@ const records: Omit<
       "The linked sources describe Santa María de los Reyes, Laguardia and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Join a scheduled visit or session.",
-    access: "Santa María de los Reyes, Laguardia.",
+    access:
+      "Reserve a guided visit with the Laguardia tourist office. The portal is inside the church. Allow about half an hour for the tour and confirm language and service times.",
     guideReview: {
       scope: "public_programme",
       accessUrl: "https://alavaturismo.eus/es/iglesia-santa-maria-de-los-reyes",
@@ -7140,8 +7135,7 @@ const records: Omit<
     field: "witness",
     title: "Find the street between two foundations at La Hoya",
     place: "La Hoya, Laguardia",
-    summary:
-      "The settlement below Laguardia preserves a street plan from before Roman rule.",
+    summary: "Walk between two foundations to find the street they once faced.",
     kernel:
       "Look for the interruption in a house wall that marks the way into a shared lane.",
     rootedness:
@@ -7188,7 +7182,7 @@ const records: Omit<
     title: "Compare a Dutch sky with a Danish one",
     place: "Nivaagaards Malerisamling, Nivå",
     summary:
-      "Nivaagaard places older European painting in a collection that also brings Danish artists into view.",
+      "Look at the light in a painted landscape before stepping back into the Danish countryside.",
     kernel:
       "Choose two available landscapes and compare the amount of canvas given to sky and water.",
     rootedness:
@@ -7233,7 +7227,7 @@ const records: Omit<
     title: "Walk from fishermen’s houses to the Sound",
     place: "Sletten Havn, Humlebæk",
     summary:
-      "Sletten keeps the scale of a fishing settlement on the same coast as Louisiana’s galleries.",
+      "Take the harbour at the pace of someone checking a line tied to a boat.",
     kernel:
       "Follow the public waterfront out from the small houses and look back across the harbour entrance.",
     rootedness:
@@ -7279,7 +7273,7 @@ const records: Omit<
     title: "Read a shipbuilding town from its canal bridges",
     place: "Hauptkanal, Papenburg",
     summary:
-      "Papenburg’s centre preserves an older scale of shipping than the liners assembled in today’s yard.",
+      "Start with a boat small enough to sit in the town centre before heading to the shipyard.",
     kernel:
       "Pause at successive crossings and compare the shapes of the vessels moored along the Hauptkanal.",
     rootedness:
@@ -7324,8 +7318,7 @@ const records: Omit<
     field: "restore",
     title: "Turn a corner in the clipped garden of Altenkamp",
     place: "Gut Altenkamp, Aschendorf",
-    summary:
-      "The formal grounds at Aschendorf use living walls to divide open land into rooms.",
+    summary: "Find a doorway in a wall made entirely of leaves.",
     kernel:
       "Follow a straight garden axis to its end and then turn alongside the tightly cut hedge.",
     rootedness:
@@ -7371,7 +7364,7 @@ const records: Omit<
     title: "Follow a family possession across an ocean",
     place: "Arab American National Museum, Dearborn",
     summary:
-      "Dearborn’s Arab American National Museum gives the history of migration the scale of household objects.",
+      "Let an ordinary family object introduce a much larger migration story.",
     kernel:
       "Pick an object carried by a family and read what it was used for after arrival.",
     rootedness:
@@ -7417,8 +7410,7 @@ const records: Omit<
     field: "witness",
     title: "Find the river behind Ford’s private power supply",
     place: "Fair Lane, Dearborn",
-    summary:
-      "At Fair Lane, Henry Ford applied engineering to the energy needs of his home.",
+    summary: "Follow the water through the grounds of Henry Ford’s home.",
     kernel:
       "Follow an open estate path towards the Rouge and look for the relationship between water level and powerhouse.",
     rootedness:
@@ -7464,7 +7456,7 @@ const records: Omit<
     title: "Read a woven belt from its edges",
     place: "Santo Tomás Jalieza, Oaxaca",
     summary:
-      "Santo Tomás Jalieza is a place to see the narrow, densely patterned work associated with backstrap looms.",
+      "Follow the narrow edge of a woven belt back to the hands that made it.",
     kernel:
       "Compare the edges of two belts and ask a seller how the pattern changes where the weaver turns.",
     rootedness:
@@ -7511,7 +7503,7 @@ const records: Omit<
     title: "Find a matte line on black clay",
     place: "Museo Estatal de Arte Popular, San Bartolo Coyotepec",
     summary:
-      "In San Bartolo Coyotepec a potter can build a pattern from contrasting finishes on the same clay.",
+      "A potter can draw a line on black clay without changing its colour.",
     kernel:
       "Move around an available vessel and look for the point where a polished surface stops catching the light.",
     rootedness:
@@ -7560,7 +7552,7 @@ const records: Omit<
     title: "Look down into an early baptismal basin",
     place: "Baptistère Saint-Jean, Poitiers",
     summary:
-      "The surviving pool at Saint-Jean records a form of baptism that required room for immersion.",
+      "Look down into the floor for the strongest clue to how this building was used.",
     kernel:
       "Walk the permitted perimeter and compare the depth of the basin with the later fittings around it.",
     rootedness:
@@ -7606,7 +7598,7 @@ const records: Omit<
     title: "Stand opposite three monumental fireplaces",
     place: "Palais de Poitiers",
     summary:
-      "The scale of the former palace at Poitiers becomes clear when three separate fires share one end wall.",
+      "Count the fireplaces at one end of the hall before looking back at its full length.",
     kernel:
       "Look from the hearths up to the timber roof and count the bays across the hall.",
     rootedness:
@@ -7653,7 +7645,7 @@ const records: Omit<
     title: "Climb out of the old port of Beynac",
     place: "Beynac-et-Cazenac, Dordogne",
     summary:
-      "The route from the river to the upper village reveals the vertical organisation of trade along the Dordogne.",
+      "Climb just far enough to see how the village fitted itself between river and cliff.",
     kernel:
       "Follow the stone lanes uphill and look back each time a gap opens between the roofs.",
     rootedness:
@@ -7698,7 +7690,7 @@ const records: Omit<
     title: "Look up at La Roque-Gageac from a gabare",
     place: "Gabares de La Roque-Gageac",
     summary:
-      "The shape of the excursion boat recalls the shallow vessels that carried goods on the Dordogne.",
+      "See how little water a boat needed to carry goods along the Dordogne.",
     kernel:
       "Watch from the low deck as the houses narrow to a strip between cliff and river.",
     rootedness:
@@ -7746,7 +7738,7 @@ const records: Omit<
     title: "Descend through tree ferns to Beauchamp Falls",
     place: "Beauchamp Falls, Otways",
     summary:
-      "The walk down puts the crowns of tree ferns at eye level before you pass beneath them.",
+      "On the descent to the falls, pause when the tops of the ferns are level with your eyes.",
     kernel: "Listen for the drop before the track opens onto white water.",
     rootedness:
       "The walk down puts the crowns of tree ferns at eye level before you pass beneath them.",
@@ -7790,7 +7782,7 @@ const records: Omit<
     title: "Walk between the redwoods at Beech Forest",
     place: "The Redwoods, Beech Forest",
     summary:
-      "The regular spacing gives away a planted forest inside the Otways.",
+      "Look down the gaps between trunks for the signature of a planted forest.",
     kernel: "Look along one straight row, then turn towards the ferns.",
     rootedness:
       "The regular spacing gives away a planted forest inside the Otways.",
@@ -7833,7 +7825,7 @@ const records: Omit<
     title: "Descend from a hillside villa into Ando’s gallery",
     place: "Asahi Group Oyamazaki Villa Museum of Art",
     summary:
-      "At Oyamazaki the extension changes the way daylight reaches the art.",
+      "Follow a change in daylight from an old hillside villa into a modern gallery.",
     kernel:
       "Follow the change from timber and garden views to enclosed concrete.",
     rootedness:
@@ -7879,7 +7871,8 @@ const records: Omit<
     field: "witness",
     title: "Watch the queue for water at Minase Jingū",
     place: "Minase Jingū, Shimamoto",
-    summary: "The shrine forecourt doubles as a neighbourhood water stop.",
+    summary:
+      "A water stop for the neighbourhood is part of the life of this shrine.",
     kernel: "Notice the containers people bring to the spring.",
     rootedness: "The shrine forecourt doubles as a neighbourhood water stop.",
     shift: "The shrine forecourt doubles as a neighbourhood water stop.",
@@ -7920,7 +7913,7 @@ const records: Omit<
     title: "Cross the wooden arches of Kintai Bridge",
     place: "Kintai Bridge, Iwakuni",
     summary:
-      "The profile that looks like a continuous wave from the riverbank breaks into distinct climbs on foot.",
+      "The bridge looks like a wave from the riverbank. Cross it to feel where each arch begins.",
     kernel: "Feel the tread change on the steeper spans.",
     rootedness:
       "The profile that looks like a continuous wave from the riverbank breaks into distinct climbs on foot.",
@@ -7962,8 +7955,7 @@ const records: Omit<
     field: "witness",
     title: "Follow the long gate of the Kagawa residence",
     place: "Kagawa-ke Nagayamon, Iwakuni",
-    summary:
-      "In Iwakuni the gatehouse forms a substantial stretch of the boundary itself.",
+    summary: "How much of a household could you run from a gate?",
     kernel:
       "Stand to one side to see how far the roof runs beyond the opening.",
     rootedness:
@@ -8008,7 +8000,7 @@ const records: Omit<
     title: "Look closely at Fabriano’s painted surfaces",
     place: "Pinacoteca civica Bruno Molajoli",
     summary:
-      "The Pinacoteca puts the town’s painters within walking distance of its papermaking workshops.",
+      "Start with a painter from Fabriano and see how near you are to the places that shaped the work.",
     kernel: "Compare a painted edge with the fibres of handmade paper.",
     rootedness:
       "The Pinacoteca puts the town’s painters within walking distance of its papermaking workshops.",
@@ -8021,7 +8013,8 @@ const records: Omit<
       "The linked sources describe Pinacoteca civica Bruno Molajoli and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Pinacoteca civica Bruno Molajoli.",
+    access:
+      "Visit the gallery on Piazza del Comune Tuesday to Sunday, 10am to 1pm or 3pm to 6pm. Check exceptions before leaving the paper museum.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.pinacotecafabriano.it/it/orari_e_prezzi.html",
@@ -8051,7 +8044,8 @@ const records: Omit<
     field: "witness",
     title: "Frame Fabriano’s fountain inside a palace arch",
     place: "Piazza del Comune, Fabriano",
-    summary: "The palace leaves a route through the middle of the square.",
+    summary:
+      "In Fabriano, the quickest way to understand the palace is to walk straight through it.",
     kernel:
       "Walk around the Sturinalto fountain until the arch frames the next street.",
     rootedness: "The palace leaves a route through the middle of the square.",
@@ -8094,7 +8088,7 @@ const records: Omit<
     title: "Find the busiest corner of a Batuan painting",
     place: "Agung Rai Museum of Art, Ubud",
     summary:
-      "Batuan painters can bring several moments into one crowded landscape.",
+      "A single corner of a Batuan painting can keep you busy for several minutes.",
     kernel: "Pick one figure and follow its gaze into the next scene.",
     rootedness:
       "Batuan painters can bring several moments into one crowded landscape.",
@@ -8137,7 +8131,7 @@ const records: Omit<
     title: "Compare a carved mask with a shadow puppet in Mas",
     place: "Setia Darma House of Mask and Puppets, Mas",
     summary:
-      "Setia Darma brings two ways of giving a character a face into one collection.",
+      "Compare a face worn by a performer with one made to cast a shadow.",
     kernel: "Look at each nose in profile and imagine its outline on a screen.",
     rootedness:
       "Setia Darma brings two ways of giving a character a face into one collection.",
@@ -8162,16 +8156,15 @@ const records: Omit<
           note: "Confirm daytime opening before 4pm. Performances have a separate programme.",
         },
         {
-          title:
-            "lonelyplanet.com · Setia Darma House of Mask and Puppets, Mas",
-          url: "https://www.lonelyplanet.com/points-of-interest/setia-darma-house-of-mask-and-puppets/1210199",
-          note: "Setia Darma brings two ways of giving a character a face into one collection.",
+          url: "https://visitbali.id/property/enjoy-the-awesome-art-collection-at-setia-darma-house-of-mask-and-puppets",
+          title: "Visit Bali · Setia Darma",
+          note: "Background on the collection of masks and puppets.",
         },
       ],
       reviewBy: "2027-02-20",
       basis: "public_sources",
       requiresSpecialPermission: false,
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
     },
     country: "Indonesia",
     countrySlug: "indonesia",
@@ -8183,7 +8176,7 @@ const records: Omit<
     title: "Walk across the Rhine from Weil to Huningue",
     place: "Dreiländerbrücke, Weil am Rhein",
     summary:
-      "The Three Countries Bridge actually takes walkers across one border, from Germany to France.",
+      "Count the countries you actually set foot in on the Three Countries Bridge.",
     kernel: "Stop midway and turn towards the river traffic.",
     rootedness:
       "The Three Countries Bridge actually takes walkers across one border, from Germany to France.",
@@ -8196,7 +8189,8 @@ const records: Omit<
       "The linked sources describe Dreiländerbrücke, Weil am Rhein and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Dreiländerbrücke, Weil am Rhein.",
+    access:
+      "Approach the pedestrian bridge from Weil am Rhein and check access on the Huningue side before crossing into France. Plan how you will return.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -8228,7 +8222,7 @@ const records: Omit<
     title: "Find where a park becomes a roof in Weil",
     place: "Dreiländergarten, Weil am Rhein",
     summary:
-      "The pavilion makes the boundary between building and garden hard to place.",
+      "Walk around the pavilion until you lose track of where the garden ends.",
     kernel:
       "Follow the slope beside Landscape Formation One and double back along the opposite side.",
     rootedness:
@@ -8274,7 +8268,7 @@ const records: Omit<
     title: "Read the packaging in an old railway shop",
     place: "Bindeballe Købmandsgård",
     summary:
-      "Bindeballe’s shop and museum show how goods travelled through a small railway settlement.",
+      "Ask what a grocer could get by rail before choosing something from the shelves.",
     kernel: "Compare a label on sale with one preserved on a shelf.",
     rootedness:
       "Bindeballe’s shop and museum show how goods travelled through a small railway settlement.",
@@ -8286,7 +8280,8 @@ const records: Omit<
       "The linked sources describe Bindeballe Købmandsgård and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Bindeballe Købmandsgård.",
+    access:
+      "Go to the old grocer’s shop at Bindeballe. Check the museum’s own opening days and admission before leaving Billund.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -8318,7 +8313,7 @@ const records: Omit<
     title: "Compare two royal messages in Jelling",
     place: "Jelling stones",
     summary:
-      "The difference in scale between the two monuments is easiest to see from the side.",
+      "Start with the smaller of the two Jelling stones and let it set the scale.",
     kernel:
       "Walk around the stones to see how much surface each inscription occupies.",
     rootedness:
@@ -8363,7 +8358,7 @@ const records: Omit<
     title: "Follow the Roestelberg trail across shifting sand",
     place: "Loonse en Drunense Duinen",
     summary:
-      "The Brabant landscape alternates between sheltered forest and exposed inland sand.",
+      "Follow the moment when a forest path gives way to loose sand underfoot.",
     kernel: "Look for the line where roots begin to hold the dunes still.",
     rootedness:
       "The Brabant landscape alternates between sheltered forest and exposed inland sand.",
@@ -8407,7 +8402,7 @@ const records: Omit<
     title: "Follow a shoe from last to finished shape",
     place: "Schoenenkwartier, Waalwijk",
     summary:
-      "Waalwijk’s collection makes the hidden form behind local leatherwork visible.",
+      "A shoe begins with a solid object in the shape of the space your foot will occupy.",
     kernel:
       "Compare the solid model of a foot with the curve of a finished shoe.",
     rootedness:
@@ -8452,7 +8447,7 @@ const records: Omit<
     title: "Trace china clay’s route to sea in Charlestown",
     place: "Charlestown Harbour, Cornwall",
     summary:
-      "The narrow basin brought shipping close to Cornwall’s inland clay industry.",
+      "Follow a cargo of white clay to the narrow stretch of water where it went to sea.",
     kernel: "Look down the length of the harbour from the public approach.",
     rootedness:
       "The narrow basin brought shipping close to Cornwall’s inland clay industry.",
@@ -8496,7 +8491,7 @@ const records: Omit<
     title: "Find the working gardens at Heligan",
     place: "Lost Gardens of Heligan",
     summary:
-      "Vegetable beds reveal the labour behind a Victorian estate garden.",
+      "Look down the rows of vegetables and try to picture the kitchen that needed this much food.",
     kernel: "Look for the walls that shelter crops and hold warmth.",
     rootedness:
       "Vegetable beds reveal the labour behind a Victorian estate garden.",
@@ -8539,7 +8534,7 @@ const records: Omit<
     title: "Walk from Gadastatt towards the Frunt chapel",
     place: "Gadastatt to Zerfreila via Frunt, Vals",
     summary:
-      "The pyramid of the Zerfreilahorn gives the high route a fixed point above the water.",
+      "Use a pyramid of rock to keep your bearings high above the valley.",
     kernel: "Watch for the first glimpse of the reservoir behind the chapel.",
     rootedness:
       "The pyramid of the Zerfreilahorn gives the high route a fixed point above the water.",
@@ -8584,8 +8579,7 @@ const records: Omit<
     field: "witness",
     title: "Look along the stone roofs of Vals",
     place: "Vals village",
-    summary:
-      "Local stone changes from massive blocks at street level to thin courses overhead.",
+    summary: "In Vals the material under your feet also keeps the rain out.",
     kernel: "Find an angle where several roofs overlap against the mountain.",
     rootedness:
       "Local stone changes from massive blocks at street level to thin courses overhead.",
@@ -8599,7 +8593,8 @@ const records: Omit<
       "The linked sources describe Vals village and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Vals village.",
+    access:
+      "Walk the public lanes in the village in daylight. Look at rooflines from the street and keep private doorways clear.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://vals.ch/erkunden/architektur/",
@@ -8629,7 +8624,7 @@ const records: Omit<
     field: "witness",
     title: "Follow the volcanic ridge up to Riegersburg",
     place: "Riegersburg, Styria",
-    summary: "The rock itself forms part of the fortress defences.",
+    summary: "At which gate does the volcanic ridge become part of the wall?",
     kernel: "Look back at the approach from each successive gate.",
     rootedness: "The rock itself forms part of the fortress defences.",
     shift: "The rock itself forms part of the fortress defences.",
@@ -8670,7 +8665,7 @@ const records: Omit<
     title: "Taste cocoa at different stages in Bergl",
     place: "Zotter, Bergl near Riegersburg",
     summary:
-      "A tasting at Zotter makes the point where bitterness softens easier to identify.",
+      "Try a roasted bean before the chocolate so you have something to measure the sweetness against.",
     kernel: "Compare the roasted bean with a finished chocolate.",
     rootedness:
       "A tasting at Zotter makes the point where bitterness softens easier to identify.",
@@ -8714,7 +8709,7 @@ const records: Omit<
     title: "Look over Ikeda from the castle park",
     place: "Ikeda Castle Site Park",
     summary:
-      "The park puts the former castle site back in sight of the town below.",
+      "Stand above Ikeda and pick out the part of town you are heading to next.",
     kernel:
       "Trace the roofline beyond the trees from the reconstructed lookout.",
     rootedness:
@@ -8729,7 +8724,8 @@ const records: Omit<
       "The linked sources describe Ikeda Castle Site Park and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Ikeda Castle Site Park.",
+    access:
+      "Use the main park entrance from 9am. From November through March the park closes at 5pm. Avoid Tuesdays and 29 December to 1 January. Check holiday substitutions.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -8761,7 +8757,7 @@ const records: Omit<
     title: "See how a seated storyteller changes character",
     place: "Rakugo Museum, Ikeda",
     summary:
-      "In rakugo even a folded fan can stand in for several everyday objects.",
+      "How many objects can a seated storyteller conjure from a single fan?",
     kernel: "Look for the shift in gaze as the speaker changes sides.",
     rootedness:
       "In rakugo even a folded fan can stand in for several everyday objects.",
@@ -8804,8 +8800,7 @@ const records: Omit<
     field: "learn",
     title: "Look for the 1930s in a single chair",
     place: "Musée des Années Trente",
-    summary:
-      "The Boulogne collection connects decorative objects to the rooms they were designed for.",
+    summary: "Pull a decade into focus through the proportions of a chair.",
     kernel: "Compare a piece of furniture with the interior around it.",
     rootedness:
       "The Boulogne collection connects decorative objects to the rooms they were designed for.",
@@ -8849,7 +8844,7 @@ const records: Omit<
     title: "Follow a bend in the Seine from a concert hall roof",
     place: "Jardin Bellini, Île Seguin",
     summary:
-      "The garden turns the roof of La Seine Musicale into a public viewpoint.",
+      "Follow the Seine from a garden growing on the roof of a concert hall.",
     kernel: "Walk around Jardin Bellini to see the island narrow beneath you.",
     rootedness:
       "The garden turns the roof of La Seine Musicale into a public viewpoint.",
@@ -8893,7 +8888,7 @@ const records: Omit<
     title: "Find Anna Maria van Schurman at Museum Martena",
     place: "Museum Martena",
     summary:
-      "A city mansion in Franeker gives a domestic scale to a history of learning.",
+      "Meet a scholar through the rooms and objects of a Franeker town house.",
     kernel: "Ask where the museum tells the scholar’s story.",
     rootedness:
       "A city mansion in Franeker gives a domestic scale to a history of learning.",
@@ -8906,7 +8901,8 @@ const records: Omit<
       "The linked sources describe Museum Martena and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Museum Martena.",
+    access:
+      "In winter choose Tuesday to Sunday and check Sunday hours. The museum closes on Mondays until April and on New Year’s Day.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -8938,7 +8934,7 @@ const records: Omit<
     title: "Count the window bays of Franeker’s town hall",
     place: "Stadhuis Franeker",
     summary:
-      "The Renaissance facade gives the civic square a rhythm quite unlike the nearby houses.",
+      "Stand in the square and compare the building that ran the town with its neighbours.",
     kernel: "Follow the windows up to the point where the gable narrows.",
     rootedness:
       "The Renaissance facade gives the civic square a rhythm quite unlike the nearby houses.",
@@ -8981,7 +8977,7 @@ const records: Omit<
     title: "Find the skis that carried people across the mountains",
     place: "Krkonošské muzeum, Jilemnice",
     summary:
-      "Snow travel in the Krkonoše had a practical purpose before skiing became a sport.",
+      "Look for the details that made a pair of skis useful long before a race began.",
     kernel:
       "Compare the long wooden profiles with the equipment used for racing.",
     rootedness:
@@ -9026,7 +9022,8 @@ const records: Omit<
     field: "witness",
     title: "Look down the staggered houses of Curious Lane",
     place: "Zvědavá ulička, Jilemnice",
-    summary: "Each offset gives another timber house a view down the street.",
+    summary:
+      "Look down the lane from both ends to see why the houses refuse to line up.",
     kernel:
       "Stand at the end of Zvědavá ulička and see which windows peek past the next wall.",
     rootedness:
@@ -9039,7 +9036,8 @@ const records: Omit<
       "The linked sources describe Zvědavá ulička, Jilemnice and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 25 minutes.",
     participation: "Independent visit.",
-    access: "Zvědavá ulička, Jilemnice.",
+    access:
+      "Walk Zvědavá ulička from the public street in Jilemnice. The timber houses are occupied. Leave the yards to residents.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.krkonose.eu/zvedava-ulicka",
@@ -9070,20 +9068,20 @@ const records: Omit<
     title: "Walk the open galleries of PMQ",
     place: "PMQ, Aberdeen Street, Central",
     summary:
-      "Former police quarters now give small design studios a common address on Aberdeen Street.",
+      "Pick a doorway across the courtyard and follow the open corridors to reach it.",
     kernel: "Look across the courtyard and pick out the repeated doorways.",
     rootedness:
       "Former police quarters now give small design studios a common address on Aberdeen Street.",
     shift:
-      "Former police quarters now give small design studios a common address on Aberdeen Street.",
-    humanReturn:
-      "Look across the courtyard and pick out the repeated doorways.",
+      "The shared walkways let you compare several workshops from a single landing.",
+    humanReturn: "Which door would you go back to, and what caught your eye?",
     responsibility: "Open corridors do not imply access to every workspace.",
     evidence:
       "The linked sources describe PMQ, Aberdeen Street, Central and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 50 minutes.",
     participation: "Independent visit.",
-    access: "Check individual studio hours.",
+    access:
+      "Start in the courtyard on Aberdeen Street. Check PMQ’s directory for the studios you want to enter. Individual opening hours vary.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.pmq.org.hk/the-site/feature-facilities/",
@@ -9114,20 +9112,20 @@ const records: Omit<
     title: "Break open a Hong Kong egg tart on Lyndhurst Terrace",
     place: "Tai Cheong Bakery, Lyndhurst Terrace",
     summary:
-      "At Tai Cheong the shell is as distinctive as the yellow centre of a daan taat.",
+      "A Hong Kong egg tart comes in more than one kind of crust. Break this one over its paper case.",
     kernel: "Look at the thin line where custard meets crumbly pastry.",
     rootedness:
-      "At Tai Cheong the shell is as distinctive as the yellow centre of a daan taat.",
-    shift:
-      "At Tai Cheong the shell is as distinctive as the yellow centre of a daan taat.",
-    humanReturn: "Look at the thin line where custard meets crumbly pastry.",
+      "At Tai Cheong on Lyndhurst Terrace, a crumbly shortcrust shell holds the custard. Other Hong Kong bakeries use layers of flaky pastry.",
+    shift: "The first bite tells you as much about the pastry as the filling.",
+    humanReturn: "Which gives way first, the shell or the custard?",
     responsibility:
       "Check the branch at 35 Lyndhurst Terrace for opening, availability and allergens.",
     evidence:
       "The linked sources describe Tai Cheong Bakery, Lyndhurst Terrace and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 20 minutes.",
     participation: "Order on site.",
-    access: "Tai Cheong Bakery, Lyndhurst Terrace.",
+    access:
+      "Go to Shop C at 35 Lyndhurst Terrace in Central. The published opening time is 9.30am. Check holiday hours and ask which batch is available before joining the queue.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl:
@@ -9136,12 +9134,17 @@ const records: Omit<
         {
           title: "taoheung.com.hk · Tai Cheong Bakery, Lyndhurst Terrace",
           url: "https://www.taoheung.com.hk/en/brands/tai_cheong/index_p_2.html",
-          note: "Check the branch at 35 Lyndhurst Terrace for opening, availability and allergens.",
+          note: "The bakery lists its Central branch, telephone number and business hours.",
         },
         {
           title: "discoverhongkong.com · Tai Cheong Bakery, Lyndhurst Terrace",
           url: "https://www.discoverhongkong.com/eng/travel-guide/qts/shops-results/shops-details.id14845.tai-cheong-bakery.html",
-          note: "At Tai Cheong the shell is as distinctive as the yellow centre of a daan taat.",
+          note: "The tourism board lists the bakery. Stock and waiting times vary.",
+        },
+        {
+          title: "Hong Kong Tourism Board · Egg tarts",
+          url: "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-tai-cheong-bakery.html",
+          note: "The bakery’s shortcrust style and its flaky counterpart.",
         },
       ],
       reviewBy: "2027-02-20",
@@ -9158,8 +9161,7 @@ const records: Omit<
     field: "move",
     title: "Walk from Oeiras marina towards the beach",
     place: "Passeio Marítimo de Oeiras, Praia da Torre",
-    summary:
-      "A change in the shoreline brings the fort into view from the water’s edge.",
+    summary: "Follow the coast until a fort changes the shape of the horizon.",
     kernel: "Follow the edge where the promenade bends around the rocks.",
     rootedness:
       "A change in the shoreline brings the fort into view from the water’s edge.",
@@ -9202,8 +9204,7 @@ const records: Omit<
     field: "restore",
     title: "Follow the water through the palace garden in Oeiras",
     place: "Jardins do Palácio do Marquês de Pombal, Oeiras",
-    summary:
-      "The sculpted Cascata dos Poetas gives moving water a theatrical backdrop.",
+    summary: "Watch how a garden gives moving water a cast of characters.",
     kernel: "Trace the garden axis from the palace towards the cascade.",
     rootedness:
       "The sculpted Cascata dos Poetas gives moving water a theatrical backdrop.",
@@ -9248,7 +9249,7 @@ const records: Omit<
     title: "Compare two Lamborghini rooflines in Sant’Agata",
     place: "Museo Lamborghini Sant'Agata Bolognese",
     summary:
-      "The museum makes decades of changes in a low silhouette visible in one room.",
+      "Start with the line above the driver’s head and see how much it changes between two cars.",
     kernel: "Stand side on to see where each windscreen meets the roof.",
     rootedness:
       "The museum makes decades of changes in a low silhouette visible in one room.",
@@ -9292,7 +9293,7 @@ const records: Omit<
     title: "Trace the power behind Bologna’s silk mills",
     place: "Museo del Patrimonio Industriale, Bologna",
     summary:
-      "The industrial museum puts the story of silk machinery inside an old brickworks.",
+      "Follow a thread back to the machinery that helped Bologna make silk.",
     kernel: "Follow the transmission from moving water to spinning thread.",
     rootedness:
       "The industrial museum puts the story of silk machinery inside an old brickworks.",
@@ -9337,8 +9338,7 @@ const records: Omit<
     field: "witness",
     title: "Follow the wooden fronts of Broek in Waterland",
     place: "Broek in Waterland wooden houses",
-    summary:
-      "Water determines which side of a house feels like the front here.",
+    summary: "Which side of a house is the front when the street is a canal?",
     kernel:
       "Watch how a narrow strip of garden separates each house from the canal.",
     rootedness:
@@ -9383,7 +9383,7 @@ const records: Omit<
     title: "Look for Monnickendam’s trading past under the tower",
     place: "Monnickendam Waterlandsmuseum de Speeltoren",
     summary:
-      "The Speeltoren marks the commercial centre of a former Zuiderzee port.",
+      "Start beneath the tower and look for the goods that once passed through town.",
     kernel:
       "Start with the tower from the street and follow the town story indoors.",
     rootedness:
@@ -9398,7 +9398,8 @@ const records: Omit<
       "The linked sources describe Monnickendam Waterlandsmuseum de Speeltoren and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Monnickendam Waterlandsmuseum de Speeltoren.",
+    access:
+      "From 30 October to 1 April aim for Saturday or Sunday, 11am to 5pm. Check school holiday exceptions and tower access separately.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.despeeltoren.nl/bezoek/openingstijden-prijzen/",
@@ -9431,7 +9432,7 @@ const records: Omit<
     title: "See Impressionist paintings at the scale of a home",
     place: "Museum Langmatt, Baden",
     summary:
-      "At Langmatt an industrial family’s villa sets the viewing distance.",
+      "Notice how different it feels to meet a painting in a room someone lived in.",
     kernel:
       "Look from a painted landscape to the garden framed by the nearest window.",
     rootedness:
@@ -9446,7 +9447,8 @@ const records: Omit<
       "The linked sources describe Museum Langmatt, Baden and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 65 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Museum Langmatt, Baden.",
+    access:
+      "Check the gallery calendar before travelling. The museum usually opens at 2pm Tuesday to Friday and 11am at weekends. It closes on 31 December 2026 and 1 January 2027.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.langmatt.ch/en/visiting-us",
@@ -9476,8 +9478,7 @@ const records: Omit<
     field: "move",
     title: "Climb above the bend in Baden’s river",
     place: "Ruine Stein, Baden",
-    summary:
-      "The ruins give the river bend a shape that disappears at street level.",
+    summary: "Climb just far enough to see the bend in the Limmat as a whole.",
     kernel:
       "Follow the steps to Stein and pick out the old town between the roofs and the Limmat.",
     rootedness:
@@ -9523,7 +9524,7 @@ const records: Omit<
     title: "Read the shallows of Langebaan Lagoon from Seeberg",
     place: "Seeberg, West Coast National Park",
     summary:
-      "The high viewpoint reveals channels invisible from a low bird hide.",
+      "From higher ground, look for the channels that divide a single sheet of blue.",
     kernel:
       "Compare the colours either side of the sandbanks from the granite rise.",
     rootedness:
@@ -9570,7 +9571,7 @@ const records: Omit<
     title: "Wait at mud level in a Geelbek hide",
     place: "Geelbek, West Coast National Park",
     summary:
-      "Two hides at Geelbek let visitors see feeding grounds from the edge of the lagoon.",
+      "Wait at the edge of the mud for a feeding bird to come into view.",
     kernel: "Watch the first exposed strip of mud as the tide turns.",
     rootedness:
       "Two hides at Geelbek let visitors see feeding grounds from the edge of the lagoon.",
@@ -9614,7 +9615,7 @@ const records: Omit<
     title: "Follow the line of timber under Indreshwar’s eaves",
     place: "Indreshwar, Panauti",
     summary:
-      "The brackets carry the eye from the open square to the carved underside of the temple.",
+      "Look up into the shadows where a column meets the roof of the temple.",
     kernel:
       "Start at the edge of the courtyard and look where the columns meet the roof.",
     rootedness:
@@ -9659,7 +9660,7 @@ const records: Omit<
     title: "Pause at the small stupa at Namo Buddha",
     place: "Namo Buddha, Kavre",
     summary:
-      "The pilgrimage site has a much smaller centre than its skyline suggests.",
+      "Begin at the small shrine below the monastery and give worshippers room to pass.",
     kernel: "Take time at the lower shrine before looking up to the monastery.",
     rootedness:
       "The pilgrimage site has a much smaller centre than its skyline suggests.",
@@ -9702,8 +9703,7 @@ const records: Omit<
     field: "nature",
     title: "Follow the daylight into Matapa Chasm",
     place: "Matapa Chasm, Niue",
-    summary:
-      "The narrow cleft concentrates the light into a moving band of colour.",
+    summary: "Follow the thin strip of sky between the walls of the chasm.",
     kernel:
       "Look up from the waterline to the sliver of sky above the rock walls.",
     rootedness:
@@ -9749,7 +9749,7 @@ const records: Omit<
     title: "Frame one Talava arch inside another",
     place: "Talava Arches, Niue",
     summary:
-      "Niue’s raised limestone coast reveals a second arch through the first.",
+      "From a safe point on the path, find the sea through two openings in the rock.",
     kernel:
       "From the sheltered opening look towards the span standing out at sea.",
     rootedness:
@@ -9793,8 +9793,7 @@ const records: Omit<
     field: "nature",
     title: "Walk the River Path at Cockscomb Basin",
     place: "River Path, Cockscomb Basin",
-    summary:
-      "The short riverside trail brings the forest edge close to the visitor centre.",
+    summary: "Listen for the river before it appears between the trees.",
     kernel:
       "Stop where the canopy parts and listen for water moving under the leaves.",
     rootedness:
@@ -9840,7 +9839,7 @@ const records: Omit<
     title: "Ride north through Hopkins beside the Caribbean",
     place: "Hopkins seafront",
     summary:
-      "The village stretches along a thin strip of coast, an easy shape to miss from one beach.",
+      "Ride a short stretch of seafront slowly enough to notice where a village street meets the sand.",
     kernel:
       "Start at the central junction and look for the gaps where the sea comes back into view.",
     rootedness:
@@ -9885,7 +9884,7 @@ const records: Omit<
     title: "Search the Gisakura canopy for colobus",
     place: "Gisakura, Nyungwe",
     summary:
-      "A separate tracking departure at Gisakura starts close to the forest edge.",
+      "Let the guide pick out the first movement high in the branches. Then try to follow it yourself.",
     kernel:
       "Follow the guide’s gaze to the first branches that move against the wind.",
     rootedness:
@@ -9930,7 +9929,7 @@ const records: Omit<
     title: "Cross the forest canopy from Uwinka",
     place: "Canopy Walkway, Nyungwe",
     summary:
-      "The walkway brings the upper layers of Nyungwe forest alongside the path.",
+      "Walk out at the height of the branches you have been looking up at from the trail.",
     kernel:
       "Watch the ground fall away as you step from the trail onto the suspension bridge.",
     rootedness:
@@ -9975,7 +9974,7 @@ const records: Omit<
     title: "Look beyond the house at Snee Farm",
     place: "Charles Pinckney National Historic Site, Mount Pleasant",
     summary:
-      "The surviving landscape records only part of the work that sustained the plantation.",
+      "Look for the histories of the people whose work kept Snee Farm running.",
     kernel:
       "Use the park account of enslaved labour to read the spaces between buildings.",
     rootedness:
@@ -9989,7 +9988,8 @@ const records: Omit<
       "The linked sources describe Charles Pinckney National Historic Site, Mount Pleasant and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check park days and visitor centre access.",
+    access:
+      "Check park notices before leaving the island. The grounds at Snee Farm have separate access when the visitor centre is closed.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.nps.gov/chpi/planyourvisit/index.htm",
@@ -9998,7 +9998,7 @@ const records: Omit<
           title:
             "nps.gov · Charles Pinckney National Historic Site, Mount Pleasant",
           url: "https://www.nps.gov/chpi/planyourvisit/index.htm",
-          note: "Check park days and visitor centre access. Begin with the National Park Service interpretation.",
+          note: "Check park notices before leaving the island. The grounds at Snee Farm have separate access when the visitor centre is closed. Begin with the National Park Service interpretation.",
         },
         {
           title:
@@ -10021,8 +10021,7 @@ const records: Omit<
     field: "witness",
     title: "Watch the nets fold against the boats at Shem Creek",
     place: "Shem Creek Park, Mount Pleasant",
-    summary:
-      "The outriggers show how much width a shrimp boat needs away from its berth.",
+    summary: "A shrimp boat takes up more space than its hull suggests.",
     kernel:
       "Follow the boardwalk to where the marsh opens onto the working channel.",
     rootedness:
@@ -10069,7 +10068,7 @@ const records: Omit<
     title: "Follow Naryn by ear towards Asma",
     place: "Naryn city audio walk",
     summary:
-      "The river and slopes leave Naryn a narrow corridor to grow along.",
+      "Put on the audio walk and let the course of the river explain the shape of town.",
     kernel: "Use the walking recording to follow the long axis of the town.",
     rootedness:
       "The river and slopes leave Naryn a narrow corridor to grow along.",
@@ -10112,7 +10111,7 @@ const records: Omit<
     title: "Fit two contrasting pieces of felt into a shyrdak",
     place: "CBT Naryn",
     summary:
-      "A small stitched sample shows how paired motifs spread across a Kyrgyz rug.",
+      "One cut through two colours of felt gives you the beginnings of two patterns.",
     kernel:
       "Watch how the shape cut from one colour fits the opening left in another.",
     rootedness:
@@ -10158,7 +10157,7 @@ const records: Omit<
     title: "Pick out narrow fields above Hriňová",
     place: "Javorinka, Hriňová",
     summary:
-      "Small cultivated strips separate the scattered settlements of Podpoľanie.",
+      "Pick out one narrow field and follow it towards the nearest farm.",
     kernel:
       "Look across the slopes from Javorinka near Kešovka and follow one terrace to its end.",
     rootedness:
@@ -10204,7 +10203,7 @@ const records: Omit<
     title: "Walk through the old defences of Vígľaš",
     place: "Vígľaš, Zámok",
     summary:
-      "The castle tour traces the limits of an earlier fortified residence.",
+      "Follow the line of an older fortification through the castle you can enter today.",
     kernel: "Look for the change from enclosed passage to open courtyard.",
     rootedness:
       "The castle tour traces the limits of an earlier fortified residence.",
@@ -10247,7 +10246,7 @@ const records: Omit<
     title: "Watch a wave break upwards at Boka Pistol",
     place: "Shete Boka National Park",
     summary:
-      "A narrow channel on Curaçao’s north coast redirects the incoming water.",
+      "Watch an incoming wave change direction in a fissure in the rock.",
     kernel:
       "Wait on the designated platform and follow the surge into the rock inlet.",
     rootedness:
@@ -10293,7 +10292,7 @@ const records: Omit<
     title: "Trace the start of Tula’s revolt at Kenepa",
     place: "Museo Tula, Landhuis Kenepa",
     summary:
-      "The location anchors the history of resistance to slavery in Curaçao in a specific place.",
+      "Start the history of the 1795 uprising at the plantation where Tula took his stand.",
     kernel:
       "Read the museum account in the former plantation house before looking back at the grounds.",
     rootedness:
@@ -10339,7 +10338,7 @@ const records: Omit<
     title: "Look for the joints in Haʻamonga ʻa Maui",
     place: "Haʻamonga ʻa Maui, Tongatapu",
     summary:
-      "The fit of the stones can be studied without settling the debate over the monument’s purpose.",
+      "Look from the ground for the join that holds a stone lintel in place.",
     kernel:
       "Follow the upper stone to the points where it meets the two uprights.",
     rootedness:
@@ -10383,8 +10382,7 @@ const records: Omit<
     field: "taste",
     title: "Buy a small pile of fruit at Talamahu Market",
     place: "Talamahu Market, Nukuʻalofa",
-    summary:
-      "The way produce is grouped tells you how a morning purchase works in Nukuʻalofa.",
+    summary: "Before choosing any fruit, find out what counts as one purchase.",
     kernel: "Ask whether the price covers one piece or the whole heap.",
     rootedness:
       "The way produce is grouped tells you how a morning purchase works in Nukuʻalofa.",
@@ -10400,12 +10398,12 @@ const records: Omit<
     guideReview: {
       scope: "public_hospitality",
       accessUrl:
-        "https://www.lonelyplanet.com/points-of-interest/talamahu-market/1077187",
+        "https://www.pacificsoe.org/tonga/state-owned-enterprises/tongatapu-markets-limited/",
       sources: [
         {
-          title: "lonelyplanet.com · Talamahu Market, Nukuʻalofa",
-          url: "https://www.lonelyplanet.com/points-of-interest/talamahu-market/1077187",
-          note: "Check morning trading and skip Sunday. Ask before photographing a stall.",
+          url: "https://www.pacificsoe.org/tonga/state-owned-enterprises/tongatapu-markets-limited/",
+          title: "Tonga Market Corporation · Talamahu",
+          note: "Market location in central Nukuʻalofa and its role in the sale of produce.",
         },
         {
           title: "tongapocketguide.com · Talamahu Market, Nukuʻalofa",
@@ -10416,7 +10414,7 @@ const records: Omit<
       reviewBy: "2027-02-20",
       basis: "public_sources",
       requiresSpecialPermission: false,
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-28",
     },
     country: "Tonga",
     countrySlug: "tonga",
@@ -10427,8 +10425,7 @@ const records: Omit<
     field: "witness",
     title: "Follow the old wells towards the valley at Talmaza",
     place: "Talmaza, Lower Dniester",
-    summary:
-      "The change in level places the wells and cultivated slopes in the same landscape.",
+    summary: "Follow the change in height between the wells and the fields.",
     kernel:
       "Walk the village streets until the slope opens towards the lower Dniester.",
     rootedness:
@@ -10473,7 +10470,7 @@ const records: Omit<
     title: "Follow harvested grapes into the cellar at Purcari",
     place: "Château Purcari, Ștefan Vodă",
     summary:
-      "A cellar visit gives a second perspective on vineyard work in Ștefan Vodă.",
+      "After a morning among the vines, see what decisions are still to come in the cellar.",
     kernel:
       "Ask where the fruit is sorted and how the next stage changes the juice.",
     rootedness:
@@ -10518,7 +10515,8 @@ const records: Omit<
     field: "witness",
     title: "Look for old shopfronts on Promenade du Portage",
     place: "Promenade du Portage, Gatineau",
-    summary: "The smaller facades still give a sense of the scale of old Hull.",
+    summary:
+      "Read the old rhythm of the street in the widths of its shopfronts.",
     kernel:
       "Walk between Eddy and Laval and compare the width of the ground floor openings.",
     rootedness:
@@ -10532,7 +10530,8 @@ const records: Omit<
       "The linked sources describe Promenade du Portage, Gatineau and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Promenade du Portage, Gatineau.",
+    access:
+      "Follow the public sidewalk on Promenade du Portage in Hull. Look across the street at the upper storeys and use marked crossings where work diverts the route.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -10564,8 +10563,7 @@ const records: Omit<
     field: "witness",
     title: "Follow Douglas Cardinal’s curves from the river",
     place: "Canadian Museum of History, Gatineau",
-    summary:
-      "The Canadian Museum of History changes profile with each bend in the approach.",
+    summary: "Watch the museum change shape as you walk along the river.",
     kernel:
       "Study the museum from the bank before following the walls towards the entrance.",
     rootedness:
@@ -10611,7 +10609,7 @@ const records: Omit<
     title: "Look for the old sea inside Lauwersmeer",
     place: "Lauwersmeer National Park",
     summary:
-      "A former sea inlet has become a lake with new habitats along its margins.",
+      "Look for a trace of salt water in a landscape that is now a lake.",
     kernel: "Watch where open water gives way to reeds beside the shore.",
     rootedness:
       "A former sea inlet has become a lake with new habitats along its margins.",
@@ -10657,17 +10655,18 @@ const records: Omit<
     summary: "The houses at ’t Fiskershúske bring the fishing economy indoors.",
     kernel: "Look for where work gear and domestic belongings share a room.",
     rootedness:
-      "The houses at ’t Fiskershúske bring the fishing economy indoors.",
+      "The front room shows how one hearth served for both heating and cooking. The museum traces the last family to live in this house until 1963.",
     shift: "The houses at ’t Fiskershúske bring the fishing economy indoors.",
     humanReturn:
       "Look for where work gear and domestic belongings share a room.",
     responsibility:
       "Confirm seasonal opening and access to the historic interiors before leaving the coast.",
     evidence:
-      "The linked sources describe Museum ’t Fiskershúske, Moddergat and its setting. EA has not visited or confirmed availability for a particular date.",
+      "The museum documents the rooms and its previous opening season. EA has no confirmed date for the next public opening.",
     duration: "EA suggests 55 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Museum ’t Fiskershúske, Moddergat.",
+    access:
+      "Confirm a new season with the museum before travelling. The posted 2026 season ended on 31 October. Leave the interiors out of a winter plan unless a special opening is confirmed.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.museummoddergat.nl/",
@@ -10698,7 +10697,7 @@ const records: Omit<
     title: "Trace the waterways from Westfront Nieuwpoort",
     place: "Westfront, Nieuwpoort",
     summary:
-      "The geometry of the waterways helps explain how flooding became a wartime defence.",
+      "From above the locks, try to follow the course of a single waterway.",
     kernel:
       "Follow the channels towards the sluices from the observation level.",
     rootedness:
@@ -10742,7 +10741,8 @@ const records: Omit<
     field: "nature",
     title: "Follow drinking water into the dunes at Doornpanne",
     place: "Doornpanne visitor centre",
-    summary: "The coastal dunes form part of a working water supply system.",
+    summary:
+      "Part of the route from a dune to a drinking glass starts under your feet.",
     kernel:
       "Look for the low ground between the ridges where water can filter through sand.",
     rootedness: "The coastal dunes form part of a working water supply system.",
@@ -10785,8 +10785,7 @@ const records: Omit<
     field: "move",
     title: "Find the last roof in Ribe from the cathedral tower",
     place: "Ribe Cathedral",
-    summary:
-      "The view sets the compact medieval town against the breadth of the marsh.",
+    summary: "Find the last tiled roof before the marsh takes over.",
     kernel:
       "Look for the point where the red roofs give way to flat grassland.",
     rootedness:
@@ -10830,8 +10829,7 @@ const records: Omit<
     field: "learn",
     title: "Follow the thatch down a wall at the Wadden Sea Centre",
     place: "Vadehavscentret, Vester Vedsted",
-    summary:
-      "Reeds bring the texture of the surrounding marsh into the building itself.",
+    summary: "Follow the thatch down from the roof until it becomes the wall.",
     kernel:
       "Stand beneath the eaves and see where the roof material turns the corner.",
     rootedness:
@@ -10875,7 +10873,8 @@ const records: Omit<
     field: "move",
     title: "Turn towards Lake Sevan on the Sevanavank steps",
     place: "Sevanavank, Sevan",
-    summary: "The peninsula’s narrow connection is easiest to see from above.",
+    summary:
+      "Look back towards the shore to see just how narrow the way in has become.",
     kernel:
       "Pause on the climb and watch the shoreline separate the churches from the mainland.",
     rootedness:
@@ -10919,7 +10918,7 @@ const records: Omit<
     title: "Compare two carved crosses at Noratus",
     place: "Noratus, Gegharkunik",
     summary:
-      "Small variations in the khachkars reveal individual decisions within a shared tradition.",
+      "Find two carved crosses with the same motif and see where the hands that made them differed.",
     kernel:
       "Find the same leaf or knot on two stones and follow the cuts in different directions.",
     rootedness:

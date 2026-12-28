@@ -27060,3 +27060,429 @@ for(const [slug,review] of Object.entries(dec27History)){
 export function firstVerifiedOn(guide: { slug: string; guideReview?: GuideReview }) {
  return [guide.guideReview?.checkedOn, ...(guideReviewHistory[guide.slug] || []).map(review => review.checkedOn)].filter((date): date is string => Boolean(date)).sort()[0];
 }
+
+const dec28History: Record<string, GuideReview> = {
+  "naoshima-chichu-daylight": {
+    "basis": "public_sources",
+    "scope": "public_admission",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27",
+    "reviewBy": "2027-01-11",
+    "accessUrl": "https://benesse-artsite.jp/en/art/chichu.html",
+    "sources": [
+      {
+        "title": "Primary museum scope and admission",
+        "url": "https://benesse-artsite.jp/en/art/chichu.html",
+        "note": "Museum access, regular hours and the timed-ticket route when the online system is running."
+      },
+      {
+        "title": "Primary general visitor information",
+        "url": "https://benesse-artsite.jp/en/general-information.html",
+        "note": "Current online ticket suspension notice, treatment of already issued tickets and purchase at facility counters."
+      },
+      {
+        "title": "Benesse: Chichu extended maintenance closure",
+        "url": "https://benesse-artsite.jp/en/news/20260525-3517.html",
+        "note": "Maintenance closure from 12 January through 19 March 2027 inclusive."
+      },
+      {
+        "url": "https://benesse-artsite.jp/en/news/20260630-3559.html",
+        "title": "Benesse Art Site Naoshima · winter maintenance",
+        "note": "Island-specific maintenance dates and regular winter closing days. Check the calendar for holiday exceptions."
+      }
+    ]
+  },
+  "ride-the-avenue-when-the-cars-step-aside": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27",
+    "reviewBy": "2027-01-25",
+    "accessUrl": "https://redcra.org/ciclovias/muevete-en-bici-cdmx/",
+    "sources": [
+      {
+        "title": "Ciclovías Recreativas de las Américas: Muévete en Bici",
+        "url": "https://redcra.org/ciclovias/muevete-en-bici-cdmx/",
+        "note": "Sunday hours, types of access and links to the city’s route announcements."
+      },
+      {
+        "title": "Mexico City Mobility Secretariat: Muévete en Bici",
+        "url": "https://www.semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
+        "note": "City rules for the Sunday ride and the weekly route notice."
+      },
+      {
+        "title": "Mexico City: 2026 Sunday ride calendar",
+        "url": "https://concursodigital.finanzas.cdmx.gob.mx/storage/oportunidades/BaseAnexo_6420/anexo_tecnico.pdf#page=2",
+        "note": "The official 2026 calendar distinguishes the December Sunday rides from the night ride."
+      }
+    ]
+  },
+  "teshima-art-museum-water": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27",
+    "reviewBy": "2027-01-31",
+    "accessUrl": "https://benesse-artsite.jp/en/art/teshima-artmuseum.html",
+    "sources": [
+      {
+        "title": "Teshima Art Museum visitor information",
+        "url": "https://benesse-artsite.jp/en/art/teshima-artmuseum.html",
+        "note": "Museum gives the current public route, ticket requirements and winter hours."
+      },
+      {
+        "title": "Teshima Art Museum programme context",
+        "url": "https://benesse-artsite.jp/en/general-information.html",
+        "note": "Additional published programme or visitor context."
+      },
+      {
+        "title": "Benesse: Naoshima and Teshima calendar",
+        "url": "https://benesse-artsite.jp/en/calendar/",
+        "note": "The operator publishes Teshima’s weekday closures in winter separately from the maintenance at Naoshima."
+      },
+      {
+        "url": "https://benesse-artsite.jp/en/news/20260630-3559.html",
+        "title": "Benesse Art Site Naoshima · winter maintenance",
+        "note": "Island-specific maintenance dates and regular winter closing days. Check the calendar for holiday exceptions."
+      }
+    ]
+  },
+  "muharraq-pearling-path-houses": {
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17",
+    "reviewBy": "2027-02-03",
+    "accessUrl": "https://pearlingpath.bh/en/visitor-information/",
+    "scope": "public_admission",
+    "sources": [
+      {
+        "title": "Pearling Path, visitor information",
+        "url": "https://pearlingpath.bh/en/visitor-information/",
+        "note": "The heritage site explains where to begin, how to walk it and where to check hours by building."
+      },
+      {
+        "title": "UNESCO, Pearling, Testimony of an Island Economy",
+        "url": "https://whc.unesco.org/en/list/1364/",
+        "note": "The component sites and how pearling shaped Muharraq."
+      }
+    ]
+  },
+  "watch-one-wooden-ring-become-a-line-of-toy-animals-in-seiffen": {
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17",
+    "scope": "public_programme",
+    "reviewBy": "2027-02-05",
+    "accessUrl": "https://seiffen.de/wp-content/uploads/2026/10/seiffen.de-downloads-gaestezeitung-november-dezember-januar-2026-27.pdf#page=4",
+    "sources": [
+      {
+        "title": "Seiffen: November to January calendar",
+        "url": "https://seiffen.de/wp-content/uploads/2026/10/seiffen.de-downloads-gaestezeitung-november-dezember-januar-2026-27.pdf#page=4",
+        "note": "The 2026–27 visitor calendar distinguishes the winter demonstration and museum hours."
+      },
+      {
+        "title": "Public events calendar, Seiffen",
+        "url": "https://seiffen.de/calendar/",
+        "note": "Provides background, itinerary or practical details for the visit described here."
+      }
+    ]
+  },
+  "naoshima-follow-the-time-displays-inside-kadoya": {
+    "scope": "public_admission",
+    "accessUrl": "https://benesse-artsite.jp/en/art/arthouse.html",
+    "sources": [
+      {
+        "title": "Benesse Art Site Naoshima: Art House Project and Kadoya",
+        "url": "https://benesse-artsite.jp/en/art/arthouse.html",
+        "note": "Benesse distinguishes the art houses and sends visitors to separate ticket and opening notices."
+      },
+      {
+        "title": "Benesse Art Site Naoshima: a Honmura starting itinerary",
+        "url": "https://www.benesse-artsite.jp/en/plan/detail/05.html",
+        "note": "Places Kadoya in the Honmura visitor sequence."
+      },
+      {
+        "title": "Benesse Art Site Naoshima: annual maintenance dates",
+        "url": "https://benesse-artsite.jp/en/news/20260630-3559.html",
+        "note": "January closure dates for most Art House sites, including the standard Kadoya schedule."
+      }
+    ],
+    "reviewBy": "2027-02-06",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-22"
+  },
+  "make-an-evening-walk-between-kinosakis-public-baths": {
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17",
+    "scope": "public_admission",
+    "reviewBy": "2027-02-09",
+    "accessUrl": "https://visitkinosaki.com/plan/visitor-info/faq/",
+    "sources": [
+      {
+        "title": "FAQ - Visit Kinosaki",
+        "url": "https://visitkinosaki.com/plan/visitor-info/faq/",
+        "note": "The visitor office lists the operating days and renovation notice for Satono-yu."
+      },
+      {
+        "title": "Source for Kinosaki Onsen",
+        "url": "https://kinosaki-spa.gr.jp/core/wp-content/uploads/2025/06/kinosaki_pamph_en_2025.pdf",
+        "note": "Provides background, itinerary or practical details for the visit described here."
+      }
+    ]
+  },
+  "fabriano-paper-sheet": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17",
+    "reviewBy": "2027-02-11",
+    "accessUrl": "https://museodellacarta.com/en/index.html",
+    "sources": [
+      {
+        "title": "Primary hands-on offer",
+        "url": "https://museodellacarta.com/en/index.html",
+        "note": "Museum provides current opening, workshop reservations and contacts for language arrangements."
+      },
+      {
+        "title": "Primary separate workshop fee and languages",
+        "url": "https://www.museodellacarta.com/en/entrance_prices",
+        "note": "Primary separate workshop fee and languages."
+      },
+      {
+        "title": "Primary booking route",
+        "url": "https://www.museodellacarta.com/en/prenotazioni/index/",
+        "note": "Primary booking route."
+      },
+      {
+        "title": "Institutional history only, stale practical fields excluded",
+        "url": "https://cultura.gov.it/luogo/museo-della-carta-e-della-filigrana-di-fabriano",
+        "note": "Institutional history only, stale practical fields excluded."
+      }
+    ]
+  },
+  "follow-the-water-of-the-tamina-gorge-into-bad-ragaz": {
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17",
+    "scope": "public_admission",
+    "reviewBy": "2027-02-11",
+    "accessUrl": "https://www.taminatherme.ch/en/oeffnungszeiten-tarife",
+    "sources": [
+      {
+        "title": "Opening hours & tariffs I Tamina Therme",
+        "url": "https://www.taminatherme.ch/en/oeffnungszeiten-tarife",
+        "note": "Official visitor bath hours, tariffs and last admission."
+      },
+      {
+        "title": "Swiss tourism official Tamina Therme entry",
+        "url": "https://www.myswitzerland.com/en-ch/experiences/tamina-therme-bad-ragaz-thermal-baths/",
+        "note": "Provides background, itinerary or practical details for the visit described here."
+      }
+    ]
+  },
+  "compare-buildings-on-foot-at-the-vitra-campus": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17",
+    "reviewBy": "2027-02-15",
+    "accessUrl": "https://www.design-museum.de/en/education/guided-tours.html",
+    "sources": [
+      {
+        "title": "Vitra Design Museum: guided tours",
+        "url": "https://www.design-museum.de/en/education/guided-tours.html",
+        "note": "First-party visitor campus and architecture tour options."
+      },
+      {
+        "title": "Vitra: architecture tour reservations",
+        "url": "https://design-museum.reservix.de/tickets/kalender/reihe/architecture-tours-2h-de-en-fr/514781",
+        "note": "Public ticket calendar linked by the museum, with language-specific departures."
+      }
+    ]
+  },
+  "bali-compare-a-carved-mask-with-a-shadow-puppet-in-mas": {
+    "scope": "public_admission",
+    "accessUrl": "https://www.maskandpuppets.com/",
+    "sources": [
+      {
+        "title": "maskandpuppets.com · Setia Darma House of Mask and Puppets, Mas",
+        "url": "https://www.maskandpuppets.com/",
+        "note": "Confirm daytime opening before 4pm. Performances have a separate programme."
+      },
+      {
+        "title": "lonelyplanet.com · Setia Darma House of Mask and Puppets, Mas",
+        "url": "https://www.lonelyplanet.com/points-of-interest/setia-darma-house-of-mask-and-puppets/1210199",
+        "note": "Setia Darma brings two ways of giving a character a face into one collection."
+      }
+    ],
+    "reviewBy": "2027-02-20",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  },
+  "casablanca-walk-a-ruler-straight-line-of-palms": {
+    "scope": "public_observation",
+    "accessUrl": "https://www.madein.city/casablanca/fr/places/parc-de-la-ligue-arabe-p37mb3txnm88yp9leib1xhdf/",
+    "sources": [
+      {
+        "title": "madein.city · Parc de la Ligue Arabe, Casablanca",
+        "url": "https://www.madein.city/casablanca/fr/places/parc-de-la-ligue-arabe-p37mb3txnm88yp9leib1xhdf/",
+        "note": "Use public paths during opening hours. The walk does not require access to the former cathedral."
+      },
+      {
+        "title": "les-tresors-du-maroc.fr · Parc de la Ligue Arabe, Casablanca",
+        "url": "https://les-tresors-du-maroc.fr/que-voir-a-casablanca/",
+        "note": "The park makes an unusually long green corridor through central Casablanca."
+      }
+    ],
+    "reviewBy": "2027-02-20",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  },
+  "falkirk-read-a-country-house-from-its-kitchen": {
+    "scope": "public_admission",
+    "sources": [
+      {
+        "title": "Falkirk Council leisure service",
+        "url": "https://www.falkirkleisureandculture.org/venues/callendar-house/",
+        "note": "House admission, kitchen and accessibility."
+      },
+      {
+        "title": "Falkirk Council",
+        "url": "https://www.falkirk.gov.uk/arts-and-culture/callendar-house",
+        "note": "Setting in the designed landscape of Callendar Park."
+      }
+    ],
+    "accessUrl": "https://www.falkirkleisureandculture.org/venues/callendar-house/",
+    "checkedOn": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false
+  },
+  "falkirk-step-inside-the-horse-that-bows-over-the-canal": {
+    "scope": "public_programme",
+    "sources": [
+      {
+        "title": "The Helix",
+        "url": "https://www.thehelix.co.uk/kelpies-tour/",
+        "note": "Tour format, duration and advance booking."
+      },
+      {
+        "title": "Andy Scott",
+        "url": "https://www.andyscottsculptor.com/sculptures/the-kelpies",
+        "note": "The sculptor explains the working horses and the canal setting."
+      }
+    ],
+    "accessUrl": "https://www.thehelix.co.uk/kelpies-tour/",
+    "checkedOn": "2026-12-27",
+    "reviewBy": "2027-02-20",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false
+  },
+  "morrison-join-three-dinosaur-footprints-into-a-stride": {
+    "scope": "public_programme",
+    "accessUrl": "https://dinoridge.org/visit-dinosaur-ridge/hours-directions/",
+    "sources": [
+      {
+        "title": "dinoridge.org · Dinosaur Ridge",
+        "url": "https://dinoridge.org/visit-dinosaur-ridge/hours-directions/",
+        "note": "Choose a scheduled bus or guided option and confirm stops and mobility access. Never step on tracks."
+      },
+      {
+        "title": "dinoridge.org · Dinosaur Ridge",
+        "url": "https://dinoridge.org/visit-dinosaur-ridge/public-tours/walking-tour-of-dinosaur-ridge/",
+        "note": "A tilted layer at Dinosaur Ridge preserves movement across what was once level ground."
+      }
+    ],
+    "reviewBy": "2027-02-20",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  },
+  "muharraq-find-the-mark-that-travelled-with-a-pot": {
+    "scope": "public_admission",
+    "accessUrl": "https://www.bahrain.com/en/bahrain-national-museum",
+    "sources": [
+      {
+        "title": "bahrain.com · Bahrain National Museum, Manama",
+        "url": "https://www.bahrain.com/en/bahrain-national-museum",
+        "note": "Check museum admission and weekly closures before crossing to Manama. Display rotations affect individual objects."
+      },
+      {
+        "title": "bahrain.bh · Bahrain National Museum, Manama",
+        "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1049",
+        "note": "Small marks of ownership help explain Bahrain’s place in maritime exchange."
+      }
+    ],
+    "reviewBy": "2027-02-20",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  },
+  "thalawathugoda-sit-at-water-level-beside-colombos-towers": {
+    "scope": "public_observation",
+    "accessUrl": "https://www.lankapradeepa.com/2022/04/diyatha-uyana.html",
+    "sources": [
+      {
+        "title": "lankapradeepa.com · Diyatha Uyana, Battaramulla",
+        "url": "https://www.lankapradeepa.com/2022/04/diyatha-uyana.html",
+        "note": "Use the public lakeside paths during opening hours. The visit does not depend on an aquarium or market."
+      },
+      {
+        "title": "lonelyplanet.com · Diyatha Uyana, Battaramulla",
+        "url": "https://www.lonelyplanet.com/points-of-interest/diyatha-uyana/1567799",
+        "note": "Diyatha Uyana brings a busy urban edge right up to the wetlands of Battaramulla."
+      }
+    ],
+    "reviewBy": "2027-02-20",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  },
+  "tongatapu-buy-a-small-pile-of-fruit-at-talamahu-market": {
+    "scope": "public_hospitality",
+    "accessUrl": "https://www.lonelyplanet.com/points-of-interest/talamahu-market/1077187",
+    "sources": [
+      {
+        "title": "lonelyplanet.com · Talamahu Market, Nukuʻalofa",
+        "url": "https://www.lonelyplanet.com/points-of-interest/talamahu-market/1077187",
+        "note": "Check morning trading and skip Sunday. Ask before photographing a stall."
+      },
+      {
+        "title": "tongapocketguide.com · Talamahu Market, Nukuʻalofa",
+        "url": "https://tongapocketguide.com/best-markets-in-tonga",
+        "note": "The way produce is grouped tells you how a morning purchase works in Nukuʻalofa."
+      }
+    ],
+    "reviewBy": "2027-02-20",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  },
+  "pick-the-leaf-before-the-cup": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-16",
+    "reviewBy": "2027-02-24",
+    "accessUrl": "https://visitrwanda.com/interests/tea/",
+    "sources": [
+      {
+        "title": "Visit Rwanda: tea",
+        "url": "https://visitrwanda.com/interests/tea/",
+        "note": "Official current access guidance for Gisakura tours, tastings and operator-arranged visits. It is also the photograph source."
+      },
+      {
+        "title": "Visit Rwanda: destination guide",
+        "url": "https://visitrwanda.com/wp-content/uploads/2024/07/Rwanda-destination-Guide.pdf",
+        "note": "Official guide describing the Gisakura field experience and introductory tea picking. Exact delivery still requires confirmation."
+      }
+    ]
+  }
+};
+for (const [slug, review] of Object.entries(dec28History)) {
+  (guideReviewHistory[slug] ??= []).push(review);
+}

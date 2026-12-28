@@ -397,7 +397,7 @@ const records: Omit<
     duration: "EA suggests about 60 minutes, excluding queues.",
     participation: "Observe the work from the visitor area.",
     access:
-      "Factory tours resume on 4 January 2027. Choose a timed tour and confirm which processes are running. Afterwards, walk from The Mall into the Viking Triangle to the Medieval Museum. Compare the flash of cut crystal with the gold thread in the vestments. Check museum hours and admission separately.",
+      "Factory tours resume on 4 January 2027 and run on weekdays in January. Choose a timed tour and confirm which processes are running. Afterwards, walk from The Mall into the Viking Triangle to the Medieval Museum. Compare the flash of cut crystal with the gold thread in the vestments. Check museum hours and admission separately.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.houseofwaterford.com/content/opening-hours",
@@ -5691,11 +5691,11 @@ const records: Omit<
       "Arrange a public museum tour with a confirmed listening session. Respect worship and check hours. No EA booking is required or offered.",
     guideReview: {
       scope: "public_programme",
-      accessUrl: "https://bamboo-organ.com/?l=95665164915",
+      accessUrl: "https://bamboo-organ.com/",
       sources: [
         {
           title: "Bamboo Organ · Las Piñas",
-          url: "https://bamboo-organ.com/?l=95665164915",
+          url: "https://bamboo-organ.com/",
           note: "Arrange a public museum tour with a confirmed listening session. Respect worship and check hours.",
         },
         {

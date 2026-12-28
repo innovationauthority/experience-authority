@@ -31,7 +31,7 @@ export const discoveryEdition49: readonly Discovery[] = [
     angle:
       "Hong Kong's harbour is easy to recognise before you have ever crossed it. The ordinary ferry gives that image a beginning and an arrival. There is a pier to find, a crew to follow and another shore that gets closer while the first recedes. Let the short crossing do its practical work. You can continue into the city on the other side instead of treating the water as a stage for a photograph and immediately retracing it.",
     notice:
-      "Use the current Central to Tsim Sha Tsui schedule and weather notices. Harbour Tours, deck fares and bicycle conditions are separate. Follow boarding instructions.",
+      "Use the current Tsim Sha Tsui to Central schedule and weather notices. Harbour Tours, deck fares and bicycle conditions are separate. Follow boarding instructions.",
     question:
       "Which famous view would you rather move through than stand in front of?",
   },

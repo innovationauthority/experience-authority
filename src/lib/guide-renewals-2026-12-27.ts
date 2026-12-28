@@ -155,6 +155,10 @@ const revisions: Record<
       Pick<PublicExperience, "access" | "evidence">
   >
 > = {
+  "phoenix-wait-for-a-landing-in-a-phoenix-butterfly-pavilion": {
+    access:
+      "The pavilion returns in spring. Confirm a dated butterfly opening before buying garden admission for this visit. The garden has its own longer season. Keep hands away from the insects.",
+  },
   "follow-a-cartoon-into-an-aubusson-tapestry": {
     access:
       "Ask the Cité which Miyazaki tapestries are on view before travelling. The works rotate and individual pieces go on loan. The museum closes for January. Check the programme again before planning a February visit.",
@@ -184,26 +188,26 @@ const revisions: Record<
     ],
   },
   "naoshima-chichu-daylight": {
+    evidence:
+      "The town publishes separate maintenance dates for each museum. EA has not checked ticket availability in person.",
+    access:
+      "Chichu closes from 12 January to 19 March 2027 inclusive. Confirm admission before booking a ferry. During the ticketing interruption, Benesse directs new purchases to facility counters and accepts previously issued QR tickets.",
+    accessUrl: "https://naoshima.net/en/art/art_museum/",
     sources: [
       {
-        title: "Primary museum scope and admission",
-        url: "https://benesse-artsite.jp/en/art/chichu.html",
-        note: "Museum access, regular hours and the timed-ticket route when the online system is running.",
+        url: "https://naoshima.net/en/art/art_museum/",
+        title: "Naoshima Tourism Association · Chichu Art Museum",
+        note: "Museum setting, permanent works and visitor information.",
       },
       {
-        title: "Primary general visitor information",
-        url: "https://benesse-artsite.jp/en/general-information.html",
-        note: "Current online ticket suspension notice, treatment of already issued tickets and purchase at facility counters.",
+        url: "https://naoshima.net/en/wn/wn-7576/",
+        title: "Naoshima Tourism Association · winter closures",
+        note: "The town lists separate maintenance dates for Chichu and the individual Art House Project sites.",
       },
       {
-        title: "Benesse: Chichu extended maintenance closure",
-        url: "https://benesse-artsite.jp/en/news/20260525-3517.html",
-        note: "Maintenance closure from 12 January through 19 March 2027 inclusive.",
-      },
-      {
-        url: "https://benesse-artsite.jp/en/news/20260630-3559.html",
-        title: "Benesse Art Site Naoshima · winter maintenance",
-        note: "Island-specific maintenance dates and regular winter closing days. Check the calendar for holiday exceptions.",
+        url: "https://www.japan-guide.com/e/e5477.html",
+        title: "Japan Guide · Chichu",
+        note: "Access from the port and admission arrangements. Check ticket availability before sailing.",
       },
     ],
   },
@@ -316,30 +320,34 @@ const revisions: Record<
   "ride-the-avenue-when-the-cars-step-aside": {
     access:
       "Check the city’s route map for your chosen Sunday before hiring a bike. The programme is recurring, but dates and street closures vary. Do not rely on a previous year’s map.",
+    accessUrl: "https://redcra.org/ciclovias/muevete-en-bici-cdmx/",
+    sources: [
+      {
+        title: "Ciclovías Recreativas de las Américas: Muévete en Bici",
+        url: "https://redcra.org/ciclovias/muevete-en-bici-cdmx/",
+        note: "Sunday hours, types of access and links to the city’s route announcements.",
+      },
+      {
+        title: "Mexico City: 2026 Sunday ride calendar",
+        url: "https://concursodigital.finanzas.cdmx.gob.mx/storage/oportunidades/BaseAnexo_6420/anexo_tecnico.pdf#page=2",
+        note: "The official 2026 calendar distinguishes the December Sunday rides from the night ride.",
+      },
+    ],
   },
   "teshima-art-museum-water": {
     access:
-      "Between December and February, Teshima Art Museum normally closes Tuesday to Thursday. Check holiday exceptions and timed admission on the Benesse calendar before matching your ferry to a museum slot.",
+      "In December, January and February the museum normally closes Tuesday to Thursday. Check holiday exceptions and ticket sales before taking the ferry. From Ieura port, allow about 15 minutes by island bus to Bijutsukan-mae.",
+    accessUrl: "https://www.my-kagawa.jp/point/441/",
     sources: [
       {
-        title: "Teshima Art Museum visitor information",
-        url: "https://benesse-artsite.jp/en/art/teshima-artmuseum.html",
-        note: "Museum gives the current public route, ticket requirements and winter hours.",
+        url: "https://www.my-kagawa.jp/point/441/",
+        title: "Kagawa Tourism Association · Teshima Art Museum",
+        note: "Last admission, winter closing days, holiday exceptions and the bus from Ieura port.",
       },
       {
-        title: "Teshima Art Museum programme context",
-        url: "https://benesse-artsite.jp/en/general-information.html",
-        note: "Additional published programme or visitor context.",
-      },
-      {
-        title: "Benesse: Naoshima and Teshima calendar",
-        url: "https://benesse-artsite.jp/en/calendar/",
-        note: "The operator publishes Teshima’s weekday closures in winter separately from the maintenance at Naoshima.",
-      },
-      {
-        url: "https://benesse-artsite.jp/en/news/20260630-3559.html",
-        title: "Benesse Art Site Naoshima · winter maintenance",
-        note: "Island-specific maintenance dates and regular winter closing days. Check the calendar for holiday exceptions.",
+        url: "https://snagjapan.com/guides/teshima-art-museum-tickets/",
+        title: "Teshima ticket and ferry notes · Snag Japan",
+        note: "Practical context for ticket interruptions and island transport. Confirm your date with the museum.",
       },
     ],
   },
@@ -363,18 +371,178 @@ const revisions: Record<
       },
     ],
   },
+  "muharraq-pearling-path-houses": {
+    evidence:
+      "Bahrain Tourism describes the route and UNESCO identifies the historic buildings. EA has not verified which interiors are open on any given day.",
+    access:
+      "Check the opening hours of each house with the visitor centre in Muharraq. The street route remains useful when an interior is closed. Water activities require separate arrangements.",
+    accessUrl: "https://www.bahrain.com/en/the-pearling-path",
+    sources: [
+      {
+        url: "https://www.bahrain.com/en/the-pearling-path",
+        title: "Bahrain Tourism · The Pearling Path",
+        note: "Historic houses, meeting rooms and the route through Muharraq.",
+      },
+      {
+        title: "UNESCO, Pearling, Testimony of an Island Economy",
+        url: "https://whc.unesco.org/en/list/1364/",
+        note: "The component sites and how pearling shaped Muharraq.",
+      },
+    ],
+  },
+  "watch-one-wooden-ring-become-a-line-of-toy-animals-in-seiffen": {
+    access:
+      "Look for Reifendrehen at the Erzgebirgisches Freilichtmuseum. The turning demonstration pauses from noon to 1pm. The winter calendar lists closures on 24, 25 and 31 December 2026 and 1 January 2027. Check your date before travelling.",
+    accessUrl:
+      "https://seiffen.de/wp-content/uploads/2026/10/seiffen.de-downloads-gaestezeitung-november-dezember-januar-2026-27.pdf#page=4",
+    sources: [
+      {
+        title: "Seiffen: November to January calendar",
+        url: "https://seiffen.de/wp-content/uploads/2026/10/seiffen.de-downloads-gaestezeitung-november-dezember-januar-2026-27.pdf#page=4",
+        note: "The 2026–27 visitor calendar distinguishes the winter demonstration and museum hours.",
+      },
+      {
+        url: "https://seiffen.de/all-events/?event=88084",
+        title: "Seiffen · ring turning at the open-air museum",
+        note: "The water-powered workshop and its midday break. Use the calendar for your date.",
+      },
+    ],
+  },
+  "naoshima-follow-the-time-displays-inside-kadoya": {
+    evidence:
+      "The village guide identifies Kadoya and the town publishes the winter closures. The photograph shows the restored exterior. EA has not visited the installation.",
+    accessUrl: "https://naoshima.net/en/art/art_honmura/",
+    sources: [
+      {
+        url: "https://naoshima.net/en/art/art_honmura/",
+        title: "Naoshima Tourism Association · Honmura",
+        note: "The individual art houses and their setting in Honmura.",
+      },
+      {
+        url: "https://www.japan-guide.com/e/e5479.html",
+        title: "Japan Guide · Art House Project",
+        note: "Kadoya and the other buildings in the village.",
+      },
+      {
+        url: "https://naoshima.net/en/wn/wn-7576/",
+        title: "Naoshima Tourism Association · winter closures",
+        note: "The town lists separate maintenance dates for Chichu and the individual Art House Project sites.",
+      },
+    ],
+  },
+  "make-an-evening-walk-between-kinosakis-public-baths": {
+    accessUrl: "https://visitkinosaki.com/plan/visitor-info/faq/",
+    sources: [
+      {
+        title: "FAQ - Visit Kinosaki",
+        url: "https://visitkinosaki.com/plan/visitor-info/faq/",
+        note: "The visitor office lists the operating days and renovation notice for Satono-yu.",
+      },
+      {
+        url: "https://kinosaki-spa.gr.jp/core/wp-content/uploads/2025/06/kinosaki_pamph_en_2025.pdf",
+        title: "Kinosaki Onsen · illustrated town guide",
+        note: "Bathhouses and local history. Use the visitor office FAQ for current closures.",
+      },
+    ],
+  },
+  "fabriano-paper-sheet": {
+    accessUrl: "https://museodellacarta.com/en/index.html",
+    sources: [
+      {
+        title: "Primary hands-on offer",
+        url: "https://museodellacarta.com/en/index.html",
+        note: "Museum provides current opening, workshop reservations and contacts for language arrangements.",
+      },
+      {
+        title: "Primary separate workshop fee and languages",
+        url: "https://www.museodellacarta.com/en/entrance_prices",
+        note: "Primary separate workshop fee and languages.",
+      },
+      {
+        title: "Primary booking route",
+        url: "https://www.museodellacarta.com/en/prenotazioni/index/",
+        note: "Primary booking route.",
+      },
+    ],
+  },
+  "follow-the-water-of-the-tamina-gorge-into-bad-ragaz": {
+    accessUrl:
+      "https://www.grandresort.ch/spa-therme/tamina-therme/oeffnungszeiten-preise",
+    sources: [
+      {
+        url: "https://www.grandresort.ch/spa-therme/tamina-therme/oeffnungszeiten-preise",
+        title: "Grand Resort Bad Ragaz · Tamina Therme",
+        note: "Public bath opening hours, timed tariffs and minimum age.",
+      },
+      {
+        title: "Swiss tourism official Tamina Therme entry",
+        url: "https://www.myswitzerland.com/en-ch/experiences/tamina-therme-bad-ragaz-thermal-baths/",
+        note: "Provides background, itinerary or practical details for the visit described here.",
+      },
+    ],
+  },
+  "compare-buildings-on-foot-at-the-vitra-campus": {
+    accessUrl: "https://www.design-museum.de/en/education/guided-tours.html",
+    sources: [
+      {
+        title: "Vitra Design Museum: guided tours",
+        url: "https://www.design-museum.de/en/education/guided-tours.html",
+        note: "First-party visitor campus and architecture tour options.",
+      },
+      {
+        url: "https://www.design-museum.de/en/information/calendar.html?desktop=0&no_cache=1",
+        title: "Vitra Design Museum · calendar",
+        note: "Find a campus tour by date and check the language and meeting point.",
+      },
+    ],
+  },
+  "pick-the-leaf-before-the-cup": {
+    accessUrl: "https://visitrwanda.com/interests/tea/",
+    sources: [
+      {
+        title: "Visit Rwanda: tea",
+        url: "https://visitrwanda.com/interests/tea/",
+        note: "Official current access guidance for Gisakura tours, tastings and operator-arranged visits. It is also the photograph source.",
+      },
+      {
+        title: "Visit Rwanda: destination guide",
+        url: "https://visitrwanda.com/wp-content/uploads/2024/07/Rwanda-destination-Guide.pdf",
+        note: "Official guide describing the Gisakura field experience and introductory tea picking. Exact delivery still requires confirmation.",
+      },
+      {
+        url: "https://visitnyungwe.org/day-visitors",
+        title: "Nyungwe · day visitors",
+        note: "The Gisakura reception centre can advise on tea visits outside the park.",
+      },
+    ],
+  },
 };
+// Follow-up checks keep the earlier deadlines even when the access link changed.
+const updatedSources = new Set([
+  "naoshima-chichu-daylight",
+  "ride-the-avenue-when-the-cars-step-aside",
+  "teshima-art-museum-water",
+  "muharraq-pearling-path-houses",
+  "watch-one-wooden-ring-become-a-line-of-toy-animals-in-seiffen",
+  "naoshima-follow-the-time-displays-inside-kadoya",
+  "make-an-evening-walk-between-kinosakis-public-baths",
+  "fabriano-paper-sheet",
+  "follow-the-water-of-the-tamina-gorge-into-bad-ragaz",
+  "compare-buildings-on-foot-at-the-vitra-campus",
+  "pick-the-leaf-before-the-cup",
+]);
 export function decemberReview(guide: PublicExperience): PublicExperience {
   const reviewBy = deadlines.get(guide.slug);
-  if (!reviewBy || !guide.guideReview) return guide;
+  const updated = updatedSources.has(guide.slug);
+  if (!guide.guideReview || (!reviewBy && !updated)) return guide;
   const { sources, accessUrl, ...copy } = revisions[guide.slug] ?? {};
   return {
     ...guide,
     ...copy,
     guideReview: {
       ...guide.guideReview,
-      checkedOn: "2026-12-27",
-      reviewBy,
+      checkedOn: updated ? "2026-12-28" : "2026-12-27",
+      reviewBy: reviewBy ?? guide.guideReview.reviewBy,
       sources: sources ?? guide.guideReview.sources,
       accessUrl: accessUrl ?? guide.guideReview.accessUrl,
     },

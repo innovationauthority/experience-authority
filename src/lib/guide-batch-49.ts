@@ -339,16 +339,16 @@ export const guideBatch49: PublicExperience[] = [
     slug: "let-the-star-ferry-put-hong-kong-in-motion",
     title: "Let the Star Ferry put Hong Kong in motion",
     summary:
-      "Take the scheduled Central to Tsim Sha Tsui crossing and give the harbour a practical role in your day.",
+      "Board at Tsim Sha Tsui and watch Hong Kong Island take shape on the way to Central.",
     field: "move",
     place: "Hong Kong, Central and Tsim Sha Tsui ferry piers",
     country: "Hong Kong",
     countrySlug: "hong-kong",
     regionSlug: "central",
     kernel:
-      "Find the Star Ferry's Central to Tsim Sha Tsui service, choose the correct entrance and follow the boarding crew. Once settled, let the gap between the two shores change without trying to record every second. Notice the ferry working through a harbour used by many other vessels. On arrival, continue on the Kowloon waterfront instead of immediately turning the crossing into a return-photo exercise.",
+      "At Tsim Sha Tsui Pier, follow signs for Central. Choose a deck and follow the crew aboard. Pick one building on Hong Kong Island and watch the towers slide past one another as the boat turns. From Central Pier, continue inland towards Lyndhurst Terrace.",
     rootedness:
-      "This is a scheduled public transport connection, not only a sightseeing product. The skyline is familiar, but boarding, waiting and arriving make the image into a journey. Central and Tsim Sha Tsui are on different shores. Nan Lian Garden and other Kowloon experiences need separately planned onward travel.",
+      "The Star Ferry connects Kowloon with Hong Kong Island. The same view fills a thousand photographs, but from a passenger deck you can see how the working harbour sets the pace of the crossing.",
     shift: "A postcard view becomes a connection between two parts of a city.",
     humanReturn:
       "Give an ordinary transport journey enough attention to count as part of the visit.",
@@ -359,7 +359,7 @@ export const guideBatch49: PublicExperience[] = [
     duration: "A short crossing, plus pier access and waiting",
     participation: "Ordinary scheduled ferry passenger",
     access:
-      "Use the timetable for Central to Tsim Sha Tsui and follow the pier signs for the ordinary ferry. Harbour tours and the Wan Chai route use separate schedules. Recheck service when weather changes. No guided commentary or EA ticket is included.",
+      "Use the timetable for Tsim Sha Tsui to Central and follow the pier signs for the ordinary ferry. Harbour tours and the Wan Chai route use separate schedules. Recheck service when weather changes. No guided commentary or EA ticket is included.",
     ...common,
     ...guideImage("hong-kong-star-ferry-crossing"),
     guideReview: {
@@ -373,7 +373,7 @@ export const guideBatch49: PublicExperience[] = [
         {
           title: "Star Ferry: current services",
           url: "https://www.starferry.com.hk/en/service",
-          note: "Central to Tsim Sha Tsui schedule, deck and fare distinctions and weather-dependent service.",
+          note: "Tsim Sha Tsui to Central schedule, deck and fare distinctions and weather-dependent service.",
         },
         {
           title: "Hong Kong Transport Department: ferry services",

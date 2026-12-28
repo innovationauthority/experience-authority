@@ -185,6 +185,21 @@ const additions = [
     "doha-follow-the-shade-through-dohas-oxygen-park",
   ],
 ];
+// Individually reviewed at card size. No new row or repeat image.
+const localEdit = [
+  "central-walk-the-open-galleries-of-pmq",
+  "hokkaido-match-a-market-fish-to-a-rice-bowl",
+  "bristol-stand-where-the-waterline-should-be",
+  "otways-descend-through-tree-ferns-to-beauchamp-falls",
+  "san-martin-tilcajete-read-a-woven-belt-from-its-edges",
+  "anzola-dellemilia-compare-two-lamborghini-rooflines-in-santagata",
+  "nyungwe-cross-the-forest-canopy-from-uwinka",
+  "san-martin-tilcajete-find-a-matte-line-on-black-clay",
+  "shanghai-follow-the-huangpu-around-a-miniature-shanghai",
+  "bali-compare-a-carved-mask-with-a-shadow-puppet-in-mas",
+  "west-curacao-watch-a-wave-break-upwards-at-boka-pistol",
+  "lahti-follow-a-broadcast-back-into-a-radio-cabinet",
+];
 const editorialQueue = Array.from(
   { length: Math.max(...additions.map((r) => r.length)) },
   (_, i) => additions.flatMap((row) => (row[i] ? [row[i]] : [])),
@@ -327,7 +342,7 @@ const reviewedPhotos = new Map<string, number>(
       "watch-a-stage-made-of-water",
     ],
   ]
-    .concat(additions)
+    .concat(additions, [localEdit])
     .flatMap((row, idx) =>
       row.map((slug, i) => [slug, i + (idx >= 8 ? 32 : 0)] as const),
     ),
@@ -406,6 +421,9 @@ export function selectHomeEdit(
           ...editorialQueue.slice(0, start),
         ].slice(0, 5);
   const order = [
+    ...(day >= 1 && day % 2 === 1
+      ? [localEdit[Math.floor(day / 2) % localEdit.length]]
+      : []),
     ...fresh,
     ...homeEditSlugs.slice(offset),
     ...homeEditSlugs.slice(0, offset),

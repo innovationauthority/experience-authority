@@ -345,7 +345,7 @@ export const localNotes: Readonly<Record<string, LocalNote>> = {
     text: "Lay out the beads before joining them. Turn the pattern a quarter turn and look for the point where a single missing bead would interrupt the symmetry.",
   },
   "let-the-star-ferry-put-hong-kong-in-motion": {
-    text: "Pick out one building on the opposite shore before leaving Central. Watch where it slips behind another tower as the ferry changes its angle.",
+    text: "Pick out one building on the opposite shore before leaving Tsim Sha Tsui. Watch where it slips behind another tower as the ferry changes its angle.",
   },
   "meet-lisbons-coast-on-a-surfboard": {
     text: "After the lesson, look along the beach towards São Julião da Barra Fort. From dry land, watch where the next line of waves begins to break.",

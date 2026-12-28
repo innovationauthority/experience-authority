@@ -27,7 +27,7 @@ export const discoveryBatch85: Record<string, DiscoveryProfile> = {
       "Reginald's Tower",
       "Reginald's Tower",
       "Ireland",
-      "Find the prison inside a Viking tower",
+      "Climb past a prison cell in Reginald’s Tower",
     ],
   },
   "waterford-catch-the-gold-in-a-medieval-stitch": {
