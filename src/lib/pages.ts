@@ -160,6 +160,7 @@ export const editorialPages: Record<
       {
         title: "Messages and drafts.",
         paragraphs: [
+          "The contact form sends your name, email, topic and message to Innovation Authority Ltd through Resend so we can respond.",
           "Correction text stays in the page until you copy it or open a prepared message in your email app. The website does not transmit it. It reaches EA only if you send the email yourself. Suggestion text remains an unsent local draft unless you separately choose to email it.",
           "Do not enter sensitive personal information, private contact details or restricted locations in demonstration forms.",
         ],
@@ -222,14 +223,14 @@ editorialPages.legal = {
 };
 editorialPages.contact = {
   eyebrow: "Contact",
-  title: "A direct route to EA.",
+  title: "Write to the editors.",
   intro:
-    "Questions, corrections, rights concerns and thoughtful suggestions reach the company responsible for Experience Authority.",
+    "Share a local discovery, ask a question or tell us about a guide that needs a correction.",
   aside:
     "Experience Authority is published and operated by Innovation Authority Ltd.",
   sections: [
     {
-      title: "Write to us.",
+      title: "Prefer email?",
       paragraphs: [
         "Email " +
           publisher.email +

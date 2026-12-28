@@ -1,0 +1,17 @@
+.panel {scroll-margin-top:105px;position:relative;min-width:0;container-type:inline-size;font:400 16px/1.45 "Aeonik Pro",sans-serif;overflow-wrap:anywhere}
+.anchor {position:absolute;top:0;scroll-margin-top:105px}
+.panel fieldset {border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;min-width:0}
+.panel label {display:grid;gap:6px;min-width:0;font:500 16px/1.4 "Aeonik Pro",sans-serif;color:inherit}
+.panel label:nth-child(n+3), .panel fieldset>div {grid-column:1/-1}
+.panel :is(input:not([hidden]),textarea,select) {width:100%;min-width:0;background:#fff;color:#232323;border:1px solid #aaa69d;border-radius:2px;font:400 17px/1.4 "Aeonik Pro",sans-serif;padding:11px 12px}
+.panel textarea {resize:vertical;min-height:110px}
+.panel :is(input,textarea,select,button):focus-visible {outline:3px solid #fa4b1a;outline-offset:3px}
+.actions {display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.panel button {border:0;border-radius:2px;padding:13px 20px;font:600 16px/1.4 "Aeonik Pro",sans-serif;background:#232323;color:white;cursor:pointer}
+.panel button:enabled:hover {background:#b83210}
+.panel button:disabled {cursor:wait}
+.panel a {color:inherit;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.panel strong {display:block;margin-bottom:24px;font:500 32px/1.15 Georgia,serif}
+@container (max-width:430px) {.panel fieldset{grid-template-columns:minmax(0,1fr);gap:13px}}
+
+.panel {margin:0 0 36px;border-top:3px solid var(--ea-vermilion);padding-top:24px}

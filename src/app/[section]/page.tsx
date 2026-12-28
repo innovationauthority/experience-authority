@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { publisher } from "@/lib/publisher";
 import Link from "next/link";
 import { cityPortraits } from "@/lib/city-photography";
+import { ContactForm } from "@/components/contact-form";
 import { PageIntro } from "@/components/editorial";
 import { DraftForm } from "@/components/draft-form";
 import { CorrectionForm } from "@/components/correction-form";
@@ -362,12 +363,13 @@ export default async function Page({ params, searchParams }: Props) {
           )}
         </aside>
         <article className="prose">
+          {section === "contact" && <ContactForm />}
           {[
             "legal",
             "privacy",
             "about",
             "transparency",
-            "contact",
+
             "accessibility",
             "terms",
           ].includes(section) && (

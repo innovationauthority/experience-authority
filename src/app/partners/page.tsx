@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { getExperiences } from "@/lib/data";
 import { bolognaSample } from "@/lib/hospitality";
-import { publisher } from "@/lib/publisher";
+
 import { pageMetadata } from "@/lib/seo";
 import { Cover } from "./cover";
 
@@ -78,16 +78,9 @@ export default function Partners() {
             review dates before launch. Tell us where guests will find the
             guide.
           </p>
-          <a
-            className="text-link"
-            href={
-              "mailto:" +
-              publisher.email +
-              "?subject=Experience%20Authority%20partnership"
-            }
-          >
-            {publisher.email} <ArrowUpRight size={16} aria-hidden="true" />
-          </a>
+          <Link className="text-link" href="/contact#partnership">
+            Discuss a partnership <ArrowRight size={16} aria-hidden="true" />
+          </Link>
         </div>
         <div>
           <h3>Editorial independence</h3>
