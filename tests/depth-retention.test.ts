@@ -18,7 +18,8 @@ import { addPassportGuides, type PassportData } from "../src/lib/passport";
 import { localDayChapters } from "../src/lib/local-day-chapters";
 
 test("Complete local chapters offer real contrasting experiences and planning constraints", () => {
-  const resolved = resolveCityChapters(publicGuides);
+  // Exercise the complete authored catalogue outside the winter closures.
+  const resolved = resolveCityChapters(publicGuides, "2027-03-20");
   assert.equal(resolved.length, 299);
   for (const chapter of resolved) {
     assert.ok(chapter.stops.length >= 2);
@@ -43,6 +44,7 @@ test("Complete local chapters offer real contrasting experiences and planning co
     assert.ok(
       !resolveCityChapters(
         publicGuides.filter((item) => item.slug !== missing),
+        "2027-03-20",
       ).some((item) => item.slug === chapter.slug),
     );
   }
@@ -225,9 +227,8 @@ test("Miami and Bologna each gain a full day from two new guides and an existing
     assert.ok(day, slug);
     assert.equal(day.stops.length, 3);
     assert.equal(
-      day.stops.filter(
-        ({ item }) => !canPublishGuide(item, "2026-12-03"),
-      ).length,
+      day.stops.filter(({ item }) => !canPublishGuide(item, "2026-12-03"))
+        .length,
       2,
     );
     assert.ok(day.stops.some(({ item }) => item.field === "taste"));

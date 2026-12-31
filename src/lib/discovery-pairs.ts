@@ -312,7 +312,7 @@ const routes: Route[] = [
   ],
   [
     "Kópavogur",
-    "Walk the Kársnes shore before seeing the same horizon from warm water.",
+    "Walk the Kársnes shore. Then see it from the lagoon.",
     "kopavogur-follow-the-karsnes-shore",
     "kopavogur-sky-lagoon",
     "Check the coastal path conditions before setting off. Leave time for changing before your Sky Lagoon slot.",

@@ -1,3 +1,4 @@
+import { programmeNotes } from "./programme-notes";
 import { visitTimeLabel } from "./visit-time";
 import type { PublicExperience } from "./catalog";
 import {
@@ -14,6 +15,7 @@ export function cardPlanning(item: PublicExperience) {
     item.slug === "bangkok-jay-fai-crab-omelette-wok"
       ? "Allow for a queue"
       : (visitTimeLabel(item.slug) ??
+        programmeNotes[item.slug] ??
         (item.slug === "istanbul-nardis-jazz"
           ? "Evening concert"
           : timeFits.find((choice) => choice.value === profile?.time)?.label));

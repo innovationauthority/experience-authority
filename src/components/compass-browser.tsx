@@ -1,6 +1,6 @@
 "use client";
 import { readCard, type CardRow } from "@/lib/card-wire";
-import { sensitiveRequest } from "@/lib/normalize-search";
+import { sensitiveRequest, searchDuration } from "@/lib/normalize-search";
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
@@ -143,6 +143,16 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
   );
   const correction = matches.length ? undefined : suggestedCity(items, query);
   const nearby = matches.length ? undefined : nearbySearchArea(items, query);
+  // Show other local choices separately, never as matches for an unverified need.
+  const localOptions =
+    nearby && !sensitiveRequest.test(q ?? "")
+      ? orderFinderMatches(items, {
+          ...query,
+          q: "",
+          place: nearby.place,
+          region: nearby.region,
+        }).slice(0, 3)
+      : [];
   const limit = finderLimit(shown);
   const visible = matches.slice(0, limit);
   const parts = useMemo(() => topicAndArea(items, query), [items, query]);
@@ -403,12 +413,20 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
           {active.length > 0 && ` (${active.length})`}
         </button>
       )}
-      {(time === "hour" || time === "two-hours") && (
+      {(time === "hour" ||
+        time === "two-hours" ||
+        searchDuration(query.q ?? "").time) && (
         <p className="visit-time-note">
           Allow extra time for travel and queues. Check opening hours and entry
           in each guide.
         </p>
       )}
+      {matches.length > 0 &&
+        /\b(?:in the rain|rainy day|indoors?)\b/i.test(query.q ?? "") && (
+          <p className="visit-time-note">
+            Indoor activities. Allow for the journey between venues.
+          </p>
+        )}
       {active.length > 0 && (
         <div className="compass-active" aria-label="Active filters">
           {parts &&
@@ -515,6 +533,24 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
               We couldn’t verify every requirement. Check directly with the
               venue.
             </p>
+          )}
+          {nearby && localOptions.length > 0 && (
+            <div className="nearby-options">
+              <p>
+                Other ideas in {nearby.name}. These keep your location and
+                filters, but do not match the full search.
+              </p>
+              <div className="experience-grid">
+                {localOptions.map((item) => (
+                  <ExperienceCardView
+                    key={item.id}
+                    item={item}
+                    local
+                    returnTo={finderUrl(query) + "#compass-results"}
+                  />
+                ))}
+              </div>
+            </div>
           )}
           {correction ? (
             <button

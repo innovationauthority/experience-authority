@@ -496,3 +496,15 @@
     flex: none;
   }
 }
+
+.front-cover .cover-pair { display:flex; align-items:center; gap:12px; }
+.front-cover .cover-pair .lead-plan { flex:1; min-width:0; grid-template-columns:auto minmax(0,1fr); }
+.front-cover .cover-both { display:inline-flex; align-items:center; gap:5px; font-size:14px; min-height:44px; font-weight:600; color:white; text-underline-offset:4px; }
+.front-cover .cover-both:hover { text-decoration:underline; }
+@media(max-width:740px){
+ .front-cover .cover-pair { gap:8px; }
+ .front-cover .cover-pair .lead-plan {flex:1}
+ .front-cover .cover-both {flex:0 0 84px;font-size:13px;line-height:1.2}
+ .front-cover .cover-both span {text-wrap:balance}
+ .front-cover .cover-both svg {flex-shrink:0}
+}

@@ -163,24 +163,24 @@ export const mediaBatch64: readonly GuideMedia[] = [
     guideId: "kopavogur-sky-lagoon",
     src: "/images/guides/kopavogur-sky-lagoon.jpg",
     title:
-      "The cold plunge at Sky Lagoon, with the main geothermal lagoon in the background.",
-    alt: "The cold plunge at Sky Lagoon, with the main geothermal lagoon in the background.",
-    photographer: "Laurenmcl",
+      "A bather looks back between the rocks at Sky Lagoon, with the sea visible through the gap.",
+    alt: "A bather looks back between the rocks at Sky Lagoon, with the sea visible through the gap.",
+    photographer: "Karsten Winegeart",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Sky_Lagoon_Cold_Plunge.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://unsplash.com/photos/a-woman-in-a-body-of-water-with-rocks-in-the-background-Tg3f3-_XmVM",
+    licenseName: "Unsplash License",
+    licenseUrl: "https://unsplash.com/license",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-03",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-11-03",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-03",
+      checkedOn: "2026-12-31",
       rationale:
-        "Original preview checked. Landscape image shows the cold plunge in the foreground and geothermal lagoon behind. Caption identifies both.",
+        "The bather and visible horizon put the visitor in the warm lagoon. Both stay central in wide and square frames.",
     },
     depiction:
-      "The cold plunge at Sky Lagoon, with the main geothermal lagoon in the background. Resized for web display under the source licence.",
+      "Sky Lagoon, Kópavogur. The photographer identifies the site. Resized for web display with responsive framing.",
   },
   {
     guideId: "naoshima-chichu-daylight",

@@ -250,6 +250,11 @@ export default async function Experience({ params, searchParams }: Props) {
               Tea preparation · context photograph
             </figcaption>
           )}
+          {item.slug === "london-lee-valley-track-cycling-taster" && (
+            <figcaption className="context-photo-label">
+              Six Day London · 2016 race
+            </figcaption>
+          )}
           {media && <PhotoViewer media={media} />}
           {media && <ImageCredit media={media} />}
         </figure>

@@ -280,11 +280,11 @@ export const homeCovers = [
     related: [
       {
         slug: "london-lee-valley-track-cycling-taster",
-        title: "Ride the banked track at the velodrome",
+        title: "Find a line on London’s banked cycling track",
       },
       {
         slug: "fez-follow-the-wood-around-nejjarine",
-        title: "Look for the joinery in a merchants’ inn",
+        title: "Follow carved timber around the Nejjarine courtyard",
       },
     ],
   },

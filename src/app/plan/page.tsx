@@ -6,7 +6,11 @@ import { resolveCityEdits } from "@/lib/city-edits";
 import Link from "next/link";
 import { TripPlanner, type JourneyProposal } from "@/components/trip-planner";
 import { getExperiences } from "@/lib/data";
-import { cityChapters, resolveCityChapters } from "@/lib/city-chapters";
+import {
+  pausedForVisit,
+  cityChapters,
+  resolveCityChapters,
+} from "@/lib/city-chapters";
 import { pageMetadata } from "@/lib/seo";
 import { Photo, ImageCredit } from "@/components/editorial";
 import { guideMediaFor } from "@/lib/media";
@@ -36,7 +40,7 @@ export default async function PlanPage({
     destination?: string | string[];
   }>;
 }) {
-  const items = getExperiences();
+  const items = getExperiences().filter((item) => !pausedForVisit(item.slug));
   const {
     day,
     add,

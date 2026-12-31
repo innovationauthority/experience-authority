@@ -349,7 +349,7 @@ const drafts = [
   {
     id: "kopavogur-sky-lagoon",
     slug: "kopavogur-sky-lagoon",
-    title: "Watch the Atlantic from a warm-water pause",
+    title: "Look out to sea from Sky Lagoon",
     summary:
       "Take time in the warm outdoor lagoon and watch the horizon at Kópavogur.",
     field: "restore",

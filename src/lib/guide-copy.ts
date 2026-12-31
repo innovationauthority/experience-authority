@@ -90,7 +90,7 @@ const edits: Record<
       "Try to pick out a change made by somebody moving on the other side of the room.",
   },
   "a-bowl-of-attention": {
-    title: "Whisk a bowl of matcha off Ninenzaka",
+    title: "Whisk matcha in Kyoto",
     summary:
       "Watch a host prepare tea at Kyoto’s Flower Teahouse. Then try to bring a fine foam to the surface of your own bowl.",
     kernel:

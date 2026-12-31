@@ -121,7 +121,7 @@ export const editorialPages: Record<
         title: "What works here.",
         paragraphs: [
           "The public edition supports search and filters, grid and list views, place and field navigation, photo enlargement, device-local saving, comparison of up to three experiences, and a private day-by-day journey draft. Visitors can download a plan or choose to share a text copy. A draft is not a confirmed booking or a checked travel route.",
-          "The correction form can open a prepared message in your email app or copy it for you to send. The suggestion form downloads an unsent local draft. Neither sends information to EA until you choose to send an email yourself.",
+          "The correction form can open a prepared message in your email app or copy it for you to send. To recommend an experience, use Send suggestion to share the details directly with our editors.",
         ],
       },
       {
@@ -160,8 +160,8 @@ export const editorialPages: Record<
       {
         title: "Messages and drafts.",
         paragraphs: [
-          "The contact form sends your name, email, topic and message to Innovation Authority Ltd through Resend so we can respond.",
-          "Correction text stays in the page until you copy it or open a prepared message in your email app. The website does not transmit it. It reaches EA only if you send the email yourself. Suggestion text remains an unsent local draft unless you separately choose to email it.",
+          "The contact and suggestion forms send your name, email, topic and message to Innovation Authority Ltd through Resend so we can respond.",
+          "Correction text stays in the page until you copy it or open a prepared message in your email app. The website does not transmit it. It reaches EA only if you send the email yourself.",
           "Do not enter sensitive personal information, private contact details or restricted locations in demonstration forms.",
         ],
       },
@@ -216,7 +216,7 @@ editorialPages.legal = {
         "For enquiries, corrections, privacy requests or rights concerns, write to " +
           publisher.email +
           " and include EA in the subject line. Identify the relevant page and avoid sensitive personal information.",
-        "The correction form prepares a message in your email app or copies it for you to send. The suggestion tool downloads an unsent local draft. Neither sends a message until you send it yourself by email.",
+        "The correction form prepares a message in your email app or copies it for you to send. The suggestion form sends your recommendation to our editors when you select Send suggestion.",
       ],
     },
   ],
@@ -256,7 +256,7 @@ editorialPages.contact = {
       title: "What happens next.",
       paragraphs: [
         "An initial email does not create a booking, client, partnership or advisory relationship. EA reviews substantiated factual, source, image and rights concerns and responds when a reply is needed.",
-        "The correction tool prepares a message for you to send. The suggestion tool prepares a local draft. Neither transmits information until you choose to email it.",
+        "The correction tool prepares a message for you to send. Send suggestion delivers your recommendation directly to our editors.",
       ],
     },
   ],

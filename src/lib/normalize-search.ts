@@ -213,9 +213,43 @@ export function servesIntent(slug: string, query: string) {
     return !/\b(danish design|design museum|furniture)\b/.test(query);
   return true;
 }
+// Curated, fully indoor activities. No claim about the journey to the venue.
+const indoors = new Set([
+  "tokyo-origami-kaikan-mini",
+  "tokyo-hear-an-afternoon-jazz-set-in-shinjuku",
+  "tokyo-kakimori-ink",
+  "follow-the-art-beyond-the-room-in-tokyo",
+  "lift-a-sheet-of-paper-from-water-in-tokyo",
+  "make-an-evening-of-live-jazz-in-aoyama",
+  "paint-the-inside-of-a-tokyo-wind-chime",
+  "a-bowl-of-attention",
+  "kyoto-kanshundo-wagashi",
+  "kyoto-take-a-kyoto-reading-break-in-a-former-school",
+  "read-lisbons-ceremonial-coaches-from-the-wheels-up",
+  "visit-the-lisbon-rooms-where-fernando-pessoa-wrote-as-several-people",
+  "london-lee-valley-track-cycling-taster",
+  "london-f1-arcade-first-simulator-race",
+  "london-ronnie-scotts-main-club",
+  "give-londons-lunch-hour-to-live-chamber-music",
+  "london-cafe-oto-open-ears",
+  "trace-the-glass-wall-around-brnos-onyx-living-room",
+  "brno-read-the-arches-in-the-water-tanks",
+  "brno-find-the-sky-inside-the-dome",
+  "san-francisco-watch-the-wheels-pulling-san-franciscos-cable-cars",
+  "lift-a-pattern-from-the-water",
+]);
+for (const slug of indoors)
+  activityVocabulary[slug] = (
+    (activityVocabulary[slug] || "") + " indoor"
+  ).trim();
+
 export function searchTerms(search: string) {
   const words =
     normalizeSearch(search)
+      .replace(
+        /\b(?:in the rain|rainy day|on a rainy day|indoors)\b/g,
+        "indoor",
+      )
       .replace(
         /\b(?:how (?:do|does)|can (?:i|we)|i want to|i would like to)\b/g,
         " ",
@@ -295,11 +329,18 @@ export function tokens(value: string) {
 }
 export function searchDuration(input: string) {
   const d = input.match(
-    /\b(?:(under|less than)\s+)?(1|one|an|2|two)\s*(?:hours?|hrs?|h)\b/i,
+    /\b(?:(under|less than|up to|within)\s+)?(?:(1|one|an|2|two)\s*(?:hours?|hrs?|h)|(30|45|60|90|120)\s*(?:mins?|minutes?))\b/i,
   );
   return {
-    time: d ? (/^(2|two)$/i.test(d[2]) ? "two-hours" : "hour") : undefined,
-    strict: Boolean(d?.[1]),
+    time: d
+      ? d[3] ||
+        (/^(2|two)$/i.test(d[2])
+          ? d[1] || /\bin\s*$/i.test(input.slice(0, d.index))
+            ? "120"
+            : "two-hours"
+          : "hour")
+      : undefined,
+    strict: /^(under|less than)$/i.test(d?.[1] ?? ""),
     text: d ? input.replace(d[0], " ").trim() : input,
   };
 }

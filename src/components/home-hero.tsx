@@ -92,7 +92,10 @@ export function HomeHero({
         </div>
         {companion && second ? (
           <div className="cover-pair">
-            <Link className="lead-plan" href={href + "#local-pair"}>
+            <Link
+              className="lead-plan"
+              href={"/experiences/" + companion.slug + "?from=%2F%23home-title"}
+            >
               <span className="cover-thumb">
                 <Photo src={second.src} alt="" sizes="72px" />
               </span>
@@ -100,7 +103,10 @@ export function HomeHero({
                 <small>Pair it with</small>
                 {companion.title}
               </span>
-              <ArrowRight size={20} aria-hidden="true" />
+            </Link>
+            <Link className="cover-both" href={href + "#local-pair"}>
+              <span>See both stops</span>{" "}
+              <ArrowRight size={16} aria-hidden="true" />
             </Link>
             <ImageCredit preview media={second} />
           </div>

@@ -618,14 +618,6 @@
   letter-spacing: 0.085em;
   font-size: 12px;
 }
-:is(.index-edition, .journal-index-header) .page-intro > .eyebrow::before {
-  content: "";
-  display: block;
-  width: 14px;
-  height: 7px;
-  border-radius: 14px 14px 0 0;
-  background: var(--ea-vermilion);
-}
 :is(.index-edition, .journal-index-header) .page-intro h1 {
   font-size: clamp(46px, 4.7vw, 76px);
   font-weight: 700;

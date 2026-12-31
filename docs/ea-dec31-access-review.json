@@ -1,0 +1,62 @@
+{
+  "reviewed": "2026-12-31",
+  "scope": "Public access desk checks. Retain fixed programme deadlines. Link corrections alone do not renew a review.",
+  "kept": {
+    "yokohama-meet-lucy-the-pipe-organ-on-yokohamas-waterfront": {
+      "by": "2027-01-27",
+      "reason": "One dated recital"
+    },
+    "asuncion-follow-the-bay-from-the-costanera": {
+      "by": "2027-01-28",
+      "reason": "Municipal replacement for the blocked visitor link. Recheck construction."
+    },
+    "baku-ride-the-grade-above-the-boulevard": {
+      "by": "2027-01-28",
+      "reason": "Tourism PDF not readable in the text check"
+    },
+    "book-a-short-sulphur-bath-under-tbilisis-brick-domes": {
+      "by": "2027-01-30",
+      "reason": "Room-specific page failed. Confirm current tariffs with the bath."
+    },
+    "bath-herschel-garden-uranus": {
+      "by": "2027-01-30",
+      "reason": "Reopening checkpoint"
+    },
+    "montevideo-las-llamadas-candombe-parade": {
+      "by": "2027-01-31",
+      "reason": "Carnival check before February parade"
+    },
+    "hong-kong-mplus-everyday-design": {
+      "by": "2027-01-10",
+      "reason": "End of exhibition"
+    },
+    "naoshima-chichu-daylight": {
+      "by": "2027-01-11",
+      "reason": "Last day before maintenance"
+    },
+    "follow-the-landscape-through-a-menu-in-tokyo": {
+      "by": "2027-01-31",
+      "reason": "January menu and table calendar"
+    },
+    "follow-video-art-into-the-room-in-amsterdam": {
+      "by": "2027-01-10",
+      "reason": "End of exhibition"
+    },
+    "coil-the-lowcountry-one-stitch-at-a-time": {
+      "by": "2027-01-28",
+      "reason": "End of workshop series"
+    },
+    "let-the-ballad-move-the-circle": {
+      "by": "2027-01-14",
+      "reason": "Family programme checkpoint"
+    },
+    "hear-the-drum-after-sunset": {
+      "by": "2027-01-21",
+      "reason": "Minimum attendance and performance to confirm"
+    },
+    "ride-the-avenue-when-the-cars-step-aside": {
+      "by": "2027-01-25",
+      "reason": "Sunday route subject to change"
+    }
+  }
+}

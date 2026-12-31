@@ -103,11 +103,11 @@ export function selectHomeHero(
     ...heroGuideRotations.slice(offset),
     ...heroGuideRotations.slice(0, offset),
   ];
-  // Do not borrow tomorrow’s scheduled lead when today's is already in Today.
+  // Protect the next week’s scheduled leads when today's is already in Today.
   const scheduled = editions.find(([slug]) => bySlug.has(slug));
   const leadEdition =
     scheduled !== editions[0]
-      ? (editions.slice(2).find(([slug]) => bySlug.has(slug)) ?? scheduled)
+      ? (editions.slice(8).find(([slug]) => bySlug.has(slug)) ?? scheduled)
       : scheduled;
   const selected: PublicExperience[] = [];
   const interest = (item: PublicExperience) =>

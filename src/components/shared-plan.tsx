@@ -1,4 +1,6 @@
 "use client";
+import { matchDay } from "@/lib/day-guidance";
+import { useDayGuidance } from "./use-day-guidance";
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
@@ -16,6 +18,7 @@ import {
 export function SharedPlan() {
   const [entries, setEntries] = useState<ReturnType<typeof readSharedTrip>>();
   const [items, setItems] = useState<PlanExperience[]>();
+  const dayIndex = useDayGuidance((entries?.length ?? 0) > 1);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [message, setMessage] = useState("");
@@ -78,6 +81,15 @@ export function SharedPlan() {
       ...entry,
       item: catalogue.find((item) => item.id === entry.id),
     }));
+  const dayHint = (day: number, id: string) => {
+    const rows = stops.filter((s) => s.day === day);
+    const hint = rows.every((r) => r.item)
+      ? matchDay(dayIndex, rows)
+      : undefined;
+    if (!hint) return;
+    const i = hint.ids.indexOf(id);
+    return { moment: hint.moments[i], pace: i === 0 ? hint.pace : undefined };
+  };
   const count = stops.filter(({ item }) => item).length;
   if (!stops.length)
     return (
@@ -121,40 +133,49 @@ export function SharedPlan() {
         Browse the stops in order. Check dates and book directly with each host.
       </p>
       <ol className="shared-stops">
-        {stops.map(({ id, day, item }) => (
-          <li key={id}>
-            {item?.photo && (
-              <div className="shared-stop-photo">
-                <Link
-                  href={`/experiences/${item.slug}`}
-                  aria-label={`Read ${item.title}`}
-                >
-                  <Photo
-                    src={item.photo.src}
-                    alt=""
-                    sizes="(max-width: 700px) 34vw, 160px"
-                  />
-                </Link>
-              </div>
-            )}
-            <div>
-              <p className="eyebrow">Day {day}</p>
-              <h2>
-                {item ? (
-                  <Link href={`/experiences/${item.slug}`}>{item.title} →</Link>
-                ) : (
-                  "Guide currently unavailable"
-                )}
-              </h2>
-              {item && (
-                <p>
-                  {item.place}, {item.country}
-                </p>
+        {stops.map(({ id, day, item }) => {
+          const hint = dayHint(day, id);
+          return (
+            <li key={id}>
+              {item?.photo && (
+                <div className="shared-stop-photo">
+                  <Link
+                    href={`/experiences/${item.slug}`}
+                    aria-label={`Read ${item.title}`}
+                  >
+                    <Photo
+                      src={item.photo.src}
+                      alt=""
+                      sizes="(max-width: 700px) 34vw, 160px"
+                    />
+                  </Link>
+                </div>
               )}
-              {item?.photo && <ImageCredit preview media={item.photo} />}
-            </div>
-          </li>
-        ))}
+              <div>
+                <p className="eyebrow">
+                  Day {day}
+                  {hint?.moment && " / " + hint.moment}
+                </p>
+                <h2>
+                  {item ? (
+                    <Link href={`/experiences/${item.slug}`}>
+                      {item.title} →
+                    </Link>
+                  ) : (
+                    "Guide currently unavailable"
+                  )}
+                </h2>
+                {hint?.pace && <p>{hint.pace}</p>}
+                {item && (
+                  <p>
+                    {item.place}, {item.country}
+                  </p>
+                )}
+                {item?.photo && <ImageCredit preview media={item.photo} />}
+              </div>
+            </li>
+          );
+        })}
       </ol>
       {count > 0 && (
         <button className="button button-dark" onClick={save}>

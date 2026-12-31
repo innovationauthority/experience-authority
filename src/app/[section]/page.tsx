@@ -5,7 +5,7 @@ import Link from "next/link";
 import { cityPortraits } from "@/lib/city-photography";
 import { ContactForm } from "@/components/contact-form";
 import { PageIntro } from "@/components/editorial";
-import { DraftForm } from "@/components/draft-form";
+
 import { CorrectionForm } from "@/components/correction-form";
 import { correctionPage } from "@/lib/corrections";
 import { editorialPages } from "@/lib/pages";
@@ -37,7 +37,8 @@ export async function generateMetadata({ params }: Props) {
     "Page not found";
   if (title === "Page not found") notFound();
   const descriptions: Record<string, string> = {
-    suggest: "Prepare an unsent suggestion for a locally rooted experience.",
+    suggest:
+      "Send the editors a local experience and a public source to check.",
     corrections:
       "Report an inaccurate detail, changed access, a photo concern or a problem with the website to the EA editorial team.",
     credits:
@@ -77,7 +78,7 @@ export default async function Page({ params, searchParams }: Props) {
           <p>
             {correction
               ? "Spotted something wrong? Tell us about an inaccurate detail, changed access, a photograph or something that does not work. A useful guide should be open to correction."
-              : "Tell us about an experience that is rooted in a place. A suggestion is a starting point for research, never a promise of publication."}
+              : "What would you recommend to a friend here? Tell us the place, what they can do and where to check the details. Please leave out private contacts and sensitive locations."}
           </p>
         </PageIntro>
         {correction ? (
@@ -90,30 +91,12 @@ export default async function Page({ params, searchParams }: Props) {
             initialTitle={guide?.title}
           />
         ) : (
-          <>
-            <p className="prose">
-              To send a message, email{" "}
-              <a
-                href={
-                  "mailto:" +
-                  publisher.email +
-                  "?subject=" +
-                  encodeURIComponent(
-                    correction ? "EA correction" : "EA suggestion",
-                  )
-                }
-              >
-                {publisher.email}
-              </a>
-              . The tool below only prepares an unsent draft.
-            </p>
-            <DraftForm
-              correction={correction}
-              initialExperience={
-                typeof experience === "string" ? experience.slice(0, 180) : ""
-              }
-            />
-          </>
+          <ContactForm
+            suggestion
+            initialExperience={
+              typeof experience === "string" ? experience.slice(0, 180) : ""
+            }
+          />
         )}
       </div>
     );

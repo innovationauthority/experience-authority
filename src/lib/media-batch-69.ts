@@ -273,24 +273,25 @@ export const mediaBatch69: readonly GuideMedia[] = [
   {
     guideId: "london-lee-valley-track-cycling-taster",
     src: "/images/guides/london-lee-valley-track-cycling-taster.jpg",
-    title: "The banked indoor track at Lee Valley VeloPark in Stratford.",
-    alt: "The banked indoor track at Lee Valley VeloPark in Stratford.",
-    photographer: "Jim Osley",
+    title:
+      "Two racing cyclists on the timber track at Lee Valley Velodrome during Six Day London in 2016.",
+    alt: "Two racing cyclists on the timber track at Lee Valley Velodrome during Six Day London in 2016.",
+    photographer: "Andy Thornley",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Stratford_,_interior,_Lee_Valley_VeloPark_-_geograph.org.uk_-_7850133.jpg",
-    licenseName: "CC BY-SA 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      "https://commons.wikimedia.org/wiki/File:AThree07_(29996902704).jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-04",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-11-04",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-31",
       rationale:
-        "The frame depicts the documented subject or its named venue. The banked indoor track at Lee Valley VeloPark in Stratford.",
+        "The rider on the right, curved bars and track markings show the riding position clearly, even in a small square.",
     },
     depiction:
-      "The banked indoor track at Lee Valley VeloPark in Stratford. Resized for web display.",
+      "Competition at the same velodrome on 28 October 2016. A race photograph for context. The introductory session is coached separately. Resized with responsive crops.",
   },
   {
     guideId: "las-vegas-pinball-hall-machines",

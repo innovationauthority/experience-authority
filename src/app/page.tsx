@@ -29,7 +29,8 @@ import { allHomeCovers as homeCovers } from "@/lib/home-covers";
 import { guideMediaFor } from "@/lib/media";
 import { publishedEditorialPathways as editorialPathways } from "@/lib/editorial-pathways";
 import { getExperiences } from "@/lib/data";
-import { currentDiscovery, editionDate } from "@/lib/daily-discovery";
+import { getJournalArticles } from "@/lib/journal";
+import { currentDiscovery } from "@/lib/daily-discovery";
 import {
   chapterHref,
   chapterDestinationCount,
@@ -167,7 +168,11 @@ function prepareEdition(today: string) {
     });
   }
 
-  const edit = selectHomeEdit(experiences, today, [], used);
+  // Keep the guide searchable for advance planning, but lead with a nearer outing.
+  const inSeason = (item: PublicExperience) =>
+    item.slug !== "auckland-hear-a-hall-change-colour-with-one-organ-stop" ||
+    today >= "2027-05-01";
+  const edit = selectHomeEdit(experiences.filter(inSeason), today, [], used);
   const extraCovers = homeInterestCoverSlugs.flatMap((slug) => {
     const item = bySlug.get(slug);
     return item && free(item) ? [item] : [];
@@ -175,7 +180,7 @@ function prepareEdition(today: string) {
   const picks = selectFrontPicks(
     lead,
     companions,
-    [...edit, ...extraCovers],
+    [...edit, ...extraCovers].filter(inSeason),
     frontPlaces,
   );
   picks.forEach(reserve);
@@ -187,6 +192,14 @@ function prepareEdition(today: string) {
     [...used, ...edit.flatMap((item) => item.image ?? [])],
   );
   for (const { item } of homePathways) reserve(item);
+  // Rotate a separate reading slot without repeating any of the day's photographs.
+  const stories = getJournalArticles(experiences).filter(
+    (article) => !used.has(article.media.src),
+  );
+  const story = stories.length
+    ? stories[Math.floor(Date.parse(today) / 86400000) % stories.length]
+    : undefined;
+  if (story) used.add(story.media.src);
   const pool: PublicExperience[] = [];
   const seen = new Set<string>();
   for (const item of [
@@ -196,6 +209,7 @@ function prepareEdition(today: string) {
   ]) {
     if (
       !item.image ||
+      !inSeason(item) ||
       seen.has(item.image) ||
       (!picks.includes(item) && !free(item))
     )
@@ -243,8 +257,7 @@ function prepareEdition(today: string) {
     day,
     dayPhoto,
     cityCards,
-    showDiscovery,
-    discoveryMedia,
+    story,
     homePathways,
     shortVisits: experiences.some((item) => fitsHour(item.slug)),
   };
@@ -266,8 +279,7 @@ export default async function Home() {
     day,
     dayPhoto,
     cityCards,
-    showDiscovery,
-    discoveryMedia,
+    story,
     homePathways,
     shortVisits,
   } = edition.data;
@@ -339,7 +351,7 @@ export default async function Home() {
           aria-labelledby="front-cities"
         >
           <div className="front-heading">
-            <h2 id="front-cities">A day in the city</h2>
+            <h2 id="front-cities">Explore by city</h2>
             <Link className="front-link" href="/places">
               All destinations <ArrowRight size={19} aria-hidden="true" />
             </Link>
@@ -378,50 +390,41 @@ export default async function Home() {
           </div>
         </section>
       )}
-      {showDiscovery && discovery && discoveryMedia && (
+      {story && (
         <section
           className="front-section front-today"
-          aria-labelledby="front-daily-title"
+          aria-labelledby="front-reading"
         >
           <figure className="front-visual">
             <Link
-              href="/today"
+              href={"/journal/" + story.slug}
               className="front-photo"
-              aria-label={`Read ${discovery.title}`}
+              aria-label={"Read " + story.title}
             >
               <Photo
-                src={discoveryMedia.src}
-                alt={discoveryMedia.alt}
+                src={story.media.src}
+                alt={story.media.alt}
                 sizes="(max-width:740px) 40vw, 31vw"
               />
             </Link>
-            <ImageCredit preview media={discoveryMedia} />
+            <ImageCredit preview media={story.media} />
           </figure>
           <div>
             <div className="front-kicker">
-              <strong>
-                {discovery.date === today ? "Today" : "Latest discovery"}
-              </strong>
-              <time dateTime={discovery.date}>
-                {editionDate(discovery.date)}
-              </time>
+              <strong>Journal</strong>{" "}
+              <span>{story.readingMinutes} min read</span>
             </div>
-            <h2 id="front-daily-title">
-              <Link href="/today">{discovery.title}</Link>
+            <h2 id="front-reading">
+              <Link href={"/journal/" + story.slug}>{story.title}</Link>
             </h2>
-            <p>
-              {discovery.item.place}, {discovery.item.country}
-            </p>
+            <p>{story.summary}</p>
           </div>
           <div className="front-today-actions">
-            <Link href="/today" className="front-link">
+            <Link href={"/journal/" + story.slug} className="front-link">
               Read the story <ArrowRight size={21} aria-hidden="true" />
             </Link>
-            <Link href="/today#past-days" className="front-link">
-              Past discoveries <ArrowRight size={17} aria-hidden="true" />
-            </Link>
-            <Link href="/new" className="front-link">
-              New guides <ArrowRight size={17} aria-hidden="true" />
+            <Link href="/journal" className="front-link">
+              All stories <ArrowRight size={17} aria-hidden="true" />
             </Link>
           </div>
         </section>

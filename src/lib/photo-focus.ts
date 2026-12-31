@@ -1,5 +1,6 @@
 /** Percentage anchors keep the subject inside both a tall guide and a wide card. */
 export const photoFocus: Readonly<Record<string, string>> = {
+"/images/guides/london-lee-valley-track-cycling-taster.jpg":"86% 44%",
   "/images/guides/waterford-find-the-prison-inside-a-viking-tower.jpg": "50% 50%",
   "/images/guides/waterford-catch-the-gold-in-a-medieval-stitch.jpg": "58% 40%",
   "/images/guides/milwaukee-pull-up-a-stool-for-a-milwaukee-fish-fry.jpg": "58% 55%",
@@ -1043,7 +1044,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/tilcajete-paint-wooden-nahual.jpg": "27% 50%",
   "/images/guides/otways-fly-treetop-walk.jpg": "50% 59%",
   "/images/guides/london-cafe-oto-open-ears.jpg": "50% 42%",
-  "/images/guides/kopavogur-sky-lagoon.jpg": "46% 50%",
+  "/images/guides/kopavogur-sky-lagoon.jpg": "50% 49%",
   "/images/guides/melbourne-urbnsurf-beginner.jpg": "67% 50%",
   "/images/guides/munich-bmw-plant.jpg": "51% 15%",
   "/images/guides/singapore-tuft-club.jpg": "85% 5%",

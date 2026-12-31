@@ -158,6 +158,8 @@
   padding: clamp(28px, 6vw, 72px);
   text-align: left;
 }
+.finder-empty .nearby-options {margin:20px 0;}
+.finder-empty .nearby-options > p {margin-bottom:20px;}
 .finder-empty h2 {
   max-width: 650px;
   font-size: var(--ea-type-section);

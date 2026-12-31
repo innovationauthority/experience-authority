@@ -1,4 +1,6 @@
 "use client";
+import { matchDay } from "@/lib/day-guidance";
+import { useDayGuidance } from "./use-day-guidance";
 
 import { useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
@@ -212,6 +214,8 @@ export function TripPlanner({
     ...new Set([...trip.entries.map((entry) => entry.day), activeDay]),
   ].sort((a, b) => a - b);
   const dayEntries = trip.entries.filter((entry) => entry.day === activeDay);
+  const dayIndex = useDayGuidance(trip.entries.length > 1);
+  const guidance = matchDay(dayIndex, dayEntries);
   const localIdeas = journeySuggestions(trip, items, activeDay);
   const suggested = items.find((item) => item.id === suggestedItemId);
   if ((!ready || !passportReady) && (suggested || proposal))
@@ -616,7 +620,7 @@ export function TripPlanner({
           <h2 className="sr-only">Day {activeDay}</h2>
           <p>
             {trip.entries.some((entry) => entry.day === activeDay)
-              ? "Check each reservation separately."
+              ? (guidance?.pace ?? "Check each reservation separately.")
               : "Choose an experience for this day."}
           </p>
           {journeyDayWarnings(trip, items, activeDay).map((note) => (
@@ -634,9 +638,12 @@ export function TripPlanner({
           aria-label="Day at a glance"
         >
           <ol>
-            {dayEntries.map((entry) => (
+            {dayEntries.map((entry, i) => (
               <li key={entry.id}>
                 <a href={"#stop-" + entry.id}>
+                  {guidance && (
+                    <span className="day-moment">{guidance.moments[i]}</span>
+                  )}
                   {items.find((item) => item.id === entry.id)?.title ??
                     "Guide currently unavailable"}
                 </a>

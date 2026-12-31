@@ -995,7 +995,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/amsterdam-rijksmuseum-weekend-drawing-lab.jpg":
     "4c84f501ad2f",
   "/images/guides/mainz-gutenberg-druckladen-type-and-ink.jpg": "411a708de264",
-  "/images/guides/london-lee-valley-track-cycling-taster.jpg": "ca214f625718",
+  "/images/guides/london-lee-valley-track-cycling-taster.jpg": "934ed69fd8a6",
   "/images/guides/las-vegas-pinball-hall-machines.jpg": "07776474e041",
   "/images/guides/portland-oaks-park-public-roller-skate.jpg": "144b4890f7a0",
   "/images/guides/seoul-magok-botanic-park-glasshouse.jpg": "749d74701a0f",
@@ -1124,7 +1124,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/kobarid-hisa-franko.jpg": "d5decf9ccfc5",
   "/images/guides/wales-bounce-below.jpg": "e4a13ce8a48e",
   "/images/guides/naoshima-chichu-daylight.jpg": "2015fe8b72a8",
-  "/images/guides/kopavogur-sky-lagoon.jpg": "6b10ab77ef2b",
+  "/images/guides/kopavogur-sky-lagoon.jpg": "ad9cc32cd829",
   "/images/guides/bucharest-therme-palm.jpg": "a99cb8f95860",
   "/images/guides/copenhagen-tivoli-garden-play.jpg": "a38f3294562c",
   "/images/guides/salford-rhs-bridgewater.jpg": "14e63c157c6a",
@@ -2259,7 +2259,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "11760dbff5cb";
+export const imageEdition = "a0eca1d4ea98";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

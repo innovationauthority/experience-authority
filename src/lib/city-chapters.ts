@@ -1796,6 +1796,22 @@ export const cityChapters: readonly CityChapter[] = [
 // Keep the sourced guide readable for future planning. Do not offer
 // a full day when a required stop is known to be closed.
 const closures: Record<string, [string, string]> = {
+  "brasilia-compare-the-two-houses-under-the-domes": [
+    "2026-12-21",
+    "2027-01-07",
+  ],
+  "change-light-and-sound-in-medellins-sala-abierta": [
+    "2027-01-12",
+    "2027-01-12",
+  ],
+  "stuttgart-porsche-factory-walk": ["2026-12-19", "2027-01-18"],
+  "naoshima-chichu-daylight": ["2027-01-12", "2027-03-19"],
+  "ride-a-moving-piece-of-nantes-shipyard-imagination": [
+    "2026-11-02",
+    "2027-02-26",
+  ],
+  "learn-to-look-at-rock-art-in-johannesburg": ["2026-12-19", "2027-01-03"],
+
   "bath-herschel-garden-uranus": ["2027-01-04", "2027-01-29"],
   "follow-a-cartoon-into-an-aubusson-tapestry": ["2027-01-01", "2027-01-31"],
   "corning-look-for-the-american-west-in-an-old-city-hall": [
@@ -1803,6 +1819,13 @@ const closures: Record<string, [string, string]> = {
     "2027-01-22",
   ],
 };
+export function pausedForVisit(
+  slug: string,
+  date = new Date().toISOString().slice(0, 10),
+) {
+  const window = closures[slug];
+  return Boolean(window && date >= window[0] && date <= window[1]);
+}
 export function resolveCityChapters(
   items: PublicExperience[],
   date = new Date().toISOString().slice(0, 10),
@@ -1816,8 +1839,7 @@ export function resolveCityChapters(
         stop.slug === "oslo-bla-frank-znort-sunday" && date < "2026-11-04"
           ? "give-an-oslo-sunday-to-the-frank-znort-quartet"
           : stop.slug;
-      const closure = closures[key];
-      if (closure && date >= closure[0] && date <= closure[1]) return [];
+      if (pausedForVisit(key, date)) return [];
       const item = bySlug.get(key);
       return item &&
         item.countrySlug === chapter.country &&

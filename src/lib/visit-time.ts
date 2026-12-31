@@ -237,6 +237,9 @@ const excludingQueues = new Map<string, readonly [number, number]>([
   ["washington-dc-find-a-pocket-garden-across-from-the-us-capitol", [60, 60]],
 ]);
 export const visitMinutes = new Map<string, readonly [number, number]>([
+  ["give-lisbon-an-hour-beside-the-gulbenkian-lake", [45, 90]],
+  ["read-lisbons-ceremonial-coaches-from-the-wheels-up", [60, 90]],
+  ["walk-into-lisbons-unheated-garden", [45, 75]],
   ...excludingQueues,
   ["kyoto-listen-for-the-koto-before-the-stage-changes-in-gion", [60, 60]],
   // Whole on-site visits supported by each guide's public duration. No transfers.
@@ -863,11 +866,14 @@ export function visitTimeLabel(slug: string) {
 
 // “Under” is a hard upper bound. Exclude visits with an unknown queue.
 export function withinSearchTime(slug: string, time: string, strict: boolean) {
-  if (!strict) return time === "hour" ? fitsHour(slug) : fitsTwoHours(slug);
+  if (time === "two-hours" && !strict) return fitsTwoHours(slug);
+  const limit =
+    time === "hour" ? 60 : time === "two-hours" ? 120 : Number(time);
   const range = visitMinutes.get(slug);
   return (
     !!range &&
-    !excludingQueues.has(slug) &&
-    range[1] < (time === "hour" ? 60 : 120)
+    (strict
+      ? !excludingQueues.has(slug) && range[1] < limit
+      : range[1] <= limit)
   );
 }

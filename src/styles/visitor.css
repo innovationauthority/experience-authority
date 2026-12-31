@@ -28,6 +28,7 @@
 }
 /* Let portraits keep the upper right corner free at narrow widths. */
 .prototype-detail-photo:has(
+    .photo-london-lee-valley-track-cycling-taster,
     .photo-portland-rise-from-the-waterfront-in-a-tram,
     .photo-isle-of-palms-sweetgrass-class,
     .photo-oslo-frank-znort-sunday,
