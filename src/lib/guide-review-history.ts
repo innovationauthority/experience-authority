@@ -1,6 +1,356 @@
 import type { GuideReview } from "./catalog";
 /** Prior source reviews retained for historical eligibility checks, never a fallback for expired current evidence. */
 export const guideReviewHistory: Record<string, GuideReview[]> = {
+"see-london-between-the-riverbus-stops": [{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-17",
+  "reviewBy": "2026-12-10",
+  "accessUrl": "https://www.thamesclippers.com/plan-your-journey/route-map",
+  "sources": [
+    {
+      "title": "Thames Clippers: current routes",
+      "url": "https://www.thamesclippers.com/plan-your-journey/route-map",
+      "note": "Tower to Greenwich example, service variations, zones and pier accessibility exceptions."
+    },
+    {
+      "title": "Thames Clippers: ticket information",
+      "url": "https://www.thamesclippers.com/plan-your-journey/ticket-information",
+      "note": "Ticket products and conditions. A single journey is not a day pass."
+    }
+  ]
+}],
+"cycle-singapore-at-island-pace": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-20",
+  "reviewBy": "2026-11-20",
+  "accessUrl": "https://pulau-ubin.nparks.gov.sg/visitubin/",
+  "sources": [
+    {
+      "title": "NParks: visit Pulau Ubin",
+      "url": "https://pulau-ubin.nparks.gov.sg/visitubin/",
+      "note": "On-demand bumboats, separate bicycle arrangements and designated island access."
+    },
+    {
+      "title": "NParks: nature-based recreation",
+      "url": "https://pulau-ubin.nparks.gov.sg/nature-based-recreation/",
+      "note": "Ordinary cycling distinguished from technical mountain-bike tracks and other activities."
+    },
+    {
+      "title": "NParks: current island notices",
+      "url": "https://pulau-ubin.nparks.gov.sg/notices/",
+      "note": "Partial Coastal Loop closure, suspended guided wetlands tour and weather precautions checked, not ignored."
+    }
+  ]
+}],
+"shape-a-young-bonsai-in-tokyo": [{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-20",
+  "reviewBy": "2026-11-20",
+  "accessUrl": "https://kunio-kobayashi.com/en/kyoushitsu.html",
+  "sources": [
+    {
+      "title": "Shunkaen: Bonsai Experience Class",
+      "url": "https://kunio-kobayashi.com/en/kyoushitsu.html",
+      "note": "Direct class, advance notice and named sessions, distinct from the apprenticeship section."
+    },
+    {
+      "title": "GO TOKYO: Bonsai Workshop",
+      "url": "https://www.gotokyo.org/en/workshop/sd032/index.html",
+      "note": "Official city listing updated January 2026, supplied materials and guidance. Its price differs from the direct page."
+    }
+  ]
+}],
+"place-gold-leaf-by-hand-in-kanazawa": [{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-09-27",
+  "reviewBy": "2026-11-20",
+  "accessUrl": "https://visitkanazawa.jp/en/activities/detail_1688.html",
+  "sources": [
+    {
+      "title": "Visit Kanazawa: Hakuichi gold-leaf craft experience",
+      "url": "https://visitkanazawa.jp/en/activities/detail_1688.html",
+      "note": "Current exact branch, programme, duration, price range and booking detail."
+    },
+    {
+      "title": "Hakuichi: gold-leaf experience",
+      "url": "https://enkanazawa.hakuichi.co.jp/experience/",
+      "note": "Operator confirmation of the two branches and their different course emphases."
+    }
+  ]
+}],
+"walk-beneath-rios-imperial-palms": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-17",
+  "reviewBy": "2026-12-10",
+  "accessUrl": "https://www.gov.br/pt-br/servicos/visitar-o-jardim-botanico-do-rio-de-janeiro",
+  "sources": [
+    {
+      "title": "Brazil government: visit Rio's botanical garden",
+      "url": "https://www.gov.br/pt-br/servicos/visitar-o-jardim-botanico-do-rio-de-janeiro",
+      "note": "Public arboretum admission, address, ticket channels and Wednesday hours."
+    },
+    {
+      "title": "JBRJ: hours and visitor safety",
+      "url": "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/horarios-e-ingressos",
+      "note": "Ordinary versus member access, weather procedures and plant and wildlife precautions. Stale July exception is not used as a current closure."
+    }
+  ]
+}],
+"follow-istanbul-through-the-machines": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-17",
+  "reviewBy": "2026-12-10",
+  "accessUrl": "https://rmk-museum.org.tr/istanbul/en",
+  "sources": [
+    {
+      "title": "Rahmi M. Koç Museum: Istanbul",
+      "url": "https://rmk-museum.org.tr/istanbul/en",
+      "note": "Current Istanbul branch, location, collection and separate activity links."
+    },
+    {
+      "title": "Rahmi M. Koç Museum: visiting information",
+      "url": "https://rmk-museum.org.tr/istanbul/en/visit-us/hours-and-prices",
+      "note": "Current hours, Monday closure, admission and additional conditions."
+    }
+  ]
+}],
+"give-lisbon-a-ten-minute-change-of-shore": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-20",
+  "reviewBy": "2026-11-20",
+  "accessUrl": "https://ttsl.pt/passageiros/horarios-de-ligacoes-fluviais/ligacao-cacilhas-cais-do-sodre/",
+  "sources": [
+    {
+      "title": "TTSL: Cacilhas–Cais do Sodré timetable",
+      "url": "https://ttsl.pt/passageiros/horarios-de-ligacoes-fluviais/ligacao-cacilhas-cais-do-sodre/",
+      "note": "Current day-specific departures and ten-minute average crossing."
+    },
+    {
+      "title": "TTSL: live departures and notices",
+      "url": "https://ttsl.pt/",
+      "note": "Current terminal and disruption notices, including the boarding-room change from 15 October."
+    },
+    {
+      "title": "TTSL: electric fleet reporting",
+      "url": "https://ttsl.pt/ttsl-apresenta-maior-operacao-eletrica-do-mundo-no-tejo/",
+      "note": "Current fleet context, not a promise of a particular vessel or independently audited environmental performance."
+    }
+  ]
+}],
+"let-breakfast-take-you-across-istanbul": [{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-20",
+  "reviewBy": "2026-11-20",
+  "accessUrl": "https://yummyistanbul.com/taste-of-two-continents-tour/",
+  "sources": [
+    {
+      "title": "Yummy Istanbul: Taste of Two Continents",
+      "url": "https://yummyistanbul.com/taste-of-two-continents-tour/",
+      "note": "Current daytime route, advertised group format, inclusions and reservation link."
+    },
+    {
+      "title": "Yummy Istanbul: FAQ",
+      "url": "https://yummyistanbul.com/faq/",
+      "note": "Detailed dietary limits, severe nut-allergy warning, transport, language and variable stops."
+    }
+  ]
+}],
+"walk-through-a-day-in-recreated-old-osaka": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-27",
+  "reviewBy": "2026-11-26",
+  "accessUrl": "https://osaka-info.jp/experience/en/osaka/spot/241",
+  "sources": [
+    {
+      "title": "OSAKA-INFO: Museum of Housing and Living",
+      "url": "https://osaka-info.jp/experience/en/osaka/spot/241",
+      "note": "Official destination description of the full-scale street, lighting and ordinary admission."
+    },
+    {
+      "title": "Osaka Metro: Museum of Housing and Living",
+      "url": "https://metronine.osaka/en/spot-details/?spot_id=15609370675335",
+      "note": "Transit access and closure pattern. The listing identifies its information date as October 2025."
+    }
+  ]
+}],
+"join-barcelonas-opera-audience-at-the-liceu": [{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-27",
+  "reviewBy": "2026-11-26",
+  "accessUrl": "https://liceubarcelona.cat/en/newseason",
+  "sources": [
+    {
+      "title": "Gran Teatre del Liceu: new season",
+      "url": "https://liceubarcelona.cat/en/newseason",
+      "note": "Primary current programme. Select an actual production and date."
+    },
+    {
+      "title": "Liceu: La bohème",
+      "url": "https://www.liceubarcelona.cat/en/boheme",
+      "note": "Example scheduled production and age-restricted special date, not a promise of availability."
+    },
+    {
+      "title": "Liceu: accessibility and surtitles",
+      "url": "https://www.liceubarcelona.cat/es/liceu-apropa/accesibilidad",
+      "note": "Current subtitle-screen limitations and access arrangements."
+    }
+  ]
+}],
+"leave-room-for-devotion": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-09-12",
+  "reviewBy": "2026-12-11",
+  "accessUrl": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/daimon-zaka/",
+  "sources": [
+    {
+      "title": "Tanabe City Kumano Tourism Bureau: Daimon-zaka",
+      "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/daimon-zaka/",
+      "note": "Public description of the short Daimon-zaka section, its route context and links to current route-planning information."
+    },
+    {
+      "title": "Tanabe City Kumano Tourism Bureau: manners and trail etiquette",
+      "url": "https://www.tb-kumano.jp/en/2025/07/28/15578/",
+      "note": "Published guidance on respect for sacred sites, residents, trail conduct, photography and drones. It is not a guarantee of access or conditions."
+    }
+  ]
+}],
+"cook-beyond-the-postcard": [{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-09-12",
+  "reviewBy": "2026-12-11",
+  "accessUrl": "https://www.bokaapcookingtour.co.za/",
+  "sources": [
+    {
+      "title": "The Bo-Kaap Cooking Tour: public class and booking route",
+      "url": "https://www.bokaapcookingtour.co.za/",
+      "note": "Current first-party description of the cultural and culinary walk, hands-on class, masala mixing, Bo-Kaap address and public booking link. It does not provide an independent quality review."
+    },
+    {
+      "title": "Cape Town Tourism: Bo-Kaap neighbourhood",
+      "url": "https://www.capetown.travel/neighbourhood/bo-kaap/",
+      "note": "Official destination context for the neighbourhood's Cape Malay community, histories of forced movement and migration, and visitor-facing local cooking tours. It does not assess this class for EA."
+    }
+  ]
+}],
+"watch-flowers-enter-the-paper": [{
+  "basis": "public_sources",
+  "scope": "public_observation",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-09-14",
+  "reviewBy": "2026-12-13",
+  "accessUrl": "https://www.hotel-ambalavao.com/en/the-antemoro-paper-workshop",
+  "sources": [
+    {
+      "title": "Aux Bougainvillées: Antemoro paper workshop",
+      "url": "https://www.hotel-ambalavao.com/en/the-antemoro-paper-workshop",
+      "note": "First-party page naming the Ambalavao workshop and publishing current opening hours, telephone numbers and email. It does not clearly promise a visitor class."
+    },
+    {
+      "title": "Wikimedia Commons: Antemoro paper in Ambalavao",
+      "url": "https://commons.wikimedia.org/wiki/File:Antaimoro-papier,_Ambalavao_03.JPG",
+      "note": "CC BY-SA photograph documenting fresh-flower placement during paper production in Ambalavao. It does not prove the current named workshop or visitor access."
+    },
+    {
+      "title": "Madagaskar Travel: southern itinerary",
+      "url": "https://madagaskar.travel/wp-content/uploads/2022/12/South_with_Tsingy_en.pdf",
+      "note": "Published visitor itinerary independently listing a possible weekday paper-factory visit in Ambalavao. It is travel-trade context, not proof of hands-on participation."
+    }
+  ]
+}],
+"read-a-city-from-the-waterline": [{
+  "basis": "public_sources",
+  "scope": "public_observation",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-09-15",
+  "reviewBy": "2026-12-14",
+  "accessUrl": "https://www.bruneitourism.com/places/kampong-ayer/",
+  "sources": [
+    {
+      "title": "Brunei Tourism: Kampong Ayer",
+      "url": "https://www.bruneitourism.com/places/kampong-ayer/",
+      "note": "Current official destination guide recommending a Brunei River boat ride, wooden paths and the Cultural and Tourism Gallery."
+    },
+    {
+      "title": "Brunei Tourism: Kampong Peramu walking trail",
+      "url": "https://www.bruneitourism.com/wp-content/uploads/2025/03/Kg-Ayer-Walking-Trail_compressed_2.pdf",
+      "note": "Official mapped walking trail with public route orientation and named points of interest. Its publication age does not prove present walkway condition."
+    },
+    {
+      "title": "Wikimedia Commons: Kampong Ayer by boat",
+      "url": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer_(18403648148).jpg",
+      "note": "Image record identifying Jorge Láscar's 2014 Kampong Ayer photograph and documenting its Creative Commons Attribution 2.0 licence."
+    }
+  ]
+}],
+"let-the-lateen-sail-read-lamus-water": [{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-09-15",
+  "reviewBy": "2026-12-14",
+  "accessUrl": "https://www.kijani-lamu.com/activities/",
+  "sources": [
+    {
+      "title": "Kijani Hotel: Lamu activities",
+      "url": "https://www.kijani-lamu.com/activities/",
+      "note": "Current provider page publishing the 90-minute sunrise or sunset dhow cruise, mangrove route, passenger basis and advance-booking requirement."
+    },
+    {
+      "title": "Magical Kenya: sail Lamu by dhow",
+      "url": "https://domino-140.magicalkenya.com/default.nsf/doc21/4YMS72FZEI2?e=2&l=1&opendocument=&p=y&s=3",
+      "note": "Official destination context for dhow sailing and Lamu's maritime life. It does not review the selected operator."
+    },
+    {
+      "title": "Wikimedia Commons: traditional dhow in Lamu",
+      "url": "https://commons.wikimedia.org/wiki/File:Traditional_dhow_sailboat_in_Lamu,_Kenya.jpg",
+      "note": "Image record identifying Elena Laps's 2022 photograph and documenting its CC BY-SA 4.0 licence."
+    }
+  ]
+}],
+"follow-the-water-through-a-medina-garden": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-09-27",
+  "reviewBy": "2026-11-20",
+  "accessUrl": "https://www.lejardinsecretmarrakech.com/en/essential-information/",
+  "sources": [
+    {
+      "title": "Le Jardin Secret: essential information",
+      "url": "https://www.lejardinsecretmarrakech.com/en/essential-information/",
+      "note": "Admission, address, hours and separate tower access."
+    },
+    {
+      "title": "Le Jardin Secret: water",
+      "url": "https://www.lejardinsecretmarrakech.com/en/element/water/6/",
+      "note": "Institutional explanation of the garden's water design."
+    }
+  ]
+}],
 "follow-mastiha-back-to-the-tree": [{
   "basis": "public_sources",
   "scope": "public_admission",

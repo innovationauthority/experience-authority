@@ -1795,23 +1795,23 @@ export const mediaBatch77: GuideMedia[] = [
     guideId: "hear-one-instrument-at-a-time-at-leipzigs-bach-museum",
     src: "/images/guides/hear-one-instrument-at-a-time-at-leipzigs-bach-museum.jpg",
     title: "Bach-Museum Leipzig",
-    alt: "The Bosehaus frontage at the Bach Museum in Leipzig.",
+    alt: "Yellow façade of the Bosehaus in Leipzig, with a projecting bay above the arched entrance to the Bach Museum.",
     photographer: "Geisler Martin",
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Bosehaus_Leipzig_Stra%C3%9Fenfront_1.jpg",
     licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-20",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-11-20",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-20",
+      checkedOn: "2026-12-31",
       rationale:
-        "The Bosehaus frontage at the Bach Museum in Leipzig. Resized for web.",
+        "The projecting bay and entrance give visitors a recognisable detail at street level.",
     },
     depiction:
-      "The Bosehaus frontage at the Bach Museum in Leipzig. Resized for web.",
+      "The Bosehaus entrance in Leipzig in 2013. The museum galleries are inside. Resized for web and cropped responsively.",
   },
   {
     guideId: "auckland-holy-trinity-nine-lessons-and-carols",

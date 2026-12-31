@@ -1987,22 +1987,22 @@ export const mediaBatch84: GuideMedia[] = [
     guideId: "hague-find-where-the-real-sand-ends-in-a-painted-seaside-town",
     title: "Viewing platform and painted horizon at Panorama Mesdag",
     src: "/images/guides/hague-find-where-the-real-sand-ends-in-a-painted-seaside-town.jpg",
-    alt: "Viewing platform and painted horizon at Panorama Mesdag.",
+    alt: "A curved railing frames the painted town and seashore at Panorama Mesdag in The Hague.",
     photographer: "Donarreiskoffer",
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Panorama_Mesdag,_Den_Haag_03.jpg",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "Viewing platform and painted horizon at Panorama Mesdag. The frame identifies the setting for this guide. Web copy resized with responsive display crops.",
+      "The viewing platform and painted shoreline at Panorama Mesdag in 2017. Resized for web and cropped responsively.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-31",
       rationale:
-        "Viewing platform and painted horizon at Panorama Mesdag. The frame identifies the setting for this guide. Web copy resized with responsive display crops.",
+        "The left curve of the railing leads to the town and the beach instead of centring the dark support.",
     },
   },
   {

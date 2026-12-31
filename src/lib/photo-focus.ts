@@ -1,5 +1,7 @@
 /** Percentage anchors keep the subject inside both a tall guide and a wide card. */
 export const photoFocus: Readonly<Record<string, string>> = {
+  "/images/guides/hear-one-instrument-at-a-time-at-leipzigs-bach-museum.jpg":
+    "50% 96%",
   "/images/guides/naples-borbonica-wall.jpg": "92% 50%",
   "/images/guides/valencia-my-first-paella.jpg": "18% 50%",
   "/images/guides/porto-house-filigree-workshop.jpg": "72% 50%",
@@ -480,7 +482,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/washington-dc-look-into-the-library-of-congress-from-the-visitors-gallery.jpg":
     "50% 50%",
   "/images/guides/hague-find-where-the-real-sand-ends-in-a-painted-seaside-town.jpg":
-    "50% 50%",
+    "27% 50%",
   "/images/guides/paris-build-a-scent-from-measured-notes-in-a-paris-perfume-museum.jpg":
     "50% 50%",
   "/images/guides/montreal-catch-a-warm-bagel-on-montreals-saint-viateur.jpg":
@@ -984,7 +986,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/kopavogur-follow-the-karsnes-shore.jpg": "50% 28%",
   "/images/guides/kopavogur-read-an-island-in-rock.jpg": "35% 48%",
   "/images/guides/mindelo-read-the-port-in-the-museum-of-the-sea.jpg":
-    "73% 40%",
+    "50% 14%",
   "/images/guides/barbados-ask-what-is-on-the-grill-at-oistins.jpg": "53% 37%",
   "/images/guides/miami-calle-ocho-cafecito-and-cubano.jpg": "43% 45%",
   "/images/guides/taste-a-vila-franca-queijada-at-the-bakery-that-makes-it.jpg":

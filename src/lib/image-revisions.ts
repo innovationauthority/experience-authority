@@ -914,7 +914,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/mindelo-read-the-island-by-the-market-counter.jpg":
     "5615a4b5b672",
   "/images/guides/mindelo-read-the-port-in-the-museum-of-the-sea.jpg":
-    "dfab5b22c390",
+    "ec8f47b34981",
   "/images/guides/barbados-read-a-prison-yard-at-the-garrison.jpg":
     "bec3f7db9b29",
   "/images/guides/barbados-follow-the-south-coast-at-hastings.jpg":
@@ -1753,7 +1753,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/hear-a-colombian-ensemble-in-a-concert-hall-on-bogotas-northern-edge.jpg":
     "b542834a6fe9",
   "/images/guides/hear-one-instrument-at-a-time-at-leipzigs-bach-museum.jpg":
-    "23f186fb7079",
+    "fb1af5f1fd92",
   "/images/guides/hondarribia-fishing-port-and-grilled-fish.jpg":
     "b5331913273a",
   "/images/guides/laguiole-jeune-montagne-cheesemaking-and-tasting.jpg":
@@ -2037,7 +2037,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/washington-dc-look-into-the-library-of-congress-from-the-visitors-gallery.jpg":
     "18976b84beff",
   "/images/guides/hague-find-where-the-real-sand-ends-in-a-painted-seaside-town.jpg":
-    "088624e36c54",
+    "db8fe7c95894",
   "/images/guides/paris-build-a-scent-from-measured-notes-in-a-paris-perfume-museum.jpg":
     "bccfa1ccdf48",
   "/images/guides/montreal-catch-a-warm-bagel-on-montreals-saint-viateur.jpg":
@@ -2258,7 +2258,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "fcf1a5651c79";
+export const imageEdition = "83556e5f3ac5";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

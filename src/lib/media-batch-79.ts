@@ -4531,24 +4531,24 @@ export const mediaBatch79: GuideMedia[] = [
   {
     guideId: "mindelo-read-the-port-in-the-museum-of-the-sea",
     src: "/images/guides/mindelo-read-the-port-in-the-museum-of-the-sea.jpg",
-    title: "Torre de Belém (of Mindelo)",
-    alt: "The white tower of Mindelo’s Museu do Mar rises over a row of arched openings by the street.",
-    photographer: "Mariom-foto",
+    title: "Torre de Belém, Mindelo",
+    alt: "Small turrets and a carved balcony on the Torre de Belém replica in Mindelo.",
+    photographer: "Balou46",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Torre_de_Bel%C3%A9m_%28of_Mindelo%29.jpg",
-    licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      "https://commons.wikimedia.org/wiki/File:CV-mind-torr-belem.jpg",
+    licenseName: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-22",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-12-04",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-22",
+      checkedOn: "2026-12-31",
       rationale:
-        "The white tower of Mindelo’s Museu do Mar rises over a row of arched openings by the street. The Torre de Belém, home to the maritime museum, photographed in 2013. The frame shows the building from outside.",
+        "The corner turret stays clear of the top edge in all four formats and the ornate gallery is visible on the guide cover.",
     },
     depiction:
-      "The Torre de Belém, home to the maritime museum, photographed in 2013. The frame shows the building from outside. White edges trimmed. Resized for web and cropped responsively.",
+      "Mindelo’s Torre de Belém in 2015. The photograph predates the present museum displays. Resized for web and cropped responsively.",
   },
   {
     guideId: "barbados-read-a-prison-yard-at-the-garrison",

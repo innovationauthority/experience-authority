@@ -1,0 +1,1066 @@
+{
+  "join-barcelonas-opera-audience-at-the-liceu": {
+    "expired": "2026-11-26",
+    "decision": "priority",
+    "reason": "Liceu nudi La bohème u siječnju 2027. Jedna je izvedba ograničena na mlađe od 35.",
+    "action": "Povezati pojedinačnu izvedbu s redovnom prodajom i planom sjedala te pratiti kraj ciklusa.",
+    "proof": "https://www.liceubarcelona.cat/en/boheme"
+  },
+  "walk-through-a-day-in-recreated-old-osaka": {
+    "expired": "2026-11-26",
+    "decision": "priority",
+    "reason": "Osaka Metro i gradski vodič navode zadnji ulaz u 16.30 za rekonstruiranu ulicu.",
+    "action": "Provjeriti praznična zatvaranja muzeja i pristup iz postaje Tenjimbashisuji 6-chome.",
+    "proof": "https://metronine.osaka/en/spot-details/?spot_id=15609370675335"
+  },
+  "let-breakfast-take-you-across-istanbul": {
+    "expired": "2026-11-20",
+    "decision": "priority",
+    "reason": "Yummy Istanbul potvrđuje doručak kod tržnice začina, trajekt i završetak u Kadıköyu.",
+    "action": "Zadržati trajanje od pet i pol sati. Provjeriti ponuđeni polazak i prehrambena ograničenja.",
+    "proof": "https://yummyistanbul.com/taste-of-two-continents-tour/"
+  },
+  "give-lisbon-a-ten-minute-change-of-shore": {
+    "expired": "2026-11-20",
+    "decision": "priority",
+    "reason": "TTSL objavljuje vozne redove po smjerovima i prosječnih deset minuta plovidbe.",
+    "action": "Navesti polazak iz Cais do Sodréa, provjeriti obavijesti i odvojiti čekanje od plovidbe.",
+    "proof": "https://ttsl.pt/passageiros/horarios-de-ligacoes-fluviais/ligacao-cacilhas-cais-do-sodre/"
+  },
+  "follow-istanbul-through-the-machines": {
+    "expired": "2026-12-10",
+    "decision": "priority",
+    "reason": "Muzej Rahmi M. Koç u Hasköyu navodi zatvaranje ponedjeljkom te 31. prosinca i 1. siječnja.",
+    "action": "Istaknuti blagdansku stanku i kraj prodaje pola sata prije zatvaranja. Provjeriti pristup vagonu.",
+    "proof": "https://rmk-museum.org.tr/istanbul/en/visit-us/hours-and-prices"
+  },
+  "walk-beneath-rios-imperial-palms": {
+    "expired": "2026-12-10",
+    "decision": "priority",
+    "reason": "Službeni izvori potvrđuju da se arboretum srijedom otvara u 11 sati, dok je muzej zatvoren.",
+    "action": "Usmjeriti na ulaz 1008 i provjeriti sredstva plaćanja na blagajni za šetnju među palmama.",
+    "proof": "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/horarios-e-ingressos"
+  },
+  "place-gold-leaf-by-hand-in-kanazawa": {
+    "expired": "2026-11-20",
+    "decision": "priority",
+    "reason": "Hakuichi za Bikazari Asano traži rezervaciju, dok gradski izvor dopušta dolazak bez najave ako ima mjesta.",
+    "action": "Tražiti rezervaciju prema uputi organizatora, potvrditi adresu u Higashiyami i označiti fotografiju kao primjer zanata.",
+    "proof": "https://enkanazawa.hakuichi.co.jp/experience/"
+  },
+  "follow-the-water-through-a-medina-garden": {
+    "expired": "2026-11-20",
+    "decision": "priority",
+    "reason": "Le Jardin Secret objavljuje sezonsku satnicu i opis vidljivih kanala sustava khettara. Fotografija ima CC BY 2.0.",
+    "action": "Voditi običnim ulazom s Rue Mouassine uz kanale i spremnike. Toranj je zasebna doplata, a ramazansku satnicu provjeriti.",
+    "proof": "https://www.lejardinsecretmarrakech.com/en/essential-information/"
+  },
+  "let-the-lateen-sail-read-lamus-water": {
+    "expired": "2026-12-14",
+    "decision": "priority",
+    "reason": "Kijani izdvaja 90 minuta plovidbe uz mangrove u zoru ili zalazak. Fotografija jedrilice ima CC BY-SA 4.0.",
+    "action": "Izdvojiti tu plovidbu od noćne. Provjeriti što znači oznaka za četiri osobe, mjesto ukrcaja i uvjete otkazivanja.",
+    "proof": "https://www.kijani-lamu.com/activities/"
+  },
+  "read-a-city-from-the-waterline": {
+    "expired": "2026-12-14",
+    "decision": "priority",
+    "reason": "Brunei Tourism objavljuje kartu pješačkih ruta kroz Kampong Ayer, uključujući Kampong Peramu. Kadar ima CC BY 2.0.",
+    "action": "Odabrati jednu označenu dionicu, provjeriti pristanište i prohodnost javnih mostića. Dogovoriti cijenu plovila prije ulaska.",
+    "proof": "https://www.bruneitourism.com/wp-content/uploads/2025/03/Kg-Ayer-Walking-Trail_compressed_2.pdf"
+  },
+  "watch-flowers-enter-the-paper": {
+    "expired": "2026-12-13",
+    "decision": "priority",
+    "reason": "Aux Bougainvillées objavljuje satnicu radionice papira Antemoro. Stari turistički PDF vraća 410. Kadar ima CC BY-SA 4.0.",
+    "action": "Zamijeniti PDF opisom iz Petit Futéa i provjeriti kada majstori rade. Obećati samo promatranje izrade.",
+    "proof": "https://www.hotel-ambalavao.com/en/the-antemoro-paper-workshop"
+  },
+  "cook-beyond-the-postcard": {
+    "expired": "2026-12-11",
+    "decision": "priority",
+    "reason": "Domaćin razlikuje 3,5 sata kuhanja i šetnje od kraćeg obilaska s ručkom. Kadar ima CC BY-SA 4.0.",
+    "action": "Povezati Cooking Tour Experience, navesti najmanje četvero za održavanje grupe i ograničenje sudjelovanja djece mlađe od deset. Potvrditi polazak.",
+    "proof": "https://www.bokaapcookingtour.co.za/our-services.html"
+  },
+  "leave-room-for-devotion": {
+    "expired": "2026-12-11",
+    "decision": "priority",
+    "reason": "Tanabe opisuje 267 stuba na oko 600 m Daimon-zake i objavljuje pravila hodočasničkog puta. Fotografija ima licenciju Unsplash.",
+    "action": "Odvojiti kameni uspon od dodatnih 20 minuta do svetišta, provjeriti stanje staze i naglasiti tišinu.",
+    "proof": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/daimon-zaka/"
+  },
+  "chiang-mai-naenna-backstrap-weaving": {
+    "expired": "2026-12-15",
+    "decision": "verify",
+    "reason": "Studio Naenna potvrđuje petodnevno individualno tkanje na karenskom tkalačkom stanu.",
+    "action": "Potvrditi termin i jezik izravno, odvojeno od sezonskog bojenja indigom.",
+    "proof": "https://studio-naenna.com/activities/"
+  },
+  "bogota-cumbia-house-live-stage": {
+    "expired": "2026-12-13",
+    "decision": "verify",
+    "reason": "Cumbia House navodi koncert u veljači i zasebne privatne događaje.",
+    "action": "Provjeriti koliko stoji ulaz, dobne uvjete i uključuje li mjesto za stolom.",
+    "proof": "https://cumbiahouse.com/conciertos/"
+  },
+  "edinburgh-curling-first-stone": {
+    "expired": "2026-12-10",
+    "decision": "verify",
+    "reason": "Edinburgh objavljuje nove uvodne termine uz brojne popunjene grupe.",
+    "action": "Otvoriti pojedini Try Curling termin i provjeriti opremu i slobodna mjesta.",
+    "proof": "https://trycurling.com/rinks/curl-edinburgh/"
+  },
+  "set-a-few-words-in-wood-type-in-london": {
+    "expired": "2026-11-25",
+    "decision": "verify",
+    "reason": "Stari URL vodi na kalendar koji navodi tisak plakata drvenim slovima 27. siječnja 2027.",
+    "action": "Pronaći izravnu prijavu za taj termin i razlikovati ga od radionice Adana.",
+    "proof": "https://sbf.org.uk/whats-on/view/letterpress-poster-printing-workshop-25/"
+  },
+  "let-a-marrakech-story-fill-the-room": {
+    "expired": "2026-11-27",
+    "decision": "verify",
+    "reason": "Café Clock navodi pripovijedanje četvrtkom u Marakešu.",
+    "action": "Potvrditi jezik, ulaz i održavanje baš u poslovnici Kasbah.",
+    "proof": "https://www.cafeclock.com/moroccan-storytelling"
+  },
+  "follow-a-jazz-conversation-at-the-rex-in-toronto": {
+    "expired": "2026-11-27",
+    "decision": "verify",
+    "reason": "The Rex objavljuje siječanjske nastupe i posebnu novogodišnju stanku.",
+    "action": "Za pojedini koncert razdvojiti pretprodaju, ulaz na vratima i stol.",
+    "proof": "https://www.therex.ca/events/"
+  },
+  "watch-one-person-become-a-whole-osaka-story": {
+    "expired": "2026-12-08",
+    "decision": "verify",
+    "reason": "Organizator i gradski program potvrđuju engleski rakugo 2027. u Namikizi.",
+    "action": "Zadržati razliku između otvaranja u 19 i početka u 19.30. Provjeriti prijavu za predstavu.",
+    "proof": "https://mk-kai.wixstudio.com/english-rakugo-osaka"
+  },
+  "finish-a-small-chocolate-at-szamos-in-budapest": {
+    "expired": "2026-11-26",
+    "decision": "verify",
+    "reason": "Szamos nudi više programa u muzeju na Kossuth tér 10.",
+    "action": "Izabrati termin u kojem gost dovršava čokoladu i potvrditi jezik.",
+    "proof": "https://szamos.hu/elmenyturak"
+  },
+  "step-inside-amsterdams-idea-of-a-better-home": {
+    "expired": "2026-11-26",
+    "decision": "verify",
+    "reason": "Het Schip potvrđuje doplatu za obilazak koji obuhvaća poštu i stan.",
+    "action": "Uputiti na obilazak na engleskom u 15 sati i provjeriti mjesta na Oostzaanstraat.",
+    "proof": "https://www.hetschip.nl/bezoekers/locaties-openingstijden/het-schip"
+  },
+  "hear-lyon-answer-back-to-guignol": {
+    "expired": "2026-11-26",
+    "decision": "verify",
+    "reason": "U Lyonu ista blagajna prodaje Guignol i druge komedije.",
+    "action": "Odabrati aktualnu lutkarsku predstavu, dvoranu i preporučenu dob.",
+    "proof": "https://lamaisondeguignol.mapado.com/"
+  },
+  "follow-a-taipei-opera-through-gesture-and-song": {
+    "expired": "2026-11-14",
+    "decision": "verify",
+    "reason": "TaipeiEYE imenuje predstavu do 16. siječnja. Kasniji naslov ostaje otvoren.",
+    "action": "Vezati opis uz potvrđenu produkciju i provjeriti dostupnost ulaza iz Jinzhoua.",
+    "proof": "https://www.taipeieye.com/en/program/nowshowing/"
+  },
+  "follow-a-noh-performance-one-gesture-at-a-time": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "Nacionalno kazalište u Sendagayi nudi i programe samo s kyogenom.",
+    "action": "Zamijeniti staru izvedbu terminom koji izrijekom uključuje noh i provjeriti titlove.",
+    "proof": "https://www.ntj.jac.go.jp/en/theatre/noh/"
+  },
+  "let-an-archive-film-interrupt-a-dublin-lunchtime": {
+    "expired": "2026-11-09",
+    "decision": "verify",
+    "reason": "IFI još opisuje Archive at Lunchtime, dok je datirani raspored iz studenoga.",
+    "action": "U filmskom filtru izdvojiti novu projekciju i provjeriti naknadu online.",
+    "proof": "https://ifi.ie/irish-film-directory/archive-at-lunchtime"
+  },
+  "taste-nice-in-a-hot-piece-of-socca": {
+    "expired": "2026-12-15",
+    "decision": "verify",
+    "reason": "Chez Pipo potvrđuje soccu, ali arhivska fotografija prikazuje prodavača u Nici.",
+    "action": "Potvrditi zimsko radno vrijeme i jasno označiti opći kadar ili ga zamijeniti.",
+    "proof": "https://www.chezpipo.fr/fr/"
+  },
+  "shape-a-young-bonsai-in-tokyo": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "Shunkaen razlikuje posjet muzeju, radionicu i dugotrajniju obuku. Dostupne verzije uputa razlikuju se.",
+    "action": "Provjeriti aktualnu poveznicu za Bonsai Experience i rok rezervacije.",
+    "proof": "https://kunio-kobayashi.com/en/kyoushitsu.html"
+  },
+  "watch-mexicos-regional-dances-share-one-stage": {
+    "expired": "2026-11-29",
+    "decision": "verify",
+    "reason": "Ballet Folklórico nastupa u više prostora, uključujući Castillo de Chapultepec.",
+    "action": "Odabrati samo datum s navedenim Palacio de Bellas Artes i provjeriti prodaju kod dvorane.",
+    "proof": "https://www.ticketmaster.com.mx/ballet-folklorico-de-mexico-de-amalia-hernandez-tickets/artist/803500?language=en-mx"
+  },
+  "let-a-brunswick-jazz-room-change-the-evening": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "JazzLab navodi siječanjske koncerte i razdvaja otvaranje vrata od nastupa.",
+    "action": "Potvrditi ulaznicu za jedan nastup u Brunswicku i uvjete pristupa bez stepenica.",
+    "proof": "https://thejazzlab.com.au/"
+  },
+  "tie-a-small-piece-of-seoul-by-hand": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "Seoul opisuje izradu čvorova i kraće zimsko radno vrijeme Donglima.",
+    "action": "Zasebno potvrditi dostupnost individualne radionice i jezik poduke.",
+    "proof": "https://english.visitseoul.net/entertainment/Donglim-Knot-Workshop/ENP018898"
+  },
+  "take-the-tiller-in-copenhagen": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "GoBoat razlikuje samostalno upravljanje od programa sa skiperom.",
+    "action": "Otvoriti zimske termine za Classic u Islands Brygge i provjeriti uvjete isplovljavanja.",
+    "proof": "https://goboat.dk/en/copenhagen"
+  },
+  "cycle-singapore-at-island-pace": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "NParks upozorava na radove na dijelu staze Chek Jawa i tornju Jejawi.",
+    "action": "Provjeriti otvorenu biciklističku trasu, najam i povratni brod bez obećanja pristupa tornju.",
+    "proof": "https://pulau-ubin.nparks.gov.sg/notices/"
+  },
+  "make-time-for-granadas-warm-rooms": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "Granada prikazuje obnovljenu ponudu pod nazivom Emerge Respira.",
+    "action": "Uskladiti naziv, sadržaj i trajanje s aktivnom rezervacijom za Granadu.",
+    "proof": "https://granada.hammamalandalus.com/en/hammam-experiences/"
+  },
+  "let-a-lapa-samba-room-set-the-evening": {
+    "expired": "2026-11-23",
+    "decision": "verify",
+    "reason": "Carioca da Gema nudi kalendar, dok turistički izvor opisuje samo Família Moadir.",
+    "action": "Provjeriti datirani koncert sambe u Lapi te uvjete ulaza i stola.",
+    "proof": "https://www.barcariocadagema.com.br/shows"
+  },
+  "hear-the-room-you-came-to-see-in-porto": {
+    "expired": "2026-11-24",
+    "decision": "verify",
+    "reason": "Casa da Música već ima vodič za arhitekturu. Koncert ima zaseban program.",
+    "action": "Povezati stvarnu izvedbu u Sala Suggia s kartom za koncert i provjeriti dvoranu.",
+    "proof": "https://casadamusica.com/agenda/"
+  },
+  "cook-a-tagine-before-lifting-the-lid": {
+    "expired": "2026-12-10",
+    "decision": "verify",
+    "reason": "Amal u Targi nudi kuhanje i zaseban brunch.",
+    "action": "Provjeriti da rezervacija pokriva izradu taginea i tražiti potvrdu termina.",
+    "proof": "https://amalnonprofit.org/targa.html"
+  },
+  "hammer-a-pewter-dish-in-kuala-lumpur": {
+    "expired": "2026-12-10",
+    "decision": "verify",
+    "reason": "School of Hard Knocks uključuje izradu posude i pratnju za djecu mlađu od 12 godina.",
+    "action": "Potvrditi cijenu i termin radionice u Setapak Jayi zasebno od obilaska centra.",
+    "proof": "https://visitorcentre.royalselangor.com/"
+  },
+  "see-london-between-the-riverbus-stops": {
+    "expired": "2026-12-10",
+    "decision": "verify",
+    "reason": "Karta Thames Clippersa prikazuje mrežu i tarifne zone.",
+    "action": "Provjeriti konkretan polazak Tower–Greenwich i razlikovati Greenwich od North Greenwich.",
+    "proof": "https://www.thamesclippers.com/plan-your-journey/route-map"
+  },
+  "hear-the-song-behind-a-familiar-naples-refrain": {
+    "expired": "2026-11-28",
+    "decision": "verify",
+    "reason": "Napulitanata razlikuje rasprodane večeri, listu čekanja i nove termine.",
+    "action": "Odabrati raspoloživu izvedbu i navesti kada rezervacija postaje potvrđena.",
+    "proof": "https://www.napulitanata.com/it/prenotazioni/"
+  },
+  "choose-a-concert-inside-budapests-music-academy": {
+    "expired": "2026-11-23",
+    "decision": "verify",
+    "reason": "Lisztova akademija objavljuje siječanjske programe u više zgrada.",
+    "action": "Zamijeniti koncert iz studenoga aktualnom izvedbom u dvorani na trgu Liszt Ferenc.",
+    "proof": "https://concert.lisztacademy.hu/programs/"
+  },
+  "turn-a-silver-line-into-your-own-ring": {
+    "expired": "2026-12-10",
+    "decision": "verify",
+    "reason": "Nova Artlab navodi jednodnevnu izradu prstena ili privjeska na Thapae Roadu.",
+    "action": "Provjeriti iznos za srebro i polog za varijantu s prstenom.",
+    "proof": "https://www.nova-collection.com/artlab-jewelry-class-workshop/"
+  },
+  "take-a-working-role-on-aucklands-harbour": {
+    "expired": "2026-12-10",
+    "decision": "verify",
+    "reason": "Dvosatno jedrenje na regatnoj jahti razlikuje se od postojećeg izleta na tradicionalnoj jedrilici.",
+    "action": "Potvrditi prijavu 15 minuta ranije u Viaduct Harbouru i sudjelovanje prema odluci posade.",
+    "proof": "https://www.exploregroup.co.nz/auckland/americas-cup-sailing-experience/"
+  },
+  "learn-to-read-a-chair-in-copenhagen": {
+    "expired": "2026-12-10",
+    "decision": "verify",
+    "reason": "Designmuseum navodi stalni postav Danish Modern te odvojene rokove za prodaju i ulaz.",
+    "action": "Provjeriti pristup galeriji stolaca i navesti prestanak prodaje sat prije zatvaranja.",
+    "proof": "https://designmuseum.dk/en/exhibition/danish-modern/"
+  },
+  "hear-a-nashville-song-with-its-writer-in-the-room": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "Muzej navodi nove Songwriter Sessions uz druge programe. Postoji poseban vodič za studio.",
+    "action": "Zamijeniti stari koncert aktualnom sesijom u Ford Theateru i provjeriti pravila rezervacije.",
+    "proof": "https://www.countrymusichalloffame.org/experiences/public-programming"
+  },
+  "pass-the-dishes-at-a-copenhagen-long-table": {
+    "expired": "2026-11-15",
+    "decision": "verify",
+    "reason": "Absalon i VisitCopenhagen potvrđuju zajedničke večere. Jelovnik navodi i dane bez večere.",
+    "action": "Provjeriti datum, prodaju do 16 sati i dolazak prije 17.45 radi zadržavanja mjesta.",
+    "proof": "https://absaloncph.dk/en/food/"
+  },
+  "follow-the-mustard-seed-through-beaune": {
+    "expired": "2026-12-02",
+    "decision": "verify",
+    "reason": "Fallot nudi individualnu rezervaciju Sensations Fortes, ali prikazuje cijene iz 2025.",
+    "action": "Provjeriti aktualnu cijenu i jezik u blagajni te razlikovati obilazak od radionice.",
+    "proof": "https://www.fallot.com/en/parcours-de-visites/parcours-sensations-fortes/"
+  },
+  "follow-jamaican-rum-from-cane-to-tasting": {
+    "expired": "2026-11-15",
+    "decision": "verify",
+    "reason": "Chukka razdvaja samostalan ulaz u Appleton Estate od paketa s prijevozom.",
+    "action": "Provjeriti rad imanja, dob za degustaciju i dolazak u Siloah.",
+    "proof": "https://chukka.com/jamaica/the-joy-spence-appleton-estate-rum-experience/308115"
+  },
+  "leave-your-handprint-in-naras-ink": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "Kinkoen nudi obrazac za izradu tinte otiskom šake. Drugi je izvor prijevod.",
+    "action": "Dodati zaseban izvor te provjeriti uvjete potvrde termina i sušenja tinte.",
+    "proof": "https://kinkoen.jp/en/experience/"
+  },
+  "let-a-paris-guinguette-open-the-evening": {
+    "expired": "2026-11-24",
+    "decision": "verify",
+    "reason": "Rosa Bonheur navodi rad i zimi, ali radno vrijeme ne jamči plesni program.",
+    "action": "Provjeriti novi glazbeni događaj baš u parku Buttes-Chaumont.",
+    "proof": "https://rosabonheur.fr/lieu/rosa-bonheur-buttes-chaumont/"
+  },
+  "find-what-the-brewing-method-changes": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "Catación Pública traži dogovor termina nakon kupnje iskustva Plus.",
+    "action": "Provjeriti dostupnost u Bogoti i uvjete povrata prije uplate.",
+    "proof": "https://catacionpublica.co/products/experiencia-catacion-plus"
+  },
+  "taste-native-plants-with-a-first-nations-guide": {
+    "expired": "2026-11-17",
+    "decision": "verify",
+    "reason": "Vrt potvrđuje jednosatnu turu s vodičem First Nations i susret kod Garden Shopa.",
+    "action": "Provjeriti blagdanske iznimke i kartu samo za obilazak Cadi Jam Ora.",
+    "proof": "https://www.botanicgardens.org.au/whats-on/aboriginal-bush-tucker-tour"
+  },
+  "learn-a-ski-turn-above-copenhagen": {
+    "expired": "2026-11-20",
+    "decision": "verify",
+    "reason": "CopenHill opisuje sat s instruktorom, no upute za pripremu vraćaju 404.",
+    "action": "Zamijeniti upute i uskladiti sat instruktora s najmom i ulazom.",
+    "proof": "https://www.copenhill.dk/en/planl%C3%A6g%20dit%20bes%C3%B8g/for-din-ski-booking"
+  },
+  "follow-the-forest-water-to-balcoes": {
+    "expired": "2026-11-18",
+    "decision": "verify",
+    "reason": "PR 11 ima 1,5 km u jednom smjeru, a status i termini vode se odvojeno.",
+    "action": "Provjeriti otvorenost kod IFCN-a i izravan odabir PR 11 u SIMplifici.",
+    "proof": "https://www.visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-11-vereda-dos-balcoes/"
+  },
+  "swim-a-sydney-harbour-length": {
+    "expired": "2026-11-15",
+    "decision": "verify",
+    "reason": "Bazen od 33 m u Cremorne Pointu zatvara se radi čišćenja.",
+    "action": "Povezati aktualni raspored čišćenja i provjeriti obavijesti za kupanje.",
+    "proof": "https://www.northsydney.nsw.gov.au/directory-record/1523/maccallum-pool"
+  },
+  "hear-a-new-trio-in-an-old-paris-room": {
+    "expired": "2026-11-17",
+    "decision": "verify",
+    "reason": "Kalendar Bal Blometa nudi više žanrova, ali filtar za jazz ne potvrđuje trio.",
+    "action": "Povezati izvedbu s tri imenovana glazbenika i provjeriti prodaju.",
+    "proof": "https://www.balblomet.fr/agenda/"
+  },
+  "leave-space-for-a-free-concourse-set": {
+    "expired": "2026-11-30",
+    "decision": "verify",
+    "reason": "Primjer Abby & Tristan pripada ciklusu Soundtracks 2026.",
+    "action": "Zamijeniti ga aktualnim besplatnim nastupom u Concourseu s pravilima ulaska.",
+    "proof": "https://www.esplanade.com/whats-on/festivals-and-series/soundtracks/2026/abby-and-tristan-songs-we-remember"
+  },
+  "let-the-garden-be-introduced-through-country": {
+    "expired": "2026-11-25",
+    "decision": "verify",
+    "reason": "Vrt u Melbourneu navodi Aboriginal Heritage Walk do 31. ožujka 2027. uz obveznu rezervaciju.",
+    "action": "Provjeriti termin, sastanak u centru za posjetitelje, dječju tarifu i prava na fotografiju.",
+    "proof": "https://www.rbg.vic.gov.au/melbourne-gardens/whats-on-melbourne/aboriginal-heritage-walk/"
+  },
+  "let-oslos-waterline-set-a-slower-pace": {
+    "expired": "2026-12-15",
+    "decision": "verify",
+    "reason": "KOK odvaja zajedničku saunu na vezu od krstarenja. U 90 minuta ulazi presvlačenje.",
+    "action": "Odabrati odgovarajući vez i provjeriti pravila za ručnike prije rezervacije.",
+    "proof": "https://koknorge.no/en/sauna-experiences/shared-sauna/"
+  },
+  "give-lunch-half-an-hour-of-listening": {
+    "expired": "2026-11-15",
+    "decision": "verify",
+    "reason": "Concertgebouw prikazuje različite datume otvaranja prodaje i rasprodane nastupe.",
+    "action": "Uputiti na pojedini podnevni koncert i provjeriti dvoranu i uvjete preuzimanja karata.",
+    "proof": "https://www.concertgebouw.nl/lunchconcerten"
+  },
+  "give-helsinki-time-between-the-heat": {
+    "expired": "2026-12-15",
+    "decision": "verify",
+    "reason": "Löyly odvaja dvosatnu javnu saunu od restorana i najma kupaćeg kostima.",
+    "action": "Potvrditi termin saune i što uključuje ulaznica te provjeriti prava na kadar.",
+    "proof": "https://www.loylyhelsinki.fi/en/public-sauna"
+  },
+  "draw-the-line-that-keeps-the-colour-out": {
+    "expired": "2026-12-14",
+    "decision": "verify",
+    "reason": "Muzej jaja u Vami spominje radionicu, ali prikazana satnica odnosi se na listopad i studeni.",
+    "action": "Potvrditi termin oslikavanja voskom, jezik i broj mjesta kod muzeja.",
+    "proof": "https://muzeuloului-vama.com/"
+  },
+  "meet-the-wine-below-the-cellar-floor": {
+    "expired": "2026-12-14",
+    "decision": "verify",
+    "reason": "Milorauli opisuje obilazak podruma i kušanje u trajanju od 90 do 120 minuta.",
+    "action": "Provjeriti rezervaciju, uključene uzorke i hranu. Razdvojiti razgledavanje kvevrija od kušanja.",
+    "proof": "https://www.milorauli.ge/en/product/10"
+  },
+  "hear-the-mallet-open-the-cloth": {
+    "expired": "2026-12-14",
+    "decision": "verify",
+    "reason": "Ewaffe navodi upoznavanje s izradom tkanine od kore, bez jamstva da se svaki put prikazuje udaranje batom.",
+    "action": "Provjeriti demonstraciju u kratkom programu u Entebbeu i rok prijave.",
+    "proof": "https://www.ewaffe.ug/entebbe/"
+  },
+  "begin-haida-gwaii-with-haida-voices": {
+    "expired": "2026-12-14",
+    "decision": "verify",
+    "reason": "Haida Heritage Centre razlikuje zimski ulaz od svakodnevnih ljetnih tura.",
+    "action": "Razdvojiti samostalni posjet od vođenja te provjeriti blagdane i protokol zajednice.",
+    "proof": "https://www.haidaheritagecentre.com/"
+  },
+  "stand-where-the-sound-system-does-the-talking": {
+    "expired": "2026-12-14",
+    "decision": "verify",
+    "reason": "Dub Club najavljuje nedjelje, dok je drugi izvor odbio pristup.",
+    "action": "Potvrditi pojedinu večer na Jack’s Hillu, ulaz i mogućnost povratka.",
+    "proof": "https://mbprointernational.wixsite.com/dub-club"
+  },
+  "read-the-ballroom-above-the-shop": {
+    "expired": "2026-12-14",
+    "decision": "verify",
+    "reason": "Gradski katalog prikazuje cholet zgrade, ali druga poveznica vodi na fotografiju.",
+    "action": "Pribaviti zaseban opis javne šetnje i izabrati fasade vidljive s ulice.",
+    "proof": "https://cholets.elalto.gob.bo/"
+  },
+  "read-the-island-one-stone-at-a-time": {
+    "expired": "2026-12-14",
+    "decision": "verify",
+    "reason": "Muzej u Perastu ima vlastitu ulaznicu. Fašinada traži zasebnu najavu.",
+    "action": "Zadržati muzej kao samostalan posjet i potvrditi lokalni program prije spominjanja povorke brodica.",
+    "proof": "https://muzejikotor.me/en/admission-fees-and-renting/"
+  },
+  "walk-inside-the-earthen-ring": {
+    "expired": "2026-12-14",
+    "decision": "verify",
+    "reason": "Pokrajina identificira Zhencheng u Hongkengu, ali opći opis ne određuje dostupna dvorišta.",
+    "action": "Pronaći aktualni ulaz za taj kompleks i granice javnog pristupa stambenim prostorima.",
+    "proof": "https://www.fujian.gov.cn/english/cultureandtravel/attractions/202501/t20250107_6619446.htm"
+  },
+  "follow-the-pearl-back-underwater": {
+    "expired": "2026-12-14",
+    "decision": "verify",
+    "reason": "Bahrein razlikuje polaske iz Saade i Bu Mahera prema programu. Poveznica Pearling Path nije odgovorila.",
+    "action": "Odabrati odobrenog operatora, utvrditi polazište i odvojiti ronjenje s disalicom od drugih programa.",
+    "proof": "https://www.bahrain.com/en/the-pearl-snorkelling-and-diving"
+  },
+  "take-the-lagoon-one-stroke-at-a-time": {
+    "expired": "2026-12-14",
+    "decision": "verify",
+    "reason": "Tahiti Tourisme razlikuje ponudu We Do Va’a od općeg opisa piroge.",
+    "action": "Potvrditi termin s voditeljem, polazište, potrebnu opremu i cijenu veslanja.",
+    "proof": "https://www.tahititourisme.com/service/we-do-vaa/"
+  },
+  "let-the-leaves-reach-the-water-first": {
+    "expired": "2026-12-13",
+    "decision": "verify",
+    "reason": "Cjenik Dao’s Care navodi biljnu kupku uz različite tretmane u Hanoju.",
+    "action": "Odabrati točnu poslovnicu i paket te provjeriti trajanje i ograničenja bez zdravstvenih obećanja.",
+    "proof": "https://www.daoscare.com/menu"
+  },
+  "learn-hong-kong-one-hand-at-a-time": {
+    "expired": "2026-12-13",
+    "decision": "verify",
+    "reason": "Glocal Mahjong razlikuje pristup postojećem razredu od samostalne rezervacije Mahjong 101.",
+    "action": "Provjeriti cijenu jednog mjesta, stvarni termin i prostor u PMQ-u.",
+    "proof": "https://www.glocalmahjong.com/products/mahjong-101-class-for-beginners-public-class"
+  },
+  "draw-with-silver-in-skopjes-old-bazaar": {
+    "expired": "2026-12-13",
+    "decision": "verify",
+    "reason": "MATA opisuje dvodnevni Silver Weekend ovisan o formiranju grupe. Drugi izvor je fotografija nakita.",
+    "action": "Potvrditi slobodnu grupu, predavača i mjesto te pribaviti drugi opis radionice.",
+    "proof": "https://matacraft.org.mk/en/workshops/"
+  },
+  "read-a-ship-before-the-sails-arrive": {
+    "expired": "2026-12-13",
+    "decision": "verify",
+    "reason": "Bulukumba navodi gradilište brodova pinisi. Festival je zaseban događaj.",
+    "action": "Provjeriti dopuštenu javnu točku promatranja i dnevni termin bez pristupa radnom prostoru.",
+    "proof": "https://disparpora.bulukumbakab.go.id/en/portofolio/situs-pembuatan-perahu-pinisi/"
+  },
+  "read-monument-valley-beyond-the-scenic-drive": {
+    "expired": "2026-12-13",
+    "decision": "verify",
+    "reason": "Uprava Navajo Nation vodi popis organizatora i upozorava na moguća zatvaranja zbog vremena.",
+    "action": "Usporediti naziv izvođača dvoipolsatne ture s popisom i provjeriti pravila fotografiranja.",
+    "proof": "https://navajonationparks.org/guided-tour-operators/monument-valley-tour-operators/"
+  },
+  "follow-appenzeller-from-vat-to-cellar": {
+    "expired": "2026-12-13",
+    "decision": "verify",
+    "reason": "Mljekara u Steinu prikazuje proizvodnju sira, a izložba ima širu satnicu.",
+    "action": "Provjeriti kada se vidi rad u pogonu i razdvojiti izložbu od izrade vlastitog sira.",
+    "proof": "https://www.schaukaeserei.ch/en/showdairy/experienceoffers/experience-exhibition/"
+  },
+  "follow-medellins-flowers-back-to-the-farm": {
+    "expired": "2026-12-13",
+    "decision": "verify",
+    "reason": "Medellín navodi više cvjećarskih gospodarstava u Santa Eleni, svako s vlastitim programom.",
+    "action": "Odabrati jedno otvoreno gospodarstvo i potvrditi demonstraciju izrade sillete te prijevoz.",
+    "proof": "https://www.medellin.travel/silletera-farms-medellins-tradition-blooms-in-santa-elena/?lang=en"
+  },
+  "read-a-hive-from-the-inside": {
+    "expired": "2026-12-13",
+    "decision": "verify",
+    "reason": "Kuća kranjske pčele ima interaktivni postav. Promatranje živih pčela ovisi o uvjetima.",
+    "action": "Provjeriti rad košnice i razlikovati ulaznicu od prijave na radionicu.",
+    "proof": "https://www.hisakranjskecebele.si/en/"
+  },
+  "make-halloumi-before-it-reaches-the-plate": {
+    "expired": "2026-12-12",
+    "decision": "verify",
+    "reason": "Halloumi Heaven objedinjuje dva sira i obilazak sela. Stranice za opis i kupnju uglavnom ponavljaju isti tekst.",
+    "action": "Dodati zaseban izvor i provjeriti točku preuzimanja, trajanje izleta i alergene.",
+    "proof": "https://cyprustastetours.com/halloumi-heaven/"
+  },
+  "fold-a-pattern-into-the-blue": {
+    "expired": "2026-12-12",
+    "decision": "verify",
+    "reason": "Arte Añil nudi različite radionice bojanja šala i majice uz odabir veličine.",
+    "action": "Provjeriti cijenu odabrane tkanine, sat i jezik poduke kod Irme Guadron.",
+    "proof": "https://xn--arteail-8za.com/book-an-indigo-workshop"
+  },
+  "ask-the-market-where-london-came-from": {
+    "expired": "2026-12-12",
+    "decision": "verify",
+    "reason": "Borough Market imenuje Celiju Brooks kao voditeljicu degustacijskog obilaska.",
+    "action": "Otvoriti njezin aktualni raspored, provjeriti polazak i prehrambena ograničenja.",
+    "proof": "https://boroughmarket.org.uk/events/official-tours/"
+  },
+  "meet-the-work-before-the-curtain-rises": {
+    "expired": "2026-12-12",
+    "decision": "verify",
+    "reason": "Royal Ballet and Opera navodi oko 75 minuta za obilazak iza scene i preporučenu dob od 12 godina.",
+    "action": "Provjeriti konkretan termin i pravila pratnje. Ne jamčiti prisutnost na probi.",
+    "proof": "https://www.rbo.org.uk/tickets-and-events/roh-behind-the-scene-tour-details"
+  },
+  "make-the-morning-before-it-reaches-the-cafe": {
+    "expired": "2026-12-12",
+    "decision": "verify",
+    "reason": "Le Cordon Bleu opisuje radionicu peciva za punoljetne u trajanju od pet i pol sati.",
+    "action": "Provjeriti slobodno mjesto i jezik baš tog tečaja te razlikovati dvodnevni program.",
+    "proof": "https://www.cordonbleu.edu/paris/pastry-workshop-freshly-baked-pastries/en?Page=1"
+  },
+  "watch-a-picture-grow-one-thread-at-a-time": {
+    "expired": "2026-12-12",
+    "decision": "verify",
+    "reason": "Grad Pariz navodi obilaske Gobelinsa do 2. travnja 2027. Jedan dopunski izvor blokira pristup.",
+    "action": "Potvrditi termin i pristupačnost na prodajnoj stranici za vođenje na francuskom.",
+    "proof": "https://www.paris.fr/evenements/les-coulisses-des-ateliers-des-gobelins-66697"
+  },
+  "twist-the-city-before-you-taste-it": {
+    "expired": "2026-12-12",
+    "decision": "verify",
+    "reason": "Krakovski muzej obwarzanka ima rezervacije i pravila radionice, ali vanjski izvor traži provjeru preglednika.",
+    "action": "Odabrati termin na odgovarajućem jeziku i provjeriti dob te alergene u tijestu.",
+    "proof": "https://www.muzeumobwarzanka.com/cennik/?lang=en"
+  },
+  "watch-the-work-before-the-performance": {
+    "expired": "2026-12-12",
+    "decision": "verify",
+    "reason": "Bečka škola jahanja ima termine jutarnjeg treninga za 2027. unatoč staroj godini u naslovu.",
+    "action": "Provjeriti vrstu mjesta i pristup galerijama te odvojiti trening od predstave.",
+    "proof": "https://www.srs.at/en/tickets/morning-exercise"
+  },
+  "read-the-language-of-the-coffee-cup": {
+    "expired": "2026-12-11",
+    "decision": "verify",
+    "reason": "Embrace Doha opisuje jednosatnu ceremoniju arapske kave u kulturnoj kući.",
+    "action": "Potvrditi može li se pojedinac prijaviti, jezik i mjesto održavanja.",
+    "proof": "https://embracedoha.com/services/cultural-experiences/coffee-ceremony"
+  },
+  "stay-while-the-zamba-circles-back": {
+    "expired": "2026-12-11",
+    "decision": "verify",
+    "reason": "Salta izdvaja večernji program u Balderrami. Radionica empanada odvija se kod drugog domaćina.",
+    "action": "Provjeriti izvođače, rezervaciju stola i naknadu za glazbu bez jamstva pojedine pjesme.",
+    "proof": "https://saltaciudad.travel/posts/pena-boliche-balderrama"
+  },
+  "learn-the-fold-in-salta": {
+    "expired": "2026-12-11",
+    "decision": "verify",
+    "reason": "Salta navodi Peña del Olivo na Caseros 342 za izradu empanada po dogovoru, odvojeno od Balderrame.",
+    "action": "Potvrditi izradu i preklapanje tijesta, termin i broj sudionika kod domaćina.",
+    "proof": "https://www.saltaciudad.travel/posts/taller-gastronomico-como-hacer-tu-propia-empanada"
+  },
+  "let-the-coffee-take-its-time": {
+    "expired": "2026-12-11",
+    "decision": "verify",
+    "reason": "Cheyf nudi privatnu šetnju Sarajevom uz kavu. Muzejska zbirka služi kao kulturni kontekst.",
+    "action": "Provjeriti cijenu za grupu i sadržaj kušanja bez obećanja određenog kafića.",
+    "proof": "https://cheyf.ba/products/sarajevo-city-tour-bosnian-coffee"
+  },
+  "a-city-in-the-water": {
+    "expired": "2026-12-11",
+    "decision": "verify",
+    "reason": "Sundhöll ima posebne školske termine zatvorenog bazena. Vesturbæjarlaug iz kataloga drugi je kompleks.",
+    "action": "Provjeriti raspored za građane i jasno navesti koji bazen ostaje dostupan.",
+    "proof": "https://reykjavik.is/en/sundholl-reykjavik-pool"
+  },
+  "before-the-chocolate-bar": {
+    "expired": "2026-12-11",
+    "decision": "verify",
+    "reason": "Belmont razlikuje Classic Tour i čokoladne programe. Opis standardne ture ne potvrđuje pristup fermentaciji i sušenju.",
+    "action": "Provjeriti sadržaj u sustavu rezervacija i povezati samo turu koja izričito obuhvaća te faze.",
+    "proof": "https://belmontestategrenada.com/belmont-estate-classic-tour/"
+  },
+  "watch-raptors-pass-a-working-migration-count-at-cape-may": {
+    "expired": "2026-11-30",
+    "decision": "seasonal",
+    "reason": "Brojenje grabljivica na Cape Mayu završava u studenome.",
+    "action": "Prije jeseni potvrditi sezonu, prisutnost brojača i pristup platformi.",
+    "proof": "https://njaudubon.org/watch/cape-may-hawkwatch/"
+  },
+  "auckland-holy-trinity-nine-lessons-and-carols": {
+    "expired": "2026-12-20",
+    "decision": "seasonal",
+    "reason": "Aucklandska služba s božićnim čitanjima prošla je u prosincu.",
+    "action": "U idućem adventu provjeriti naslov službe, zbor i termin.",
+    "proof": "https://www.holy-trinity.org.nz/upcoming"
+  },
+  "glasgow-oran-mor-lunchtime-play": {
+    "expired": "2026-12-12",
+    "decision": "seasonal",
+    "reason": "Òran Mór ima zimsku stanku. Novi program počinje u veljači 2027.",
+    "action": "Provjeriti prodaju za odabranu predstavu u Glasgowu i pravila dolaska.",
+    "proof": "https://playpiepint.com/visiting/"
+  },
+  "new-york-artechouse-twilight-zone": {
+    "expired": "2026-12-03",
+    "decision": "seasonal",
+    "reason": "Obje stranice ARTECHOUSE NYC najavljuju povratak Twilight Zone 6. siječnja 2027.",
+    "action": "Prije povratka potvrditi otvorenje i prodaju za Chelsea Market.",
+    "proof": "https://www.artechouse.com/program/twilight-zone-nyc/"
+  },
+  "share-a-concert-lawn-beneath-table-mountain": {
+    "expired": "2026-11-26",
+    "decision": "seasonal",
+    "reason": "SANBI najavljuje sezonu koncerata do 28. ožujka 2027. Postoji i vodič za vrt.",
+    "action": "Provjeriti zasebnu koncertnu ulaznicu, pristup travnjaku i kraj sezone.",
+    "proof": "https://www.sanbi.org/event/kirstenbosch-summer-sunset-concerts-2026/"
+  },
+  "watch-a-sardana-circle-form-outside-barcelonas-cathedral": {
+    "expired": "2026-11-08",
+    "decision": "seasonal",
+    "reason": "ACFB navodi završetak ciklusa sardane na otvorenom za 2026.",
+    "action": "Čekati idući raspored na trgu pred katedralom, odvojeno od dvoranskih koncerata.",
+    "proof": "https://acfbarcelona.cat/comunicat-ballades-de-sardanes/"
+  },
+  "slow-down-among-chelseas-useful-plants": {
+    "expired": "2026-11-17",
+    "decision": "seasonal",
+    "reason": "Chelsea Physic Garden trenutačno prikazuje zatvorena vrata za sve dane tjedna.",
+    "action": "Čekati objavu ponovnog otvaranja za redovne posjetitelje.",
+    "proof": "https://www.chelseaphysicgarden.co.uk/visit/opening-times-and-tickets/"
+  },
+  "read-chicagos-buildings-from-a-kayak": {
+    "expired": "2026-10-31",
+    "decision": "seasonal",
+    "reason": "Kayak Chicago opisuje trosatnu turu, ali opis ne potvrđuje zimski polazak.",
+    "action": "Provjeriti prvi dostupni termin na rijeci i mjesto porinuća.",
+    "proof": "https://kayakchicago.com/tour-item/architectural-tour/"
+  },
+  "let-pariss-old-fairground-objects-move": {
+    "expired": "2026-11-15",
+    "decision": "seasonal",
+    "reason": "Pariška blagajna ističe Festival du Merveilleux do 3. siječnja 2027.",
+    "action": "Pričekati redovitu vođenu turu za pojedince i provjeriti jezik.",
+    "proof": "https://arts-forains.tickeasy.com/fr-FR/accueil"
+  },
+  "paddle-between-stockholms-island-edges": {
+    "expired": "2026-09-30",
+    "decision": "seasonal",
+    "reason": "Vođeni polasci kreću iz Tanto SUP & Kajak. Turistički ured za Långholmen navodi svibanj do rujna.",
+    "action": "Čekati novi vođeni polazak i navesti polazište te uvjet znanja plivanja.",
+    "proof": "https://langholmenkajak.se/en/pages/guidad-kajaktur-i-stockholm"
+  },
+  "stand-at-river-level-in-ljubljana": {
+    "expired": "2026-10-15",
+    "decision": "seasonal",
+    "reason": "Bananaway opisuje vožnju SUP-om i hladniju vodu u prijelaznim sezonama.",
+    "action": "Provjeriti prvi raspoloživ polazak, minimalnu grupu i postupak pri nepovoljnom vodostaju.",
+    "proof": "https://bananaway.eu/pages/sup-tour-ljubljana"
+  },
+  "climb-without-making-the-mountain-yours": {
+    "expired": "2026-12-14",
+    "decision": "seasonal",
+    "reason": "Dostavljene turističke stranice ne daju čitljivu potvrdu aktualne hodočasničke sezone Sri Pade.",
+    "action": "Pribaviti službenu objavu o sezoni i provjeriti stanje konkretne prilazne staze.",
+    "proof": "https://www.srilanka.travel/festive?article=55"
+  },
+  "watch-rio-build-the-parade-before-carnaval": {
+    "expired": "2026-12-14",
+    "decision": "seasonal",
+    "reason": "Riotur navodi besplatne probe u siječnju 2027. Drugi izvor govori o ranijoj sezoni Série Ouro.",
+    "action": "Povezati novi raspored na Rioturu i dodati upute za ulaz na tribine za odabranu probu.",
+    "proof": "https://carnaval.rio/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/"
+  },
+  "wait-until-the-turtle-is-ready": {
+    "expired": "2026-12-14",
+    "decision": "seasonal",
+    "reason": "Pristup parku Tortuguero i promatranje gniježđenja uz vodiča odvojeni su posjeti.",
+    "action": "Provjeriti sezonu, ovlaštenog vodiča i aktualna pravila noćnog pristupa plaži.",
+    "proof": "https://www.sinac.go.cr/EN-US/ac/acto/pnt/Pages/default.aspx"
+  },
+  "meet-the-rose-before-it-becomes-water": {
+    "expired": "2026-12-14",
+    "decision": "seasonal",
+    "reason": "Izrada ružine vodice na Jabal Akhdaru ovisi o berbi. Opća najava ne jamči ulazak na farmu.",
+    "action": "Potvrditi termin berbe, demonstraciju destilacije i prijevoz do domaćina.",
+    "proof": "https://www.dusit.com/dusitd2-naseemresort/experience/rosewater-making/"
+  },
+  "watch-a-town-move-in-prayer": {
+    "expired": "2026-12-13",
+    "decision": "seasonal",
+    "reason": "Mullerthal navodi procesiju 18. svibnja 2027. Dokumentacijski centar ima zasebno radno vrijeme.",
+    "action": "Provjeriti službenu trasu i upute promatračima te odvojiti običan posjet centru.",
+    "proof": "https://www.mullerthal.lu/unesco/echternach-hopping-procession"
+  },
+  "meet-the-rose-before-the-perfume": {
+    "expired": "2026-12-13",
+    "decision": "seasonal",
+    "reason": "Program berbe ruža u Kazanlaku odnosi se na 2026., a druga turistička stranica vraća 404.",
+    "action": "Pričekati općinski program s potvrđenim selom, prijevozom i prijavom.",
+    "proof": "https://www.kazanlak.bg/programa-praznik-na-rozata-2026"
+  },
+  "see-what-keeps-paris-moving-underground": {
+    "expired": "2026-12-12",
+    "decision": "seasonal",
+    "reason": "Pariški muzej kanalizacije izričito najavljuje zatvaranje prvih 15 dana siječnja.",
+    "action": "Provjeriti ponovno otvaranje, vodostaj i posljednji ulaz prije povratka.",
+    "proof": "https://musee-egouts.paris.fr/en/prepare-your-visit-at-the-museum-of-sewers/"
+  },
+  "follow-the-festa-through-the-streets": {
+    "expired": "2026-12-08",
+    "decision": "seasonal",
+    "reason": "Oba primjera seoskih festa pripadaju prošlom crkvenom kalendaru iz 2026.",
+    "action": "Provjeriti novi kalendar i odabrati jednu župu s objavljenim javnim programom.",
+    "proof": "https://church.mt/feasts-in-malta-and-gozo-in-2026/"
+  },
+  "let-the-drum-lead-the-first-step": {
+    "expired": "2026-12-11",
+    "decision": "seasonal",
+    "reason": "COPI nudi pojedinačne satove plesa bomba unutar ciklusa od siječnja do ožujka i kolovoza do listopada.",
+    "action": "Potvrditi dan i slobodno mjesto za ples te razlikovati grupnu demonstraciju i udaraljke.",
+    "proof": "https://copipr.com/about/"
+  },
+  "hampton-court-rsn-embroidery-day": {
+    "expired": "2026-12-12",
+    "decision": "hold",
+    "reason": "Jesenska najava izrade zlatoveza više ne dokazuje upis u Hampton Courtu.",
+    "action": "Naći aktualni početnički tečaj uživo i provjeriti pribor te ulaz u palaču.",
+    "proof": "https://rsn.org.uk/blogs/news/whats-on-this-autumn"
+  },
+  "paris-lecole-gouache-jewelry-light": {
+    "expired": "2026-12-15",
+    "decision": "hold",
+    "reason": "Pristup pariškom kalendaru gvaša blokiran je. Članak opisuje tehniku.",
+    "action": "Potvrditi uživo prvi stupanj The Light, jezik i raspoloživi termin.",
+    "proof": "https://www.lecolevancleefarpels.com/fr/en/savoir-faire/gouache-high-jewelry-1-light-3h"
+  },
+  "liverpool-bluecoat-carton-printmaking": {
+    "expired": "2026-11-21",
+    "decision": "hold",
+    "reason": "Bluecoatova stranica radionice Tetrapak vraća 404 nakon termina u studenome.",
+    "action": "U kalendaru tražiti novu radionicu dubokog tiska iz ambalaže.",
+    "proof": "https://www.thebluecoat.org.uk/whatson/intaglio-with-tetrapak"
+  },
+  "watch-matisse-unfold-across-water-in-bordeaux": {
+    "expired": "2026-12-01",
+    "decision": "hold",
+    "reason": "Aktivni vodič za Bassins des Lumières već obrađuje projekcije i arhitekturu iste baze.",
+    "action": "Provjeriti razlikuje li se ulaznica za Matissea. Pri preklapanju dopuniti postojeći vodič.",
+    "proof": "https://www.bassins-lumieres.com/fr/programmation/matisse-la-symphonie-des-couleurs"
+  },
+  "let-lisbon-continue-below-a-torel-bench": {
+    "expired": "2026-11-26",
+    "decision": "hold",
+    "reason": "Visit Lisboa potvrđuje vidikovac Torel, ali gradska stranica blokira provjeru.",
+    "action": "Potvrditi otvoren javni prilaz i radno vrijeme vrata vrta.",
+    "proof": "https://www.visitlisboa.com/en/places/miradouro-do-torel"
+  },
+  "learn-the-next-london-dance-from-the-caller": {
+    "expired": "2026-12-03",
+    "decision": "hold",
+    "reason": "EFDSS vraća pogrešku 500, a drugi izvor upućuje na studeni.",
+    "action": "Pronaći otvorenu pojedinačnu prijavu za English Country Dancing u Cecil Sharp Houseu.",
+    "proof": "https://www.efdss.org/learning/adults/dance/english-country-dancing"
+  },
+  "find-your-first-swing-step-in-a-berlin-ballroom": {
+    "expired": "2026-11-24",
+    "decision": "hold",
+    "reason": "Clärchens opisuje swing, ali poveznica instruktora vodi na prošli termin.",
+    "action": "Potvrditi početničku prijavu za Spiegelsaal i novi raspored.",
+    "proof": "https://claerchensball.haus/tanz/"
+  },
+  "build-a-pintxo-before-ordering-the-next": {
+    "expired": "2026-11-20",
+    "decision": "hold",
+    "reason": "Obje Mimo stranice blokiraju provjeru radionice pintxosa.",
+    "action": "Potvrditi konkretan program, trajanje, jezik i polazište u Calle Okendo.",
+    "proof": "https://mimo.eus/cooking-classes/pintxos"
+  },
+  "print-a-bagru-repeat-by-hand": {
+    "expired": "2026-11-17",
+    "decision": "hold",
+    "reason": "Qāla razlikuje radionice u Bagruu i Jaipuru, a polazni izvor obuhvaća obje.",
+    "action": "Pronaći izravnu prijavu za ručni tisak u Bagruu i točno mjesto susreta.",
+    "proof": "https://www.qala-jaipur.com/"
+  },
+  "read-athens-through-a-building-and-its-park": {
+    "expired": "2026-11-28",
+    "decision": "hold",
+    "reason": "Prodajna stranica za obilazak SNFCC-a još nosi oznaku 2026.",
+    "action": "Pronaći novi termin s jezikom obilaska i potvrditi polazak iz predvorja.",
+    "proof": "https://www.ticketservices.gr/event/snfcc-guided-tours/?lang=en"
+  },
+  "make-room-for-a-cape-town-jazz-set": {
+    "expired": "2026-11-15",
+    "decision": "hold",
+    "reason": "Athletic Club objavljuje kontakt za jazz, ali dva dodatna izvora blokiraju pristup.",
+    "action": "Pronaći javni nastup na Buitengracht Streetu s izravnim uvjetima ulaza.",
+    "proof": "https://theathletic.co.za/"
+  },
+  "wrap-a-lantern-before-hoi-an-lights-up": {
+    "expired": "2026-11-15",
+    "decision": "hold",
+    "reason": "Thanh Truc sada navodi Tran Nhan Tong u Hoi An Dongu, a vodič upućuje na DX18.",
+    "action": "Uskladiti adresu i kartu radionice prije preporuke prijevoza.",
+    "proof": "https://hoianlanternmakingclass.com/"
+  },
+  "listen-to-vienna-from-the-standing-places": {
+    "expired": "2026-11-15",
+    "decision": "hold",
+    "reason": "Opće upute Musikvereina ne dokazuju slobodno stajaće mjesto za pojedini koncert.",
+    "action": "Pronaći izvedbu s kategorijom Stehplatz u Grosser Saalu.",
+    "proof": "https://www.musikverein.at/en/konzertbesuch"
+  },
+  "watch-the-body-tension-the-loom": {
+    "expired": "2026-12-15",
+    "decision": "hold",
+    "reason": "Poveznica na šestosatni obilazak Dilija vraća 404. Popis trgovina ne potvrđuje prikaz tkanja.",
+    "action": "Naći važeći kratki obilazak s izričitom potvrdom demonstracije u Aloli.",
+    "proof": "https://timorindigenoustours.com/6hr-dili-orientation-tours/"
+  },
+  "walk-where-terere-is-everyday-language": {
+    "expired": "2026-12-15",
+    "decision": "hold",
+    "reason": "Poveznica za Club de Caminantes vraća 404. Opis tereréa ne potvrđuje šetnju.",
+    "action": "Pronaći organizatora, sastajalište i javni polazak bez obećanja degustacije.",
+    "proof": "https://visitparaguay.travel/routes/club-de-caminantes"
+  },
+  "meet-the-largest-fish-on-its-terms": {
+    "expired": "2026-12-15",
+    "decision": "hold",
+    "reason": "Izravna poveznica na džibutski propis vraća 404 i ponuda izleta sama ne dokazuje ovlaštenje.",
+    "action": "Provjeriti važeći propis, sezonsko dopuštenje i licencu konkretnog organizatora.",
+    "proof": "https://www.journalofficiel.dj/texte-juridique/decret-n-2023-362-pr-mct-portant-sur-la-protection-et-lattraction-touristique-des-requins-baleines-a-djibouti/"
+  },
+  "let-the-jebena-slow-the-cup": {
+    "expired": "2026-12-14",
+    "decision": "hold",
+    "reason": "Stranica obilaska Hadero i kontakt vraćaju pogrešku 500.",
+    "action": "Pričekati pouzdan kontakt i potvrdu da obilazak uključuje prikaz pripreme u džebeni.",
+    "proof": "https://hadero.et/gallery-tour/"
+  },
+  "roast-the-cup-on-kilimanjaros-slopes": {
+    "expired": "2026-12-14",
+    "decision": "hold",
+    "reason": "Stranica Migombani nije odgovorila. Profil udruge TATO ne jamči samostalni program kave.",
+    "action": "Potvrditi kod domaćina u Materuniju dio s prženjem, polazak i cijenu bez drugih izleta.",
+    "proof": "https://www.materuni.org/migombani-coffee-experience"
+  },
+  "hear-a-drum-become-an-instrument": {
+    "expired": "2026-12-14",
+    "decision": "hold",
+    "reason": "Oba izvora za posjet izradi steelpana odbila su pristup.",
+    "action": "Pronaći stranicu radionice ili operatora s javnom prijavom i točnom lokacijom.",
+    "proof": "https://visittrinidad.tt/things-to-do/tours/steelpan-making-tour-in-trinidad/"
+  },
+  "let-the-pony-read-the-mountain": {
+    "expired": "2026-12-14",
+    "decision": "hold",
+    "reason": "Program jahanja nije odgovorio. Upute doma upozoravaju na moguću poplavu prilaznog mosta.",
+    "action": "Potvrditi polazak, uvjete za jahače, opremu i prohodnost pristupa Semonkongu.",
+    "proof": "https://www.semonkonglodge.com/day-pony-treks/"
+  },
+  "let-the-delta-decide-the-route": {
+    "expired": "2026-12-14",
+    "decision": "hold",
+    "reason": "Opis mokora u delti Okavanga ne određuje izvođača ni mjesto ukrcaja.",
+    "action": "Pronaći licenciranog pružatelja s aktualnom rutom, opremom i uvjetima prema vodostaju.",
+    "proof": "https://www.botswanatourism.co.bw/experience/mokoro-ride"
+  },
+  "let-the-shadows-move-after-angkor": {
+    "expired": "2026-12-13",
+    "decision": "hold",
+    "reason": "Domena Sompoli Dthan prikazuje generički WordPress umjesto programa kazališta sjena.",
+    "action": "Ukloniti nepouzdan kontakt iz radnog prijedloga i pronaći službenu najavu ansambla.",
+    "proof": "https://sompolidthan.com/"
+  },
+  "hear-a-landscape-without-instruments": {
+    "expired": "2026-12-13",
+    "decision": "hold",
+    "reason": "Objava o otvorenju Museu do Cante iz 2021. ne daje važeći raspored posjeta ili nastupa.",
+    "action": "Pronaći gradsku satnicu u Serpi i zasebno potvrditi javnu izvedbu.",
+    "proof": "https://culturaportugal.gov.pt/pt/saber/2021/08/museu-do-cante-abre-portas-em-serpa/"
+  },
+  "follow-balis-water-before-the-rice": {
+    "expired": "2026-12-13",
+    "decision": "hold",
+    "reason": "Opis ture s poljoprivrednikom dostupan je u starom prikazu Jadeste, s neusklađenim cijenama i bez novog odgovora poslužitelja.",
+    "action": "Zatražiti važeći cjenik i kontakt u Jatiluwihu te odvojiti vođenje od ulaznice.",
+    "proof": "https://jadesta.kemenparekraf.go.id/atraksi/trekking_12"
+  },
+  "watch-a-dhow-take-shape-beside-the-creek": {
+    "expired": "2026-12-13",
+    "decision": "hold",
+    "reason": "Oba izvora emirata Ajman blokirala su pristup. Profil graditelja ne potvrđuje dopušten prilaz brodogradilištu.",
+    "action": "Pronaći aktualnu uputu za posjet i javnu točku promatranja.",
+    "proof": "https://visit-ajman.ae/en/destinations/ajman-city/dhow-yard"
+  },
+  "open-a-door-the-underground-left-behind": {
+    "expired": "2026-12-12",
+    "decision": "hold",
+    "reason": "Početni prikaz prodaje nema čitljiv popis tura, a brošure se dijelom odnose na privatne grupe.",
+    "action": "Naći javni termin jedne postaje Hidden London i upute za obuću, dob i stube.",
+    "proof": "https://bookings.ltmuseum.co.uk/"
+  },
+  "let-the-rainforest-be-introduced": {
+    "expired": "2026-12-11",
+    "decision": "hold",
+    "reason": "Rainforest Circuit Track zatvoren je do 5. veljače 2027. Otvoren kulturni centar sam ne potvrđuje trasu vođenja.",
+    "action": "Provjeriti odvija li se Ngadiku drugom trasom i koji prijevoz uključuje rezervacija.",
+    "proof": "https://www.mossmangorge.com.au/things-to-do/dreamtime-walks"
+  },
+  "montevideo-sala-zitarrosa-coltrane-quintet": {
+    "expired": "2026-12-02",
+    "decision": "retired",
+    "reason": "Sala Zitarrosa najavila je Coltrane 100 años za 2. prosinca 2026.",
+    "action": "Zadržati zapis o tom kvintetu u arhivi.",
+    "proof": "https://tocan.uy/evento/coltrane-100-anos-2026-12-02/"
+  },
+  "havana-eyeife-at-fabrica-de-arte-cubano": {
+    "expired": "2026-12-12",
+    "decision": "retired",
+    "reason": "Eyeife X u Havani vezan je uz prosinačko izdanje 2026.",
+    "action": "Novo izdanje traži zasebnu najavu prostora i izvođača.",
+    "proof": "https://fabricadeartecubano.com/etn/eyeife-x/"
+  },
+  "hear-a-colombian-ensemble-in-a-concert-hall-on-bogotas-northern-edge": {
+    "expired": "2026-12-20",
+    "decision": "retired",
+    "reason": "Navidad Filarmónica obuhvaća tri prošla termina u prosincu.",
+    "action": "Ostaviti predstave u arhivi. Opis dvorane ne potvrđuje reprizu.",
+    "proof": "https://cms.teatropedia.teatromayor.org/es/evento/musica/navidad-filarmonica-orquesta-filarmonica-de-bogota-15115?function=3640"
+  },
+  "accra-omar-sterling-victory-through-harmony": {
+    "expired": "2026-12-04",
+    "decision": "retired",
+    "reason": "Koncert Omara Sterlinga bio je najavljen za 4. prosinca 2026.",
+    "action": "Arhivirati tu izvedbu, uključujući oprečne satnice.",
+    "proof": "https://afaccra.org/events/victory-through-harmony-the-concert"
+  },
+  "listen-for-the-exchange-of-melody-and-rhythm-at-mumbais-ncpa": {
+    "expired": "2026-12-06",
+    "decision": "retired",
+    "reason": "Beat Route u Jamshed Bhabha Theatreu ima prošli prosinački termin.",
+    "action": "Čekati novu najavu iste suradnje glazbenika.",
+    "proof": "https://www.ncpamumbai.com/event/citi-ncpa-aadi-anant-beat-route/"
+  },
+  "clermont-ferrand-bal-barre-bourree": {
+    "expired": "2026-11-29",
+    "decision": "retired",
+    "reason": "Le Bal Barré odnosi se na večer 29. studenoga 2026.",
+    "action": "Tražiti novu zasebnu najavu prije ponovne obrade.",
+    "proof": "https://www.lacoope.org/concerts/le-bal-barre/"
+  },
+  "let-edinburgh-tell-you-a-story-out-loud": {
+    "expired": "2026-11-18",
+    "decision": "retired",
+    "reason": "Stories on the Way pripada studenome izdanju festivala u Edinburghu.",
+    "action": "Novi nastup traži zasebnu kartu i provjeru pristupa.",
+    "proof": "https://scottishstorytellingcentre.online.red61.co.uk/event/913:6451/913:28182/"
+  },
+  "bind-five-ways-of-holding-a-page": {
+    "expired": "2026-11-10",
+    "decision": "retired",
+    "reason": "Trodnevni londonski tečaj iz prosinca bio je rasprodan. Pristup kalendaru trenutačno je ograničen.",
+    "action": "Arhivirati tu grupu i čekati novi trodnevni program uveza.",
+    "proof": "https://londonbookarts.org/collections/workshops/products/introduction-to-bookbinding-three-day-foundation-02-04-december-2026"
+  },
+  "watch-one-bolt-cross-the-republic": {
+    "expired": "2026-12-14",
+    "decision": "retired",
+    "reason": "Finale samostrela u San Marinu i zasebna priredba Antiqua održani su u srpnju 2026.",
+    "action": "Zaključiti staro izdanje. Novo ocijeniti tek uz zasebnu najavu natjecanja.",
+    "proof": "https://www.visitsanmarino.com/pub2/VisitSM/en/evento/20260711-Finale-campionato-sammarinese-Tiro-Balestra.html"
+  },
+  "watch-a-city-arrive-in-miniature": {
+    "expired": "2026-11-26",
+    "decision": "retired",
+    "reason": "Okupljanje graditelja jaslica 3. prosinca 2026. već je prošlo. Poveznica na radionicu vraća 404.",
+    "action": "Zaključiti događaj na trgu i zasebno procijeniti izložbu ili sljedeći natječaj.",
+    "proof": "https://muzeumkrakowa.pl/aktualnosci/84-konkurs-szopek-krakowskich-2026"
+  },
+  "find-the-pulse-before-the-parade": {
+    "expired": "2026-10-30",
+    "decision": "retired",
+    "reason": "Radionica je vezana uz program za starije iz 2026. Festival Candombe Vivo ne potvrđuje nastavak te radionice.",
+    "action": "Zaključiti staru seriju i pričekati novi gradski raspored s uvjetima sudjelovanja.",
+    "proof": "https://eventos.montevideo.gub.uy/evento/envejecimiento-activo/taller-de-percusion-y-candombe"
+  },
+  "when-the-herds-come-down": {
+    "expired": "2026-09-18",
+    "decision": "retired",
+    "reason": "Termin u Thalkirchdorfu iz rujna 2026. je prošao, a stranica događaja vraća 404.",
+    "action": "Zaključiti taj datum i pričekati novu lokalnu najavu s prometnim uputama.",
+    "proof": "https://www.allgaeu.de/veranstaltungen/viehscheid-thalkirchdorf"
+  }
+}

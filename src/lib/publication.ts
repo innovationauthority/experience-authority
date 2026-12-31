@@ -1,3 +1,4 @@
+import { restoredGuides } from "./restored-guides";
 import type { PublicExperience, Status } from "./catalog";
 import { guideMediaFor } from "./media";
 import { guideReviewHistory } from "./guide-review-history";
@@ -28,21 +29,34 @@ function safeSourceUrl(value: string) {
   }
 }
 
+/** Resolve an earlier check only when replaying a known revision. */
+export function reviewAt(
+  p: PublicExperience,
+  today = new Date().toISOString().slice(0, 10),
+) {
+  const current = p.guideReview;
+  if (!current || current.checkedOn <= today) return current;
+  const restored = restoredGuides[p.slug]?.guideReview;
+  // A modified future record may not borrow proof from a previous edition.
+  if (
+    restored &&
+    restored !== current &&
+    ![restored, ...(guideReviewHistory[p.slug] ?? [])].some(
+      (known) => JSON.stringify(known) === JSON.stringify(current),
+    )
+  )
+    return undefined;
+  return guideReviewHistory[p.slug]
+    ?.filter((r) => r.checkedOn <= today)
+    .sort((a, b) => b.checkedOn.localeCompare(a.checkedOn))[0];
+}
+
 /** A separate, narrow desk-guide route. This never confers EA Selected status. */
 export function canPublishGuide(
   p: PublicExperience,
   today = new Date().toISOString().slice(0, 10),
 ) {
-  const current = p.guideReview;
-  const r =
-    current && current.checkedOn > today
-      ? (guideReviewHistory[p.slug] || [])
-          .filter(
-            (review) =>
-              review.checkedOn <= today && review.checkedOn < current.checkedOn,
-          )
-          .sort((a, b) => b.checkedOn.localeCompare(a.checkedOn))[0]
-      : current;
+  const r = reviewAt(p, today);
   const media = guideMediaFor(p.id);
   const validDate = (value: string) =>
     /^\d{4}-\d{2}-\d{2}$/.test(value) &&

@@ -1,3 +1,4 @@
+import { reviewAt } from "./publication";
 import {
   fields,
   territories,
@@ -70,13 +71,15 @@ export function sitemapEntries(
   const staticEntries = [...new Set(paths)].map((path) => ({
     url: canonicalUrl(path),
   }));
-  const guideEntries = publicItems.map((item) => ({
-    url: canonicalUrl(`/experiences/${encodeURIComponent(item.slug)}`),
-    // A desk check is the only current editorial revision date for this public guide.
-    ...(item.status === "public_guide" && item.guideReview
-      ? { lastModified: new Date(`${item.guideReview.checkedOn}T00:00:00Z`) }
-      : {}),
-  }));
+  const guideEntries = publicItems.map((item) => {
+    const review = item.status === "public_guide" ? reviewAt(item) : undefined;
+    return {
+      url: canonicalUrl(`/experiences/${encodeURIComponent(item.slug)}`),
+      ...(review
+        ? { lastModified: new Date(`${review.checkedOn}T00:00:00Z`) }
+        : {}),
+    };
+  });
   const articles = getJournalArticles(publicItems);
   const journalEntries = articles.length
     ? [

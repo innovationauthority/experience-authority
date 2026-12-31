@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-31",
+  "replacements": [
+    {
+      "id": "hear-one-instrument-at-a-time-at-leipzigs-bach-museum",
+      "source": "https://commons.wikimedia.org/wiki/File:Bosehaus_Leipzig_Stra%C3%9Fenfront_1.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bosehaus_Leipzig_Stra%C3%9Fenfront_1.jpg",
+      "credit": "Geisler Martin",
+      "licence": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reason": "The projecting bay and entrance give visitors a recognisable detail at street level.",
+      "anchor": "50% 96%",
+      "originalSha256": "16a3011d9c848e83676a7659ebb2a44adaedce070d0206050b81e78994a86736",
+      "webSha256": "fb1af5f1fd9224e96334a303a7a5364e94742e0eff2d63b006134abaefdc8fe5",
+      "width": 1440,
+      "height": 2256
+    },
+    {
+      "id": "hague-find-where-the-real-sand-ends-in-a-painted-seaside-town",
+      "source": "https://commons.wikimedia.org/wiki/File:Panorama_Mesdag,_Den_Haag_03.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Panorama_Mesdag%2C_Den_Haag_03.jpg",
+      "credit": "Donarreiskoffer",
+      "licence": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reason": "The left curve of the railing leads to the town and the beach instead of centring the dark support.",
+      "anchor": "27% 50%",
+      "originalSha256": "18784e8b8ded9533ba2bd5eeb05eadf85a7683de9a70762d98126ca06f03f777",
+      "webSha256": "db8fe7c9589494cba413ec630fe8b2e4e92fa9ba22ded1b7b951b41f1132c89b",
+      "width": 4800,
+      "height": 1364
+    },
+    {
+      "id": "mindelo-read-the-port-in-the-museum-of-the-sea",
+      "source": "https://commons.wikimedia.org/wiki/File:CV-mind-torr-belem.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CV-mind-torr-belem.jpg",
+      "credit": "Balou46",
+      "licence": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "reason": "The corner turret stays clear of the top edge in all four formats and the ornate gallery is visible on the guide cover.",
+      "anchor": "50% 14%",
+      "originalSha256": "d01364e8382694eebd98b2eecd53d538c26fa3ce08a3ebb5b71c57e9e5659614",
+      "webSha256": "ec8f47b3498152a22d19201eaed5ee829a014f8ac9e0ebef4059ef566379ebfe",
+      "width": 1440,
+      "height": 2167
+    }
+  ]
+}

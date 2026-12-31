@@ -9210,7 +9210,7 @@ const records: LocalGuide[] = [
     responsibility:
       "Confirm room and stair access. Follow photography rules and keep outside the working port. Ask about interpretation and open rooms on arrival.",
     evidence:
-      "The Instituto do Património Cultural lists the site, regular hours and exhibits. The Cabo Verde government procurement page documents planned rehabilitation. The institute’s photograph shows actual maritime objects in one museum room.",
+      "The Instituto do Património Cultural lists the site, regular hours and exhibits. The Cabo Verde government procurement page documents planned rehabilitation. The photograph shows the museum tower from the street.",
     duration: "Allow 45 to 60 minutes when the galleries are open.",
     participation:
       "Self-guided public museum visit, with staff questions if available.",

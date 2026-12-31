@@ -350,13 +350,13 @@ export const guideBatch14: PublicExperience[] = [
     responsibility:
       "Read flood and weather closures before setting out and never enter a closed or flooded area. Stay on marked paths, keep distance from wildlife and do not feed, call, touch or pursue animals. Bring water and protection appropriate to sun, rain and insects. Keep noise low at hides and leave space for other observers. Check which entrance and open route suit your mobility needs.",
     evidence:
-      "NParks publishes the reserve's opening hours, map, access information and flood notices. Its separate nature article explains mangroves, tidal observation and bird migration. EA has not walked the current routes or verified conditions. The official photograph shows the Kingfisher Pod structure at the reserve, not an animal encounter or a guarantee that every path is open.",
+      "NParks publishes the reserve's opening hours, map, access information and flood notices. Its separate nature article explains mangroves, tidal observation and bird migration. EA has not walked the current routes or verified conditions. The photograph shows birds over tidal water at sunset. Visit during posted opening hours. Sightings and access to individual trails vary.",
     duration:
       "Self-paced. Allow a morning or afternoon including travel from central Singapore",
     participation:
       "Independent walking and wildlife observation on open public routes",
     access:
-      "Public reserve access during current opening hours. Consult NParks for entrance, transport, map and closures before leaving. No guided tour or wildlife sighting is included. From 8 December to 28 February, NParks directs visitors around a closed section of the Eagle Point boardwalk. The Dragonfly Pod is also listed as closed through 31 December.",
+      "Public reserve access during current opening hours. Consult NParks for entrance, transport, map and closures before leaving. No guided tour or wildlife sighting is included. Follow the signed diversion around the Eagle Point boardwalk works through 28 February 2027. Check the latest high-tide closures before setting out.",
     guideReview: {
       basis: "public_sources",
       scope: "public_admission",
