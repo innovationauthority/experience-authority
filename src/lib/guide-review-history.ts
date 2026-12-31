@@ -1,6 +1,181 @@
 import type { GuideReview } from "./catalog";
 /** Prior source reviews retained for historical eligibility checks, never a fallback for expired current evidence. */
 export const guideReviewHistory: Record<string, GuideReview[]> = {
+"follow-mastiha-back-to-the-tree": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-09-14",
+  "reviewBy": "2026-12-13",
+  "accessUrl": "https://www.piop.gr/en/diktuo-mouseion/chios-mastic-museum/",
+  "sources": [
+    {
+      "title": "Piraeus Bank Group Cultural Foundation: Chios Mastic Museum",
+      "url": "https://www.piop.gr/en/diktuo-mouseion/chios-mastic-museum/",
+      "note": "Official current museum scope, location, permanent exhibition, outdoor plant encounter, machinery, access information and visitor-planning route."
+    },
+    {
+      "title": "Visit Greece: Chios Mastic Museum",
+      "url": "https://www.visitgreece.gr/experiences/culture/museums/the-mastic-museum",
+      "note": "National visitor source confirming the museum's focus on the cultivation, production and cultural history of Chios mastiha."
+    },
+    {
+      "title": "UNESCO: know-how of cultivating mastic on Chios",
+      "url": "https://ich.unesco.org/en/RL/know-how-of-cultivating-mastic-on-the-island-of-chios-00993",
+      "note": "Wider heritage context for cultivation knowledge on Chios. It does not establish museum access, field access or a visitor harvest experience."
+    }
+  ]
+}],
+"watch-a-small-house-change-shape": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-09-27",
+  "reviewBy": "2026-11-20",
+  "accessUrl": "https://www.soane.org/your-visit",
+  "sources": [
+    {
+      "title": "Sir John Soane's Museum: your visit",
+      "url": "https://www.soane.org/your-visit",
+      "note": "Current free-entry pattern, opening, capacity and visitor rules."
+    },
+    {
+      "title": "Sir John Soane's Museum: Drawing Office",
+      "url": "https://www.soane.org/drawing-office",
+      "note": "Separate restricted room and tour context, preventing overstatement of ordinary access."
+    }
+  ]
+}],
+"open-a-book-inside-pariss-salle-ovale": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-17",
+  "reviewBy": "2026-12-10",
+  "accessUrl": "https://salleovale.bnf.fr/fr/salle-ovale-informations-pratiques",
+  "sources": [
+    {
+      "title": "BnF: Salle Ovale practical information",
+      "url": "https://salleovale.bnf.fr/fr/salle-ovale-informations-pratiques",
+      "note": "Free access, entrances, Monday closure, reading places and early closure on 20 October 2026."
+    },
+    {
+      "title": "BnF: the Oval Room",
+      "url": "https://www.bnf.fr/en/oval-room",
+      "note": "Public collection and distinction from research and museum offers."
+    }
+  ]
+}],
+"find-napless-railway-story-beside-the-sea": [{
+  "basis": "public_sources",
+  "scope": "public_admission",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-17",
+  "reviewBy": "2026-12-10",
+  "accessUrl": "https://www.fondazionefs.it/en/explore-museum/visit-pietrarsa.html",
+  "sources": [
+    {
+      "title": "Fondazione FS: visit Pietrarsa",
+      "url": "https://www.fondazionefs.it/en/explore-museum/visit-pietrarsa.html",
+      "note": "Workshop collection, railway context and transport options."
+    },
+    {
+      "title": "Fondazione FS: current prices and exceptions",
+      "url": "https://www.fondazionefs.it/en/explore-museum/prices.html",
+      "note": "Paid admission, separate extras, Monday closure and 28 to 29 October 2026 closures."
+    }
+  ]
+}],
+"notice-how-the-aaltos-made-room-for-living": [{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-20",
+  "reviewBy": "2026-11-20",
+  "accessUrl": "https://www.alvaraalto.fi/en/location/the-aalto-house/",
+  "sources": [
+    {
+      "title": "Alvar Aalto Foundation: the Aalto House",
+      "url": "https://www.alvaraalto.fi/en/location/the-aalto-house/",
+      "note": "Current public guided access, one-hour format, visitor cap, stair and photography restrictions."
+    },
+    {
+      "title": "Alvar Aalto Foundation: guided-tour shop",
+      "url": "https://shop.alvaraalto.fi/en_US/guided-tours",
+      "note": "Distinct English Aalto House and Studio Aalto products, not a combined admission."
+    }
+  ]
+}],
+"ride-into-budas-hills-on-a-smaller-railway": [{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-20",
+  "reviewBy": "2026-11-20",
+  "accessUrl": "https://gyermekvasut.hu/en/home/",
+  "sources": [
+    {
+      "title": "Children's Railway: English visitor information",
+      "url": "https://gyermekvasut.hu/en/home/",
+      "note": "Route, passenger journey, station access and service guidance."
+    },
+    {
+      "title": "Children's Railway: current timetable",
+      "url": "https://gyermekvasut.hu/menetrend/",
+      "note": "Date-specific services take precedence over a generic weekly pattern."
+    },
+    {
+      "title": "Children's Railway: Szépjuhászné works",
+      "url": "https://gyermekvasut.hu/2026/09/szepjuhaszne-allomas-felujitasa-miatt-modosul-a-menetrend/",
+      "note": "Current station works and altered operating arrangements."
+    },
+    {
+      "title": "Children's Railway: training and adult supervision",
+      "url": "https://gyermekvasut.hu/tanfolyam/",
+      "note": "Distinguishes young participants from adult drivers and safety staff."
+    }
+  ]
+}],
+"walk-paris-above-its-old-railway": [{
+  "basis": "public_sources",
+  "scope": "public_observation",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-10-27",
+  "reviewBy": "2026-11-26",
+  "accessUrl": "https://www.paris.fr/lieux/coulee-verte-rene-dumont-1772",
+  "sources": [
+    {
+      "title": "Paris City: Coulée verte René-Dumont",
+      "url": "https://www.paris.fr/lieux/coulee-verte-rene-dumont-1772",
+      "note": "Primary map, seasonal hours and current lift notices."
+    },
+    {
+      "title": "Paris City: parks and gardens",
+      "url": "https://www.paris.fr/pages/espaces-verts-139",
+      "note": "Municipal access and weather-closure context, not a guarantee that every entrance is open."
+    }
+  ]
+}],
+"ho-chi-minh-city-ao-show-bamboo": [{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-11-04",
+  "reviewBy": "2026-11-30",
+  "accessUrl": "https://v2.luneproduction.com/ao-show",
+  "sources": [
+    {
+      "title": "À Ố Show programme and calendar",
+      "url": "https://v2.luneproduction.com/ao-show",
+      "note": "Staged work, schedule and venue."
+    },
+    {
+      "title": "Lune Production visitor terms",
+      "url": "https://v2.luneproduction.com/customer-service/terms-conditions",
+      "note": "Ticket use, entry and event conditions."
+    }
+  ]
+}],
 
   "give-a-greenwich-village-jazz-set-your-full-attention": [
     {
@@ -19509,6 +19684,31 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
     },
   ],
   "stand-inside-the-room-that-holds-back-a-flood": [
+{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-11-05",
+  "reviewBy": "2026-11-25",
+  "accessUrl": "https://gaikaku.jp/course/",
+  "sources": [
+    {
+      "title": "G-Cans: public course formats",
+      "url": "https://gaikaku.jp/course/",
+      "note": "Basic 55-minute Underground Temple route, distinct from catwalk and extended courses."
+    },
+    {
+      "title": "G-Cans: individual booking and participation rules",
+      "url": "https://gaikaku.jp/information_list/1347/",
+      "note": "Booking window, stairs, age, Japanese guiding and operating restrictions."
+    },
+    {
+      "title": "Kasukabe floodway: November and December tour schedule",
+      "url": "https://gaikaku.jp/news_list/news_3300/",
+      "note": "Current operator schedule. Group vacancies do not establish individual availability."
+    }
+  ]
+},
     {
       "basis": "public_sources",
       "scope": "public_programme",
@@ -20717,6 +20917,31 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
     }
   ],
   "begin-kabuki-with-a-single-act": [
+{
+  "basis": "public_sources",
+  "scope": "public_programme",
+  "requiresSpecialPermission": false,
+  "checkedOn": "2026-11-04",
+  "reviewBy": "2026-11-30",
+  "accessUrl": "https://www.kabukiweb.net/about/ticket/single-act-tickets/",
+  "sources": [
+    {
+      "title": "Kabukiweb: single-act tickets",
+      "url": "https://www.kabukiweb.net/about/ticket/single-act-tickets/",
+      "note": "Shochiku explains how single-act admission differs from a full programme."
+    },
+    {
+      "title": "Shochiku: single-act ticket service",
+      "url": "https://www.e-tix.jp/shochiku_makumi/en/",
+      "note": "Authorised single-act ticket service for specific dates and times."
+    },
+    {
+      "title": "Kabukiweb: Kabukiza",
+      "url": "https://www.kabukiweb.net/theatres/kabukiza/",
+      "note": "Kabukiza lists its November programme and dedicated single-act ticket link."
+    }
+  ]
+},
     {
       "basis": "public_sources",
       "scope": "public_programme",

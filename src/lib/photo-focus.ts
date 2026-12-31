@@ -1,5 +1,10 @@
 /** Percentage anchors keep the subject inside both a tall guide and a wide card. */
 export const photoFocus: Readonly<Record<string, string>> = {
+  "/images/guides/naples-borbonica-wall.jpg": "92% 50%",
+  "/images/guides/valencia-my-first-paella.jpg": "18% 50%",
+  "/images/guides/porto-house-filigree-workshop.jpg": "72% 50%",
+  "/images/guides/fabriano-paper-sheet.jpg": "72% 50%",
+  "/images/guides/barbados-follow-the-south-coast-at-hastings.jpg": "86% 50%",
   "/images/guides/singapore-sungei-buloh.jpg": "50% 58%",
   "/images/guides/linz-find-two-ways-of-seeing-the-body-at-lentos.jpg": "50% 50%",
   "/images/guides/conaripe-termas-geometricas.jpg": "55% 54%",
@@ -34,7 +39,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/ilhavo-vista-alegre-porcelain-painting.jpg": "50% 68%",
   "/images/guides/melbourne-attica-native-ingredients.jpg": "50% 71%",
   "/images/guides/cacheuta-termas-mendoza-spa.jpg": "50% 65%",
-  "/images/guides/hong-kong-mplus-everyday-design.jpg": "50% 37%",
+  "/images/guides/hong-kong-mplus-everyday-design.jpg": "50% 68%",
   "/images/guides/montevideo-torres-garcia-museum.jpg": "50% 69%",
   "/images/guides/brussels-mim-listen-to-instruments.jpg": "50% 73%",
   "/images/guides/antwerp-sint-annatunnel-wooden-escalators.jpg": "50% 53%",
@@ -486,13 +491,11 @@ export const photoFocus: Readonly<Record<string, string>> = {
     "50% 50%",
   "/images/guides/dresden-climb-the-elbe-slope-beneath-a-suspended-carriage.jpg":
     "50% 50%",
-  "/images/guides/brighton-swim-along-the-curve-of-saltdeans-seaside-lido.jpg":
-    "50% 50%",
+  "/images/guides/brighton-swim-along-the-curve-of-saltdeans-seaside-lido.jpg": "67% 50%",
   "/images/guides/brussels-ride-the-escalator-between-two-atoms.jpg": "50% 50%",
   "/images/guides/alexandria-look-across-the-terraces-of-alexandrias-reading-room.jpg":
     "50% 50%",
-  "/images/guides/seattle-change-one-part-of-a-track-in-seattles-sound-lab.jpg":
-    "50% 50%",
+  "/images/guides/seattle-change-one-part-of-a-track-in-seattles-sound-lab.jpg": "33% 50%",
   "/images/guides/venice-take-a-chocolate-break-in-a-painted-room-on-piazza-san-marco.jpg":
     "50% 50%",
   "/images/guides/dublin-read-the-tide-from-dublins-island-of-sand.jpg":
@@ -964,7 +967,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
 
   "/images/guides/toronto-taste-peameal-at-the-south-market.jpg": "56% 64%",
   "/images/guides/portland-rise-from-the-waterfront-in-a-tram.jpg": "74% 50%",
-  "/images/guides/santos-notice-the-forest-beside-the-beach.jpg": "16% 50%",
+  "/images/guides/santos-notice-the-forest-beside-the-beach.jpg": "8% 50%",
   "/images/guides/sharjah-read-the-waterline-from-a-wasit-hide.jpg": "50% 43%",
   "/images/guides/brasilia-follow-the-cerrado-out-of-the-open.jpg": "42% 55%",
   "/images/guides/accra-read-a-courtyard-at-osu-castle.jpg": "42% 45%",
@@ -1019,7 +1022,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/lisbon-cinemateca-screening.jpg": "78% 52%",
   "/images/guides/singapore-ya-kun-kaya.jpg": "48% 55%",
   "/images/guides/rotterdam-watertaxi-crossing.jpg": "50% 53%",
-  "/images/guides/tokyo-ozu-washi-sheet.jpg": "48% 50%",
+  "/images/guides/tokyo-ozu-washi-sheet.jpg": "84% 50%",
   "/images/guides/seoul-yeouinaru-cycling.jpg": "85% 70%",
   "/images/guides/oslo-frank-znort-sunday.jpg": "52% 0%",
   "/images/guides/athens-greek-kitchen.jpg": "49% 0%",
@@ -1096,7 +1099,7 @@ export const photoFocus: Readonly<Record<string, string>> = {
   "/images/guides/stockholm-radhuset-underground-boule.jpg": "25% 50%",
   "/images/guides/fingal-peninsula-bath-house.jpg": "80% 50%",
   "/images/guides/oslo-toyenbadet-public-pool.jpg": "44% 50%",
-  "/images/guides/seoul-myeongdong-nanta.jpg": "34% 50%",
+  "/images/guides/seoul-myeongdong-nanta.jpg": "12% 50%",
   "/images/guides/kyoto-biovortex-athletics-forest.jpg": "89% 50%",
   "/images/guides/hanoi-bat-trang-old-quarter-clay.jpg": "14% 32%",
   "/images/guides/singapore-altitudex-first-flight.jpg": "63% 50%",

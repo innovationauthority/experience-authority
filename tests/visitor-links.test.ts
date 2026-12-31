@@ -46,3 +46,27 @@ test("The new baths operator and the full afternoon in the glass studio agree wi
     glass.slug,
   );
 });
+
+test("Restored guides preserve their expired interval and current visitor conditions", () => {
+  const returns = [
+    "ho-chi-minh-city-ao-show-bamboo",
+    "walk-paris-above-its-old-railway",
+    "ride-into-budas-hills-on-a-smaller-railway",
+    "notice-how-the-aaltos-made-room-for-living",
+    "find-napless-railway-story-beside-the-sea",
+    "open-a-book-inside-pariss-salle-ovale",
+    "stand-inside-the-room-that-holds-back-a-flood",
+    "watch-a-small-house-change-shape",
+    "begin-kabuki-with-a-single-act",
+    "follow-mastiha-back-to-the-tree",
+  ];
+  for (const slug of returns) {
+    const guide = active.find((g) => g.slug === slug);
+    assert.ok(guide, slug);
+    const previous = guideReviewHistory[slug].at(0)!;
+    assert.ok(canPublishGuide(guide, previous.reviewBy), slug);
+    assert.equal(canPublishGuide(guide, "2026-12-30"), false, slug);
+    assert.doesNotMatch(guide.responsibility, /October 2026/);
+  }
+  assert.match(active.find((g) => g.slug === returns[7])!.access, /12 January 2027/);
+});

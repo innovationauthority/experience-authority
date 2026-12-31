@@ -3773,24 +3773,24 @@ export const mediaBatch84: GuideMedia[] = [
   },
   {
     guideId: "dortmund-face-dortmunds-standing-terrace-in-an-empty-stadium",
-    title: "Dortmund’s empty stands seen from across the pitch",
+    title: "Dortmund Signal Iduna Park 3",
     src: "/images/guides/dortmund-face-dortmunds-standing-terrace-in-an-empty-stadium.jpg",
-    alt: "Dortmund’s empty stands seen from across the pitch.",
-    photographer: "DerHans04",
+    alt: "Empty rows of seats below the yellow roof trusses at Dortmund’s Signal Iduna Park.",
+    photographer: "Валерий Дед",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Signal_Iduna_Park_Panorama.jpg",
-    licenseName: "CC BY-SA 3.0 de",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "https://commons.wikimedia.org/wiki/File:Dortmund_Signal_Iduna_Park_3.jpg",
+    licenseName: "CC BY 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "Dortmund’s empty stands seen from across the pitch. The frame identifies the setting for this guide. Web copy resized with responsive display crops.",
+      "Empty rows of seats below the yellow roof trusses at Dortmund’s Signal Iduna Park. Archive view of the stadium. Tour access and the exact viewpoint vary. Resized and cropped for display.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-31",
       rationale:
-        "Dortmund’s empty stands seen from across the pitch. The frame identifies the setting for this guide. Web copy resized with responsive display crops.",
+        "The roof structure and pitch stay visible together, with empty seats in the foreground instead of a match crowd.",
     },
   },
   {

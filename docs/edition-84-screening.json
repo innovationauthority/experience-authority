@@ -11888,23 +11888,23 @@
     "nearestLocal": null,
     "localComparison": [],
     "overlap": [],
-    "photo": "https://commons.wikimedia.org/wiki/File:Signal_Iduna_Park_Panorama.jpg",
-    "asset": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Signal_Iduna_Park_Panorama.jpg",
-    "author": "DerHans04",
-    "license": "CC BY-SA 3.0 de",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-    "subject": "Signal Iduna Park Panorama.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Dortmund_Signal_Iduna_Park_3.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Dortmund_Signal_Iduna_Park_3.jpg",
+    "author": "Валерий Дед",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+    "subject": "Dortmund Signal Iduna Park 3.jpg",
     "originalSize": [
-      1200,
-      360
+      1280,
+      764
     ],
     "workingSize": [
-      1200,
-      360
+      1280,
+      764
     ],
-    "file": "full/q29-5",
-    "fileHash": "1eb62b27f8079eb11e09ff527b205ebfa8991e91b252d29f55a7c8f86f5a6754",
-    "credit": "Image: DerHans04 / Wikimedia Commons ↗",
+    "file": "public/images/guides/dortmund-face-dortmunds-standing-terrace-in-an-empty-stadium.jpg",
+    "fileHash": "dc1434de2e96f3a977cd9804c4180946a0c0dde46652fb98669c45eb2bae1d64",
+    "credit": "Image: Валерий Дед / Wikimedia Commons ↗",
     "cropReview": [
       "1:1",
       "3:2",

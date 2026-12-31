@@ -97,5 +97,16 @@
     "anchor": "50% 58%",
     "reason": "Birds and reflected light reveal the tidal habitat even in the square crop.",
     "limit": "The photograph does not imply access after closing or guaranteed sightings."
+  },
+  {
+    "id": "dortmund-face-dortmunds-standing-terrace-in-an-empty-stadium",
+    "source": "https://commons.wikimedia.org/wiki/File:Dortmund_Signal_Iduna_Park_3.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Dortmund_Signal_Iduna_Park_3.jpg",
+    "rendition": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Dortmund_Signal_Iduna_Park_3.jpg",
+    "credit": "Валерий Дед",
+    "license": "CC BY 3.0",
+    "anchor": "50% 50%",
+    "reason": "The roof structure and pitch stay visible together, with empty seats in the foreground instead of a match crowd.",
+    "limit": "Empty rows of seats below the yellow roof trusses at Dortmund’s Signal Iduna Park. Archive view of the stadium. Tour access and the exact viewpoint vary. Resized and cropped for display."
   }
 ]
