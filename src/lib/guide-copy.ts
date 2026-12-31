@@ -18,6 +18,56 @@ const edits: Record<
     >
   >
 > = {
+  // Ended notices are preserved in the original editions. These copy edits do not renew evidence.
+  "dearborn-ford-rouge-assembly": {
+    responsibility:
+      "Check the factory tour calendar separately from museum opening times. Production is never guaranteed, and weekends, breaks and maintenance affect activity. Stay on the public route and follow the current factory photography rules.",
+  },
+  "follow-a-story-around-the-next-bend-at-efteling": {
+    responsibility:
+      "Some stories contain darker fairytale imagery and sudden effects, so choose scenes with your group’s sensitivities in mind. Check the park’s accessibility information and daily maintenance list. Droomvlucht is optional on this route. Outdoor paths need weather-appropriate clothing. Do not climb scenery or enter planted areas.",
+  },
+  "look-closer-at-a-mountain-of-plants-in-singapore": {
+    responsibility:
+      "The current Jurassic World presentation includes loud sound and flashing-light effects. Check sensory suitability and current ticket combinations before booking. Check the Cloud Forest maintenance dates before buying a timed ticket. Elevated walkways may not suit everyone, so check the accessible route and lift arrangements directly. Bring a light layer for the cooled interior, stay on paths and do not touch or collect plants.",
+  },
+  "let-a-hundred-second-ride-redraw-zurich": {
+    responsibility:
+      "The operator explicitly states that the Polybahn is not barrier-free. Do not rely on a general public-transport accessibility assumption. Check the Polybahn service notices for daytime interruptions. Ordinary service is listed daily, with later starts at weekends. A valid ZVV zone 110 ticket includes the ride, while the special single ticket is sold at the stations. Confirm your own ticket's validity. Keep doors and boarding areas clear and follow staff instructions. The terrace remains exposed to weather.",
+  },
+  "let-budapest-appear-between-the-trees": {
+    responsibility:
+      "This is an open chairlift, not an enclosed gondola. Consider height sensitivity and boarding mobility before buying a ticket. Ask the operator about specific access needs. Children under ten need an accompanying adult under the published rules. Weather and scheduled maintenance can stop service. Check the chairlift timetable for your date before setting out. Hours shorten seasonally. Hold the safety bar as instructed, never leave the chair in motion and follow the requirement to disembark at each station.",
+  },
+  "slow-tokyo-to-the-distance-between-garden-stones": {
+    responsibility:
+      "The operator lists 09:00 to 17:00 opening with last entry at 16:30 and closure from 29 December to 1 January. Follow current signs rather than assuming a continuous circuit. Uneven stones and pond edges need care, especially in rain and with children. Consult the access map or staff for a suitable route. Do not feed wildlife, leave paths or assume the waterside pavilion is a walk-in teahouse. Tea-room hire and special events have separate arrangements.",
+  },
+  "hear-paris-through-the-glass-of-sainte-chapelle": {
+    responsibility:
+      "Book the exact date, programme and admission category. Concert access and daytime monument admission are different products. Confirm the exact dated performance before booking. Restoration scaffolding is also reported inside the chapel, unlike the historical photograph. Allow time for security and check arrival, bag, age and mobility requirements with the organiser. Do not promise daylight through the windows at an evening concert. Follow the event's recording and photography rules and respect the other listeners.",
+  },
+  "give-a-stockholm-day-a-sauna-pause-at-hellasgarden": {
+    summary:
+      "Book a public sauna session at Hellasgården and leave space for a slower lakeside visit. Check the session calendar before making the trip.",
+    responsibility:
+      "Check the live booking calendar for sauna availability. Sessions are normally 90 minutes including changing, booked online. Check whether the slot is separated or mixed and what clothing rules apply. Shower and use a sitting towel. Do not bring alcohol, food or glass. Heat is not suitable for everyone, and no health benefit is promised. Cold-water swimming is optional and outside this guide's activity. Ask about age rules and physical access before booking.",
+  },
+  "listen-around-nashvilles-bluegrass-picking-circle": {
+    responsibility:
+      "Use a current Bluegrass Jam date, not the separate Sunday Gospel or a paid evening show. Confirm that the jam appears on the calendar for your Sunday. Seats and entry depend on capacity. The FAQ welcomes minors with an adult chaperone and describes a ramp and single-floor venue, but confirm your specific access needs. Only appropriate bluegrass instruments are invited into the jam. Ask before recording or photographing players. Alcohol is optional, and no particular performer or skill lesson is promised.",
+  },
+  "let-the-band-open-the-dance-floor": {
+    access:
+      "Open Vermilionville’s events calendar and look for Bal du Dimanche. Check the band and start time before travelling. Other events can displace the dance. No EA booking or commission.",
+  },
+  "listen-for-the-turn-inside-mugham": {
+    kernel:
+      "Start with the Azerbaijan Tourism Board’s introduction to mugham. Pick a current public concert and follow how the voice and accompanying instruments hold and then vary a phrase. Look for a dated Mugham Evening on the International Mugham Center programme. Other dates may bring different performers or programmes.",
+  },
+  "singapore-taste-the-coconut-rice-first-on-beach-road": {
+    duration: "Allow 45 to 60 minutes.",
+  },
   "otake-cross-the-wooden-arches-of-kintai-bridge": {
     summary:
       "Stand on the bank of the Nishiki in Iwakuni and trace the bridge in one sweep. On foot, each change of slope sets a new pace.",

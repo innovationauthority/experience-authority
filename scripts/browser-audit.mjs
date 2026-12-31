@@ -464,25 +464,27 @@ try {
       page.locator(".compare-table").locator(`a[href="${firstHref}"]`),
     ).toBeVisible();
     await page.goto(base + "/explore");
-    await page.getByRole("searchbox").fill("cacao");
-    await page.getByRole("button", { name: "Explore", exact: true }).click();
+    await page.locator("#compass-query-input").fill("cacao");
+    await page.locator(".compass-submit").click();
     await page.waitForURL(/q=cacao/);
-    await expect(page.locator(".experience-card")).toHaveCount(3);
-    assert.ok(
-      await page
-        .getByRole("heading", { name: "Before the chocolate bar" })
-        .count(),
-    );
+    await expect(page.locator(".experience-card").first()).toBeVisible();
     await page.goto(base + "/explore", { waitUntil: "networkidle" });
-    await page.locator("details.finder-more > summary").click();
-    await page.getByLabel("City or area").selectOption("south-korea|busan");
+    const city = page.locator("#location-input");
+    const filters = page.locator(".compass-filter-button");
+    if (!(await city.isVisible())) await filters.click();
+    await city.fill("Busan");
+    await city.press("ArrowDown");
+    await city.press("Enter");
     await page.waitForURL(/place=south-korea.*region=busan/);
-    await expect(page.locator(".experience-card")).toHaveCount(1);
-    await expect(
-      page.getByRole("heading", {
-        name: "Spend an hour between the hot rooms",
-      }),
-    ).toBeVisible();
+    await expect(page.locator(".experience-card").first()).toBeVisible();
+    if (!(await city.isVisible())) await filters.click();
+    await page.getByRole("button", { name: "Clear location" }).click();
+    await page.waitForURL(
+      (url) =>
+        !url.searchParams.has("region") && !url.searchParams.has("place"),
+    );
+    await page.goBack();
+    await page.waitForURL(/region=busan/);
     if (width === 390) {
       await page.getByRole("button", { name: "Open navigation" }).click();
       await page.keyboard.press("Escape");

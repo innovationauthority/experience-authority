@@ -41,6 +41,18 @@ const gaps = dates.filter((d) => {
   const guide = bySlug.get(d.slug);
   return d.date <= through && (!guide || !canPublishGuide(guide, d.date));
 });
+// Count consecutive eligible dates. The last scheduled date alone can hide a hole.
+const scheduled = new Set(
+  dates
+    .filter((d) => {
+      const item = bySlug.get(d.slug);
+      return item && canPublishGuide(item, d.date);
+    })
+    .map((d) => d.date),
+);
+let covered = 0;
+while (scheduled.has(shiftDay(today, covered))) covered++;
+const firstUncovered = shiftDay(today, covered);
 const work = current.flatMap((guide) => {
   const review = guide.guideReview;
   if (!review) return [];
@@ -134,10 +146,12 @@ if (summary) {
     count + " to check now",
     nextWeek.length + " through " + shiftDay(today, 7),
     gaps.length + " scheduled gaps",
+    "Today coverage through " + shiftDay(firstUncovered, -1),
+    ...(covered < 15 ? ["Plan the next Today editions now"] : []),
     "Next review " + (plan[0]?.reviewOn ?? "none"),
     "Run pnpm review:queue",
   ].join(" | ");
-  if (unreviewed.length || nextWeek.length || gaps.length)
+  if (unreviewed.length || nextWeek.length || gaps.length || covered < 15)
     console.warn(message);
   else console.log(message);
 } else {
@@ -171,6 +185,11 @@ if (summary) {
           date,
           slug,
         })),
+        todayCoverage: {
+          consecutiveDays: covered,
+          firstUncovered,
+          needsCommission: covered < 15,
+        },
         lastScheduledDate: publishedDiscoveries
           .map((d) => d.date)
           .sort()

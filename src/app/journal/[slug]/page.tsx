@@ -1,3 +1,4 @@
+import { VisitNotices } from "@/components/visit-notices";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -197,6 +198,7 @@ export default async function JournalArticlePage({ params }: Props) {
             <p className="eyebrow">Decision guide</p>
             <h2 id="decision-title">{article.decision.title}</h2>
             <p>{article.decision.intro}</p>
+            <VisitNotices slugs={article.guides.map((guide) => guide.slug)} />
             <ol>
               {article.decision.questions.map((question, index) => (
                 <li key={question}>

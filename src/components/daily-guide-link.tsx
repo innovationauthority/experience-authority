@@ -14,9 +14,7 @@ export function DailyGuideLink({ guideSlug, entry, ...props }: Props) {
     <Link
       {...props}
       href={`/experiences/${guideSlug}`}
-      onClick={() =>
-        trackEaEvent("daily_open_guide", { guide_slug: guideSlug, entry })
-      }
+      onClick={() => trackEaEvent("daily_open_guide", { entry })}
     />
   );
 }

@@ -63,7 +63,7 @@ export function AddToDay({ id }: { id: string }) {
       setUndo({ before, after });
       setChoosing(false);
       window.dispatchEvent(new Event(TRIP_UPDATED_EVENT));
-      trackEaEvent("journey_add_guide", { guide_id: id });
+      trackEaEvent("journey_add_guide");
       if (updated.entries.length === 2)
         trackEaEvent("journey_two_distinct_stops");
     } catch {

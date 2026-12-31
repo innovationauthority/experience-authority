@@ -1,3 +1,4 @@
+import { winterDays } from "./city-days-winter";
 import { destinationDepthChapters85 } from "./destination-depth-chapters-85";
 import { destinationDepthChapters } from "./destination-depth-chapters";
 import { destinationDepthChapters80 } from "./destination-depth-chapters-80";
@@ -26,6 +27,7 @@ export const cityChapters: readonly CityChapter[] = [
     ...chapter,
     publishedOn: "2026-12-04",
   })),
+  ...winterDays,
   ...destinationDepthChapters85,
   ...destinationDepthChapters80,
   ...destinationDepthChapters,

@@ -436,3 +436,16 @@
     letter-spacing: 0.035em;
   }
 }
+
+.visit-notices {
+  margin-block: 1rem;
+  padding-inline-start: 1rem;
+  border-inline-start: 2px solid currentColor;
+  max-width: 62ch;
+}
+.visit-notices > p {
+  margin-block: 0.4rem;
+  font-size: 1rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}

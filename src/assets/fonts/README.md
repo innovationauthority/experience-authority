@@ -1,13 +1,8 @@
 # Public typography
 
-Experience Authority uses two self-hosted variable families under the SIL Open Font License 1.1:
+The site loads Aeonik Pro Light (300), Regular (400) and Bold (700) from this directory in src/app/layout.tsx. The OFL files here apply to Source Sans 3 and Newsreader only. No evidence of Aeonik Pro webfont coverage for experienceauthority.com was located in this project. Record the licence holder, permitted domain, weights and distribution scope before providing font files to any partner.
 
-- Source Sans 3 for navigation, controls and reading copy. `OFL.txt` is the governing licence.
-- Newsreader for editorial display typography. `Newsreader-OFL.txt` is the governing licence.
-
-No supplied Aeonik Pro assets are retained in this public project.
-
-Sources:
+## Open font references
 
 - https://github.com/google/fonts/tree/main/ofl/sourcesans3
 - https://github.com/google/fonts/tree/main/ofl/newsreader

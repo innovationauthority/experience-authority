@@ -3,7 +3,7 @@ import { photoFocus } from "@/lib/photo-focus";
 import { getExperiences } from "@/lib/data";
 import { discoveryTerms, regionDisplayName } from "@/lib/catalog";
 import { discoveryProfiles } from "@/lib/discovery-profiles";
-import type { SearchEntry } from "@/lib/home-search";
+import { resolveHomeSearch, type SearchEntry } from "@/lib/home-search";
 
 // The browser fetches this public index on demand. Keystrokes and Passport
 // contents stay on the device. Only explicit submissions navigate to Compass.
@@ -52,7 +52,21 @@ function indexFor(day: string) {
   lastIndex = { day, body };
   return body;
 }
-export function GET() {
+export function GET(request: Request) {
+  const q = new URL(request.url).searchParams.get("q");
+  if (q !== null) {
+    const rows: SearchEntry[] = JSON.parse(
+      indexFor(new Date().toISOString().slice(0, 10)),
+    );
+    return new Response(null, {
+      status: 303,
+      headers: {
+        Location: resolveHomeSearch(rows, q),
+        "Cache-Control": "private, no-store",
+        "X-Robots-Tag": "noindex",
+      },
+    });
+  }
   return new Response(indexFor(new Date().toISOString().slice(0, 10)), {
     headers: {
       "Content-Type": "application/json; charset=utf-8",

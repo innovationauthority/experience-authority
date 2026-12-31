@@ -1,5 +1,5 @@
 "use client";
-import { normalizeSearch, sensitiveRequest } from "@/lib/normalize-search";
+import { sensitiveRequest } from "@/lib/normalize-search";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -110,21 +110,9 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
       <div id="front-search-panel">
         <form
           role="search"
-          action="/explore"
+          action="/api/home-search"
           method="get"
-          onSubmit={(e) => {
-            trackEaEvent("home_search");
-            const direct = matches.filter(
-              (m) =>
-                m.destination &&
-                !m.correction &&
-                normalizeSearch(m.place) === normalizeSearch(query.trim()),
-            );
-            if (direct.length === 1 && direct[0].destination) {
-              e.preventDefault();
-              window.location.assign(direct[0].destination);
-            }
-          }}
+          onSubmit={() => trackEaEvent("home_search")}
         >
           <label htmlFor="home-search" className="sr-only">
             Search by place or experience

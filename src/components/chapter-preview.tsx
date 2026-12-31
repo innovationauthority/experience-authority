@@ -1,3 +1,4 @@
+import { VisitNotices } from "@/components/visit-notices";
 import { cityChoices } from "@/lib/city-choices";
 import { VisitChoices } from "./visit-choices";
 import Link from "next/link";
@@ -19,6 +20,7 @@ export function ChapterPreview({
         <div>
           <h2 id={`start-${chapter.slug}`}>Plan your visit</h2>
           <p>{chapter.pace}</p>
+          <VisitNotices slugs={chapter.stops.map((stop) => stop.slug)} />
         </div>
         <Link
           className="button button-dark"

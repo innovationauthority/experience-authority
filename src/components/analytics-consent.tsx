@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import {
   ANALYTICS_CONSENT_KEY,
+  publicEventParameters,
   ANALYTICS_EVENT,
   ANALYTICS_PREFERENCES_EVENT,
   type AnalyticsConsentChoice,
@@ -55,6 +56,24 @@ function safeReferrer() {
   }
 }
 
+function storedChoice(): AnalyticsConsentChoice | null {
+  try {
+    const value = localStorage.getItem(ANALYTICS_CONSENT_KEY);
+    return value === "granted" || value === "denied" ? value : null;
+  } catch {
+    return "denied";
+  }
+}
+
+function stopAnalytics(id: string) {
+  Object.assign(window, { [`ga-disable-${id}`]: true });
+  window.gtag?.("consent", "update", deniedConsent);
+  document.querySelector("script[data-ea-analytics]")?.remove();
+  window.gtag = undefined;
+  window.dataLayer = [];
+  clearAnalyticsCookies();
+}
+
 export function AnalyticsConsent({ measurementId }: { measurementId: string }) {
   const pathname = usePathname();
   const panel = useRef<HTMLElement>(null);
@@ -64,21 +83,35 @@ export function AnalyticsConsent({ measurementId }: { measurementId: string }) {
   const [preferencesOpen, setPreferencesOpen] = useState(false);
 
   useEffect(() => {
-    try {
-      const stored = localStorage.getItem(ANALYTICS_CONSENT_KEY);
-      setChoice(stored === "granted" || stored === "denied" ? stored : null);
-    } catch {
-      // Consent cannot be remembered, so analytics must remain off.
-      setChoice("denied");
-    }
+    const sync = () => {
+      const current = storedChoice();
+      if (current !== "granted" && started.current) {
+        started.current = false;
+        stopAnalytics(measurementId);
+        location.reload();
+        return;
+      }
+      setChoice(current);
+    };
+    const storage = (event: StorageEvent) => {
+      if (event.key === null || event.key === ANALYTICS_CONSENT_KEY) sync();
+    };
+    sync();
     setReady(true);
     const open = () => setPreferencesOpen(true);
+    window.addEventListener("storage", storage);
+    window.addEventListener("pageshow", sync);
     window.addEventListener(ANALYTICS_PREFERENCES_EVENT, open);
-    return () => window.removeEventListener(ANALYTICS_PREFERENCES_EVENT, open);
-  }, []);
+    return () => {
+      window.removeEventListener("storage", storage);
+      window.removeEventListener("pageshow", sync);
+      window.removeEventListener(ANALYTICS_PREFERENCES_EVENT, open);
+    };
+  }, [measurementId]);
 
   useEffect(() => {
-    if (choice !== "granted" || started.current) return;
+    if (choice !== "granted" || storedChoice() !== "granted" || started.current)
+      return;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () {
       window.dataLayer?.push(arguments);
@@ -105,7 +138,8 @@ export function AnalyticsConsent({ measurementId }: { measurementId: string }) {
   }, [choice, measurementId]);
 
   useEffect(() => {
-    if (choice !== "granted" || !window.gtag) return;
+    if (choice !== "granted" || storedChoice() !== "granted" || !window.gtag)
+      return;
     window.gtag("event", "page_view", {
       page_path: pathname,
       page_location: `${location.origin}${pathname}`,
@@ -116,11 +150,12 @@ export function AnalyticsConsent({ measurementId }: { measurementId: string }) {
 
   useEffect(() => {
     const send = (event: Event) => {
-      if (choice !== "granted" || !window.gtag) return;
+      if (choice !== "granted" || storedChoice() !== "granted" || !window.gtag)
+        return;
       const detail = (event as CustomEvent<TrackedEvent>).detail;
       if (!detail || !/^[a-z][a-z0-9_]{0,39}$/.test(detail.name)) return;
       window.gtag("event", detail.name, {
-        ...detail.parameters,
+        ...publicEventParameters(detail.parameters),
         page_location: `${location.origin}${pathname}`,
       });
     };
@@ -133,6 +168,7 @@ export function AnalyticsConsent({ measurementId }: { measurementId: string }) {
       localStorage.setItem(ANALYTICS_CONSENT_KEY, next);
     } catch {
       // Never start analytics when the visitor's choice cannot be retained.
+      if (started.current) stopAnalytics(measurementId);
       setChoice("denied");
       setPreferencesOpen(false);
       return;
@@ -140,8 +176,8 @@ export function AnalyticsConsent({ measurementId }: { measurementId: string }) {
     setChoice(next);
     setPreferencesOpen(false);
     if (next === "denied" && started.current) {
-      window.gtag?.("consent", "update", deniedConsent);
-      clearAnalyticsCookies();
+      started.current = false;
+      stopAnalytics(measurementId);
       location.reload();
     }
   }

@@ -20,7 +20,7 @@ import { localDayChapters } from "../src/lib/local-day-chapters";
 test("Complete local chapters offer real contrasting experiences and planning constraints", () => {
   // Exercise the complete authored catalogue outside the winter closures.
   const resolved = resolveCityChapters(publicGuides, "2027-03-20");
-  assert.equal(resolved.length, 299);
+  assert.equal(resolved.length, 303);
   for (const chapter of resolved) {
     assert.ok(chapter.stops.length >= 2);
     assert.equal(

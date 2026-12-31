@@ -1,4 +1,5 @@
-import { cardRow } from "@/lib/card-wire";
+import { compassPreview } from "@/lib/compass-preview";
+import { readFinderQuery } from "@/lib/experience-finder";
 import Link from "next/link";
 import { Suspense } from "react";
 import { CompassBrowser } from "@/components/compass-browser";
@@ -18,7 +19,11 @@ export async function generateMetadata({ searchParams }: Props) {
     Object.keys(await searchParams).length > 0,
   );
 }
-export default function Explore() {
+export default async function Explore({ searchParams }: Props) {
+  const params = await searchParams;
+  const query = readFinderQuery((key) =>
+    Array.isArray(params[key]) ? params[key][0] : params[key],
+  );
   const items = orderExperienceDirectory(getExperiences());
   return (
     <div className="wrap compass-page">
@@ -36,7 +41,7 @@ export default function Explore() {
         }
       >
         <CompassBrowser
-          rows={items.map((item) => cardRow(toCardExperience(item)))}
+          {...compassPreview(items.map(toCardExperience), query)}
         />
       </Suspense>
     </div>

@@ -23,3 +23,21 @@ export function trackEaEvent(
     new CustomEvent(ANALYTICS_EVENT, { detail: { name, parameters } }),
   );
 }
+
+// Never pass identifiers, free text, search terms or saved states to the tag.
+export function publicEventParameters(params: AnalyticsEventParameters = {}) {
+  const result: AnalyticsEventParameters = {};
+  for (const key of ["visible_count", "stop_count", "guide_count"]) {
+    const v = params[key];
+    if (typeof v === "number" && Number.isSafeInteger(v) && v >= 0)
+      result[key] = v;
+  }
+  for (const [key, values] of Object.entries({
+    method: ["native", "clipboard", "manual", "text_download", "print"],
+    entry: ["photograph", "guide_link"],
+  })) {
+    const v = params[key];
+    if (typeof v === "string" && values.includes(v)) result[key] = v;
+  }
+  return result;
+}

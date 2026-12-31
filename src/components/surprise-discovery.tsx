@@ -44,7 +44,7 @@ export function SurpriseDiscovery({
       const exhausted = items.every((item) => previous.includes(item.slug));
       return exhausted ? [next.slug] : [...previous, next.slug];
     });
-    trackEaEvent("discovery_surprise", { guide_id: next.id });
+    trackEaEvent("discovery_surprise");
   }
 
   return (

@@ -200,3 +200,22 @@ export function searchSuggestions(
     ...places.filter(({ score }) => score < 40),
   ].slice(0, 5);
 }
+
+// Enter always resolves against the published catalogue, even before suggestions arrive.
+export function resolveHomeSearch(entries: SearchEntry[], input: string) {
+  const q = input.trim().slice(0, 200);
+  if (!q) return "/explore";
+  const name = normalizeSearch(q);
+  const exact = new Set<string>();
+  for (const row of entries) {
+    if (row.area && row.href && normalizeSearch(row.area) === name)
+      exact.add(row.href);
+    const country =
+      row.countryHref ?? row.href?.split("/").slice(0, 3).join("/");
+    if (country && normalizeSearch(row.country) === name) exact.add(country);
+  }
+  const [path] = exact;
+  if (exact.size === 1 && /^\/places\/[a-z0-9-]+(?:\/[a-z0-9-]+)?$/.test(path))
+    return path;
+  return "/explore?" + new URLSearchParams({ q }).toString();
+}

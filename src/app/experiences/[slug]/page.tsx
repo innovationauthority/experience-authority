@@ -1,3 +1,4 @@
+import { VisitNotices } from "@/components/visit-notices";
 import { LocalNote } from "@/components/local-note";
 import { companion } from "@/lib/discovery-pairs";
 import { ViewTransition } from "react";
@@ -46,7 +47,7 @@ type Props = {
   params: Promise<{ slug: string }>;
   searchParams: Promise<{ from?: string | string[] }>;
 };
-export async function generateMetadata({ params }: Props) {
+export async function generateMetadata({ params, searchParams }: Props) {
   const { slug } = await params;
   const item = getExperience(slug);
   if (!item) {
@@ -65,7 +66,7 @@ export async function generateMetadata({ params }: Props) {
       ? "Some stories require limited visibility. No location, holder or access details are shared here."
       : item.summary,
     `/experiences/${encodeURIComponent(item.slug)}`,
-    !isDiscoverable(item),
+    !isDiscoverable(item) || Object.keys(await searchParams).length > 0,
   );
   const media = !protectedStory && guideMediaFor(item.id);
   if (!media) return metadata;
@@ -313,6 +314,7 @@ export default async function Experience({ params, searchParams }: Props) {
               <dd>{item.duration}</dd>
             </div>
           </dl>
+          <VisitNotices slugs={[item.slug]} />
           {item.guideReview && (
             <div className="detail-start-actions">
               <ExperienceActions item={item} guidePrimary />

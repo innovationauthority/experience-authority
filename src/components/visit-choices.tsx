@@ -1,3 +1,4 @@
+import { VisitNotices } from "@/components/visit-notices";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { cityChoices } from "@/lib/city-choices";
@@ -19,6 +20,7 @@ export function VisitChoices({
       aria-labelledby="visit-choices-title"
     >
       <h2 id="visit-choices-title">How much time do you have?</h2>
+      <VisitNotices slugs={chapter.stops.map((stop) => stop.slug)} />
       <div>
         {choices.map(({ label, title, detail, href }) => (
           <Link key={href} href={href}>

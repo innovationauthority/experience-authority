@@ -2,6 +2,12 @@
  * longer narrative for exceptions. A missing entry makes no numeric claim.
  * Never infer a one-hour visit from the general “short” discovery profile. */
 const excludingQueues = new Map<string, readonly [number, number]>([
+  ["sydney-step-below-the-street-into-sydneys-former-reservoir", [60, 60]],
+  ["christchurch-read-christchurch-from-a-heritage-tram-window", [60, 60]],
+  ["lima-walk-through-a-tunnel-of-water-after-dark", [60, 60]],
+  ["berlin-swim-in-neukollns-vaulted-municipal-baths", [60, 60]],
+  ["sapporo-watch-sapporos-street-grid-light-up-from-mount-moiwa", [90, 90]],
+  ["puebla-read-the-room-built-around-books", [30, 45]],
   ["lima-walk-between-the-pots-in-limas-open-storerooms", [90, 90]],
   ["gaziantep-follow-a-roman-floor-uphill-from-the-euphrates", [90, 90]],
   ["yerevan-go-up-inside-yerevans-cascade-and-walk-down-outside", [60, 60]],
@@ -241,6 +247,38 @@ export const visitMinutes = new Map<string, readonly [number, number]>([
   ["read-lisbons-ceremonial-coaches-from-the-wheels-up", [60, 90]],
   ["walk-into-lisbons-unheated-garden", [45, 75]],
   ...excludingQueues,
+  [
+    "amsterdam-hear-the-story-of-tuschinski-before-the-screen-lights-up",
+    [45, 45],
+  ],
+  ["oslo-go-behind-the-public-foyer-of-oslos-opera-house", [50, 50]],
+  ["hong-kong-island-walk-the-old-police-compound-at-tai-kwun", [45, 45]],
+  [
+    "buenos-aires-let-a-red-bridge-disappear-behind-the-trees-in-palermo",
+    [45, 45],
+  ],
+  ["toronto-walk-a-new-shoreline-at-torontos-leslie-street-spit", [90, 90]],
+  ["singapore-taste-the-coconut-rice-first-on-beach-road", [45, 60]],
+  ["taichung-shake-two-styles-of-tea-by-hand", [50, 50]],
+  ["yokohama-walk-a-cadets-deck-on-nippon-maru", [45, 45]],
+  ["st-louis-take-a-route-through-a-reused-warehouse", [90, 150]],
+  ["noto-find-the-faces-under-the-balconies", [25, 45]],
+  ["noto-follow-the-coast-to-the-vendicari-tonnara", [60, 100]],
+  ["dundee-find-the-waterline-in-a-design-museum", [60, 100]],
+  ["dundee-look-for-the-ice-in-discoverys-timbers", [75, 120]],
+  ["gaia-start-with-the-fishing-gear-in-afurada", [60, 80]],
+  ["kuopio-read-the-shoreline-from-puijo", [45, 70]],
+  ["norrkoping-follow-the-water-between-the-mills", [40, 65]],
+  ["pinglin-watch-a-current-from-the-fern-walk", [40, 65]],
+  ["vila-franca-follow-the-shelter-from-corpo-santo", [35, 65]],
+  ["torshavn-follow-the-harbour-edge-through-tinganes", [35, 65]],
+  ["torshavn-follow-a-mark-in-the-national-museum", [60, 85]],
+  ["koyasan-walk-okunoin-before-the-last-bridge", [75, 110]],
+  ["aachen-stand-inside-the-palace-chapel", [30, 45]],
+  ["new-plymouth-look-through-te-rewa-rewa", [25, 45]],
+  ["kobarid-walk-into-the-limestone-room-at-kozjak", [75, 100]],
+  ["puebla-compare-moles-in-three-bites", [60, 90]],
+  ["rotorua-walk-the-museums-story-outside", [90, 90]],
   ["kyoto-listen-for-the-koto-before-the-stage-changes-in-gion", [60, 60]],
   // Whole on-site visits supported by each guide's public duration. No transfers.
   ["a-bowl-of-attention", [45, 45]],
@@ -851,11 +889,36 @@ export function fitsTwoHours(slug: string) {
   return !!range && range[1] > 60 && range[1] <= 120;
 }
 
+const timeContext = new Map<string, string>([
+  [
+    "amsterdam-hear-the-story-of-tuschinski-before-the-screen-lights-up",
+    "Audio tour · 45 min",
+  ],
+  [
+    "oslo-go-behind-the-public-foyer-of-oslos-opera-house",
+    "50 min · choose tour language",
+  ],
+  [
+    "hong-kong-island-walk-the-old-police-compound-at-tai-kwun",
+    "Heritage tour · about 45 min",
+  ],
+  [
+    "toronto-walk-a-new-shoreline-at-torontos-leslie-street-spit",
+    "Partial walk · about 90 min",
+  ],
+  ["yokohama-walk-a-cadets-deck-on-nippon-maru", "On board · about 45 min"],
+  ["noto-find-the-faces-under-the-balconies", "Outside · 25–45 min"],
+  ["aachen-stand-inside-the-palace-chapel", "Basic entry · 30–45 min"],
+  ["new-plymouth-look-through-te-rewa-rewa", "From Lake Rotomanu · 25–45 min"],
+]);
 export function visitTimeLabel(slug: string) {
+  const context = timeContext.get(slug);
+  if (context) return context;
   const range = visitMinutes.get(slug);
   if (!range) return;
   const [min, max] = range;
-  if (excludingQueues.has(slug)) return "About " + max + " min + queue";
+  if (excludingQueues.has(slug))
+    return "About " + (min === max ? max : min + "–" + max) + " min + queue";
   if (min !== max) return min + "–" + max + " min";
   return min === 60
     ? "About an hour"

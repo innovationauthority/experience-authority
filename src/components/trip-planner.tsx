@@ -1,4 +1,5 @@
 "use client";
+import { VisitNotices } from "@/components/visit-notices";
 import { DayPicker, type DayOption } from "./day-picker";
 import { publicCatalogue } from "@/lib/passport-catalogue-client";
 import { matchDay } from "@/lib/day-guidance";
@@ -154,7 +155,7 @@ export function TripPlanner({
     );
     if (next.entries.length === trip.entries.length) return;
     update(next);
-    trackEaEvent("journey_add_guide", { guide_id: id });
+    trackEaEvent("journey_add_guide");
     requestAnimationFrame(() => {
       const list = document.getElementById("your-plan-stops");
       list?.focus({ preventScroll: true });
@@ -330,6 +331,11 @@ export function TripPlanner({
                 </ProposalHeading>
               )}
               <p>{proposal.pace}</p>
+              <VisitNotices
+                slugs={proposal.choices.map(
+                  ({ id }) => items.find((entry) => entry.id === id)?.slug,
+                )}
+              />
               {!proposal.dayTitle && (
                 <p className="small-note">
                   {directFromDestination
@@ -710,6 +716,7 @@ export function TripPlanner({
                         </Link>
                       </h3>
                       <p>{item.duration}</p>
+                      <VisitNotices slugs={[item.slug]} />
                       <p>{item.participation}</p>
                     </>
                   ) : (
@@ -850,6 +857,7 @@ export function TripPlanner({
                     </Link>
                   </h3>
                   <p>{item.planning?.time || item.duration}</p>
+                  <VisitNotices slugs={[item.slug]} />
                   <button
                     type="button"
                     className="button button-outline"

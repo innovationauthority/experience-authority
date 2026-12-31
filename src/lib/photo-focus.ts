@@ -1,5 +1,9 @@
 /** Percentage anchors keep the subject inside both a tall guide and a wide card. */
 export const photoFocus: Readonly<Record<string, string>> = {
+  "/images/guides/seoul-gugak-dance.jpg": "50% 88%",
+  "/images/guides/tokyo-suntory-hall-concert.jpg": "50% 82%",
+  "/images/guides/asturias-trabanco-cider.jpg": "50% 85%",
+  "/images/guides/budapest-fono-tanchaz.jpg": "75% 50%",
   "/images/guides/hear-one-instrument-at-a-time-at-leipzigs-bach-museum.jpg":
     "50% 96%",
   "/images/guides/naples-borbonica-wall.jpg": "92% 50%",

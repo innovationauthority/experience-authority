@@ -90,15 +90,7 @@ export function PassportProvider({
         ? "Saved to your Passport on this device."
         : "Removed from your Passport.",
     );
-    trackEaEvent(stage ? "passport_save" : "passport_remove", {
-      guide_id: id,
-      ...(stage
-        ? {
-            passport_stage: stage,
-            first_in_passport: Object.keys(data.saved).length === 0,
-          }
-        : {}),
-    });
+    trackEaEvent(stage ? "passport_save" : "passport_remove");
     persist({ ...data, saved });
   }
   function toggleCompare(id: string) {
@@ -112,10 +104,7 @@ export function PassportProvider({
     const compare = data.compare.includes(id)
       ? data.compare.filter((x) => x !== id)
       : [...data.compare, id];
-    trackEaEvent(
-      compare.includes(id) ? "comparison_add" : "comparison_remove",
-      { guide_id: id, comparison_size: compare.length },
-    );
+    trackEaEvent(compare.includes(id) ? "comparison_add" : "comparison_remove");
     setMessage(
       `${compare.length} ${compare.length === 1 ? "experience" : "experiences"} in your comparison.`,
     );

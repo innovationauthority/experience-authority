@@ -20,11 +20,18 @@ import { destinationPlanGuides } from "@/lib/destinations";
 import { orderExperienceDirectory } from "@/lib/home-curation";
 import { chapterStartingPoints } from "@/lib/chapter-starting-points";
 
-export const metadata = pageMetadata(
-  "Plan a journey",
-  "Arrange saved experiences by day, keep practical notes and share your private journey draft.",
-  "/plan",
-);
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  return pageMetadata(
+    "Plan a journey",
+    "Arrange saved experiences by day, keep practical notes and share your private journey draft.",
+    "/plan",
+    Object.keys(await searchParams).length > 0,
+  );
+}
 
 export default async function PlanPage({
   searchParams,

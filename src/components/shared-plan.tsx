@@ -1,4 +1,5 @@
 "use client";
+import { VisitNotices } from "@/components/visit-notices";
 import { publicCatalogue } from "@/lib/passport-catalogue-client";
 import { matchDay } from "@/lib/day-guidance";
 import { useDayGuidance } from "./use-day-guidance";
@@ -166,6 +167,7 @@ export function SharedPlan() {
                   )}
                 </h2>
                 {hint?.pace && <p>{hint.pace}</p>}
+                <VisitNotices slugs={[item?.slug]} />
                 {item && (
                   <p>
                     {item.place}, {item.country}

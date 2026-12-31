@@ -1,4 +1,9 @@
 "use client";
+import {
+  emptyCompass,
+  compassOptions,
+  type compassPreview,
+} from "@/lib/compass-preview";
 import { readCard, type CardRow } from "@/lib/card-wire";
 import { LocationPicker } from "./location-picker";
 import {
@@ -20,17 +25,9 @@ import {
   SlidersHorizontal,
   X,
 } from "lucide-react";
+import { fields } from "@/lib/catalog";
 import {
-  areaOptions,
-  browseInterests,
-  fields,
-  matchesInterest,
-} from "@/lib/catalog";
-import {
-  suggestedCity,
-  nearbySearchArea,
   topicAndArea,
-  matchesFinder,
   orderFinderMatches,
   finderUrl,
   readFinderQuery,
@@ -45,8 +42,18 @@ import { SurpriseDiscovery, type SurpriseDetails } from "./surprise-discovery";
 
 import { ExperienceCardView } from "./experience-card";
 
-export function CompassBrowser({ rows }: { rows: CardRow[] }) {
-  const items = useMemo(() => rows.map(readCard), [rows]);
+export function CompassBrowser({
+  rows,
+  preview,
+}: ReturnType<typeof compassPreview>) {
+  const [all, setAll] = useState<CardRow[]>();
+  const [failure, setFailure] = useState(false);
+  const [intent, setIntent] = useState(false);
+  const partial = !!preview && !all;
+  const items = useMemo(
+    () => (preview && all ? all : rows).map(readCard),
+    [rows, all, preview],
+  );
   // Next's router restores these parameters on browser Back and Forward.
   const parameters = useSearchParams();
   const applied = useMemo(
@@ -126,14 +133,27 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
     return () => controller.abort();
   }, [surprise, surpriseDetails, surpriseAttempt]);
 
-  const places = useMemo(
-    () =>
-      [...new Map(items.map((item) => [item.countrySlug, item.country]))].sort(
-        (a, b) => a[1].localeCompare(b[1]),
-      ),
-    [items],
+  const pending = partial && finderUrl(query) !== preview.url;
+  useEffect(() => {
+    if (!partial || (!intent && !pending)) return;
+    const controller = new AbortController();
+    fetch("/api/compass", { signal: controller.signal, cache: "no-store" })
+      .then(async (r) => {
+        if (!r.ok) throw Error();
+        return r.json();
+      })
+      .then((data: CardRow[]) => {
+        if (!controller.signal.aborted) setAll(data);
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) setFailure(true);
+      });
+    return () => controller.abort();
+  }, [partial, intent || pending]);
+  const { places, areas, interests } = useMemo(
+    () => (partial ? preview.options : compassOptions(items)),
+    [items, partial, preview],
   );
-  const areas = useMemo(() => areaOptions(items), [items]);
   const locations = useMemo(
     () => [
       ...places.map(([key, label]) => ({ key, label, name: label })),
@@ -159,34 +179,23 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
     (!view &&
       phone &&
       Boolean(q || place || interest || field || mode || time));
-  const interests = useMemo(
-    () =>
-      browseInterests.filter((option) =>
-        items.some((item) => matchesInterest(item, option)),
-      ),
-    [items],
-  );
   const matches = useMemo(
-    () => orderFinderMatches(items, query),
-    [items, query],
+    () => (partial ? items : orderFinderMatches(items, query)),
+    [items, query, partial],
   );
-  const correction = matches.length ? undefined : suggestedCity(items, query);
-  const nearby = matches.length ? undefined : nearbySearchArea(items, query);
-  // Show other local choices separately, never as matches for an unverified need.
-  const localOptions =
-    nearby &&
-    (query.interest || query.field || query.mode) &&
-    !sensitiveRequest.test(q ?? "")
-      ? orderFinderMatches(items, {
-          ...query,
-          q: "",
-          place: nearby.place,
-          region: nearby.region,
-        }).slice(0, 3)
-      : [];
+  const total = partial ? preview.count : matches.length;
+  const empty = partial
+    ? preview.empty
+    : !matches.length
+      ? emptyCompass(items, query)
+      : undefined;
+  const { nearby, localOptions = [], correction } = empty ?? {};
   const limit = finderLimit(shown);
   const visible = matches.slice(0, limit);
-  const parts = useMemo(() => topicAndArea(items, query), [items, query]);
+  const parts = useMemo(
+    () => (partial ? preview.parts : topicAndArea(items, query)),
+    [items, query, partial, preview],
+  );
   const active = [
     { key: "q", label: q ? `“${q}”` : "" },
     {
@@ -248,13 +257,18 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
   }
 
   useEffect(() => {
-    if (pendingFirst.current === null || pendingFirst.current >= limit) return;
+    if (
+      pending ||
+      pendingFirst.current === null ||
+      pendingFirst.current >= limit
+    )
+      return;
     const firstNewLink = document.querySelectorAll<HTMLAnchorElement>(
       ".compass-results-frame .card-photo-link",
     )[pendingFirst.current];
     pendingFirst.current = null;
     firstNewLink?.focus();
-  }, [limit]);
+  }, [limit, pending]);
 
   useEffect(() => {
     try {
@@ -275,18 +289,9 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
   }, [query]);
 
   // A single, explicitly named relaxation is offered only on a zero-result search.
-  const alternative =
-    !matches.length &&
-    active.find(({ key }) =>
-      items.some((item) =>
-        matchesFinder(item, {
-          ...query,
-          [key]: "",
-          ...(key === "place" && { region: "" }),
-          ...(key === "region" && { place: "" }),
-        }),
-      ),
-    );
+  const alternative = empty?.relax
+    ? active.find(({ key }) => key === empty.relax)
+    : undefined;
 
   const primaryFilters = (
     <>
@@ -318,7 +323,11 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
     </>
   );
   return (
-    <div className="compass-browser">
+    <div
+      className="compass-browser"
+      onFocusCapture={() => setIntent(true)}
+      onPointerDownCapture={() => setIntent(true)}
+    >
       <form
         ref={formRef}
         action="/explore"
@@ -442,7 +451,8 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
           in each guide.
         </p>
       )}
-      {matches.length > 0 &&
+      {!pending &&
+        matches.length > 0 &&
         /\b(?:in the rain|rainy day|indoors?)\b/i.test(query.q ?? "") && (
           <p className="visit-time-note">
             Indoor activities. Allow for the journey between venues.
@@ -523,7 +533,11 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
         <div>
           <h2 className="sr-only">Experiences</h2>
           <p aria-live="polite" aria-atomic="true">
-            {matches.length} {matches.length === 1 ? "guide" : "guides"}
+            {pending
+              ? failure
+                ? "Search interrupted"
+                : "Searching…"
+              : total + (total === 1 ? " guide" : " guides")}
           </p>
         </div>
         <div className="compass-display">
@@ -560,7 +574,17 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
           )}
         </div>
       </div>
-      {!matches.length ? (
+      {pending ? (
+        <div className="finder-empty" role="status">
+          {failure ? (
+            <a className="button button-dark" href={finderUrl(query)}>
+              Reload these results
+            </a>
+          ) : (
+            "Loading the full catalogue…"
+          )}
+        </div>
+      ) : !matches.length ? (
         <div className="finder-empty">
           <h3>
             {nearby && q ? (
@@ -618,11 +642,16 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
                 change({
                   [alternative.key]: "",
                   ...(alternative.key === "place" && { region: "" }),
+                  ...(alternative.key === "region" && { place: "" }),
                 });
                 results.current?.focus({ preventScroll: true });
               }}
             >
-              Search without {alternative.label}
+              {active.length === 1 ? (
+                "Browse all experiences"
+              ) : (
+                <>Search without {alternative.label}</>
+              )}
               <ArrowRight size={17} aria-hidden="true" />
             </button>
           ) : (
@@ -717,10 +746,10 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
           </div>
         </div>
       )}
-      {surprise !== "1" && visible.length < matches.length && (
+      {!pending && surprise !== "1" && visible.length < total && (
         <div className="compass-load-more">
           <p>
-            Showing {visible.length} of {matches.length} guides
+            Showing {visible.length} of {total} guides
           </p>
           <button
             type="button"
@@ -729,7 +758,7 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
               pendingFirst.current = visible.length;
               change({ shown: String(limit + pageSize) }, true);
               trackEaEvent("compass_show_more", {
-                visible_count: Math.min(limit + pageSize, matches.length),
+                visible_count: Math.min(limit + pageSize, total),
               });
             }}
           >
