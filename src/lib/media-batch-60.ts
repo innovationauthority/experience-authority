@@ -134,25 +134,25 @@ export const mediaBatch60: readonly GuideMedia[] = [
   },
   {
     guideId: "bilbao-bizkaia-gondola",
+    title: "The transporter gondola on the Nervión",
     src: "/images/guides/bilbao-bizkaia-gondola.jpg",
-    title:
-      "The Bizkaia Bridge's suspended passenger gondola crossing the river between Getxo and Portugalete",
-    alt: "The Bizkaia Bridge's suspended passenger gondola crossing the river between Getxo and Portugalete",
-    photographer: "MERCHEBB",
+    alt: "The white gondola hangs above the water between the towers of the Bizkaia Bridge in the Bilbao estuary.",
+    photographer: "Fernando Pascullo",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Barquilla_tranbordadora_en_el_Puente_de_Vizcaya.jpg",
-    licenseName: "CC BY-SA 3.0 es",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+      "https://commons.wikimedia.org/wiki/File:Transbordador_puente_vizcaya.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-28",
+    rightsCheckedOn: "2026-12-31",
+    firstPublishedOn: "2026-10-28",
+    depiction:
+      "The white gondola hangs above the water between the towers of the Bizkaia Bridge in the Bilbao estuary. Historical photograph from 2006. Check the operator for current crossing arrangements. Resized and cropped responsively for display.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-28",
+      checkedOn: "2026-12-31",
       rationale:
-        "The photograph clearly shows the gondola suspended beneath the bridge and the opposing riverbank. It explains the actual public journey rather than replacing it with a generic Bilbao landmark.",
+        "The cabin is isolated against the water and its suspension cables lead out of the frame on both crops.",
     },
-    depiction:
-      "Documentary view of the transporter gondola. Historical photography does not establish today's weather, boarding configuration or operating status. Resized and JPEG-encoded for delivery. No EA attendance or partnership is implied.",
   },
   {
     guideId: "medellin-arvi-cable",

@@ -509,7 +509,10 @@
     "checked": "2026-12-27",
     "angle": "Go up a canal without climbing a staircase of locks",
     "primary": "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
-    "additionalSources": ["https://www.historicenvironment.scot/visit/all/antonine-wall-rough-castle/plan-your-visit/", "https://www.countryfile.com/go-outdoors/walks/falkirk-wheel-scotland"],
+    "additionalSources": [
+      "https://www.historicenvironment.scot/visit/all/antonine-wall-rough-castle/plan-your-visit/",
+      "https://www.countryfile.com/go-outdoors/walks/falkirk-wheel-scotland"
+    ],
     "secondary": "https://visitfalkirk.com/businessdirectory/the-falkirk-wheel/",
     "primaryTitle": "The Falkirk Wheel – Scottish Canals",
     "secondaryTitle": "The Falkirk Wheel - Visit Falkirk",
@@ -574,7 +577,10 @@
     "checked": "2026-12-27",
     "angle": "Watch the first cut change a Waterford crystal blank",
     "primary": "https://www.houseofwaterford.com/content/opening-hours",
-    "additionalSources": ["https://www.houseofwaterford.com/content/timed-tour-ticket", "https://waterfordtreasures.com/museum/medieval-museum/"],
+    "additionalSources": [
+      "https://www.houseofwaterford.com/content/timed-tour-ticket",
+      "https://waterfordtreasures.com/museum/medieval-museum/"
+    ],
     "secondary": "https://www.discoverireland.ie/waterford/house-of-waterford",
     "primaryTitle": "House of Waterford - Visit Waterford",
     "secondaryTitle": "Visit House of Waterford with Discover Ireland",
@@ -13833,30 +13839,30 @@
     "nearestLocal": null,
     "localComparison": [],
     "overlap": [],
-    "photo": "https://commons.wikimedia.org/wiki/File:Red_Rock_Amphitheatre_Seatings.jpg",
-    "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Red_Rock_Amphitheatre_Seatings.jpg",
-    "author": "Mitul0520",
-    "license": "CC BY-SA 3.0",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
-    "subject": "Red Rock Amphitheatre Seatings.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Tame_Impala_Red_Rocks_08.31.16_(29359902166).jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/4/46/Tame_Impala_Red_Rocks_08.31.16_%2829359902166%29.jpg",
+    "author": "Julio Enriquez",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+    "subject": "Tame Impala at Red Rocks, 31 August 2016",
     "originalSize": [
-      4764,
-      2989
+      3264,
+      2448
     ],
     "workingSize": [
-      1920,
-      1205
+      1280,
+      960
     ],
-    "file": "full/p27-4",
-    "fileHash": "e8fe70713bb52e49e818dcd2618c1f191cb1a99e39277261583c7e6395bd5992",
-    "credit": "Image: Mitul0520 / Wikimedia Commons ↗",
+    "file": "public/images/guides/morrison-hear-a-concert-between-two-colorado-rock-walls.jpg",
+    "fileHash": "b52d462cf3aecb2d77713a127e3bb5c0dd96f154728f1fc3753524ace14a252b",
+    "credit": "Image: Julio Enriquez / Wikimedia Commons ↗",
     "cropReview": [
       "1:1",
       "3:2",
       "5:4",
       "16:9"
     ],
-    "smallestHashDistance": 15,
+    "smallestHashDistance": null,
     "localPeers": [],
     "stage": "Editorial preselection only",
     "reviewWindow": "Recheck programme, booking, local access, sources and photo rights before writing and before publication.",
@@ -13874,7 +13880,28 @@
       "source owner",
       "local companion"
     ],
-    "slug": "morrison-hear-a-concert-between-two-colorado-rock-walls"
+    "slug": "morrison-hear-a-concert-between-two-colorado-rock-walls",
+    "previousPhoto": {
+      "photo": "https://commons.wikimedia.org/wiki/File:Red_Rock_Amphitheatre_Seatings.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Red_Rock_Amphitheatre_Seatings.jpg",
+      "author": "Mitul0520",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Red Rock Amphitheatre Seatings.jpg",
+      "originalSize": [
+        4764,
+        2989
+      ],
+      "workingSize": [
+        1920,
+        1205
+      ],
+      "file": "full/p27-4",
+      "fileHash": "e8fe70713bb52e49e818dcd2618c1f191cb1a99e39277261583c7e6395bd5992",
+      "credit": "Image: Mitul0520 / Wikimedia Commons ↗",
+      "smallestHashDistance": 15
+    },
+    "photoRevisedOn": "2026-12-31"
   },
   {
     "ref": "EA84-P7",

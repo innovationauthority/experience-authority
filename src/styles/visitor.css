@@ -26,8 +26,9 @@
   border-radius: 24px;
   font-size: 14px;
 }
-/* Let portraits keep the upper right corner free at narrow widths. */
+/* Keep the viewer control clear of faces and subjects in the upper right. */
 .prototype-detail-photo:has(
+    .photo-aswan-nubian-museum-felucca,
     .photo-london-lee-valley-track-cycling-taster,
     .photo-portland-rise-from-the-waterfront-in-a-tram,
     .photo-isle-of-palms-sweetgrass-class,

@@ -1984,12 +1984,21 @@
     {
       "id": "morrison-hear-a-concert-between-two-colorado-rock-walls",
       "ref": "P27",
-      "source": "https://commons.wikimedia.org/wiki/File:Red_Rock_Amphitheatre_Seatings.jpg",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Red_Rock_Amphitheatre_Seatings.jpg",
-      "credit": "Mitul0520",
-      "licence": "CC BY-SA 3.0",
-      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
-      "reason": "Rows of seats beside the sandstone walls of Red Rocks"
+      "source": "https://commons.wikimedia.org/wiki/File:Tame_Impala_Red_Rocks_08.31.16_(29359902166).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/46/Tame_Impala_Red_Rocks_08.31.16_%2829359902166%29.jpg",
+      "credit": "Julio Enriquez",
+      "licence": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0/",
+      "reason": "The players, stage lights and instruments occupy the central band even at card size.",
+      "previousPhoto": {
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Rock_Amphitheatre_Seatings.jpg",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Red_Rock_Amphitheatre_Seatings.jpg",
+        "credit": "Mitul0520",
+        "licence": "CC BY-SA 3.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reason": "Rows of seats beside the sandstone walls of Red Rocks"
+      },
+      "photoRevisedOn": "2026-12-31"
     },
     {
       "id": "washington-dc-find-a-pocket-garden-across-from-the-us-capitol",

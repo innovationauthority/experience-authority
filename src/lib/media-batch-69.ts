@@ -115,26 +115,25 @@ export const mediaBatch69: readonly GuideMedia[] = [
   },
   {
     guideId: "bilbao-guggenheim-matter-of-time",
+    title: "The Guggenheim on the river in Bilbao",
     src: "/images/guides/bilbao-guggenheim-matter-of-time.jpg",
-    title:
-      "Guggenheim Bilbao and its titanium forms viewed from the river, photographed in 2006.",
-    alt: "Guggenheim Bilbao and its titanium forms viewed from the river, photographed in 2006.",
-    photographer: "Riina",
+    alt: "Sunlight on the overlapping titanium curves of the Guggenheim Museum beside the river in Bilbao.",
+    photographer: "Naotake Murayama",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Guggenheim_museum_Bilbao.jpg",
-    licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-04",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-11-04",
+    depiction:
+      "Sunlight on the overlapping titanium curves of the Guggenheim Museum beside the river in Bilbao. Exterior view from 2016. The guide continues inside to Richard Serra’s steel sculptures. Resized and cropped responsively for display.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-31",
       rationale:
-        "The frame depicts the documented subject or its named venue. Guggenheim Bilbao and its titanium forms viewed from the river, photographed in 2006.",
+        "The lit metal surfaces, river edge and scale of the surrounding buildings are legible at both widths.",
     },
-    depiction:
-      "Guggenheim Bilbao and its titanium forms viewed from the river, photographed in 2006. Resized for web display.",
   },
   {
     guideId: "singapore-red-dot-compare-design-objects",

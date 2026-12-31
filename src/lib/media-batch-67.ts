@@ -423,25 +423,24 @@ export const mediaBatch67: readonly GuideMedia[] = [
   },
   {
     guideId: "conaripe-termas-geometricas",
+    title: "Termas geometricas",
     src: "/images/guides/conaripe-termas-geometricas.jpg",
-    title:
-      "Steam rises beside the red walkway at Termas Geométricas in Coñaripe.",
-    alt: "Steam rises beside the red walkway at Termas Geométricas in Coñaripe.",
-    photographer: "Termas Geométricas",
-    sourceUrl: "https://www.termasgeometricas.cl/",
-    licenseName: "Source photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.termasgeometricas.cl/",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-11-04",
+    alt: "Steam curls above a red wooden walkway between mossy walls and ferns in the ravine near Coñaripe.",
+    photographer: "Cristofer",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Termas_geometricas.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-11-04",
+    depiction:
+      "Steam curls above a red wooden walkway between mossy walls and ferns in the ravine near Coñaripe. Archive view from 2012, when the baths operated as Termas Geométricas. Check Termas Martini for current access. Resized and cropped responsively for display.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-31",
       rationale:
-        "The frame was checked against the linked source for the exact place, subject or programme shown. Steam rises beside the red walkway at Termas Geométricas in Coñaripe.",
+        "The red walkway cuts through the greens and leads into the pool area. The bend remains visible in both crops.",
     },
-    depiction:
-      "Steam rises beside the red walkway at Termas Geométricas in Coñaripe. Resized for web display.",
   },
   {
     guideId: "matsuyama-dogo-onsen-honkan",

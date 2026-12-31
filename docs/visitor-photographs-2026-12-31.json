@@ -1,0 +1,68 @@
+[
+  {
+    "id": "conaripe-termas-geometricas",
+    "source": "https://commons.wikimedia.org/wiki/File:Termas_geometricas.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Termas_geometricas.jpg",
+    "rendition": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Termas_geometricas.jpg/1280px-Termas_geometricas.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail",
+    "credit": "Cristofer",
+    "license": "CC BY 2.0",
+    "anchor": "55% 54%",
+    "reason": "The red walkway cuts through the greens and leads into the pool area. The bend remains visible in both crops.",
+    "limit": "Archive view from 2012, when the baths operated as Termas Geométricas. Check Termas Martini for current access."
+  },
+  {
+    "id": "morrison-hear-a-concert-between-two-colorado-rock-walls",
+    "source": "https://commons.wikimedia.org/wiki/File:Tame_Impala_Red_Rocks_08.31.16_(29359902166).jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/4/46/Tame_Impala_Red_Rocks_08.31.16_%2829359902166%29.jpg",
+    "rendition": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Tame_Impala_Red_Rocks_08.31.16_%2829359902166%29.jpg/1280px-Tame_Impala_Red_Rocks_08.31.16_%2829359902166%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail",
+    "credit": "Julio Enriquez",
+    "license": "CC BY 2.0",
+    "anchor": "50% 50%",
+    "reason": "The players, stage lights and instruments occupy the central band even at card size.",
+    "limit": "Archive concert photograph. Check the venue calendar for the current line-up."
+  },
+  {
+    "id": "bilbao-guggenheim-matter-of-time",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg",
+    "rendition": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/1280px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail",
+    "credit": "Naotake Murayama",
+    "license": "CC BY 2.0",
+    "anchor": "48% 50%",
+    "reason": "The lit metal surfaces, river edge and scale of the surrounding buildings are legible at both widths.",
+    "limit": "Exterior view from 2016. The guide continues inside to Richard Serra’s steel sculptures."
+  },
+  {
+    "id": "singapore-henderson-waves-walk",
+    "source": "https://commons.wikimedia.org/wiki/File:Henderson_Waves,_Singapore-1.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Henderson_Waves%2C_Singapore-1.jpg",
+    "rendition": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Henderson_Waves%2C_Singapore-1.jpg/1280px-Henderson_Waves%2C_Singapore-1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail",
+    "credit": "Eustaquio Santimano",
+    "license": "CC BY 2.0",
+    "anchor": "50% 56%",
+    "reason": "The lit ribs carry the eye along the deck. Both the walking surface and the rise of the shelter remain visible.",
+    "limit": "The photograph illustrates the bridge design. Check current access to the paths before setting out."
+  },
+  {
+    "id": "aswan-nubian-museum-felucca",
+    "source": "https://commons.wikimedia.org/wiki/File:EGYPT_Aswan_(2302103551).jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0c/EGYPT_Aswan_%282302103551%29.jpg",
+    "rendition": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/EGYPT_Aswan_%282302103551%29.jpg/1280px-EGYPT_Aswan_%282302103551%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail",
+    "credit": "Michael Gwyther-Jones",
+    "license": "CC BY 2.0",
+    "anchor": "52% 50%",
+    "reason": "The triangular sails stand clear of the bank and the nearer boat stays in the frame at phone width.",
+    "limit": "A view of the Nile in 2008. The boats shown are independent of the museum."
+  },
+  {
+    "id": "bilbao-bizkaia-gondola",
+    "source": "https://commons.wikimedia.org/wiki/File:Transbordador_puente_vizcaya.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Transbordador_puente_vizcaya.jpg",
+    "rendition": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Transbordador_puente_vizcaya.jpg",
+    "credit": "Fernando Pascullo",
+    "license": "CC BY-SA 3.0",
+    "anchor": "50% 61%",
+    "reason": "The cabin is isolated against the water and its suspension cables lead out of the frame on both crops.",
+    "limit": "Historical photograph from 2006. Check the operator for current crossing arrangements."
+  }
+]

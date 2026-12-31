@@ -1,0 +1,3426 @@
+{
+  "checked": "2026-12-31",
+  "scope": "345 distinct URLs flagged in 224 guides. Only flagged URLs are listed. Duplicate citations also removed in Brussels and Tilburg. A link check alone does not reset a guide review or its expiry.",
+  "methods": {
+    "browser": "Content returned in a browser.",
+    "document": "Readable public document or PDF retrieved by web service. May use a cached version.",
+    "index": "Matched source URL and relevant indexed text. Direct automated access remains unconfirmed.",
+    "removed": "Redundant link removed. At least two separate references retained."
+  },
+  "guides": [
+    {
+      "slug": "wilderness-touw-canoe",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.sanparks.org/parks/garden-route/what-to-do/activities/water-sports",
+          "now": "https://www.sanparks.org/parks/garden-route/what-to-do/activities/water-sports",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.sanparks.org/parks/garden-route/camps/wilderness-ebb-and-flow",
+          "now": "https://www.sanparks.org/parks/garden-route/camps/wilderness-ebb-and-flow",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.sanparks.org/wp-content/uploads/2026/01/Garden-Route-National-Park-Wilderness-Section.pdf",
+          "now": "https://www.sanparks.org/wp-content/uploads/2026/01/Garden-Route-National-Park-Wilderness-Section.pdf",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "cape-town-boulders-penguin-boardwalk",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony",
+          "now": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.sanparks.org/wp-content/uploads/2024/02/boulders-brochure.pdf",
+          "now": "https://www.sanparks.org/wp-content/uploads/2024/02/boulders-brochure.pdf",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "conaripe-termas-geometricas",
+      "rechecked": true,
+      "links": [
+        {
+          "was": "https://www.termasgeometricas.cl/compra.html",
+          "now": "https://www.termasmartini.cl/reserva/",
+          "method": "browser",
+          "action": "updated"
+        },
+        {
+          "was": "https://www.termasgeometricas.cl/",
+          "now": "https://www.termasmartini.cl/contacto/",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "healesville-four-pillars-distillery-tour",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://fourpillarsgin.com/pages/distillery-events",
+          "now": "https://fourpillarsgin.com/pages/distillery-events",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://fourpillarsgin.com/pages/distillery",
+          "now": "https://fourpillarsgin.com/pages/distillery",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "lausanne-olympic-park-steps-from-the-lake",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.lausanne-tourisme.ch/fr/decouvrir/le-musee-olympique/",
+          "now": "https://www.lausanne-tourisme.ch/fr/decouvrir/le-musee-olympique/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.lausanne-tourisme.ch/fr/decouvrir/quais-douchy/",
+          "now": "https://www.lausanne-tourisme.ch/fr/decouvrir/quais-douchy/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.lausanne-tourisme.ch/en/explore/olympic-park/",
+          "now": "https://www.lausanne-tourisme.ch/en/explore/olympic-park/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.lausanne-tourisme.ch/en/the-lausanner/articles/visit-olympic-museum/",
+          "now": "https://www.lausanne-tourisme.ch/en/the-lausanner/articles/visit-olympic-museum/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "step-under-vancouvers-planted-dome",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://vancouver.ca/parks-recreation-culture/bloedel-conservatory.aspx",
+          "now": "https://vancouver.ca/parks-recreation-culture/bloedel-conservatory.aspx",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://vancouver.ca/parks-recreation-culture/queen-elizabeth-park.aspx",
+          "now": "https://vancouver.ca/parks-recreation-culture/queen-elizabeth-park.aspx",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "shimamoto-yamazaki-monozukuri",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.suntory.com/factory/yamazaki/news/detail/how_to_make_a_reservation.html",
+          "now": "https://www.suntory.com/factory/yamazaki/news/detail/how_to_make_a_reservation.html",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.suntory.com/factory/qa/",
+          "now": "https://www.suntory.com/factory/qa/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.suntory.com/news/article/14475E.html",
+          "now": "https://www.suntory.com/news/article/14475E.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "rotterdam-depot-boijmans-art-storage",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.boijmans.nl/en/visit/opening-hours-and-tickets",
+          "now": "https://www.boijmans.nl/en/visit/opening-hours-and-tickets",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.boijmans.nl/en/depot/about-depot",
+          "now": "https://www.boijmans.nl/en/about-us/buildings-of-boijmans/the-depot",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "queenstown-luge-gravity-track",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://queenstown.skyline.co.nz/things-to-do/queenstown-luge/",
+          "now": "https://queenstown.skyline.co.nz/things-to-do/queenstown-luge/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://queenstown.skyline.co.nz/things-to-do/queenstown-luge/safety/",
+          "now": "https://queenstown.skyline.co.nz/things-to-do/queenstown-luge/safety/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "des-moines-follow-food-science-into-an-old-library",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.halloflaureates.org/en/tour/public_tours/",
+          "now": "https://www.halloflaureates.org/en/tour/public_tours/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.halloflaureates.org/",
+          "now": "https://www.halloflaureates.org/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "fit-a-silver-thread-into-portos-filigree",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://houseoffiligree.com/pages/workshop",
+          "now": "https://houseoffiligree.com/pages/workshop",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://houseoffiligree.com/en/pages/museum",
+          "now": "https://houseoffiligree.com/en/pages/museum",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "read-melbourne-from-a-city-circle-tram",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://transport.vic.gov.au/route/timetable/15834",
+          "now": "https://transport.vic.gov.au/route/timetable/15834",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.visitmelbourne.com/Regions/Melbourne/practical-information/Getting-around.aspx",
+          "now": "https://www.visitmelbourne.com/Regions/Melbourne/practical-information/Getting-around.aspx",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.visitvictoria.com/practical-information/getting-here-and-around/public-transport",
+          "now": "https://www.visitvictoria.com/practical-information/getting-here-and-around/public-transport",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "berlin-spend-lunch-in-the-berlin-philharmonie-foyer",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.berliner-philharmoniker.de/en/concert/calendar/57093/",
+          "now": "https://www.berliner-philharmoniker.de/en/concert/calendar/57093/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.berliner-philharmoniker.de/konzerte/lunchkonzerte/",
+          "now": "https://www.berliner-philharmoniker.de/konzerte/lunchkonzerte/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "let-krakows-next-hour-begin-with-a-trumpet",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://krakow.pl/instcbi/72182/inst/16423/1803/Hejnal.html",
+          "now": "https://www.krakow.pl/1310%2Cartykul%2Chejnal.html",
+          "method": "document",
+          "action": "updated"
+        },
+        {
+          "was": "https://krakow.pl/aktualnosci/326325%2C29%2Ckomunikat%2Cz_trabka_na_wiezy__czyli_o_krakowskim_hejnale.html",
+          "now": "https://krakow.pl/aktualnosci/326325%2C29%2Ckomunikat%2Cz_trabka_na_wiezy__czyli_o_krakowskim_hejnale.html",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://krakow.pl/302508%2Cartykul%2Chejnal_z_wiezy_mariackiej_12_00.html",
+          "now": "https://krakow.pl/302508%2Cartykul%2Chejnal_z_wiezy_mariackiej_12_00.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "let-wax-hold-a-line-in-kuala-lumpur",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://batikboutique.com/products/workshop-batik-instore",
+          "now": "https://batikboutique.com/products/workshop-batik-instore",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://batikboutique.com/pages/general-faqs-batik-boutique-malaysia",
+          "now": "https://batikboutique.com/pages/general-faqs-batik-boutique-malaysia",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://batikboutique.com/pages/batik-workshop",
+          "now": "https://batikboutique.com/pages/batik-workshop",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "look-for-wetland-birds-beside-buenos-airess-lago-lugano",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ambiente/reservasecologicas/reserva-ecologica-lago-lugano/la-reserva",
+          "now": "https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ambiente/reservasecologicas/reserva-ecologica-lago-lugano/la-reserva",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ambiente/dias-y-horarios-de-visitas-los-espacios-verdes-de-la-subsecretaria-de",
+          "now": "https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ambiente/dias-y-horarios-de-visitas-los-espacios-verdes-de-la-subsecretaria-de",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "nairobi-karura-forest-trails",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://friendsofkarura.org/essential-information/",
+          "now": "https://friendsofkarura.org/essential-information/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://friendsofkarura.org/forest-activities/",
+          "now": "https://friendsofkarura.org/forest-activities/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://friendsofkarura.org/wp-content/uploads/2026/03/KARURA-FEES-NOTICE-A3-2027_v8-3-1.pdf#page=1",
+          "now": "https://friendsofkarura.org/wp-content/uploads/2026/03/KARURA-FEES-NOTICE-A3-2027_v8-3-1.pdf#page=1",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "san-francisco-dandelion-cacao",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.dandelionchocolate.com/pages/16th-street-factory",
+          "now": "https://www.dandelionchocolate.com/pages/16th-street-factory",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.dandelionchocolate.com/pages/experiences",
+          "now": "https://www.dandelionchocolate.com/pages/experiences",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "stuttgart-porsche-factory-walk",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.porsche.com/international/aboutporsche/porschemuseum/tours/factorytours/",
+          "now": "https://www.porsche.com/international/aboutporsche/porschemuseum/tours/factorytours/",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.porsche.com/international/aboutporsche/porschemuseum/openinghoursandprices/",
+          "now": "https://www.porsche.com/international/aboutporsche/porschemuseum/openinghoursandprices/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "step-below-neukoellns-streets-into-koernerpark",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.berlin.de/ba-neukoelln/ueber-den-bezirk/sehenswertes/artikel.105139.php",
+          "now": "https://www.berlin.de/ba-neukoelln/ueber-den-bezirk/sehenswertes/artikel.105139.php",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.berlin.de/tourismus-neukoelln/entdecken/artikel.1153452.php",
+          "now": "https://www.berlin.de/tourismus-neukoelln/entdecken/artikel.1153452.php",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.berlin.de/kunst-und-kultur-neukoelln/kulturorte/galerie-im-koernerpark/",
+          "now": "https://www.berlin.de/kunst-und-kultur-neukoelln/kulturorte/galerie-im-koernerpark/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "take-a-sauna-break-inside-a-milan-tram",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.qcterme.com/destinations/milano/qc-spa-milano/admissions-prices-milano",
+          "now": "https://www.qcterme.com/destinations/milano/qc-spa-milano/admissions-prices-milano",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.qcterme.com/destinations/milano/qc-spa-milano/wellness-path-milano",
+          "now": "https://www.qcterme.com/destinations/milano/qc-spa-milano/wellness-path-milano",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.qcterme.com/faq",
+          "now": "https://www.qcterme.com/faq",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.qcterme.com/it/experiences",
+          "now": "https://www.qcterme.com/it/experiences",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "taste-the-tortilla-before-the-filling-in-mexico-city",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.maizajo.com/",
+          "now": "https://www.maizajo.com/",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.maizajo.com/pages/faq",
+          "now": "https://www.maizajo.com/pages/faq",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "turn-a-drawing-into-a-rug-in-singapore",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://tuftclub.com/pages/workshops",
+          "now": "https://tuftclub.com/pages/workshops",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://tuftclub.com/products/rug-tufting-workshop-25x25cm",
+          "now": "https://tuftclub.com/products/rug-tufting-workshop-25x25cm",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://tuftclub.com/pages/faq",
+          "now": "https://tuftclub.com/pages/faq",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "quebec-strom-riverside-baths",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.stromspa.com/collections/experience-thermale-vieux-quebec",
+          "now": "https://www.stromspa.com/collections/experience-thermale-vieux-quebec",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.stromspa.com/en/products/entry-to-the-thermal-experience-old-quebec-1",
+          "now": "https://www.stromspa.com/en/products/entry-to-the-thermal-experience-old-quebec",
+          "method": "browser",
+          "action": "updated"
+        },
+        {
+          "was": "https://www.stromspa.com/en/pages/plan-your-visit",
+          "now": "https://www.stromspa.com/en/pages/plan-your-visit",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.stromspa.com/en/pages/contact-us",
+          "now": "https://www.stromspa.com/en/pages/contact-us",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.stromspa.com/en/policies/terms-of-service",
+          "now": "https://www.stromspa.com/en/policies/terms-of-service",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "busan-follow-the-suyeong-waterline-at-naru-park",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.busan.go.kr/park/parkinfo03",
+          "now": "https://www.busan.go.kr/park/parkinfo03",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.haeundae.go.kr/tour/board/view.do?boardId=BBS_0000103&dataSid=3000153&menuCd=DOM_000000301001000000",
+          "now": "https://www.haeundae.go.kr/tour/board/view.do?boardId=BBS_0000103&dataSid=3000153&menuCd=DOM_000000301001000000",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.busan.go.kr/galmaetgil_eng/tour0802",
+          "now": "https://www.busan.go.kr/galmaetgil_eng/tour0802",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.busan.go.kr/bige/daily-busan/view?bbsNo=10&dataNo=72514&srchCl=Daily+Busan",
+          "now": "https://www.busan.go.kr/bige/daily-busan/view?bbsNo=10&dataNo=72514&srchCl=Daily+Busan",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "nairobi-kazuri-bead-bar",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://kazuri.co.ke/pages/beading-workshops",
+          "now": "https://kazuri.co.ke/pages/beading-workshops",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://kazuri.co.ke/pages/our-factory",
+          "now": "https://kazuri.co.ke/pages/our-workshop",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "draw-a-sheet-on-floating-colour",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://ilpapirofirenze.it/en/pages/workshop",
+          "now": "https://ilpapirofirenze.it/en/pages/workshop",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://ilpapirofirenze.it/pages/workshop",
+          "now": "https://ilpapirofirenze.it/pages/workshop",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "london-ronnie-scotts-main-club",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.ronniescotts.co.uk/visit/plan-your-visit",
+          "now": "https://www.ronniescotts.co.uk/visit/plan-your-visit",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.ronniescotts.co.uk/",
+          "now": "https://www.ronniescotts.co.uk/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.ronniescotts.co.uk/show-calendar",
+          "now": "https://www.ronniescotts.co.uk/show-calendar",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "meet-the-trees-at-canopy-height-in-kew",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.kew.org/kew-gardens/whats-in-the-gardens/treetop-walkway",
+          "now": "https://www.kew.org/kew-gardens/whats-in-the-gardens/treetop-walkway",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.kew.org/kew-gardens/visit-kew-gardens/opening-and-closing-times",
+          "now": "https://www.kew.org/kew-gardens/visit-kew-gardens/opening-and-closing-times",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "dunedin-find-a-shop-front-on-wheels-at-toitu",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.toituosm.com/visit/plan-your-visit",
+          "now": "https://www.toituosm.com/plan-your-visit",
+          "method": "document",
+          "action": "updated"
+        },
+        {
+          "was": "https://www.dunedinnz.com/visit/see-and-do/tours/heritage/toit-otago-settlers-museum",
+          "now": "https://www.dunedinnz.com/visit/see-and-do/tours/heritage/toit-otago-settlers-museum",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "let-the-ferry-redraw-istanbul",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-karakoy-eminonu-163/",
+          "now": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-karakoy-eminonu-163/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://sehirhatlari.istanbul/tr/duyurular/sehir-hatlari-kis-tarifesine-geciyor-3788",
+          "now": "https://sehirhatlari.istanbul/tr/duyurular/sehir-hatlari-kis-tarifesine-geciyor-3788",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "oahu-read-hawaiian-hall-across-three-floors",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.bishopmuseum.org/visit/",
+          "now": "https://www.bishopmuseum.org/visit/",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.bishopmuseum.org/exhibits-and-programs/galleries/",
+          "now": "https://www.bishopmuseum.org/exhibits-and-programs/galleries/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.bishopmuseum.org/visit/tickets/",
+          "now": "https://www.bishopmuseum.org/visit/tickets/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "give-a-glass-bauble-its-first-breath-in-woolwich",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://gather.glass/pages/class-dates",
+          "now": "https://gather.glass/pages/class-dates",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://gather.glass/products/blow-your-own-bauble-class",
+          "now": "https://gather.glass/products/blow-your-own-bauble-class",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://gather.glass/",
+          "now": "https://gather.glass/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "walk-into-lisbons-unheated-garden",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://estufafria.lisboa.pt/visitar",
+          "now": "https://estufafria.lisboa.pt/visitar",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.lisboa.pt/espacos-e-servicos/detalhe/estufa-fria-de-lisboa",
+          "now": "https://estufafria.lisboa.pt/explorar/estufa-fria",
+          "method": "document",
+          "action": "updated"
+        },
+        {
+          "was": "https://estufafria.lisboa.pt/",
+          "now": "https://estufafria.lisboa.pt/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "paint-a-piece-for-everyday-use-in-copenhagen",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://creative-space.dk/en/pages/indre-by",
+          "now": "https://creative-space.dk/en/pages/indre-by",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://creative-space.dk/en/pages/faq",
+          "now": "https://creative-space.dk/en/pages/faq",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://creative-space.dk/en/pages/english",
+          "now": "https://creative-space.dk/en/pages/english",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "singapore-red-dot-compare-design-objects",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://museum.red-dot.sg/pages/visit-the-museum",
+          "now": "https://museum.red-dot.sg/pages/visit-the-museum",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://museum.red-dot.sg/pages/world-of-design-faq",
+          "now": "https://museum.red-dot.sg/pages/world-of-design-faq",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "corning-shape-glass-at-the-museum",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://glassmaking.cmog.org/make-your-own-glass",
+          "now": "https://glassmaking.cmog.org/make-your-own-glass",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://visit.cmog.org/plan-your-visit",
+          "now": "https://visit.cmog.org/plan-your-visit",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://glassmaking.cmog.org/onsite-visitor-guide/make-your-own-glass",
+          "now": "https://glassmaking.cmog.org/onsite-visitor-guide/make-your-own-glass",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "swim-in-heated-salt-water-above-dunedins-st-clair-beach",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.dunedin.govt.nz/community-facilities/swimming-pools/st-clair-pool",
+          "now": "https://www.dunedin.govt.nz/community-facilities/swimming-pools/st-clair-pool",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.dunedin.govt.nz/community-facilities/swimming-pools/pool-open-and-close-dates",
+          "now": "https://www.dunedin.govt.nz/community-facilities/swimming-pools/pool-open-and-close-dates",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "yogyakarta-follow-a-puppet-through-the-lit-screen",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://sonobudoyo.jogjaprov.go.id/id/acara",
+          "now": "https://sonobudoyo.jogjaprov.go.id/id/acara",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://sonobudoyo.jogjaprov.go.id/id/information",
+          "now": "https://sonobudoyo.jogjaprov.go.id/id/information",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://wkmdisbuddiy.jogjaprov.go.id/museum",
+          "now": "https://wkmdisbuddiy.jogjaprov.go.id/museum",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "walk-into-kaohsiungs-restored-chouchai-wetland",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://pwbweb.kcg.gov.tw/chouchaiwetlandpark/Home/BookingFAQ",
+          "now": "https://pwbweb.kcg.gov.tw/chouchaiwetlandpark/Home/BookingFAQ",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://khh.travel/en/attractions/detail/369/",
+          "now": "https://khh.travel/en/attractions/detail/369/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "buenos-aires-malba-art",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://malba.org.ar/visitar/",
+          "now": "https://malba.org.ar/visitar/",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://malba.org.ar/coleccion/",
+          "now": "https://malba.org.ar/coleccion/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "houston-catch-a-fossil-skeleton-mid-stride",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.hmns.org/visit/",
+          "now": "https://www.hmns.org/visit/",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.hmns.org/exhibits/morian-hall-of-paleontology/",
+          "now": "https://www.hmns.org/exhibits/morian-hall-of-paleontology/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "morrison-watch-the-foothills-rise-behind-bear-creek-lake",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/A-to-Z-Park-List/Bear-Creek-Lake-Park",
+          "now": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/A-to-Z-Park-List/Bear-Creek-Lake-Park",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/A-to-Z-Park-List/Bear-Creek-Lake-Park/BCLP-Map-and-Trails?lang_update=639332913971537358",
+          "now": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/A-to-Z-Park-List/Bear-Creek-Lake-Park/BCLP-Map-and-Trails?lang_update=639332913971537358",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "phoenix-play-back-a-sound-from-the-instrument-galleries",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://mim.org/plan-your-visit/",
+          "now": "https://mim.org/plan-your-visit/",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://mim.org/galleries/experience-gallery/",
+          "now": "https://mim.org/galleries/experience-gallery/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "wellington-make-three-different-chocolate-bars-on-eva-street",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://wcf.co.nz/pages/chocolate-experience-wellington",
+          "now": "https://wcf.co.nz/pages/chocolate-experience-wellington",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://wcf.co.nz/products/chocolatier-for-the-day",
+          "now": "https://wcf.co.nz/products/chocolatier-for-the-day",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "west-coast-wait-at-mud-level-in-a-geelbek-hide",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.sanparks.org/parks/west-coast/what-to-do/activities/birding",
+          "now": "https://www.sanparks.org/parks/west-coast/what-to-do/activities/birding",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.sanparks.org/parks/west-coast/useful-information/people-with-disabilities",
+          "now": "https://www.sanparks.org/parks/west-coast/useful-information/people-with-disabilities",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "dubai-look-for-feeding-waders-from-dubais-flamingo-hide",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.dm.gov.ae/dubai-protected-areas/book-a-visit/",
+          "now": "https://www.dm.gov.ae/dubai-protected-areas/book-a-visit/",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.dm.gov.ae/dubai-protected-areas/plan-your-visit/",
+          "now": "https://www.dm.gov.ae/dubai-protected-areas/plan-your-visit/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "dubai-ride-a-short-section-of-the-al-qudra-cycle-track",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.visitdubai.com/en/places-to-visit/al-qudra-cycling-track",
+          "now": "https://www.visitdubai.com/en/places-to-visit/al-qudra-cycling-track",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.visitdubai.com/en/articles/what-to-do-in-al-marmoom-desert",
+          "now": "https://www.visitdubai.com/en/articles/what-to-do-in-al-marmoom-desert",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "hong-kong-island-walk-the-old-police-compound-at-tai-kwun",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.taikwun.hk/cn/whats-on/detail/public-tours/31",
+          "now": "https://app.taikwun.hk/en/whats-on/detail/public-tours/31",
+          "method": "index",
+          "action": "updated"
+        },
+        {
+          "was": "https://www.taikwun.hk/en/about/programme-pillars/heritage",
+          "now": "https://www.taikwun.hk/en/about/programme-pillars/heritage",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "muscat-look-for-regional-details-in-omani-dress",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.baitalzubair.com/Booking/plan-your-visit",
+          "now": "https://www.baitalzubair.com/Booking/plan-your-visit",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.baitalzubair.com/Museum/Museum",
+          "now": "https://www.baitalzubair.com/Museum/Museum",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "philadelphia-trace-a-philadelphia-mosaic-from-alley-to-garden",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.phillymagicgardens.org/hours-and-admission/general-admission-tickets/",
+          "now": "https://www.phillymagicgardens.org/hours-and-admission/general-admission-tickets/",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.phillymagicgardens.org/hours-and-admission/",
+          "now": "https://www.phillymagicgardens.org/hours-and-admission/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "portland-pause-over-tea-in-a-portland-chinese-courtyard",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://lansugarden.org/shop-dine/yun-shui-teahouse/",
+          "now": "https://lansugarden.org/shop-dine/yun-shui-teahouse/",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://lansugarden.org/visit/faq/",
+          "now": "https://lansugarden.org/visit/faq/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "seattle-hear-a-jazz-set-from-a-table-in-belltown",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.jazzalley.com/www-home/calendar.jsp?np=true",
+          "now": "https://www.jazzalley.com/www-home/calendar.jsp?np=true",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.jazzalley.com/www-home/",
+          "now": "https://www.jazzalley.com/www-home/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "seattle-press-a-glass-paperweight",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://seattleglassblowing.com/pages/experiences",
+          "now": "https://seattleglassblowing.com/pages/experiences",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://seattleglassblowing.com/",
+          "now": "https://seattleglassblowing.com/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "yerevan-compare-the-influence-of-oak-in-armenian-brandy",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://araratbrandy.com/en/museum/",
+          "now": "https://araratbrandy.com/en/museum/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://araratbrandy.com/en/factory/",
+          "now": "https://araratbrandy.com/en/factory/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "paris-follow-monets-horizon-around-two-oval-rooms",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.musee-orangerie.fr/en/visit-orangerie",
+          "now": "https://www.musee-orangerie.fr/en/visit-orangerie",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.musee-orangerie.fr/en/node/255",
+          "now": "https://www.musee-orangerie.fr/en/node/255",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "salford-find-the-crowd-heading-to-the-match",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.thelowry.com/plan-your-visit-to-lowry-18cr",
+          "now": "https://www.thelowry.com/plan-your-visit-to-lowry-18cr",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.thelowry.com/andrew-law-galleries-5cvn",
+          "now": "https://www.thelowry.com/andrew-law-galleries-5cvn",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "san-francisco-listen-for-the-handover-between-two-soloists-at-sfjazz",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.sfjazz.org/tickets/packages/2026-27-season-take-5-packages/",
+          "now": "https://www.sfjazz.org/tickets/packages/2026-27-season-take-5-packages/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.sfjazz.org/visit/first-timer-guide/",
+          "now": "https://www.sfjazz.org/visit/first-timer-guide/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "singapore-taste-the-rice-before-the-chicken-at-maxwell",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.tiantianchickenrice.com.sg/pages/outlets",
+          "now": "https://www.tiantianchickenrice.com.sg/pages/outlets",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://guide.michelin.com/sg/en/singapore-region/singapore/restaurant/tian-tian-hainanese-chicken-rice",
+          "now": "https://guide.michelin.com/sg/en/singapore-region/singapore/restaurant/tian-tian-hainanese-chicken-rice",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "find-a-manhattan-pause-between-medieval-columns",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.metmuseum.org/plan-your-visit/met-cloisters",
+          "now": "https://www.metmuseum.org/plan-your-visit/met-cloisters",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.metmuseum.org/art/collection/search/470314",
+          "now": "https://www.metmuseum.org/art/collection/search/470314",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.metmuseum.org/visit-guides/accessibility-at-the-met-cloisters",
+          "now": "https://www.metmuseum.org/visit-guides/accessibility-at-the-met-cloisters",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "kimchi-before-the-jar",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.kimchikan.com/en",
+          "now": "https://www.kimchikan.com/en",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "give-buenos-aires-an-afternoon-at-las-violetas",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.lasvioletas.com/confiteria/",
+          "now": "https://turismo.buenosaires.gob.ar/es/gastronomico/las-violetas",
+          "method": "browser",
+          "action": "updated"
+        },
+        {
+          "was": "https://www.lasvioletas.com/contacto/",
+          "now": "https://linktr.ee/confiterialasvioletas",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "arrive-in-lyons-former-docklands-by-river-shuttle",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.tcl.fr/se-deplacer/navigone",
+          "now": "https://www.tcl.fr/se-deplacer/navigone",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.tcl.fr/en/journey-planner/navigone",
+          "now": "https://www.tcl.fr/en/journey-planner/navigone",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "memphis-taste-the-ribs-with-and-without-sauce",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://eatcbq.com/pages/downtown",
+          "now": "https://eatcbq.com/pages/downtown",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "quito-toak-chocolate-art",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://toakchocolate.com/pages/chocolate-tour",
+          "now": "https://toakchocolate.com/pages/chocolate-tour",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "make-a-brussels-chocolate-with-your-own-balance-of-flavours",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://shop.chocolatsgerbaud.be/en/products/chocolate-workshop",
+          "now": "https://shop.chocolatsgerbaud.be/en/products/chocolate-workshop",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "read-stone-light-and-water-in-vals",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://7132.com/en/therme/7132-thermal-baths-day-trip/",
+          "now": "https://7132.com/en/therme/7132-thermal-baths-day-trip/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://7132.com/en/therme/7132-thermal-baths-peter-zumthor/",
+          "now": "https://7132.com/en/therme/7132-thermal-baths-peter-zumthor/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "conaripe-hear-the-hosts-tell-pucuras-story",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://serviciosturisticos.sernatur.cl/14761-agencia-fortin-mapuche",
+          "now": "https://serviciosturisticos.sernatur.cl/14761-agencia-fortin-mapuche",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "trace-the-old-path-of-iron-at-carrie-blast-furnaces",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://riversofsteel.com/experiences/tours/",
+          "now": "https://riversofsteel.com/experiences/tours/",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://riversofsteel.com/event/industrial-tour-carrie-blast-furnaces/2027-06-10/",
+          "now": "https://riversofsteel.com/event/industrial-tour-carrie-blast-furnaces/2027-06-10/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "hear-a-pipe-organ-inside-a-tokyo-buddhist-temple",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://tsukijihongwanji.jp/enjoy/lunchtime-concert/",
+          "now": "https://tsukijihongwanji.jp/enjoy/lunchtime-concert/",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.tsukijihongwanji.jp/first/",
+          "now": "https://www.tsukijihongwanji.jp/first/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "singapore-crafune-cardholder",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://crafune.com/products/cardholder-workshop",
+          "now": "https://crafune.com/products/cardholder-workshop",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://crafune.com/en-au/products/cardholder-workshop",
+          "now": "https://crafune.com/products/cardholder-workshop",
+          "method": "browser",
+          "action": "merged"
+        }
+      ]
+    },
+    {
+      "slug": "paddle-bilbaos-river-through-the-former-industrial-city",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://bilbaogazte.bilbao.eus/es/servicio/actividades-en-la-ria/",
+          "now": "https://bilbaogazte.bilbao.eus/es/servicio/actividades-en-la-ria/",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://ayuda.civitatis.com/es/bilbao/tour-nocturno-kayak-bilbao/",
+          "now": "https://ayuda.civitatis.com/es/bilbao/tour-nocturno-kayak-bilbao/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "taste-melbourne-across-the-market-counter",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://qvm.com.au/tours/",
+          "now": "https://support.qvm.com.au/hc/en-us/articles/10003611610393-Ultimate-Foodie-Tour",
+          "method": "document",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "give-harris-tweed-a-bag-shaped-afternoon",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://islanderuk.com/pages/islander-workshop-experience",
+          "now": "https://islanderuk.com/pages/islander-workshop-experience",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://islanderuk.com/pages/workshop-introduction",
+          "now": "https://islanderuk.com/pages/workshop-introduction",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "singapore-artscience-future-world-drawing",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.marinabaysands.com/museum/exhibitions/future-world.html",
+          "now": "https://www.marinabaysands.com/museum/exhibitions/future-world.html",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.marinabaysands.com/museum/ticket/selection.html",
+          "now": "https://www.marinabaysands.com/museum/ticket/selection.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "yoichi-nikka-coal-fired-stills",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.nikka.com/en/distilleries/yoichi/visit/",
+          "now": "https://www.nikka.com/en/distilleries/yoichi/visit/",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://reserva.be/nikkayoichi/",
+          "now": "https://reserva.be/nikkayoichi/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.nikka.com/en/distilleries/yoichi/visit/guide/",
+          "now": "https://www.nikka.com/en/distilleries/yoichi/visit/guide/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "george-town-watch-a-house-use-its-open-sky",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.pinangperanakanmansion.com.my/",
+          "now": "https://www.malaysia.travel/explore/pinang-peranakan-mansion",
+          "method": "index",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "draw-with-wax-in-kampong-gelam",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://ozel.com.sg/pages/batik-tulis-workshop",
+          "now": "https://ozel.com.sg/pages/batik-tulis-workshop",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://ozel.com.sg/products/batik-tulis-workshop",
+          "now": "https://ozel.com.sg/products/batik-tulis-workshop",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "yogyakarta-taste-the-sweet-heat-of-gudeg",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://visitingjogja.jogjaprov.go.id/7946/gudeg-yu-djum/",
+          "now": "https://visitingjogja.jogjaprov.go.id/7946/gudeg-yu-djum/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "leave-bangkoks-hurry-at-the-edge-of-a-wetland",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://greener.bangkok.go.th/park/benjakitti-park/",
+          "now": "https://greener.bangkok.go.th/park/benjakitti-park/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "bangkok-jay-fai-crab-omelette-wok",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/jay-fai",
+          "now": "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/jay-fai",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "santa-fe-ask-for-red-and-green-on-one-plate",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://sfshed.com/",
+          "now": "https://sfshed.com/",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://sfshed.com/pages/menu",
+          "now": "https://sfshed.com/pages/menu",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "give-delft-blue-a-line-of-your-own",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://museum.royaldelft.com/en/activities/painting-workshop/",
+          "now": "https://museum.royaldelft.com/en/activities/painting-workshop/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://museum.royaldelft.com/en/frequently-asked-questions/",
+          "now": "https://museum.royaldelft.com/en/frequently-asked-questions/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "tokyo-kakimori-ink",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://kakimori.com/en/pages/inkstand-by-kakimori",
+          "now": "https://kakimori.com/en/pages/inkstand-by-kakimori",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "las-vegas-follow-a-quiet-phrase-at-reynolds-hall",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://thesmithcenter.com/tickets/las-vegas-philharmonic/",
+          "now": "https://thesmithcenter.com/tickets/las-vegas-philharmonic/",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://thesmithcenter.com/tickets/reynolds-hall/",
+          "now": "https://thesmithcenter.com/tickets/seating-charts/",
+          "method": "index",
+          "action": "updated"
+        },
+        {
+          "was": "https://thesmithcenter.com/tickets/2627/rachmaninoff/",
+          "now": "https://thesmithcenter.com/tickets/2627/rachmaninoff/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "enter-sevdah-through-the-room-that-remembers-it",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.sarajevonavigator.ba/en/stories/sevdah-in-sarajevo-119",
+          "now": "https://www.sarajevonavigator.ba/en/stories/sevdah-in-sarajevo-119",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.sarajevonavigator.ba/en/place/1269",
+          "now": "https://www.sarajevonavigator.ba/en/places/velike-daire-large-storehouse-hadzimuratovica-daire-1269",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "find-a-place-through-its-scent",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://kunjyukan.jp/english/facilities/koh-labo.html",
+          "now": "https://kunjyukan.jp/english/facilities/koh-labo.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "molinos-try-a-saltena-pastry-from-an-earthen-oven",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://linktr.ee/haciendamolinos",
+          "now": "https://linktr.ee/haciendamolinos",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "ride-the-avenue-when-the-cars-step-aside",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
+          "now": "https://www.semovi.cdmx.gob.mx/tramites-y-servicios/mi-bici/muevete-en-bici",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "broc-maison-cailler-chocolate-tasting",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.cailler.ch/fr/visite-maison-cailler",
+          "now": "https://www.cailler.ch/fr/visite-maison-cailler",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.cailler.ch/en/visit-maison-cailler",
+          "now": "https://www.cailler.ch/en/visit-maison-cailler",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "tokyo-suntory-hall-concert",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.suntory.com/culture-sports/suntoryhall/",
+          "now": "https://www.suntory.com/culture-sports/suntoryhall/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.suntory.com/culture-sports/suntoryhall/schedule/detail/20270114_M_3.html",
+          "now": "https://www.suntory.com/culture-sports/suntoryhall/schedule/detail/20270114_M_3.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "give-a-prague-marionette-its-first-movement",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.marionety.com/small-marionette-workshop/",
+          "now": "https://www.marionety.com/small-marionette-workshop/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "step-inside-madrids-surviving-pelota-court",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.madrid.es/portales/munimadrid/es/Fronton-Beti-Jai/?vgnextchannel=76f3efff228fe410VgnVCM2000000c205a0aRCRD&vgnextfmt=default&vgnextoid=f4e1273c8ff5e810VgnVCM1000001d4a900aRCRD",
+          "now": "https://www.madrid.es/portales/munimadrid/es/Fronton-Beti-Jai/?vgnextchannel=76f3efff228fe410VgnVCM2000000c205a0aRCRD&vgnextfmt=default&vgnextoid=f4e1273c8ff5e810VgnVCM1000001d4a900aRCRD",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "kaohsiung-follow-the-port-tracks-across-hamasen",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://khh.travel/en/attractions/detail/467/",
+          "now": "https://khh.travel/en/attractions/detail/467/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://khh.travel/zh-tw/attractions/detail/206/",
+          "now": "https://khh.travel/zh-tw/attractions/detail/206/",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://khh.travel/en/travel/lightrail-artery/",
+          "now": "https://khh.travel/en/travel/lightrail-artery/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "puebla-read-the-room-built-around-books",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://museospuebla.puebla.gob.mx/museos/item/11-biblioteca-palafoxiana",
+          "now": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1664",
+          "method": "browser",
+          "action": "merged"
+        },
+        {
+          "was": "https://museospuebla.puebla.gob.mx/museos",
+          "now": "https://www.unesco.org/en/memory-world/lac/palafoxiana-library-puebla-1473-1821",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "samarkand-read-the-arc-under-kuhak-hill",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://uzbekistan.travel/en/o/ulugbek-observatory/",
+          "now": "https://uzbekistan.travel/en/o/ulugbek-observatory/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "taste-what-different-casks-do-to-tasmanian-whisky-in-hobart",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://larkdistillery.com/products/welcome-to-lark-tasting",
+          "now": "https://larkdistillery.com/products/welcome-to-lark-tasting",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "follow-a-design-from-yarn-to-machine-at-tilburgs-textiellab",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://textielmuseum.nl/openingstijden",
+          "now": "https://textielmuseum.nl/openingstijden",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://textielmuseum.nl/en/textilelab-visitors",
+          "now": "https://textielmuseum.nl/en/textilelab-visitors",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://textielmuseum.nl/activiteiten/rondleiding-textiellab",
+          "now": "https://textielmuseum.nl/activiteiten/rondleiding-textiellab",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "taste-balsamico-before-it-meets-the-plate",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://giusti.com/pages/casa-giusti",
+          "now": "https://giusti.com/pages/casa-giusti",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "bad-blumau-taste-cocoa-at-different-stages-in-bergl",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.zotter.at/zotter-erlebniswelt/attraktionen/schoko-laden-theater",
+          "now": "https://www.zotter.at/zotter-erlebniswelt/attraktionen/schoko-laden-theater",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "blaenau-ffestiniog-build-a-breakfast-beside-the-slate-railway",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://lakesidecafetanygrisiau.wordpress.com/",
+          "now": "https://lakesidecafetanygrisiau.wordpress.com/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "boston-try-one-roasted-nut-two-ways",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://bostonpublicmarket.org/vendors/qs-nuts/",
+          "now": "https://bostonpublicmarket.org/vendors/qs-nuts/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "brentwood-bay-wait-for-a-butterfly-to-fold-its-colours-away",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://butterflygardens.com/pages/faq",
+          "now": "https://butterflygardens.com/pages/faq",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "dortmund-find-a-steel-converter-beside-a-lake",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.dortmund.de/themen/freizeit-und-kultur/parks-seen-und-zoo/phoenix-see/",
+          "now": "https://www.dortmund.de/themen/freizeit-und-kultur/parks-seen-und-zoo/phoenix-see/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "laguardia-find-the-street-between-two-foundations-at-la-hoya",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://web.araba.eus/es/patrimonio-arqueologico/yacimientos/la-hoya",
+          "now": "https://web.araba.eus/es/patrimonio-arqueologico/yacimientos/la-hoya",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "laguardia-follow-a-painted-figure-across-the-church-portal",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://alavaturismo.eus/es/iglesia-santa-maria-de-los-reyes",
+          "now": "https://alavaturismo.eus/es/iglesia-santa-maria-de-los-reyes",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "phoenix-approach-hole-in-the-rock-from-behind",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.cityofphoenix.org/administration/departments/parks/activities-facilities/trails/papago-park.html",
+          "now": "https://www.cityofphoenix.org/administration/departments/parks/activities-facilities/trails/papago-park.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "stann-creek-walk-the-river-path-at-cockscomb-basin",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.travelbelize.org/attraction/cockscomb-basin-wildlife-sanctuary/",
+          "now": "https://www.travelbelize.org/attraction/cockscomb-basin-wildlife-sanctuary/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "west-coast-read-the-shallows-of-langebaan-lagoon-from-seeberg",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.sanparks.org/parks/west-coast/what-to-do/activities/scenic-viewpoints",
+          "now": "https://www.sanparks.org/parks/west-coast/what-to-do/activities/scenic-viewpoints",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "bogota-follow-a-gold-object-from-wax-model-to-offering",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.banrepcultural.org/museo-del-oro",
+          "now": "https://www.banrepcultural.org/museo-del-oro",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "linz-ride-line-50-up-postlingberg",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.linzag.at/portal/de/privatkunden/freizeit/poestlingbergbahn/poestlingbergbahn_englisch",
+          "now": "https://www.linzag.at/portal/de/privatkunden/freizeit/poestlingbergbahn/poestlingbergbahn_englisch",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "waterford-watch-the-first-cut-change-a-waterford-crystal-blank",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.houseofwaterford.com/content/opening-hours",
+          "now": "https://www.houseofwaterford.com/content/opening-hours",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.houseofwaterford.com/content/timed-tour-ticket",
+          "now": "https://www.houseofwaterford.com/content/timed-tour-ticket",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "nashville-trade-a-concert-seat-for-a-church-pew",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.ryman.com/plan-your-visit",
+          "now": "https://www.ryman.com/plan-your-visit",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "amsterdam-hear-the-story-of-tuschinski-before-the-screen-lights-up",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.pathe.nl/nl/films/audiotour-tuschinski-41553",
+          "now": "https://www.pathe.nl/nl/films/audiotour-tuschinski-41553",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "amsterdam-take-the-first-sip-of-genever-without-lifting-the-glass",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://wynand-fockink.nl/pages/our-location",
+          "now": "https://wynand-fockink.nl/pages/our-location",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "gateshead-walk-the-curve-of-gatesheads-tilting-footbridge",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://newcastlegateshead.com/business-directory/things-to-do/gateshead-millennium-bridge/p3",
+          "now": "https://newcastlegateshead.com/business-directory/things-to-do/gateshead-millennium-bridge/p3",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "melbourne-look-out-over-melbourne-from-the-exhibition-dome",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://museumsvictoria.com.au/melbournemuseum/whats-on/royal-exhibition-building-dome-promenade/",
+          "now": "https://museumsvictoria.com.au/melbournemuseum/whats-on/royal-exhibition-building-dome-promenade/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "montreal-catch-a-warm-bagel-on-montreals-saint-viateur",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://stviateurbagel.com/pages/locations",
+          "now": "https://stviateurbagel.com/pages/locations",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "muscat-trace-a-perfume-through-a-working-factory-outside-muscat",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://amouage.com/en-eu/pages/our-visitors-centre",
+          "now": "https://amouage.com/en-eu/pages/our-visitors-centre",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "sydney-step-below-the-street-into-sydneys-former-reservoir",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.cityofsydney.nsw.gov.au/parks/paddington-reservoir-gardens",
+          "now": "https://www.cityofsydney.nsw.gov.au/parks/paddington-reservoir-gardens",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "utrecht-choose-a-utrecht-concert-by-the-room-it-plays-in",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.tivolivredenburg.nl/",
+          "now": "https://www.tivolivredenburg.nl/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "follow-a-sheet-back-to-the-mulberry-branch",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://uzbekistan.travel/en/o/konigil-village-and-meros-paper-mill/",
+          "now": "https://uzbekistan.travel/en/o/konigil-village-and-meros-paper-mill/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "taste-montreals-smoked-meat-at-the-deli-table",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://schwartzsdeli.com/index.php",
+          "now": "https://schwartzsdeli.com/index.php",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "find-buenos-airess-bodegon-in-a-palermo-milanesa",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://guide.michelin.com/es/es/ciudad-autonoma-de-buenos-aires/buenos-aires_777009/restaurante/el-preferido-de-palermo",
+          "now": "https://guide.michelin.com/es/es/ciudad-autonoma-de-buenos-aires/buenos-aires_777009/restaurante/el-preferido-de-palermo",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "accra-read-a-goldweight-at-the-national-museum",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.metmuseum.org/ja/essays/gold-in-asante-courtly-arts",
+          "now": "https://www.metmuseum.org/ja/essays/gold-in-asante-courtly-arts",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "oslo-emanuel-vigeland-dark-museum",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.visitoslo.com/attraction/emanuel-vigeland-museum",
+          "now": "https://www.visitoslo.com/attraction/emanuel-vigeland-museum",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "gaia-start-with-the-fishing-gear-in-afurada",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://iporto.amp.pt/en/equipamentos/afuradas-heritage-interpretation-centre/",
+          "now": "https://iporto.amp.pt/en/equipamentos/afuradas-heritage-interpretation-centre/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "the-weight-of-the-tower",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://castellscat.cat/en/schedule",
+          "now": "https://castellscat.cat/en/schedule",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "fold-taipeis-soup-inside-a-dumpling",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.travel.taipei/en/pictorial/article/58270",
+          "now": "https://www.travel.taipei/en/pictorial/article/58270",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "hear-paris-through-the-glass-of-sainte-chapelle",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.theatreinparis.com/en/show/sainte-chapelle-concert-series",
+          "now": "https://www.theatreinparis.com/en/show/sainte-chapelle-concert-series",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "muharraq-pearling-path-houses",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://whc.unesco.org/en/list/1364/",
+          "now": "https://whc.unesco.org/en/list/1364/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "puebla-compare-moles-in-three-bites",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.opentable.com.mx/el-mural-de-los-poblanos?lang=en",
+          "now": "https://www.opentable.com.mx/el-mural-de-los-poblanos?lang=en",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://guide.michelin.com/mx/es/puebla/heroica-puebla-de-zaragoza_2015740/restaurante/mural-de-los-poblanos",
+          "now": "https://guide.michelin.com/mx/es/puebla/heroica-puebla-de-zaragoza_2015740/restaurante/mural-de-los-poblanos",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "seattle-ballard-locks-watch-a-lockage",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.nws.usace.army.mil/Missions/Civil-Works/Locks-and-Dams/Chittenden-Locks/Operations/",
+          "now": "https://www.nws.usace.army.mil/Missions/Civil-Works/Locks-and-Dams/Chittenden-Locks/Operations/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "montreal-aura-notre-dame-light-and-organ",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://momentfactory.com/products/aura",
+          "now": "https://momentfactory.com/products/aura",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "follow-hong-kongs-coast-from-dragons-back",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-dragon-s-back.html",
+          "now": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-dragon-s-back.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "shape-hot-glass-with-an-artist-in-adelaide",
+      "rechecked": true,
+      "links": [
+        {
+          "was": "https://shop.jamfactory.com.au/collections/short-courses/products/individual-glass-blowing-workshop-2-hours",
+          "now": "https://shop.jamfactory.com.au/products/individual-glass-blowing-workshop",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "busan-read-the-wire-factory-at-f1963",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.busan.go.kr/news/storyreport/view?dataNo=59763",
+          "now": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=187060",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "barbados-ask-what-is-on-the-grill-at-oistins",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.crfm.int/~uwohxjxf/images/CRFM_Tech__Adv_Doc_No_2016-3_Caribbean_Case_Studies_on_Tourism__Fisheries_18_April_2016.pdf#page=38",
+          "now": "https://www.crfm.int/~uwohxjxf/images/CRFM_Tech__Adv_Doc_No_2016-3_Caribbean_Case_Studies_on_Tourism__Fisheries_18_April_2016.pdf#page=38",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "build-hudut-from-the-coconut-outward",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.travelbelize.org/blog/garifuna-cultural-experience/",
+          "now": "https://www.travelbelize.org/blog/garifuna-cultural-experience/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "climb-into-santa-teresa-on-rios-yellow-bonde",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.rj.gov.br/bondesdesantateresa/",
+          "now": "https://www.fcvbrj.org.br/Noticia/Leia/ramal-silvestre-dos-bondes-de-santa-teresa-passa-a-operar-com-horarios-fixos",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "let-a-hundred-second-ride-redraw-zurich",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.stadt-zuerich.ch/vbz/de/die-vbz/fahrzeuge/bahnen/ubs-polybahn.html",
+          "now": "https://www.stadt-zuerich.ch/vbz/de/die-vbz/fahrzeuge/bahnen/ubs-polybahn.html",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "memphis-hear-the-band-take-up-a-phrase-on-beale",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.memphistravel.com/trip-ideas/places-to-hear-live-music-memphis",
+          "now": "https://www.memphistravel.com/trip-ideas/places-to-hear-live-music-memphis",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "quebec-city-read-the-river-in-two-museum-rooms",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://lebuffetdelantiquaire.com/nous-joindre/",
+          "now": "https://lebuffetdelantiquaire.com/nous-joindre/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "krakow-walk-the-spiral-of-krakows-hand-built-mound",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://visitmalopolska.pl/en_GB/obiekt/-/poi/krakow-kopiec-kosciuszki",
+          "now": "https://visitmalopolska.pl/en_GB/obiekt/-/poi/krakow-kopiec-kosciuszki",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "sacred-valley-follow-brine-into-the-maras-pans",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://apnews.com/article/56bf87bc07e62ecee0f5b64eb4b21e2e",
+          "now": "https://apnews.com/article/56bf87bc07e62ecee0f5b64eb4b21e2e",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "xochimilco-find-the-birds-at-the-reed-edge",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.sedema.cdmx.gob.mx/comunicacion/nota/inicia-sedema-trabajos-de-acondicionamiento-del-primer-centro-de-visitantes-en-el-parque-ecologico-de-xochimilco",
+          "now": "https://www.sedema.cdmx.gob.mx/comunicacion/nota/inicia-sedema-trabajos-de-acondicionamiento-del-primer-centro-de-visitantes-en-el-parque-ecologico-de-xochimilco",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "stockholm-frantzen-house-menu",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://guide.michelin.com/en/stockholm-region/stockholm/restaurant/frantzen",
+          "now": "https://guide.michelin.com/en/stockholm-region/stockholm/restaurant/frantzen",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "toulouse-cite-espace-scale",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://metropole.toulouse.fr/annuaire/cite-de-lespace",
+          "now": "https://metropole.toulouse.fr/annuaire/cite-de-lespace",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "tampere-vapriikki-play-finnish-games",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.peliala.fi/en/news/gmoffi-corner-industry-highlight-th/",
+          "now": "https://www.peliala.fi/en/news/gmoffi-corner-industry-highlight-th/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "pause-where-kowloons-towers-meet-a-garden",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-chi-lin-nunnery-and-nan-lian-garden.html",
+          "now": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-chi-lin-nunnery-and-nan-lian-garden.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "see-what-hobart-artists-put-inside-a-sandstone-temple",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.hobartcity.com.au/Things-To-Do/Parks-and-reserves/Find-a-park-or-reserve/Ancanthe-Park",
+          "now": "https://www.hobartcity.com.au/Things-To-Do/Parks-and-reserves/Find-a-park-or-reserve/Ancanthe-Park",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "taste-the-distance-from-pod-to-bar",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://whc.unesco.org/en/list/1750/",
+          "now": "https://whc.unesco.org/en/list/1750/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "taste-york-before-decorating-the-chocolate",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://visityork.org/business-directory/yorks-chocolate-story",
+          "now": "https://visityork.org/business-directory/yorks-chocolate-story",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "hoi-an-follow-the-light-through-tan-ky",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://whc.unesco.org/en/list/948/",
+          "now": "https://whc.unesco.org/en/list/948/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "vienna-steirereck-seasonal-menu",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.steirereck.org/en/steirereck/tisch",
+          "now": null,
+          "method": "removed",
+          "action": "removed"
+        },
+        {
+          "was": "https://www.steirereck.org/en/steirereck",
+          "now": "https://www.steirereck.at/steirereck.en.html",
+          "method": "document",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "draw-a-line-in-wax-at-yogyakartas-batik-museum",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://visitingjogja.jogjaprov.go.id/en/17619/batik-museum-of-yogyakarta/",
+          "now": "https://visitingjogja.jogjaprov.go.id/en/17619/batik-museum-of-yogyakarta/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "miami-vizcaya-stone-barge-from-the-terrace",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://ftp.miamidadearts.org/sites/default/files/files/inline/91-2425-138559_golden_ticket_guide_2026_final_web_v02_0.pdf#page=30",
+          "now": null,
+          "method": "removed",
+          "action": "removed"
+        }
+      ]
+    },
+    {
+      "slug": "let-a-tasting-menu-change-your-expectations-in-barcelona",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://guide.michelin.com/es/es/catalunya/barcelona/restaurante/disfrutar",
+          "now": "https://guide.michelin.com/es/es/catalunya/barcelona/restaurante/disfrutar",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "fez-follow-the-wood-around-nejjarine",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://next.archnet.org/sites/1397",
+          "now": "https://next.archnet.org/sites/1397",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "oaxaca-follow-a-fret-around-a-mitla-courtyard",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://lugares.inah.gob.mx/sites/default/files/zonasf/200_mitla.pdf",
+          "now": "https://inah.gob.mx/foto-del-dia/el-descanso-de-los-muertos-mitla",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "rotorua-see-which-cuts-come-first-at-te-puia",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.newzealand.com/au/plan/business/te-puia/",
+          "now": "https://www.newzealand.com/au/plan/business/te-puia/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "buenos-aires-costanera-sur-wetland",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ambiente/reservasecologicas/reserva-ecologica-costanera-sur",
+          "now": "https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ambiente/reservasecologicas/reserva-ecologica-costanera-sur",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "kaohsiung-choose-a-seafood-lunch-on-cijin",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://kcs.kcg.gov.tw/en/Content_List.aspx?n=832C80D391F0764A",
+          "now": "https://kcs.kcg.gov.tw/en/Content_List.aspx?n=832C80D391F0764A",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "follow-a-material-through-mexicos-popular-arts",
+      "rechecked": true,
+      "links": [
+        {
+          "was": "https://www.cultura.cdmx.gob.mx/recintos/museos/map",
+          "now": "https://mexicocity.cdmx.gob.mx/venues/museum-of-popular-art/",
+          "method": "browser",
+          "action": "updated"
+        },
+        {
+          "was": "https://cultura.cdmx.gob.mx/index.php/comunicacion/nota/080-26",
+          "now": "https://cultura.cdmx.gob.mx/index.php/comunicacion/nota/080-26",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "port-willunga-trace-the-jetty-to-the-sea",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.onkaparingacity.com/Services/History-and-heritage/Built-heritage/Heritage-properties/Port-Willunga-Jetty-pylons-Port-Willunga",
+          "now": "https://www.onkaparingacity.com/Services/History-and-heritage/Built-heritage/Heritage-properties/Port-Willunga-Jetty-pylons-Port-Willunga",
+          "method": "browser",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.onkaparingacity.com/Council/Media/port-willunga-cliffs",
+          "now": "https://www.onkaparingacity.com/Council/Media/port-willunga-cliffs",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "adelaide-order-pasta-at-a-market-counter",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://lucias.com.au/pages/dining",
+          "now": "https://lucias.com.au/pages/dining",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "marble-steam-istanbul",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://kulturelmiras.ibb.istanbul/haseki-hurrem-sultan-hamami/",
+          "now": "https://kulturelmiras.ibb.istanbul/haseki-hurrem-sultan-hamami/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "vila-franca-read-the-islet-from-the-hillside-steps",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://parquesnaturais.azores.gov.pt/en/parques/9/areasprotegidas/110",
+          "now": "https://parquesnaturais.azores.gov.pt/en/parques/9/areasprotegidas/110",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "ubud-follow-the-campuhan-ridge-between-the-valleys",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/51.04.05.1005",
+          "now": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/51.04.05.1005",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "nantes-order-from-an-art-nouveau-brasserie",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.lemonde.fr/series-d-ete/article/2026/08/02/a-nantes-une-escouade-de-fourmis-au-service-des-charmes-de-la-brasserie-la-cigale_6737255_3451060.html",
+          "now": "https://www.lemonde.fr/series-d-ete/article/2026/08/02/a-nantes-une-escouade-de-fourmis-au-service-des-charmes-de-la-brasserie-la-cigale_6737255_3451060.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "st-louis-find-the-hotel-stone-in-a-public-park",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.stlouis-mo.gov/parks/parks/browse-parks/view-park.cfm?parkID=115",
+          "now": "https://www.stlouis-mo.gov/parks/parks/browse-parks/view-park.cfm?parkID=115",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "let-bangkok-unfold-between-the-river-piers",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.tourismthailand.org/Articles/1-day-trip-boat-journey-in-bangkok-enjoy-a-great-time-alongside-the-river-with-bangkok-s-boat-service",
+          "now": "https://www.tourismthailand.org/Articles/1-day-trip-boat-journey-in-bangkok-enjoy-a-great-time-alongside-the-river-with-bangkok-s-boat-service",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "nantes-trace-a-biscuit-back-to-a-metal-mould",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://pedagogie.ac-nantes.fr/medias/fichier/corpus-lu-vf-sg_1611927739598-pdf#page=3",
+          "now": "https://pedagogie.ac-nantes.fr/medias/fichier/corpus-lu-vf-sg_1611927739598-pdf#page=3",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "jaipur-read-time-in-a-sundials-shadow",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://whc.unesco.org/en/list/1338/",
+          "now": "https://whc.unesco.org/en/list/1338/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "barbados-read-a-prison-yard-at-the-garrison",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://whc.unesco.org/en/list/1376/",
+          "now": "https://whc.unesco.org/en/list/1376/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "yarra-follow-the-waterworks-into-a-garden",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://vhdstaging.heritagecouncil.vic.gov.au/places/115518/download-report",
+          "now": "https://www.melbournewater.com.au/water-and-environment/water-management/water-storage-reservoirs/Maroondah",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "mumbai-find-the-turn-in-the-oval-facades",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://whc.unesco.org/en/list/1480",
+          "now": "https://whc.unesco.org/en/list/1480",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "give-melbournes-city-baths-a-few-unhurried-lengths",
+      "rechecked": true,
+      "links": [
+        {
+          "was": "https://www.melbourne.vic.gov.au/swim-melbourne-city-baths",
+          "now": null,
+          "method": "removed",
+          "action": "removed"
+        }
+      ]
+    },
+    {
+      "slug": "draw-a-blue-pottery-pattern-in-jaipur",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Mud/Terracotta%26Pottery/Blue_pottery/Blue_potterywebpage.html",
+          "now": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Mud/Terracotta%26Pottery/Blue_pottery/Blue_potterywebpage.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "lift-a-sheet-of-paper-from-water-in-tokyo",
+      "rechecked": true,
+      "links": [
+        {
+          "was": "https://www.ozuwashi.net/en/workshop.html",
+          "now": "https://www.ozuwashi.net/en/workshop.html",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.ozuwashi.net/en/reservation/papermaking2/index.php",
+          "now": "https://www.ozuwashi.net/en/reservation/papermaking1/index.php",
+          "method": "index",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "mclaren-vale-ride-the-line-between-two-towns",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.railtrails.org.au/trails/coast-to-vines-rail-trail/",
+          "now": "https://www.railtrails.org.au/trails/coast-to-vines-rail-trail/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "antwerp-de-koninck-bolleke-brewery",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://visit.antwerpen.be/info/stadsbrouwerij-de-koninck",
+          "now": "https://visit.antwerpen.be/info/stadsbrouwerij-de-koninck",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "carcavelos-follow-the-water-through-the-palace-garden-in-oeiras",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://tourgal.pt/pt/local-a-visitar/jardins-do-palacio-marques-de-pombal",
+          "now": "https://tourgal.pt/pt/local-a-visitar/jardins-do-palacio-marques-de-pombal",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "central-break-open-a-hong-kong-egg-tart-on-lyndhurst-terrace",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.discoverhongkong.com/eng/travel-guide/qts/shops-results/shops-details.id14845.tai-cheong-bakery.html",
+          "now": "https://www.discoverhongkong.com/eng/travel-guide/qts/shops-results/shops-details.id14845.tai-cheong-bakery.html",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-tai-cheong-bakery.html",
+          "now": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-tai-cheong-bakery.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "central-walk-the-open-galleries-of-pmq",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-pmq.html",
+          "now": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-pmq.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "dortmund-look-out-from-a-former-beer-store",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.dortmund.de/themen/freizeit-und-kultur/dortmunder-u/",
+          "now": "https://www.dortmund.de/themen/freizeit-und-kultur/dortmunder-u/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "guadalajara-change-the-direction-of-orozcos-falling-figure",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://lugares.inah.gob.mx/es/node/6146",
+          "now": "https://lugares.inah.gob.mx/es/node/6146",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "mornington-peninsula-watch-the-swell-break-against-black-rock-at-cape-schanck",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.mornpen.vic.gov.au/Services/Communities/Community-Directory/Cape-Schanck-Lighthouse",
+          "now": "https://www.mornpen.vic.gov.au/Services/Communities/Community-Directory/Cape-Schanck-Lighthouse",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "morrison-join-three-dinosaur-footprints-into-a-stride",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.colorado.com/businesses/dinosaur-ridge",
+          "now": "https://www.colorado.com/businesses/dinosaur-ridge",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "muharraq-find-the-mark-that-travelled-with-a-pot",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://whc.unesco.org/en/list/1192/",
+          "now": "https://whc.unesco.org/en/list/1192/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "otways-walk-between-the-redwoods-at-beech-forest",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.colacotway.vic.gov.au/Parks-Recreation/The-Redwoods",
+          "now": "https://www.colacotway.vic.gov.au/Parks-Recreation/The-Redwoods",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "sevres-walk-the-drop-behind-a-great-cascade",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.hauts-de-seine.fr/sortir-et-decouvrir/patrimoine-vert/les-grands-espaces-naturels/le-domaine-national-de-saint-cloud",
+          "now": "https://www.hauts-de-seine.fr/sortir-et-decouvrir/patrimoine-vert/les-grands-espaces-naturels/le-domaine-national-de-saint-cloud",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "tunis-take-tea-on-the-mats-of-sidi-bou-said",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.petitfute.com/v44419-sidi-bou-said-2026/c1169-s-amuser-sortir/c182-bar-cafe/138603-cafe-des-nattes.html",
+          "now": "https://www.petitfute.com/v44419-sidi-bou-said-2026/c1169-s-amuser-sortir/c182-bar-cafe/138603-cafe-des-nattes.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "weil-am-rhein-find-where-a-park-becomes-a-roof-in-weil",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.badische-weinstrasse.de/attraktionen/lf-one-landscape-formation-one-df00e1fe3b",
+          "now": "https://www.badische-weinstrasse.de/attraktionen/lf-one-landscape-formation-one-df00e1fe3b",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "basel-cross-the-rhine-by-current-alone",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.basel.com/en/visit-basel/experience-basel/ferries",
+          "now": "https://www.basel.com/en/visit-basel/experience-basel/ferries",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "cape-town-watch-rondevlei-from-a-reed-lined-hide",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.capebirdclub.org.za/rondevlei-site-guide/",
+          "now": "https://www.capebirdclub.org.za/rondevlei-site-guide/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "compare-baklavas-layers-at-a-karakoy-counter",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.karakoygulluoglu.com/blog/icerik/karakoy-gulluoglu-nereye-gitti",
+          "now": "https://www.karakoygulluoglu.com/blog/icerik/karakoy-gulluoglu-nereye-gitti",
+          "method": "document",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.karakoygulluoglu.com/en/about-us",
+          "now": "https://www.karakoygulluoglu.com/en/about-us",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "santiago-taste-chilean-wine-in-small-pours-in-lastarria",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.tienda.bocanariz.cl/pages/somos",
+          "now": "https://www.tienda.bocanariz.cl/pages/somos",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "cycle-valencias-former-river",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://jardins.valencia.es/es/jardin/jardin-del-turia-tramos-1-2-3",
+          "now": "https://jardins.valencia.es/es/jardin/jardin-del-turia-tramos-1-2-3",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "george-town-find-materials-at-hin-bus-depot",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.malaysia.travel/explore/unravelling-the-rich-history-and-modern-charms-of-georgetown",
+          "now": "https://www.malaysia.travel/explore/unravelling-the-rich-history-and-modern-charms-of-georgetown",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "lausanne-follow-the-two-spirals-at-sauvabelin",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.lausanne-tourisme.ch/fr/decouvrir/tour-de-sauvabelin/",
+          "now": "https://www.lausanne-tourisme.ch/fr/decouvrir/tour-de-sauvabelin/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "mumbai-taste-the-tart-berries-in-a-parsi-pulao",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://zoroastrians.net/wp-content/uploads/2012/12/fezana-silver-jubilee-eat-live-pray-a-celebration-of-zarathushti-culture-and-cuisine.pdf#page=32",
+          "now": "https://zoroastrians.net/wp-content/uploads/2012/12/fezana-silver-jubilee-eat-live-pray-a-celebration-of-zarathushti-culture-and-cuisine.pdf#page=32",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "read-a-few-pages-inside-beitous-wooden-library",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.travel.taipei/en/attraction/details/538",
+          "now": "https://www.travel.taipei/en/attraction/details/538",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "newcastle-follow-the-coal-wagons-under-newcastle",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://newcastlegateshead.com/business-directory/things-to-do/victoria-tunnel",
+          "now": "https://newcastlegateshead.com/business-directory/things-to-do/victoria-tunnel",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "abu-dhabi-follow-the-shifting-patches-of-daylight-under-the-louvre-abu-dhabi-dome",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.louvreabudhabi.ae/en/about-us/architecture",
+          "now": "https://www.louvreabudhabi.ae/en/about-us/architecture",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "berlin-compare-the-spines-and-ribs-in-berlins-cactus-house",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.berlin.de/en/attractions-and-sights/3561850-3104052-great-tropical-greenhouse.en.html",
+          "now": "https://www.berlin.de/en/attractions-and-sights/3561850-3104052-great-tropical-greenhouse.en.html",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "cape-town-let-the-rotating-floor-reveal-cape-town-below",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.capetown.travel/how-to-spend-the-day-on-table-mountain/",
+          "now": "https://www.capetown.travel/how-to-spend-the-day-on-table-mountain/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "glasgow-follow-glasgows-neon-sign-onto-the-barrowland-dance-floor",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://ballroom.barrowland.co.uk/blogs/barrowland-contact/barrowland-office",
+          "now": "https://ballroom.barrowland.co.uk/blogs/barrowland-contact/barrowland-office",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "hanoi-finish-hanois-turmeric-fish-with-dill-at-the-table",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/cha-ca-thang-long",
+          "now": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/cha-ca-thang-long",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "naples-find-a-present-day-neapolitan-in-a-traditional-crib-scene",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://arteferrigno.it/pages/chi-siamo-1",
+          "now": "https://arteferrigno.it/pages/chi-siamo-1",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "clare-read-the-burren-between-the-cracks",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://burren.ie/places/burren-national-park-trails/",
+          "now": "https://burren.ie/places/burren-national-park-trails/",
+          "method": "browser",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "take-an-oslo-city-ticket-to-an-island-walk",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.visitoslo.com/attraction/hoved-ya-island",
+          "now": "https://www.visitoslo.com/attraction/hoved-ya-island",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "bizerte-read-the-reeds-from-ichkeul-trail",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://whc.unesco.org/en/list/8/",
+          "now": "https://whc.unesco.org/en/list/8/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "give-chicago-an-hour-under-glass",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://garfieldconservatory.org/visit/",
+          "now": "https://garfieldconservatory.org/visit/",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://garfieldconservatory.org/gardens/indoor-gardens/",
+          "now": "https://garfieldconservatory.org/gardens/indoor-gardens/",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "pause-to-read-beneath-mexico-citys-suspended-shelves",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://bibliotecavasconcelos.gob.mx/prestamo-en-sala.php",
+          "now": "https://bibliotecavasconcelos.gob.mx/prestamo-en-sala.php",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.bibliotecavasconcelos.gob.mx/historia.php",
+          "now": "https://www.bibliotecavasconcelos.gob.mx/historia.php",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "when-the-sky-moves-as-one",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://eng.nationalparkvadehavet.dk/experience-the-wadden-sea/animal-and-bird-life/black-sun",
+          "now": "https://eng.nationalparkvadehavet.dk/experience-the-wadden-sea/animal-and-bird-life/black-sun",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "spend-an-hour-between-the-hot-rooms",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008",
+          "now": "https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008",
+          "method": "index",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "zagreb-esplanade-baked-strukli",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://guide.michelin.com/en/zagreb-region/zagreb/restaurant/le-bistro-esplanade",
+          "now": "https://guide.michelin.com/en/zagreb-region/zagreb/restaurant/le-bistro-esplanade",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "build-an-osaka-lunch-one-kuromon-counter-at-a-time",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://kuromon.com/en/official-store-map/",
+          "now": "https://kuromon.com/en/official-store-map/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "cross-lisbon-on-the-route-of-its-water",
+      "rechecked": true,
+      "links": [
+        {
+          "was": "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua/informa%C3%A7%C3%B5es-%C3%BAteis/contactos-hor%C3%A1rios",
+          "now": "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua/informa%C3%A7%C3%B5es-%C3%BAteis/contactos-hor%C3%A1rios",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://www.epal.pt/EPAL/en/menu/water-museum/permanent-collection-and-associated-heritage/%C3%A1guas-livres-aqueduct",
+          "now": "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua/exposi%C3%A7%C3%A3o-permanente-patrim%C3%B3nio-associado/aqueduto-das-%C3%A1guas-livres",
+          "method": "index",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "find-a-slower-lima-between-the-olive-trees",
+      "rechecked": true,
+      "links": [
+        {
+          "was": "https://target2.promperu.gob.pe/teapuntas-lima-callao/distritos-con-historia/san-isidro/bosque-el-olivar",
+          "now": "https://www.gob.pe/institucion/munisanisidro-lima/campa%C3%B1as/129508-cuanto-sabes-del-bosque-el-olivar",
+          "method": "browser",
+          "action": "updated"
+        }
+      ]
+    },
+    {
+      "slug": "accra-read-a-courtyard-at-osu-castle",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://whc.unesco.org/en/list/34/",
+          "now": "https://whc.unesco.org/en/list/34/",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "ride-the-road-rome-built-to-leave-it",
+      "rechecked": false,
+      "links": [
+        {
+          "was": "https://whc.unesco.org/en/list/1708",
+          "now": "https://whc.unesco.org/en/list/1708",
+          "method": "document",
+          "action": "retained"
+        }
+      ]
+    },
+    {
+      "slug": "lafayette-break-a-boudin-biscuit-downtown",
+      "rechecked": true,
+      "links": [
+        {
+          "was": "https://thefrenchpresslafayette.com/menu/",
+          "now": "https://thefrenchpresslafayette.com/menu/",
+          "method": "index",
+          "action": "retained"
+        },
+        {
+          "was": "https://thefrenchpresslafayette.com/downtown/",
+          "now": "https://thefrenchpresslafayette.com/locations/",
+          "method": "index",
+          "action": "updated"
+        }
+      ]
+    }
+  ]
+}

@@ -1212,27 +1212,27 @@ export const destinationDepthChapters: readonly CityChapter[] = [
     name: "Adelaide",
     country: "australia",
     regions: ["adelaide"],
-    title: "Hot glass, a market lunch and the plants Adelaide chose to keep",
+    title: "A market counter, a seed model and an afternoon of hot glass",
     intro:
-      "Work with a material that is still moving, eat at a market counter and finish with botanical objects made to teach.",
-    pace: "Choose a market trading day and build around a confirmed JamFactory slot. Leave room for the botany museum’s 4 pm close.",
+      "Start at Lucia’s, study a plant enlarged for teaching and try to hold a shape as hot glass cools.",
+    pace: "Choose a Saturday when the market is trading and JamFactory has a confirmed afternoon class. Set aside four hours for the studio.",
     planning:
-      "Try for a morning session at the Morphett Street hot shop. Leave the workshop on time to walk or take a short ride to the market on Gouger Street for lunch. Move across the city centre to the Botanic Garden with an hour still available before the museum closes. If the glass booking is in the afternoon, switch the museum and workshop and confirm lunch fits between them.",
+      "Start with espresso at Lucia’s in Adelaide Central Market. Save the pasta for another visit if the kitchen is still on breakfast service. Reach the Museum of Economic Botany for its 10 am opening. Leave by 11 am for an early bite and the trip to Morphett Street. For a 12.30 pm workshop, be in the atrium before class and keep the afternoon free until 4.30 pm. Recheck all three opening times against your booking.",
     stops: [
       {
-        slug: "shape-hot-glass-with-an-artist-in-adelaide",
-        moment: "At a booked morning time on Morphett Street",
-        why: "Use the artist’s guidance to see when and how hot glass changes shape.",
-      },
-      {
         slug: "adelaide-order-pasta-at-a-market-counter",
-        moment: "Lunch at Adelaide Central Market",
-        why: "Follow a family sauce from the lunch counter to a stall.",
+        moment: "Early Saturday at Adelaide Central Market",
+        why: "Watch the first orders cross the counter and find the family’s sauces in the market.",
       },
       {
         slug: "adelaide-compare-a-museum-seed-with-a-model",
-        moment: "Early afternoon in Adelaide Botanic Garden",
+        moment: "At opening in Adelaide Botanic Garden",
         why: "Compare a real specimen with a model built to explain it.",
+      },
+      {
+        slug: "shape-hot-glass-with-an-artist-in-adelaide",
+        moment: "Booked afternoon on Morphett Street",
+        why: "Use the artist’s guidance to see when and how hot glass changes shape.",
       },
     ],
     publishedOn: "2026-12-04",
@@ -2910,7 +2910,7 @@ export const destinationDepthChapters: readonly CityChapter[] = [
       "Use Coñaripe as a base for three different ways to understand the lake country: a walk, a hosted story and geothermal water.",
     pace: "Book the pools and confirm the Pucura visit before setting off. Arrange a driver or use your own vehicle.",
     planning:
-      "Start on the public lakeshore in Coñaripe. Drive west for the confirmed family visit in Pucura and have lunch there if offered. Return through town for the drive to Termas Geométricas. Allow extra daylight for the unpaved approach and check the pools operator’s road guidance after rain or snow.",
+      "Start on the public lakeshore in Coñaripe. Drive west for the confirmed family visit in Pucura and have lunch there if offered. Return through town for a timed entry at Termas Martini, formerly Termas Geométricas. Eat before the drive if the restaurant is still closed. Allow extra daylight for the unpaved approach and check the pools operator’s road guidance after rain or snow.",
     stops: [
       {
         slug: "conaripe-follow-calafquen-from-the-town-shore",

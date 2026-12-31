@@ -3402,7 +3402,7 @@
     "regionSlug": "sao-tome"
   },
   "/experiences/lafayette-break-a-boudin-biscuit-downtown": {
-    "availableFrom": "2026-12-22",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-03-08",
     "countrySlug": "united-states",
     "regionSlug": "lafayette-louisiana"
@@ -4698,7 +4698,7 @@
     "regionSlug": "geneva"
   },
   "/experiences/conaripe-termas-geometricas": {
-    "availableFrom": "2026-12-17",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-02-05",
     "countrySlug": "chile",
     "regionSlug": "los-rios"
@@ -5292,7 +5292,7 @@
     "regionSlug": "geneva"
   },
   "/experiences/shape-hot-glass-with-an-artist-in-adelaide": {
-    "availableFrom": "2026-12-17",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-02-05",
     "countrySlug": "australia",
     "regionSlug": "adelaide"
@@ -6252,7 +6252,7 @@
     "regionSlug": "bangkok"
   },
   "/experiences/lift-a-sheet-of-paper-from-water-in-tokyo": {
-    "availableFrom": "2026-12-22",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-02-19",
     "countrySlug": "japan",
     "regionSlug": "tokyo"
@@ -6312,7 +6312,7 @@
     "regionSlug": "vancouver"
   },
   "/experiences/find-a-slower-lima-between-the-olive-trees": {
-    "availableFrom": "2026-12-22",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-03-05",
     "countrySlug": "peru",
     "regionSlug": "lima"
@@ -6408,7 +6408,7 @@
     "regionSlug": "london"
   },
   "/experiences/follow-a-material-through-mexicos-popular-arts": {
-    "availableFrom": "2026-12-22",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-02-14",
     "countrySlug": "mexico",
     "regionSlug": "mexico-city"
@@ -6426,7 +6426,7 @@
     "regionSlug": "istanbul"
   },
   "/experiences/give-melbournes-city-baths-a-few-unhurried-lengths": {
-    "availableFrom": "2026-12-22",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-02-18",
     "countrySlug": "australia",
     "regionSlug": "melbourne"
@@ -7578,7 +7578,7 @@
     "regionSlug": "ljubljana"
   },
   "/experiences/cross-lisbon-on-the-route-of-its-water": {
-    "availableFrom": "2026-12-22",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-03-04",
     "countrySlug": "portugal",
     "regionSlug": "lisbon"

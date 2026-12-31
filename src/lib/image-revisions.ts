@@ -986,7 +986,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/montreal-aura-notre-dame-light-and-organ.jpg": "1bbb6238c15d",
   "/images/guides/singapore-artscience-future-world-drawing.jpg":
     "8a8ae9e866e8",
-  "/images/guides/bilbao-guggenheim-matter-of-time.jpg": "7442d7bc750b",
+  "/images/guides/bilbao-guggenheim-matter-of-time.jpg": "2076ff9af9a2",
   "/images/guides/singapore-red-dot-compare-design-objects.jpg": "495deb1f7748",
   "/images/guides/goyang-motorstudio-car-safety-design.jpg": "73001af30875",
   "/images/guides/wolfsburg-autostadt-car-tower.jpg": "bd5ae7ab5814",
@@ -1054,7 +1054,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/kepong-frim-forest-skywalk.jpg": "f12e4dbdb86b",
   "/images/guides/cape-town-boulders-penguin-boardwalk.jpg": "9bb74fa8631a",
   "/images/guides/geneva-bains-des-paquis-sauna.jpg": "9824f4d0f035",
-  "/images/guides/conaripe-termas-geometricas.jpg": "e1d9d26b0716",
+  "/images/guides/conaripe-termas-geometricas.jpg": "25addb11961e",
   "/images/guides/matsuyama-dogo-onsen-honkan.jpg": "0251a8e08983",
   "/images/guides/brasilia-clube-do-choro-live.jpg": "c0a94e76a366",
   "/images/guides/seoul-myeongdong-nanta.jpg": "45863efe7779",
@@ -1177,7 +1177,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/turin-mauto-car-design.jpg": "32d78aa1e1fa",
   "/images/guides/zurich-polybahn-ascent.jpg": "8dc35a7210cd",
   "/images/guides/medellin-arvi-cable.jpg": "2744163ddbdd",
-  "/images/guides/bilbao-bizkaia-gondola.jpg": "e0b000b5cd93",
+  "/images/guides/bilbao-bizkaia-gondola.jpg": "64f6ecacdf7a",
   "/images/guides/london-gather-glass-bauble.jpg": "0e5b25228fc2",
   "/images/guides/kyoto-shibori-itajime.jpg": "f256bb6841d3",
   "/images/guides/london-st-bride-letterpress.jpg": "df39a4718efd",
@@ -1282,7 +1282,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/mae-rim-poopoopaper-craft.jpg": "5a5e9a57e00d",
   "/images/guides/nantes-grand-elephant-ride.jpg": "38fe7a1088f7",
   "/images/guides/rotterdam-watertaxi-crossing.jpg": "0d40fcbcab78",
-  "/images/guides/singapore-henderson-waves-walk.jpg": "40ad3a5f0635",
+  "/images/guides/singapore-henderson-waves-walk.jpg": "a9fe58824b0d",
   "/images/guides/athens-kotsanas-mechanisms.jpg": "cda159eea4e6",
   "/images/guides/zagreb-broken-relationships.jpg": "1a409c2a4505",
   "/images/guides/lyon-miniature-interiors.jpg": "90514646be73",
@@ -1587,7 +1587,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/sinj-alka-horseman.jpg": "2a482e9126f3",
   "/images/guides/semonkong-pony-river.webp": "d5dab7d7f585",
   "/images/guides/tortuguero-night-turtle-crawl.jpg": "afe93eb7cb49",
-  "/images/guides/aswan-nile-feluccas.jpg": "da176ada0e64",
+  "/images/guides/aswan-nile-feluccas.jpg": "2dfb5dc0d72c",
   "/images/guides/san-marino-crossbow.jpg": "5e60a7ece6b6",
   "/images/guides/jabal-akhdar-rose-picking.png": "f8a19782270b",
   "/images/guides/fujian-yongding-zhencheng-lou.jpg": "1836779da1b3",
@@ -2251,14 +2251,14 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/new-york-city-share-a-coal-oven-pie-on-spring-street-in-manhattan.jpg":
     "0cd597d505a2",
   "/images/guides/morrison-hear-a-concert-between-two-colorado-rock-walls.jpg":
-    "583994d5e1cb",
+    "b52d462cf3ae",
   "/images/guides/washington-dc-find-a-pocket-garden-across-from-the-us-capitol.jpg":
     "fbe859480d75",
 };
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "cdf5c1aa87de";
+export const imageEdition = "c216f4b8832c";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

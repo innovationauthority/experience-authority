@@ -4393,24 +4393,24 @@ export const mediaBatch84: GuideMedia[] = [
   },
   {
     guideId: "morrison-hear-a-concert-between-two-colorado-rock-walls",
-    title: "Rows of seats beside the sandstone walls of Red Rocks",
+    title: "Tame Impala at Red Rocks, 31 August 2016",
     src: "/images/guides/morrison-hear-a-concert-between-two-colorado-rock-walls.jpg",
-    alt: "Rows of seats beside the sandstone walls of Red Rocks.",
-    photographer: "Mitul0520",
+    alt: "Tame Impala performing under a bank of amber lights at Red Rocks Amphitheatre in Colorado in 2016.",
+    photographer: "Julio Enriquez",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Red_Rock_Amphitheatre_Seatings.jpg",
-    licenseName: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+      "https://commons.wikimedia.org/wiki/File:Tame_Impala_Red_Rocks_08.31.16_(29359902166).jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "Rows of seats beside the sandstone walls of Red Rocks. The frame identifies the setting for this guide. Web copy resized with responsive display crops.",
+      "Tame Impala performing under a bank of amber lights at Red Rocks Amphitheatre in Colorado in 2016. Archive concert photograph. Check the venue calendar for the current line-up. Resized and cropped responsively for display.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-31",
       rationale:
-        "Rows of seats beside the sandstone walls of Red Rocks. The frame identifies the setting for this guide. Web copy resized with responsive display crops.",
+        "The players, stage lights and instruments occupy the central band even at card size.",
     },
   },
   {

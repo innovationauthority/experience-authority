@@ -164,7 +164,7 @@ export const discoveryBatch67: Record<string, DiscoveryProfile> = {
   "conaripe-termas-geometricas": {
     modes: ["slow-down"],
     time: "half-day",
-    keywords: ["Termas Geométricas", "Coñaripe, Los Ríos", "Chile"],
+    keywords: ["Termas Martini", "Termas Geométricas", "Coñaripe, Los Ríos", "Chile"],
   },
   "matsuyama-dogo-onsen-honkan": {
     modes: ["slow-down"],

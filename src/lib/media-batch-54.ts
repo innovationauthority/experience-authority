@@ -173,24 +173,25 @@ export const mediaBatch54: readonly GuideMedia[] = [
   },
   {
     guideId: "singapore-henderson-waves-walk",
+    title: "Henderson Waves at twilight",
     src: "/images/guides/singapore-henderson-waves-walk.jpg",
-    title: "Henderson Waves pedestrian deck",
-    alt: "The timber deck and curved pale ribs of Henderson Waves lead towards trees in Singapore",
-    photographer: "Raynaldsantika",
+    alt: "Lights trace the curved timber ribs beside the walking deck of Henderson Waves in Singapore.",
+    photographer: "Eustaquio Santimano",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Henderson_waves_modul_2.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:Henderson_Waves,_Singapore-1.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-31",
+    firstPublishedOn: "2026-10-21",
+    depiction:
+      "Lights trace the curved timber ribs beside the walking deck of Henderson Waves in Singapore. The photograph illustrates the bridge design. Check current access to the paths before setting out. Resized and cropped responsively for display.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-31",
       rationale:
-        "The walkable deck and wave structure directly show the visitor's experience rather than only a distant skyline. The clear central route remains legible across card and detail crops.",
+        "The lit ribs carry the eye along the deck. Both the walking surface and the rise of the shelter remain visible.",
     },
-    depiction:
-      "Bridge architecture and deck context, not evidence that all surrounding paths are currently open. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
   },
   {
     guideId: "athens-kotsanas-mechanisms",

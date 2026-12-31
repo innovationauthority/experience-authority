@@ -347,6 +347,31 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
       "basis": "public_sources",
       "scope": "public_programme",
       "requiresSpecialPermission": false,
+      "checkedOn": "2026-12-22",
+      "reviewBy": "2027-02-18",
+      "accessUrl": "https://whatson.melbourne.vic.gov.au/things-to-do/melbourne-city-baths",
+      "sources": [
+        {
+          "title": "What's On Melbourne: Melbourne City Baths",
+          "url": "https://whatson.melbourne.vic.gov.au/things-to-do/melbourne-city-baths",
+          "note": "Municipal visitor record, pool, address and building history."
+        },
+        {
+          "title": "City of Melbourne: swimming at City Baths",
+          "url": "https://www.melbourne.vic.gov.au/swim-melbourne-city-baths",
+          "note": "Operator source for current casual swimming arrangements. Check directly before travel."
+        },
+        {
+          "title": "What's On Melbourne: the city's pools",
+          "url": "https://whatson.melbourne.vic.gov.au/article/melbournes-best-pools",
+          "note": "Additional municipal confirmation of casual swimming at City Baths."
+        }
+      ]
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
       "checkedOn": "2026-10-21",
       "reviewBy": "2027-01-18",
       "accessUrl": "https://www.melbourne.vic.gov.au/swim-melbourne-city-baths",
@@ -414,6 +439,31 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
     },
   ],
   "follow-a-material-through-mexicos-popular-arts": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-12-22",
+      "reviewBy": "2027-02-14",
+      "accessUrl": "https://sic.cultura.gob.mx/ficha.php?estado_id=9&table=museo&table_id=1092",
+      "sources": [
+        {
+          "title": "Secretaría de Cultura: Museo de Arte Popular",
+          "url": "https://sic.cultura.gob.mx/ficha.php?estado_id=9&table=museo&table_id=1092",
+          "note": "National museum directory with entrance, opening hours, admission and contact details."
+        },
+        {
+          "title": "Mexico City Culture: Museo de Arte Popular",
+          "url": "https://www.cultura.cdmx.gob.mx/recintos/museos/map",
+          "note": "Municipal museum record, address and regular visiting hours."
+        },
+        {
+          "title": "Mexico City Culture: MAP's twentieth anniversary",
+          "url": "https://cultura.cdmx.gob.mx/index.php/comunicacion/nota/080-26",
+          "note": "2026 municipal confirmation of museum programming and access."
+        }
+      ]
+    },
     {
       "basis": "public_sources",
       "scope": "public_programme",
@@ -775,6 +825,26 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
       "basis": "public_sources",
       "scope": "public_observation",
       "requiresSpecialPermission": false,
+      "checkedOn": "2026-12-22",
+      "reviewBy": "2027-03-05",
+      "accessUrl": "https://www.gob.pe/43159-lugares-para-visitar-en-san-isidro-bosque-el-olivar",
+      "sources": [
+        {
+          "title": "San Isidro: Bosque El Olivar",
+          "url": "https://www.gob.pe/43159-lugares-para-visitar-en-san-isidro-bosque-el-olivar",
+          "note": "Municipal visitor context for the public grove."
+        },
+        {
+          "title": "PROMPERÚ: El Olivar",
+          "url": "https://target2.promperu.gob.pe/teapuntas-lima-callao/distritos-con-historia/san-isidro/bosque-el-olivar",
+          "note": "Official tourism account of the grove, paths and historical setting."
+        }
+      ]
+    },
+    {
+      "basis": "public_sources",
+      "scope": "public_observation",
+      "requiresSpecialPermission": false,
       "checkedOn": "2026-10-21",
       "reviewBy": "2027-01-18",
       "accessUrl": "https://www.gob.pe/43159-lugares-para-visitar-en-san-isidro-bosque-el-olivar",
@@ -1001,6 +1071,31 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
     },
   ],
   "lift-a-sheet-of-paper-from-water-in-tokyo": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-12-22",
+      "reviewBy": "2027-02-19",
+      "accessUrl": "https://www.gotokyo.org/en/workshop/sd037/index.html",
+      "sources": [
+        {
+          "title": "GO TOKYO: Ozu papermaking experience",
+          "url": "https://www.gotokyo.org/en/workshop/sd037/index.html",
+          "note": "Tokyo's official tourism listing, updated January 2026, corroborates the 45-minute course and four-person capacity. Its photographs are not reused."
+        },
+        {
+          "title": "Ozu Washi: public workshop",
+          "url": "https://www.ozuwashi.net/en/workshop.html",
+          "note": "Official indexed course details, including duration, closures and language limits."
+        },
+        {
+          "title": "Ozu Washi: reservation conditions",
+          "url": "https://www.ozuwashi.net/en/reservation/papermaking2/index.php",
+          "note": "Advance confirmation, companion and guardian conditions. Direct fetch intermittent."
+        }
+      ]
+    },
     {
       "basis": "public_sources",
       "scope": "public_programme",
@@ -2739,6 +2834,36 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
   "lafayette-break-a-boudin-biscuit-downtown": [
     {
       "scope": "public_hospitality",
+      "accessUrl": "https://www.bayoustatem.com/post/the-french-press-a-culinary-gem-in-lafayette-la",
+      "sources": [
+        {
+          "title": "Bayou State Media: The French Press in downtown Lafayette",
+          "url": "https://www.bayoustatem.com/post/the-french-press-a-culinary-gem-in-lafayette-la",
+          "note": "Identifies the biscuit sliders and the downtown dining room on East Vermilion Street."
+        },
+        {
+          "title": "The French Press: breakfast menu",
+          "url": "https://thefrenchpresslafayette.com/menu/",
+          "note": "The current boudin biscuit preparation and venue contacts."
+        },
+        {
+          "title": "The French Press: downtown location",
+          "url": "https://thefrenchpresslafayette.com/downtown/",
+          "note": "Confirms the downtown address and published hours."
+        },
+        {
+          "title": "Louisiana Endowment for the Humanities: Boudin",
+          "url": "https://64parishes.org/entry/boudin",
+          "note": "Historical and regional context for rice-filled boudin."
+        }
+      ],
+      "reviewBy": "2027-03-08",
+      "basis": "public_sources",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "scope": "public_hospitality",
       "accessUrl": "https://thefrenchpresslafayette.com/menu/",
       "sources": [
         {
@@ -3834,6 +3959,26 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
     },
   ],
   "conaripe-termas-geometricas": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-12-17",
+      "reviewBy": "2027-02-05",
+      "accessUrl": "https://www.termasgeometricas.cl/compra.html",
+      "sources": [
+        {
+          "title": "Termas Geométricas visitor information",
+          "url": "https://www.termasgeometricas.cl/compra.html",
+          "note": "Operator’s public timed admission and late-arrival or rebooking rules."
+        },
+        {
+          "title": "Termas Geométricas",
+          "url": "https://www.termasgeometricas.cl/",
+          "note": "Facility photographs and local access information."
+        }
+      ]
+    },
     {
       "basis": "public_sources",
       "scope": "public_programme",
@@ -13145,6 +13290,26 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
     },
   ],
   "shape-hot-glass-with-an-artist-in-adelaide": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-12-17",
+      "reviewBy": "2027-02-05",
+      "accessUrl": "https://www.jamfactory.com.au/short-courses",
+      "sources": [
+        {
+          "title": "JamFactory: short courses",
+          "url": "https://www.jamfactory.com.au/short-courses",
+          "note": "One-to-one beginner instruction, materials and collection after annealing."
+        },
+        {
+          "title": "JamFactory: two-hour glassblowing workshop",
+          "url": "https://shop.jamfactory.com.au/collections/short-courses/products/individual-glass-blowing-workshop-2-hours",
+          "note": "Current individual product and booking route."
+        }
+      ]
+    },
     {
       "basis": "public_sources",
       "scope": "public_programme",
@@ -23661,6 +23826,31 @@ export const guideReviewHistory: Record<string, GuideReview[]> = {
     },
   ],
   "cross-lisbon-on-the-route-of-its-water": [
+    {
+      "basis": "public_sources",
+      "scope": "public_admission",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-12-22",
+      "reviewBy": "2027-03-04",
+      "accessUrl": "https://www.visitlisboa.com/en/places/water-museum-aguas-livres-aqueduct",
+      "sources": [
+        {
+          "title": "Visit Lisboa: Water Museum aqueduct",
+          "url": "https://www.visitlisboa.com/en/places/water-museum-aguas-livres-aqueduct",
+          "note": "Official destination corroboration and actual aqueduct photograph. Its closing time differs from EPAL."
+        },
+        {
+          "title": "EPAL: Water Museum contacts and opening hours",
+          "url": "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua/informa%C3%A7%C3%B5es-%C3%BAteis/contactos-hor%C3%A1rios",
+          "note": "Primary operator for the entrance, opening days and contact route. Confirm last admission against conflicting tourism hours."
+        },
+        {
+          "title": "EPAL: Águas Livres Aqueduct",
+          "url": "https://www.epal.pt/EPAL/en/menu/water-museum/permanent-collection-and-associated-heritage/%C3%A1guas-livres-aqueduct",
+          "note": "Primary heritage account of the gravity-fed system and the bounded public crossing."
+        }
+      ]
+    },
     {
       "basis": "public_sources",
       "scope": "public_admission",

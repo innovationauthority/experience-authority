@@ -67,24 +67,25 @@ export const mediaBatch34: readonly GuideMedia[] = [
   },
   {
     guideId: "aswan-nubian-museum-felucca",
+    title: "Feluccas off the banks of Aswan",
     src: "/images/guides/aswan-nile-feluccas.jpg",
-    alt: "White felucca sails cross the broad Nile among islands, granite and the riverbanks of Aswan.",
-    title: "Feluccas on the Nile at Aswan",
-    photographer: "Vyacheslav Argenberg",
+    alt: "Two white felucca sails on the Nile against the ochre hills on the far bank at Aswan.",
+    photographer: "Michael Gwyther-Jones",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Nile_River,_Feluccas,_Aswan,_Egypt.jpg",
-    licenseName: "Creative Commons Attribution 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      "https://commons.wikimedia.org/wiki/File:EGYPT_Aswan_(2302103551).jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-09-15",
+    rightsCheckedOn: "2026-12-31",
+    firstPublishedOn: "2026-09-15",
+    depiction:
+      "Two white felucca sails on the Nile against the ochre hills on the far bank at Aswan. A view of the Nile in 2008. The boats shown are independent of the museum. Resized and cropped responsively for display.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-15",
+      checkedOn: "2026-12-31",
       rationale:
-        "The broad frame shows feluccas as a working movement system within Aswan's river geography. Multiple sails, islands and opposing banks carry more contextual value than an isolated luxury-cruise image.",
+        "The triangular sails stand clear of the bank and the nearer boat stays in the frame at phone width.",
     },
-    depiction:
-      "Feluccas on the Nile in Aswan, photographed by Vyacheslav Argenberg on 24 May 2007. It does not identify a current skipper, vessel, route, museum connection or an EA visit. Resized for web delivery from the CC BY 4.0 original.",
   },
   {
     guideId: "san-marino-crossbow-quarry",
