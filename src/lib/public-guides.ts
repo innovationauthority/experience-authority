@@ -1,3 +1,4 @@
+import { restoredGuides } from "./restored-guides";
 import { visitorLinks } from "./visitor-links";
 import { yearEndReview } from "./year-end-review";
 import { editedGuide } from "./guide-copy";
@@ -554,11 +555,13 @@ const publicGuideDrafts: PublicExperience[] = [
 export const publicGuides = publicGuideDrafts.map((guide) => {
   const renewal = decemberGuideRenewals[guide.slug];
   const winter = winterReviews[guide.slug];
-  return visitorLinks(yearEndReview(editedGuide(
+  const restored = restoredGuides[guide.slug];
+  const current = visitorLinks(yearEndReview(editedGuide(
     decemberReview(
       winter || renewal ? { ...guide, ...renewal, ...winter } : guide,
     ),
   )));
+  return restored ? { ...current, ...restored } : current;
 });
 
 export const catalogueGuides = publicGuides.filter(

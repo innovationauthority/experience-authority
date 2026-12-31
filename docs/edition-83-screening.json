@@ -839,28 +839,28 @@
     "secondary": "https://www.greaterhobarttrails.com.au/tracks/organ-pipes-circuit",
     "sameHost": false,
     "checked": "2026-12-24",
-    "boundary": "Usmjeriti kadar na stupove u donjem dijelu. Provjeriti vrijeme i stanje staze.",
+    "boundary": "Arhivska zimska fotografija. Provjeriti stvarne uvjete na stazi.",
     "overlap": [],
     "pastMatches": 0,
     "nearestLocal": "taste-what-different-casks-do-to-tasmanian-whisky-in-hobart",
     "decision": "advance",
     "origin": "recovered",
-    "photo": "https://commons.wikimedia.org/wiki/File:Mountain_Organ_Pipes_2022.jpg",
-    "asset": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mountain_Organ_Pipes_2022.jpg",
-    "author": "Paris Buttfield-Addison",
-    "license": "CC BY 2.0",
-    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "photo": "https://commons.wikimedia.org/wiki/File:Organ_Pipes_Mount_Wellington.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Organ_Pipes_Mount_Wellington.jpg",
+    "author": "Graeme Bartlett",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "originalSize": [
-      8232,
-      6174
+      2287,
+      1081
     ],
     "workingSize": [
-      1280,
-      960
+      2287,
+      1081
     ],
-    "fileHash": "35301ca87212453408790ee4797d3f5755096ccaf8ac4e5f85f51ad1c5746960",
-    "file": "full83/N23z-c0",
-    "credit": "Image: Paris Buttfield-Addison / Wikimedia Commons ↗",
+    "fileHash": "162ecdce4e92bc78277085e479aab7ffe1767c38546f1f5b94e65bf4e2266411",
+    "file": "public/images/guides/hobart-pick-out-the-organ-pipes-above-hobarts-scree.jpg",
+    "credit": "Image: Graeme Bartlett / Wikimedia Commons ↗",
     "slug": "hobart-pick-out-the-organ-pipes-above-hobarts-scree"
   },
   {

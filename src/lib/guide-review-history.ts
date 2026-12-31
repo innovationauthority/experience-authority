@@ -1,6 +1,111 @@
 import type { GuideReview } from "./catalog";
 /** Prior source reviews retained for historical eligibility checks, never a fallback for expired current evidence. */
 export const guideReviewHistory: Record<string, GuideReview[]> = {
+
+  "give-a-greenwich-village-jazz-set-your-full-attention": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-21",
+      "reviewBy": "2026-11-30",
+      "accessUrl": "https://villagevanguard.com/",
+      "sources": [
+        {
+          "title": "Village Vanguard: current programme",
+          "url": "https://villagevanguard.com/",
+          "note": "Working venue and links to the actual artist calendar."
+        },
+        {
+          "title": "Village Vanguard: FAQ",
+          "url": "https://villagevanguard.com/faq/",
+          "note": "Age fifteen and above, non-alcoholic drink minimum, no food, first-come seating and fifteen entrance steps."
+        },
+        {
+          "title": "Village Vanguard: official artist and ticket calendar",
+          "url": "https://vv.squadup.com/artists?direct=true",
+          "note": "Dated October-November 2026 artists and set availability. No named performance is implied beyond its own listing."
+        }
+      ]
+    }
+  ],
+  "drift-through-melbourne-at-pole-length": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-10-17",
+      "reviewBy": "2026-12-10",
+      "accessUrl": "https://puntingonthelake.com.au/",
+      "sources": [
+        {
+          "title": "Punting on the Lake: programme and conditions",
+          "url": "https://puntingonthelake.com.au/",
+          "note": "Thirty-minute passenger format, landing, seasonal closure and weather policy."
+        },
+        {
+          "title": "City of Melbourne: Punting on the Lake",
+          "url": "https://whatson.melbourne.vic.gov.au/things-to-do/punting-on-the-lake",
+          "note": "Official city listing corroborating the actual garden activity and location."
+        }
+      ]
+    }
+  ],
+  "give-one-cup-the-room-it-deserves": [
+    {
+      "basis": "public_sources",
+      "scope": "public_hospitality",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-27",
+      "reviewBy": "2026-11-20",
+      "accessUrl": "https://www.reachingoutvietnam.com/teahouse/the-teahouse/",
+      "sources": [
+        {
+          "title": "Reaching Out: The Teahouse",
+          "url": "https://www.reachingoutvietnam.com/teahouse/the-teahouse/",
+          "note": "Operator description of tea service, quiet convention and setting."
+        },
+        {
+          "title": "Reaching Out: group reservations",
+          "url": "https://reachingoutvietnam.com/teahouse/group-reservations/",
+          "note": "Separate arrangements for larger groups, distinct from an ordinary walk-in tea stop."
+        }
+      ]
+    }
+  ],
+  "take-the-window-back-to-the-workbench": [
+    {
+      "basis": "public_sources",
+      "scope": "public_programme",
+      "requiresSpecialPermission": false,
+      "checkedOn": "2026-09-13",
+      "reviewBy": "2026-12-12",
+      "accessUrl": "https://muzeumwitrazu.pl/warsztaty-witrazowe/",
+      "sources": [
+        {
+          "title": "Stained Glass Museum: stained-glass workshops",
+          "url": "https://muzeumwitrazu.pl/warsztaty-witrazowe/",
+          "note": "First-party description of the public two- and three-hour formats, making stages, English availability, protective equipment, take-home object and age 13 threshold."
+        },
+        {
+          "title": "Stained Glass Museum: plan your visit",
+          "url": "https://muzeumwitrazu.pl/plan-your-visit/",
+          "note": "First-party distinction between individual workshops and guided-only museum admission, with the current booking route and visit conditions."
+        },
+        {
+          "title": "City of Kraków: muWi on the Kraków craft trail",
+          "url": "https://www.krakow.pl/instcbi/304371/inst/137607/2745/Muzeum-Witrazu-muWi.html",
+          "note": "Official city account of the working studio, building, production sequence and local artistic context. It also names Bartosz Cichoński in the image credit supplied by the organiser."
+        },
+        {
+          "title": "Visit Małopolska: Stained Glass Workshop and Museum",
+          "url": "https://visitmalopolska.pl/en_GB/obiekt/-/poi/muzeum-witrazu-przy-kra-kow-skim-zakla-dzie-witra-zow-s-g-zelen-ski",
+          "note": "Regional visitor listing supports the living-workshop context and English service. Its accessibility detail is treated as a prompt to confirm, not an EA inspection."
+        }
+      ]
+    }
+  ]
+,
   "rotterdam-fenix-migration-warehouse": [
     {
       "scope": "public_admission",

@@ -287,7 +287,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/san-francisco-descend-towards-the-serpentine-cliffs-above-marshalls-beach.jpg":
     "5fdcad7d93bd",
   "/images/guides/hobart-pick-out-the-organ-pipes-above-hobarts-scree.jpg":
-    "e49041308bcb",
+    "162ecdce4e92",
   "/images/guides/rotterdam-pass-under-the-skyline-of-cranes.jpg":
     "18a598b3094d",
   "/images/guides/sydney-follow-wendys-garden-down-towards-lavender-bay.jpg":
@@ -597,7 +597,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/brno-find-the-sky-inside-kravi-hora.jpg": "26f8fca9d78b",
   "/images/guides/linz-ride-line-50-up-postlingberg.jpg": "5b3367f7f44e",
   "/images/guides/linz-find-two-ways-of-seeing-the-body-at-lentos.jpg":
-    "de334b6f903b",
+    "1faaa3fba952",
   "/images/guides/aachen-stand-inside-the-palace-chapel.jpg": "37b42cf62e5a",
   "/images/guides/aachen-read-two-front-pages-in-pontstrasse.jpg":
     "da4a123be191",
@@ -1694,7 +1694,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/singapore-batik-tulis-workshop.jpg": "fba0a228b9ee",
   "/images/guides/singapore-coney-island-walk.jpg": "7881a8d6b021",
   "/images/guides/singapore-hawker-culture.jpg": "a80a90499c1f",
-  "/images/guides/singapore-sungei-buloh.jpg": "3f7a346908ce",
+  "/images/guides/singapore-sungei-buloh.jpg": "4ceedb0d94a0",
   "/images/guides/sundholl-reykjavik-exterior.jpg": "de1994dddab3",
   "/images/guides/tsaghkunk-lavash-baking.jpg": "1346291ff555",
   "/images/guides/venetian-standing-rowing.jpg": "e52f7ce7835e",
@@ -2258,7 +2258,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "c216f4b8832c";
+export const imageEdition = "2f96016d48c3";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

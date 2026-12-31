@@ -513,24 +513,24 @@ export const mediaBatch83: GuideMedia[] = [
   },
   {
     guideId: "hobart-pick-out-the-organ-pipes-above-hobarts-scree",
-    title: "The Organ Pipes below the summit of kunanyi",
+    title: "Organ Pipes, Mount Wellington",
     src: "/images/guides/hobart-pick-out-the-organ-pipes-above-hobarts-scree.jpg",
-    alt: "The Organ Pipes below the summit of kunanyi.",
-    photographer: "Paris Buttfield-Addison",
+    alt: "Snow above the dark dolerite columns of the Organ Pipes on kunanyi / Mount Wellington.",
+    photographer: "Graeme Bartlett",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Mountain_Organ_Pipes_2022.jpg",
-    licenseName: "CC BY 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+      "https://commons.wikimedia.org/wiki/File:Organ_Pipes_Mount_Wellington.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-24",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-12-24",
     depiction:
-      "The Organ Pipes below the summit of kunanyi. The frame identifies the setting for this guide. Web copy resized with responsive display crops.",
+      "Snow above the dark dolerite columns of the Organ Pipes on kunanyi / Mount Wellington. Archive winter view. Check current track conditions. Resized and cropped responsively for display.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-24",
+      checkedOn: "2026-12-31",
       rationale:
-        "The Organ Pipes below the summit of kunanyi. The frame identifies the setting for this guide. Web copy resized with responsive display crops.",
+        "Dolerite columns fill the frame below the ridge and retain their distinct outlines on small screens.",
     },
   },
   {

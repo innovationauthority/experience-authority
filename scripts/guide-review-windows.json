@@ -6642,8 +6642,8 @@
     "regionSlug": "florence"
   },
   "/experiences/give-a-greenwich-village-jazz-set-your-full-attention": {
-    "availableFrom": "2026-10-21",
-    "reviewBy": "2026-11-30",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-02-28",
     "countrySlug": "united-states",
     "regionSlug": "new-york-city"
   },
@@ -6924,8 +6924,8 @@
     "regionSlug": "london"
   },
   "/experiences/drift-through-melbourne-at-pole-length": {
-    "availableFrom": "2026-10-17",
-    "reviewBy": "2026-12-10",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-02-28",
     "countrySlug": "australia",
     "regionSlug": "melbourne"
   },
@@ -7272,8 +7272,8 @@
     "regionSlug": "london"
   },
   "/experiences/give-one-cup-the-room-it-deserves": {
-    "availableFrom": "2026-09-27",
-    "reviewBy": "2026-11-20",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-02-28",
     "countrySlug": "vietnam",
     "regionSlug": "hoi-an"
   },
@@ -8166,8 +8166,8 @@
     "regionSlug": "krakow"
   },
   "/experiences/take-the-window-back-to-the-workbench": {
-    "availableFrom": "2026-09-13",
-    "reviewBy": "2026-12-12",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-02-28",
     "countrySlug": "poland",
     "regionSlug": "krakow"
   },

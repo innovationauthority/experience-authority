@@ -118,24 +118,25 @@ export const mediaBatch14: readonly GuideMedia[] = [
       "An official Cultural Centre promotional photograph of a guided group at Mossman Gorge. It does not establish a future guide, group size, route or permission to record cultural material. Resized for web delivery. Reuse rights have not been independently cleared.",
   },
   {
-    ...official,
     guideId: "singapore-sungei-buloh",
+    title: "Sungei Buloh Wetland Reserve sunset, Singapore",
     src: "/images/guides/singapore-sungei-buloh.jpg",
-    alt: "The curved timber Kingfisher Pod and its raised walkways stand above the water among trees at Sungei Buloh Wetland Reserve.",
-    title: "Kingfisher Pod at Sungei Buloh Wetland Reserve",
-    photographer:
-      "National Parks Board, Singapore. Individual photographer not named",
+    alt: "Birds above the tidal water at Sungei Buloh Wetland Reserve at sunset.",
+    photographer: "cattan2011",
     sourceUrl:
-      "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve",
-    licenseUrl:
-      "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve",
+      "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_sunset,_Singapore.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-31",
+    firstPublishedOn: "2026-09-12",
+    depiction:
+      "Birds above the tidal water at Sungei Buloh Wetland Reserve at sunset. The photograph does not imply access after closing or guaranteed sightings. Resized and cropped responsively for display.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-12",
+      checkedOn: "2026-12-31",
       rationale:
-        "The distinctive timber structure and water make the wetland's visitor setting recognisable at card scale. Chosen over a generic road entrance and a sunset whose exact location was insufficiently clear.",
+        "Birds and reflected light reveal the tidal habitat even in the square crop.",
     },
-    depiction:
-      "The Kingfisher Pod at Sungei Buloh, published on NParks' official reserve page. The photograph does not guarantee current access, tide level or wildlife sightings. The original is 938 pixels wide and has not been upscaled. Reuse rights have not been independently cleared.",
   },
 ];

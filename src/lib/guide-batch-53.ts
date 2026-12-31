@@ -155,7 +155,7 @@ const drafts: Draft[] = [
     humanReturn:
       "Keep the sheet as a record of a movement you learned, then notice papers you would once have passed over.",
     responsibility:
-      "Request a booking at least three days ahead and wait for staff confirmation. The regular studio lists Monday closure, with holiday adjustments, while Sunday and New Year closures affect the wider venue. Instruction is mainly Japanese with limited English support, so confirm language needs. Children aged eight or younger require an adult guardian. Unbooked companions may not enter the studio. Confirm physical access, cancellation terms and the exact course. Photography rules differ between the workshop, shop and displayed works. Special watermarked or decorative courses are not automatically included.",
+      "Request a booking in advance and wait for staff confirmation. The regular studio lists Monday closure, with holiday adjustments, while Sunday and New Year closures affect the wider venue. Instruction is mainly Japanese with limited English support, so confirm language needs. Children aged eight or younger require an adult guardian. Unbooked companions may not enter the studio. Confirm physical access, cancellation terms and the exact course. Photography rules differ between the workshop, shop and displayed works. Special watermarked or decorative courses are not automatically included.",
     evidence:
       "Ozu's English workshop and reservation pages specify the public course, booking lead time, language limits and guardian rule. Direct retrieval was intermittent, so those facts were checked against indexed official pages. EA has not attended or assessed teaching quality.",
     duration: "Regular session approximately 45 minutes",

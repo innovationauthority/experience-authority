@@ -277,23 +277,24 @@ export const mediaBatch79: GuideMedia[] = [
   },
   {
     guideId: "linz-find-two-ways-of-seeing-the-body-at-lentos",
-    title: "The long Lentos museum glows red on the Danube after dark",
+    title: "Linz Lentos blau",
     src: "/images/guides/linz-find-two-ways-of-seeing-the-body-at-lentos.jpg",
-    alt: "The long Lentos museum glows red on the Danube after dark.",
-    photographer: "Maros Mraz (Maros)",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Lentos%2C_Linz.jpg",
+    alt: "The blue glass façade of Lentos reflected in the Danube in Linz.",
+    photographer: "Walter Isack (Isiwal)",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Linz_Lentos_blau_BKL.JPG",
     licenseName: "CC BY-SA 3.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-04",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-12-04",
     depiction:
-      "Lentos on the bank of the Danube at night. The image links the stop to the river and shows no collection artwork. Resized for web and cropped where needed.",
+      "The blue glass façade of Lentos reflected in the Danube in Linz. Archive exterior view. Lighting varies. Resized and cropped responsively for display.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-04",
+      checkedOn: "2026-12-31",
       rationale:
-        "Lentos on the bank of the Danube at night. The image links the stop to the river and shows no collection artwork.",
+        "The reflection keeps the museum and its river setting legible in a narrow crop.",
     },
   },
   {

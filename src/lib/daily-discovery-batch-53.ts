@@ -32,7 +32,7 @@ export const discoveryEdition53: readonly Discovery[] = [
     date: "2027-01-02",
     brief: "Hold a handmade sheet up to the light",
     planningNote:
-      "Ozu closes over New Year. Request a later session at least three days ahead and wait for confirmation.",
+      "Ozu closes over New Year. Request a later session in advance and wait for confirmation.",
     slug: "lift-a-sheet-of-paper-from-water-in-tokyo",
     title: "Lift a sheet of paper out of water in Tokyo",
     angle:

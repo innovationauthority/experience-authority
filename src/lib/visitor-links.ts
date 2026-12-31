@@ -5,6 +5,16 @@ type Source = GuideReview["sources"][number];
 const destinations: Readonly<
   Record<string, (Partial<Source> & { url: string }) | null>
 > = {
+  "https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ambiente/reservasecologicas/reserva-ecologica-lago-lugano/la-reserva":
+    {
+      url: "https://buenosaires.gob.ar/vicejefatura/ambiente/reservas-ecologicas/la-reserva-0",
+      note: "The city identifies the reserve entrance at Escalada 4950 and describes the wetland habitat.",
+    },
+  "https://www.dunedin.govt.nz/community-facilities/swimming-pools/pool-open-and-close-dates":
+    {
+      url: "https://www.dunedin.govt.nz/community-facilities/swimming-pools/pool-open-and-close-dates",
+      note: "Seasonal overview. The pool’s own notice gives the revised March closure and April finish.",
+    },
   "https://qvm.com.au/tours/": {
     title: "Queen Victoria Market · Ultimate Foodie Tour",
     note: "The market’s guide links to the public tour calendar, group bookings and gift cards. Choose the public tour for a dated place.",
@@ -135,11 +145,7 @@ const destinations: Readonly<
     note: "The city’s museum profile gives the location, visiting information and a guide to the collection.",
   },
   "https://www.melbourne.vic.gov.au/swim-melbourne-city-baths": null,
-  "https://www.ozuwashi.net/en/reservation/papermaking2/index.php": {
-    url: "https://www.ozuwashi.net/en/reservation/papermaking1/index.php",
-    title: "Ozu Washi · Reservation form",
-    note: "The studio asks for requests at least three days ahead and explains changes and cancellations.",
-  },
+  "https://www.ozuwashi.net/en/reservation/papermaking2/index.php": null,
   "https://www.epal.pt/EPAL/en/menu/water-museum/permanent-collection-and-associated-heritage/%C3%A1guas-livres-aqueduct":
     {
       url: "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua/exposi%C3%A7%C3%A3o-permanente-patrim%C3%B3nio-associado/aqueduto-das-%C3%A1guas-livres",
@@ -147,8 +153,8 @@ const destinations: Readonly<
       note: "The water museum describes the historic aqueduct and the crossing over the Alcântara valley.",
     },
   "https://thefrenchpresslafayette.com/downtown/": {
-    url: "https://thefrenchpresslafayette.com/locations/",
-    title: "The French Press · Locations",
+    url: "https://thefrenchpresslafayette.com/contact/",
+    title: "The French Press · Downtown contact and hours",
     note: "Use the Downtown listing for the Vermilion Street restaurant. The Ambassador location is a separate branch.",
   },
 };
@@ -168,6 +174,20 @@ const copy: Readonly<
     >
   >
 > = {
+  "swim-in-heated-salt-water-above-dunedins-st-clair-beach": {
+    access:
+      "Take the stairs down to the pool. Check the holiday timetable before setting out. Swimming pauses from the evening of 11 March until the morning of 23 March 2027. The council has extended the season to 11 April 2027.",
+    evidence:
+      "Dunedin City Council’s updated pool notice takes precedence over its seasonal calendar. Check for weather closures before you leave.",
+  },
+  "lafayette-break-a-boudin-biscuit-downtown": {
+    access:
+      "Go to the Downtown branch at 214 East Vermilion Street, across from Parc Sans Souci. It closes on Tuesdays. Check the day’s menu for boudin biscuit sliders with cane syrup before you go.",
+  },
+  "lift-a-sheet-of-paper-from-water-in-tokyo": {
+    evidence:
+      "Ozu Washi describes the workshop and GO TOKYO lists the course. Confirm booking deadlines and cancellation terms with the studio. EA has not attended the class.",
+  },
   "taste-melbourne-across-the-market-counter": {
     access:
       "Select the Ultimate Foodie Tour on the market’s help page, then follow the individual booking link. Check that the calendar shows your date before arranging the rest of the morning. Confirm the meeting point and any dietary needs in advance.",
@@ -249,6 +269,39 @@ const copy: Readonly<
   },
 };
 
+const localSources: Readonly<Record<string, Source>> = {
+  "muscat-look-for-regional-details-in-omani-dress": {
+    title: "Experience Oman · Bait Al Zubair",
+    url: "https://experienceoman.om/en/destinations/muscat/bait-al-zubair-museum",
+    note: "The national visitor guide lists Saturday to Thursday opening. Check individual galleries with the museum.",
+  },
+  "kimchi-before-the-jar": {
+    title: "Visit Seoul · Museum Kimchikan",
+    url: "https://english.visitseoul.net/attractions/Museum-Kimchikan/ENP019924",
+    note: "The city identifies the museum in Insadong. Use the museum calendar for workshop dates and languages.",
+  },
+  "conaripe-hear-the-hosts-tell-pucuras-story": {
+    title: "Sietelagos · Fortín Mapuche",
+    url: "https://sietelagos.cl/sturisticos/turismo-agencia-fortin-mapuche/",
+    note: "Local visitor contact for arranging a visit to Pucura. Confirm the programme directly.",
+  },
+  "trace-the-old-path-of-iron-at-carrie-blast-furnaces": {
+    title: "Visit Pittsburgh · Rivers of Steel",
+    url: "https://www.visitpittsburgh.com/directory/rivers-of-steel/",
+    note: "Local context for the Carrie Blast Furnaces site. Book a dated visit with Rivers of Steel.",
+  },
+  "george-town-watch-a-house-use-its-open-sky": {
+    title: "Penang Heritage Trust · Pinang Peranakan Mansion",
+    url: "https://penangheritage.org/en/nearby/pinang-peranakan-mansion/",
+    note: "Identifies the house at 29 Lebuh Gereja and its Peranakan collections.",
+  },
+  "las-vegas-follow-a-quiet-phrase-at-reynolds-hall": {
+    title: "Las Vegas Philharmonic · 2026/27 season",
+    url: "https://lvphil.org/seasons/2026-2027/",
+    note: "Choose a concert by date and programme, then check availability with the box office.",
+  },
+};
+
 export function visitorLinks(guide: PublicExperience): PublicExperience {
   const review = guide.guideReview;
   if (!review) return guide;
@@ -262,6 +315,11 @@ export function visitorLinks(guide: PublicExperience): PublicExperience {
     if (update === null || seen.has(url)) continue;
     seen.add(url);
     sources.push(update ? { ...source, ...update } : source);
+  }
+  const local = localSources[guide.slug];
+  if (local && !seen.has(local.url)) {
+    sources.push(local);
+    changed = true;
   }
   if (!changed) return guide;
   const rechecked = [

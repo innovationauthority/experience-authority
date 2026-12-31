@@ -64,5 +64,38 @@
     "anchor": "50% 61%",
     "reason": "The cabin is isolated against the water and its suspension cables lead out of the frame on both crops.",
     "limit": "Historical photograph from 2006. Check the operator for current crossing arrangements."
+  },
+  {
+    "id": "hobart-pick-out-the-organ-pipes-above-hobarts-scree",
+    "source": "https://commons.wikimedia.org/wiki/File:Organ_Pipes_Mount_Wellington.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Organ_Pipes_Mount_Wellington.jpg",
+    "rendition": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Organ_Pipes_Mount_Wellington.jpg",
+    "credit": "Graeme Bartlett",
+    "license": "CC BY-SA 3.0",
+    "anchor": "62% 50%",
+    "reason": "Dolerite columns fill the frame below the ridge and retain their distinct outlines on small screens.",
+    "limit": "Archive winter view. Check current track conditions."
+  },
+  {
+    "id": "linz-find-two-ways-of-seeing-the-body-at-lentos",
+    "source": "https://commons.wikimedia.org/wiki/File:Linz_Lentos_blau_BKL.JPG",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Linz_Lentos_blau_BKL.JPG",
+    "rendition": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Linz_Lentos_blau_BKL.JPG",
+    "credit": "Walter Isack (Isiwal)",
+    "license": "CC BY-SA 3.0",
+    "anchor": "50% 50%",
+    "reason": "The reflection keeps the museum and its river setting legible in a narrow crop.",
+    "limit": "Archive exterior view. Lighting varies."
+  },
+  {
+    "id": "singapore-sungei-buloh",
+    "source": "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_sunset,_Singapore.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sungei_Buloh_Wetland_Reserve_sunset%2C_Singapore.jpg",
+    "rendition": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sungei_Buloh_Wetland_Reserve_sunset%2C_Singapore.jpg",
+    "credit": "cattan2011",
+    "license": "CC BY 2.0",
+    "anchor": "50% 58%",
+    "reason": "Birds and reflected light reveal the tidal habitat even in the square crop.",
+    "limit": "The photograph does not imply access after closing or guaranteed sightings."
   }
 ]
