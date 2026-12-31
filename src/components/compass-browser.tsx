@@ -84,7 +84,7 @@ export function CompassBrowser({
     surprise,
     shown,
   } = query;
-  const [filtersOpen, setFiltersOpen] = useState(false);
+  const [ready, setReady] = useState(false);
   const [surpriseDetails, setSurpriseDetails] =
     useState<Record<string, SurpriseDetails>>();
   const [surpriseError, setSurpriseError] = useState(false);
@@ -93,7 +93,7 @@ export function CompassBrowser({
   const [pastFilters, setPastFilters] = useState(false);
   const endRef = useRef<HTMLDivElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
-  const filterButton = useRef<HTMLButtonElement>(null);
+  const filterButton = useRef<HTMLElement>(null);
   const searchInput = useRef<HTMLInputElement>(null);
   const results = useRef<HTMLDivElement>(null);
   const pendingFirst = useRef<number | null>(null);
@@ -171,6 +171,10 @@ export function CompassBrowser({
     const media = matchMedia("(max-width: 700px)");
     const sync = () => setPhone(media.matches);
     sync();
+    // Keep text entered while the first page of cards was becoming interactive.
+    const input = searchInput.current;
+    if (input && input.value !== input.defaultValue) setDraft(input.value);
+    setReady(true);
     media.addEventListener("change", sync);
     return () => media.removeEventListener("change", sync);
   }, []);
@@ -298,6 +302,7 @@ export function CompassBrowser({
       <label>
         <span>Interest</span>
         <select
+          disabled={!ready}
           name="interest"
           value={interest}
           onChange={(event) =>
@@ -313,6 +318,7 @@ export function CompassBrowser({
         </select>
       </label>
       <LocationPicker
+        disabled={!ready}
         options={locations}
         value={region ? place + "|" + region : place || ""}
         choose={(key) => {
@@ -371,63 +377,70 @@ export function CompassBrowser({
           </div>
         </div>
         {!phone && primaryFilters}
-        <button
-          ref={filterButton}
-          type="button"
-          className="compass-filter-button"
-          aria-expanded={filtersOpen}
-          aria-controls="compass-filters"
-          onClick={() => setFiltersOpen(!filtersOpen)}
-        >
-          <span>
-            <strong>
-              {phone ? "Filters" : "More filters"}
-              {moreCount > 0 && ` (${moreCount})`}
-            </strong>
-          </span>
-          {filtersOpen ? (
-            <Minus size={20} aria-hidden="true" />
-          ) : (
-            <Plus size={20} aria-hidden="true" />
+        {/* The browser can open the disclosure even while the JS bundle loads. */}
+        <details className="compass-disclosure" suppressHydrationWarning>
+          <summary
+            ref={filterButton}
+            className="compass-filter-button"
+            aria-controls="compass-filters"
+          >
+            <span>
+              <strong>
+                {phone ? "Filters" : "More filters"}
+                {moreCount > 0 && ` (${moreCount})`}
+              </strong>
+            </span>
+            <Minus className="collapse-icon" size={20} aria-hidden="true" />
+            <Plus className="expand-icon" size={20} aria-hidden="true" />
+          </summary>
+          <div className="compass-extra" id="compass-filters">
+            {!ready && (
+              <p className="compass-preparing" role="status">
+                Loading filters…
+              </p>
+            )}
+            {phone && primaryFilters}
+            <label>
+              <span>Participation</span>
+              <select
+                disabled={!ready}
+                name="mode"
+                value={mode}
+                onChange={(event) => change({ mode: event.target.value })}
+              >
+                <option value="">Any role</option>
+                {participationModes.map((option) => (
+                  <option key={option.value} value={option.value}>
+                    {option.label}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label>
+              <span>Time to allow</span>
+              <select
+                disabled={!ready}
+                name="time"
+                value={time}
+                onChange={(event) => change({ time: event.target.value })}
+              >
+                <option value="">Any length</option>
+                {timeFits.map((option) => (
+                  <option key={option.value} value={option.value}>
+                    {option.label}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+        </details>
+        {!ready &&
+          Object.entries({ place, region, interest, time, mode, view }).map(
+            ([name, value]) =>
+              value ? (
+                <input key={name} type="hidden" name={name} value={value} />
+              ) : null,
           )}
-        </button>
-        <div
-          className="compass-extra"
-          id="compass-filters"
-          hidden={!filtersOpen}
-        >
-          {phone && primaryFilters}
-          <label>
-            <span>Participation</span>
-            <select
-              name="mode"
-              value={mode}
-              onChange={(event) => change({ mode: event.target.value })}
-            >
-              <option value="">Any role</option>
-              {participationModes.map((option) => (
-                <option key={option.value} value={option.value}>
-                  {option.label}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            <span>Time to allow</span>
-            <select
-              name="time"
-              value={time}
-              onChange={(event) => change({ time: event.target.value })}
-            >
-              <option value="">Any length</option>
-              {timeFits.map((option) => (
-                <option key={option.value} value={option.value}>
-                  {option.label}
-                </option>
-              ))}
-            </select>
-          </label>
-        </div>
         <input type="hidden" name="field" value={field} />
       </form>
       {pastFilters && !endVisible && (
@@ -747,24 +760,32 @@ export function CompassBrowser({
         </div>
       )}
       {!pending && surprise !== "1" && visible.length < total && (
-        <div className="compass-load-more">
+        <form
+          className="compass-load-more"
+          action="/explore#compass-results"
+          method="get"
+          onSubmit={(event) => {
+            event.preventDefault();
+            pendingFirst.current = visible.length;
+            change({ shown: String(limit + pageSize) }, true);
+            trackEaEvent("compass_show_more", {
+              visible_count: Math.min(limit + pageSize, total),
+            });
+          }}
+        >
+          {Object.entries({ ...query, shown: String(limit + pageSize) }).map(
+            ([name, value]) =>
+              value ? (
+                <input key={name} type="hidden" name={name} value={value} />
+              ) : null,
+          )}
           <p>
             Showing {visible.length} of {total} guides
           </p>
-          <button
-            type="button"
-            className="button button-outline"
-            onClick={() => {
-              pendingFirst.current = visible.length;
-              change({ shown: String(limit + pageSize) }, true);
-              trackEaEvent("compass_show_more", {
-                visible_count: Math.min(limit + pageSize, total),
-              });
-            }}
-          >
+          <button type="submit" className="button button-outline">
             Show more experiences <ArrowRight size={18} aria-hidden="true" />
           </button>
-        </div>
+        </form>
       )}
       <div ref={endRef} aria-hidden="true" style={{ height: 1 }} />
     </div>

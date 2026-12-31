@@ -4,10 +4,12 @@ import { normalizeSearch } from "@/lib/normalize-search";
 import { ChevronDown, X } from "lucide-react";
 type Location = { key: string; label: string; name: string };
 export function LocationPicker({
+  disabled = false,
   options,
   value,
   choose,
 }: {
+  disabled?: boolean;
   options: Location[];
   value: string;
   choose: (key: string) => void;
@@ -46,6 +48,7 @@ export function LocationPicker({
       <label htmlFor="location-input">City or country</label>
       <div className="compass-input">
         <input
+          disabled={disabled}
           id="location-input"
           ref={input}
           value={draft ?? selected?.label ?? ""}
@@ -97,6 +100,7 @@ export function LocationPicker({
           }}
         />
         <button
+          disabled={disabled}
           type="button"
           aria-label={value ? "Clear location" : "Choose location"}
           onMouseDown={(e) => e.preventDefault()}

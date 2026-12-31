@@ -98,7 +98,26 @@
   color: white;
   border: 0;
 }
+.compass-disclosure {
+  display: contents;
+}
+.compass-disclosure::details-content {
+  display: contents;
+}
+.compass-disclosure:not([open]) .compass-extra,
+.compass-disclosure:not([open]) .collapse-icon,
+.compass-disclosure[open] .expand-icon {
+  display: none;
+}
+.compass-filter-button::-webkit-details-marker {
+  display: none;
+}
+.compass-preparing {
+  grid-column: 1 / -1;
+  padding: 12px;
+}
 .compass-filter-button {
+  cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -123,9 +142,6 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--ea-night);
-}
-.compass-extra[hidden] {
-  display: none;
 }
 .compass-extra label:last-child {
   border-inline-end: 0;
