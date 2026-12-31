@@ -20,19 +20,24 @@ try {
       ["/", ".front-cover .front-photo", width === 768 ? 1.25 : 1.5],
       ["/", ".front-picks .front-card .front-photo", width <= 740 ? 1 : 1.5],
       ["/", ".front-city-grid .front-photo", width <= 740 ? 1 : 1.5],
-      ["/", ".ea-duet .duet-frame", width <= 740 ? 1 : 1.5],
       ["/", ".front-day .front-photo", 1.5],
-      ["/", ".front-today .front-photo", width <= 740 ? 1 : 1.5],
-      ["/", ".front-collections .front-photo", width <= 740 ? 1 : 1.5],
       ["/explore", ".experience-card .card-image"],
-      ["/explore?view=list", ".list-view .card-image", width === 768 ? 1 : 1.5],
+      ["/explore?view=list", ".list-view .card-image", width <= 980 ? 1 : 1.5],
       ["/places", ".place-city-photo"],
-      ["/places/japan", ".country-city-starts .place-city-photo"],
+      [
+        "/places/japan",
+        ".country-city-starts .place-city-photo",
+        width <= 600 ? 1 : 1.5,
+      ],
       ["/places", ".place-card-image"],
-      ["/places/japan", ".experience-grid .card-image"],
-      ["/places/japan/kyoto", ".ea-duet .duet-frame"],
-      ["/places/japan/kyoto", ".chapter-preview-photo"],
-      ["/places/japan/kyoto", ".experience-grid .card-image"],
+      ["/places/japan", ".experience-grid .card-image", width <= 600 ? 1 : 1.5],
+      ["/places/japan/kyoto", ".ea-duet .duet-frame", width <= 600 ? 1 : 1.5],
+      ["/places/japan/kyoto", ".chapter-preview-photo", width <= 600 ? 1 : 1.5],
+      [
+        "/places/japan/kyoto",
+        ".experience-grid .card-image",
+        width <= 600 ? 1 : 1.5,
+      ],
       ["/fields", ".place-card-image"],
       ["/today", ".archive-card-image"],
       ["/today", ".daily-photo", 1.25],
@@ -50,10 +55,11 @@ try {
         ".collection-detail-cover",
         1.25,
       ],
-      ["/collections", ".collection-image"],
+      ["/collections", ".collection-image", width <= 740 ? 1 : 1.5],
       [
         "/journal",
         ".journal-card:not(.journal-card-featured) .journal-card-media",
+        width <= 740 ? 1 : 1.5,
       ],
       ["/plan", ".journey-place-photo", width <= 700 ? 1 : 1.5],
       ["/plan?chapter=miami", ".trip-proposal-choice .trip-guide-photo"],
@@ -76,9 +82,6 @@ try {
         assert.equal(response.status(), 200, url);
       }
       const frames = page.locator(selector + ":visible");
-      // Today is omitted if it would repeat the day's lead photograph.
-      if (selector === ".front-today .front-photo" && !(await frames.count()))
-        continue;
       await frames.first().waitFor();
       await page.evaluate(() => document.fonts.ready);
       if (

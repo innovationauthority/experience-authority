@@ -9,6 +9,8 @@ export function ExperienceCardView({
   item,
   index = 0,
   returnTo,
+  anchor,
+  rowOnPhone,
   compact = false,
   eager = false,
   animatePhoto = false,
@@ -17,6 +19,8 @@ export function ExperienceCardView({
   item: CardExperience;
   index?: number;
   returnTo?: string;
+  anchor?: string;
+  rowOnPhone?: boolean;
   compact?: boolean;
   eager?: boolean;
   animatePhoto?: boolean;
@@ -41,11 +45,16 @@ export function ExperienceCardView({
       alt=""
       fetchPriority={eager ? "high" : undefined}
       className={`photo-${item.id}`}
-      sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 33vw"
+      sizes={
+        rowOnPhone
+          ? "(max-width:600px) 34vw, (max-width:1000px) 50vw, 33vw"
+          : "(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 33vw"
+      }
     />
   );
   return (
     <article
+      id={anchor}
       className={`experience-card${compact ? " experience-card-compact" : ""}`}
     >
       <div className={`card-image ${!item.image ? "card-no-image" : ""}`}>

@@ -75,13 +75,14 @@ export default function Places() {
   return (
     <div className="wrap page-section index-edition">
       <PageIntro eyebrow="Destinations" title="Where are you going?">
-        <p>
-          Pick a place to see what you can do in an hour or how to spend a whole
-          day.
-        </p>
+        <p>Find a single stop or a whole day.</p>
       </PageIntro>
       <PlaceDirectory
-        places={territories}
+        places={territories.map(({ slug, name, regions }) => ({
+          slug,
+          name,
+          regions: regions.map(({ slug, name }) => ({ slug, name })),
+        }))}
         featured={
           cities.length > 0 && (
             <section
@@ -90,7 +91,7 @@ export default function Places() {
             >
               <h2 id="city-starts-title">Start with a city</h2>
               <div className="place-city-grid">
-                {cities.map(({ chapter, media, count }) => (
+                {cities.slice(0, 3).map(({ chapter, media, count }) => (
                   <article key={chapter.slug}>
                     <div className="place-city-photo">
                       <Link
@@ -150,7 +151,7 @@ export default function Places() {
                   <ArrowUpRight size={23} aria-hidden="true" />
                 </Link>
               </h2>
-              <p>{t.intro}</p>
+
               <small>
                 {guides.length}{" "}
                 {demoMode
@@ -159,19 +160,6 @@ export default function Places() {
                     ? "guide"
                     : "guides"}
               </small>
-              <nav
-                className="place-area-links"
-                aria-label={`Cities and areas in ${t.name}`}
-              >
-                {t.regions.map((region) => (
-                  <Link
-                    key={region.slug}
-                    href={`/places/${t.slug}/${region.slug}`}
-                  >
-                    {region.name} ↗
-                  </Link>
-                ))}
-              </nav>
             </article>
           );
         })}

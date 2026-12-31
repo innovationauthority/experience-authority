@@ -18,18 +18,25 @@ export function PlaceDirectory({
   children: ReactNode;
   featured?: ReactNode;
 }) {
-  const [visibleCount, setVisibleCount] = useState(12);
+  const [visibleCount, setVisibleCount] = useState(6);
   const [query, setQuery] = useState("");
   const terms = normalizeSearch(query).trim().split(/\s+/).filter(Boolean);
   const cards = Children.toArray(children);
-  const matches = places
-    .map((place, index) => ({ place, index }))
-    .filter(({ place }) => {
-      const haystack = normalizeSearch(
-        [place.name, ...place.regions.map((region) => region.name)].join(" "),
-      );
-      return terms.every((term) => haystack.includes(term));
-    });
+  const matches = places.flatMap((place, index) => {
+    if (!terms.length) return [{ place, index, regions: [] }];
+    const country = normalizeSearch(place.name);
+    const isCountry = terms.every((term) => country.includes(term));
+    const regions = isCountry
+      ? []
+      : place.regions.filter((region) => {
+          const location = country + " " + normalizeSearch(region.name);
+          return terms.every((term) => location.includes(term));
+        });
+    return isCountry || regions.length ? [{ place, index, regions }] : [];
+  });
+  const cities = matches.flatMap(({ place, regions }) =>
+    regions.map((region) => ({ place, region })),
+  );
   return (
     <div className="place-directory">
       <div className="place-directory-search" role="search">
@@ -44,21 +51,47 @@ export function PlaceDirectory({
           value={query}
           onChange={(event) => {
             setQuery(event.target.value);
-            setVisibleCount(12);
+            setVisibleCount(6);
           }}
-          placeholder="Search a city, area or country"
+          placeholder="City, region or country"
         />
       </div>
       {!terms.length && featured}
-      <p className="section-note" aria-live="polite">
+      {cities.length > 0 && (
+        <nav className="matching-areas" aria-label="Matching cities and areas">
+          {cities.slice(0, visibleCount).map(({ place, region }) => (
+            <Link
+              key={place.slug + "/" + region.slug}
+              href={"/places/" + place.slug + "/" + region.slug}
+            >
+              <span>
+                {region.name} <small>{place.name}</small>
+              </span>{" "}
+              <span aria-hidden="true">→</span>
+            </Link>
+          ))}
+          {cities.length > visibleCount && (
+            <button
+              className="button button-outline"
+              type="button"
+              onClick={() => setVisibleCount(visibleCount + 6)}
+            >
+              More places
+            </button>
+          )}
+        </nav>
+      )}
+      <p
+        className={terms.length ? "sr-only" : "section-note"}
+        aria-live="polite"
+      >
+        {cities.length > 0
+          ? cities.length + (cities.length === 1 ? " area in " : " areas in ")
+          : null}
         {matches.length}{" "}
         {matches.length === 1
           ? "country or territory"
           : "countries & territories"}
-        {query && ` matching “${query}”`}.{" "}
-        {query
-          ? "Choose a city or area below to narrow your view."
-          : "Begin with a familiar point of reference, then keep going for the less expected."}
       </p>
       {matches.length ? (
         <>
@@ -69,7 +102,7 @@ export function PlaceDirectory({
             <button
               type="button"
               className="button button-outline"
-              onClick={() => setVisibleCount(visibleCount + 12)}
+              onClick={() => setVisibleCount(visibleCount + 6)}
             >
               Show more destinations ({matches.length - visibleCount} remaining)
             </button>

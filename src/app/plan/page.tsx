@@ -18,10 +18,7 @@ import { regionDisplayName } from "@/lib/catalog";
 import { toPlanExperience } from "@/lib/catalog-projections";
 import { destinationPlanGuides } from "@/lib/destinations";
 import { orderExperienceDirectory } from "@/lib/home-curation";
-import {
-  chapterStartingPoints,
-  featuredChapterSlugs,
-} from "@/lib/chapter-starting-points";
+import { chapterStartingPoints } from "@/lib/chapter-starting-points";
 
 export const metadata = pageMetadata(
   "Plan a journey",
@@ -58,17 +55,24 @@ export default async function PlanPage({
     typeof chapterSlug === "string"
       ? allChapters.find((entry) => entry.slug === chapterSlug)
       : undefined;
-  const chapters = featuredChapterSlugs.flatMap(
-    (slug) =>
-      allChapters.find((entry) => entry.slug === slug) ??
-      allChapters.find(
-        (entry) => entry.regions.length === 1 && entry.regions[0] === slug,
-      ) ??
-      [],
-  );
+  const edits = resolveCityEdits(items);
+  const plans = [
+    ...allChapters.map((chapter) => ({
+      href: "/plan?chapter=" + chapter.slug,
+      name: chapter.name,
+      country: chapter.stops[0].item.country,
+      title: chapter.title,
+    })),
+    ...edits.map((edit) => ({
+      href: "/plan?edit=" + edit.slug,
+      name: edit.name,
+      country: edit.stops[0].item.country,
+      title: edit.title,
+    })),
+  ].sort((a, b) => a.name.localeCompare(b.name, "en"));
   const selectedEdit =
     typeof editSlug === "string"
-      ? resolveCityEdits(items).find((edit) => edit.slug === editSlug)
+      ? edits.find((edit) => edit.slug === editSlug)
       : undefined;
   const originalChapter =
     !selectedChapter && typeof chapterSlug === "string"
@@ -164,7 +168,6 @@ export default async function PlanPage({
     <div className="wrap page-section plan-workspace">
       <div className="plan-workspace-heading">
         <div>
-          <p className="eyebrow">Your EA journey</p>
           <h1>
             {proposal?.dayTitle ??
               (originalChapter && localAnchor
@@ -173,7 +176,7 @@ export default async function PlanPage({
           </h1>
         </div>
         <Link className="text-link" href="/passport">
-          Your saved experiences ↗
+          Saved guides ↗
         </Link>
       </div>
       <TripPlanner
@@ -183,6 +186,7 @@ export default async function PlanPage({
         requestedDay={typeof day === "string" ? Number(day) : undefined}
         suggestedItemId={suggestedItemId}
         proposal={proposal || undefined}
+        plans={plans}
         startingPlaces={
           <div className="journey-place-grid">
             {startingPlaces.map(({ item, media }, index) => {
@@ -194,7 +198,7 @@ export default async function PlanPage({
               const chapter = allChapters.find((entry) =>
                 entry.stops.some((stop) => stop.item.id === item.id),
               );
-              const edit = resolveCityEdits(items).find((edit) =>
+              const edit = edits.find((edit) =>
                 edit.stops.some((stop) => stop.item.id === item.id),
               );
               const href = edit
@@ -227,21 +231,6 @@ export default async function PlanPage({
           </div>
         }
       />
-      <details className="plan-local-ideas">
-        <summary>Explore other destinations</summary>
-        <p>
-          Choose a local starting point, pick your experiences and give each a
-          day.
-        </p>
-        <div className="plan-destination-links">
-          {chapters.map((chapter) => (
-            <Link href={`/plan?chapter=${chapter.slug}`} key={chapter.slug}>
-              {chapter.name} ↗
-            </Link>
-          ))}
-          <Link href="/places">All destinations ↗</Link>
-        </div>
-      </details>
     </div>
   );
 }

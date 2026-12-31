@@ -32,14 +32,13 @@ import {
   timeFits,
   participationModes,
   finderLimit,
+  finderPageSize as pageSize,
   type FinderQuery,
 } from "@/lib/experience-finder";
 import { trackEaEvent } from "@/lib/analytics";
 import { SurpriseDiscovery, type SurpriseDetails } from "./surprise-discovery";
 
 import { ExperienceCardView } from "./experience-card";
-
-const pageSize = 18;
 
 export function CompassBrowser({ rows }: { rows: CardRow[] }) {
   const items = useMemo(() => rows.map(readCard), [rows]);
@@ -282,7 +281,7 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
               name="q"
               maxLength={200}
               value={draft ?? q ?? ""}
-              placeholder="Try Kyoto, pottery or jazz"
+              placeholder="Kyoto or pottery"
             />
             <button
               type="submit"
@@ -338,7 +337,6 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
         >
           <span>
             <strong>More filters{moreCount > 0 && ` (${moreCount})`}</strong>
-            <small>City, participation and time</small>
           </span>
           {filtersOpen ? (
             <Minus size={20} aria-hidden="true" />
@@ -461,24 +459,26 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
                 <X size={14} aria-hidden="true" />
               </button>
             ))}
-          <button
-            type="button"
-            className="compass-clear"
-            onClick={() => {
-              change({
-                q: "",
-                interest: "",
-                place: "",
-                region: "",
-                mode: "",
-                time: "",
-                field: "",
-              });
-              results.current?.focus({ preventScroll: true });
-            }}
-          >
-            Clear filters
-          </button>
+          {(active.length > 1 || parts) && (
+            <button
+              type="button"
+              className="compass-clear"
+              onClick={() => {
+                change({
+                  q: "",
+                  interest: "",
+                  place: "",
+                  region: "",
+                  mode: "",
+                  time: "",
+                  field: "",
+                });
+                results.current?.focus({ preventScroll: true });
+              }}
+            >
+              Clear filters
+            </button>
+          )}
         </div>
       )}
       <div
@@ -488,7 +488,7 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
         tabIndex={-1}
       >
         <div>
-          <h2>Experiences</h2>
+          <h2 className="sr-only">Experiences</h2>
           <p aria-live="polite" aria-atomic="true">
             {matches.length} {matches.length === 1 ? "guide" : "guides"}
           </p>
@@ -678,6 +678,7 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
                 item={item}
                 index={position}
                 eager={position === 0}
+                rowOnPhone={view === "list"}
                 animatePhoto
                 returnTo={finderUrl(query) + "#compass-results"}
               />

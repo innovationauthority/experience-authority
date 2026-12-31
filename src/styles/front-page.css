@@ -33,9 +33,7 @@ body:has(.front-header) {
 .front-kicker,
 .front-open,
 .front-browse-foot,
-.front-day ol a,
-.front-notes,
-.front-planner {
+.front-day ol a {
   display: flex;
   align-items: center;
 }
@@ -200,9 +198,7 @@ body:has(.front-header) {
 }
 .front-meta-row,
 .front-heading,
-.front-browse-foot,
-.front-planner,
-.front-notes {
+.front-browse-foot {
   justify-content: space-between;
   gap: 14px;
 }
@@ -404,8 +400,8 @@ body:has(.front-header) {
   margin-top: 22px;
   gap: 28px;
 }
-.front-browse-foot .front-link:last-child {
-  margin-left: auto;
+.front-cities:last-child {
+  margin-bottom: clamp(16px, 3vw, 48px);
 }
 .front-browse-foot .front-link {
   font-size: 15px;
@@ -419,8 +415,7 @@ body:has(.front-header) {
 .front-picks {
   padding-bottom: 10px;
 }
-.front-day,
-.front-today {
+.front-day {
   display: grid;
   gap: var(--front-gap);
   padding-block: 30px;
@@ -481,45 +476,6 @@ body:has(.front-header) {
 .front-city-copy span {
   color: var(--ea-stone);
   font-size: 15px;
-}
-.front-today {
-  grid-template-columns: var(--front-column) minmax(0, 1fr) auto;
-  align-items: center;
-}
-.front-today .front-visual {
-  aspect-ratio: var(--ea-photo-card);
-}
-.front-today h2 {
-  margin-block: 12px 8px;
-}
-.front-today p {
-  color: var(--ea-stone);
-}
-.front-collections h3 {
-  margin-top: 8px;
-}
-.front-planner {
-  padding: 26px 0;
-}
-.front-planner p {
-  max-width: 58ch;
-  margin-top: 10px;
-  font-size: 17px;
-}
-.front-planner .front-link {
-  margin-left: auto;
-}
-.front-notes {
-  padding: 12px 0;
-  border-top: 1px solid var(--front-hairline);
-  color: var(--ea-stone);
-}
-.front-notes,
-.front-notes .front-link {
-  font-size: 14px;
-}
-.front-notes .front-link {
-  color: var(--ea-night);
 }
 body:has(.front-header) .site-footer {
   padding-inline: 0;
@@ -597,15 +553,6 @@ body:has(.front-header)
   .front-meta span::before,
   .front-kicker :is(span, time)::before {
     margin-right: 7px;
-  }
-  .front-today {
-    grid-template-columns: var(--front-column) minmax(0, 1fr);
-    row-gap: 4px;
-  }
-  .front-today .front-visual {
-    grid-row: span 2;
-    width: 100%;
-    align-self: center;
   }
 }
 @media (max-width: 740px) {
@@ -741,32 +688,13 @@ body:has(.front-header)
   .front-browse-foot .front-link:first-child {
     order: 1;
   }
-  .front-browse-foot .front-link[href*="time=hour"] {
-    order: 2;
-    width: 100%;
-    justify-content: space-between;
-    border-top: 1px solid var(--front-hairline);
-  }
   .front-picks {
     padding-bottom: 4px;
-  }
-  .front-today {
-    grid-template-columns: var(--front-row);
-    align-items: start;
-    padding-block: 18px;
-    gap: var(--front-row-gap);
-  }
-  .front-today .front-visual {
-    align-self: start;
-    aspect-ratio: var(--ea-photo-thumb);
   }
   .front-day {
     grid-template-columns: minmax(0, 1fr);
     gap: 18px;
     padding-block: 20px;
-  }
-  .front-today-actions {
-    grid-column: 1 / -1;
   }
   .front-day-copy h2 {
     margin: 10px 0;
@@ -792,43 +720,6 @@ body:has(.front-header)
   }
   .front-city-copy span {
     font-size: 14px;
-  }
-  .front-today {
-    row-gap: 10px;
-    padding-bottom: 10px;
-  }
-  .front-today .front-visual {
-    grid-row: auto;
-    margin-bottom: 6px;
-  }
-  .front-today h2 {
-    font-size: clamp(21px, 5.5vw, 30px);
-  }
-  .front-today p {
-    font-size: 15px;
-  }
-  .front-collections h3 {
-    margin: 0;
-  }
-  .front-collections p {
-    font-size: 15px;
-    line-height: 1.28;
-    margin-top: 6px;
-  }
-  .front-planner {
-    display: grid;
-    padding-block: 22px 14px;
-    gap: 8px;
-  }
-  .front-planner .front-link {
-    margin-left: 0;
-  }
-  .front-planner p {
-    font-size: 16px;
-  }
-  .front-notes {
-    display: block;
-    padding: 18px 0 10px;
   }
 }
 @media (max-width: 365px) {
@@ -898,26 +789,6 @@ body:has(.front-header)
   }
   .front-city-copy {
     margin-top: 5px;
-  }
-}
-
-.front-today-actions {
-  display: grid;
-  align-content: center;
-  gap: 2px;
-}
-@media (max-width: 740px) {
-  .front-today-actions {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 12px;
-  }
-  .front-today-actions .front-link {
-    justify-content: space-between;
-    font-size: 14px;
-  }
-  .front-today-actions .front-link:first-child {
-    grid-column: 1 / -1;
-    border-bottom: 1px solid var(--front-hairline);
   }
 }
 

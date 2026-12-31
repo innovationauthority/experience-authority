@@ -365,7 +365,7 @@ export default async function Place({ params }: Props) {
                           src={media.src}
                           position={cityPhotography[chapter.slug]?.position}
                           alt={media.alt}
-                          sizes="(max-width: 600px) 100vw, (max-width: 850px) 48vw, 33vw"
+                          sizes="(max-width: 600px) 34vw, (max-width: 850px) 48vw, 33vw"
                         />
                       </Link>
                     </div>
@@ -400,29 +400,15 @@ export default async function Place({ params }: Props) {
           </nav>
         </details>
       )}
-      {duo && <DiscoveryPair pair={duo} />}
-      {localEdits.length > 0 && <CityEdits edits={localEdits} />}
-      {!openingChapter && chapters.length > 0 && (
-        <nav className="chapter-jumps" aria-label="Local planning ideas">
-          {chapters.map((chapter) => (
-            <a
-              className="text-link"
-              key={chapter.slug}
-              href={`#${chapter.slug}`}
-            >
-              How to combine {chapter.name} experiences ↓
-            </a>
-          ))}
-        </nav>
-      )}
       <div
         className="destination-browse-heading"
         id="destination-guides"
         tabIndex={-1}
       >
         <SectionHeading
-          eyebrow="Closer to place"
-          title={demoMode ? "Stories taking shape." : "Find your kind of day."}
+          title={
+            demoMode ? "Stories taking shape." : `Experiences in ${placeName}`
+          }
         />
       </div>
       {items.length ? (
@@ -430,6 +416,9 @@ export default async function Place({ params }: Props) {
           items={cards.map(toCardExperience)}
           seen={[
             ...(openingChapter?.stops.map((stop) => stop.item.slug) ?? []),
+            ...localEdits.flatMap((edit) =>
+              edit.stops.map((stop) => stop.item.slug),
+            ),
             ...(duo?.stops.map((stop) => stop.slug) ?? []),
             ...(!portrait && openingMedia ? [openingItem.slug] : []),
           ]}
@@ -441,7 +430,9 @@ export default async function Place({ params }: Props) {
           <p>No reviewed guides are published here yet.</p>
         </EmptyState>
       )}
-      {items.length > 9 && (
+      {localEdits.length > 0 && <CityEdits edits={localEdits} />}
+      {duo && <DiscoveryPair pair={duo} />}
+      {items.length > 6 && (
         <details className="guide-link-index">
           <summary>
             All {items.length} guides in {placeName}
@@ -461,17 +452,33 @@ export default async function Place({ params }: Props) {
       )}
       {items.length > 0 && categories.length < 3 && (
         <p className="destination-coverage-note">
-          Our coverage here is still growing. These are the experiences we can
-          currently support with a published guide, not a complete account of
-          everything the destination offers.
+          This is a small selection of the experiences in {placeName}.
         </p>
       )}
-      {chapters.map((chapter) => (
-        <details className="destination-chapter-details" key={chapter.slug}>
-          <summary>How to combine these experiences: {chapter.name}</summary>
-          <CityChapterSection chapter={chapter} showPhotos={false} />
-        </details>
-      ))}
+      {chapters.length > 0 &&
+        (region ? (
+          chapters.map((chapter) => (
+            <details className="destination-chapter-details" key={chapter.slug}>
+              <summary>{chapter.title}</summary>
+              <CityChapterSection chapter={chapter} showPhotos={false} />
+            </details>
+          ))
+        ) : (
+          <details className="guide-link-index">
+            <summary>
+              Day plans in {placeName} ({chapters.length})
+            </summary>
+            <ul>
+              {chapters.map((chapter) => (
+                <li key={chapter.slug} id={chapter.slug}>
+                  <Link prefetch={false} href={"/plan?chapter=" + chapter.slug}>
+                    {chapter.name} · {chapter.title} →
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
       {elsewhere.length > 0 && (
         <section className="destination-elsewhere">
           <SectionHeading
@@ -481,8 +488,7 @@ export default async function Place({ params }: Props) {
             link={`All ${place.name} experiences`}
           />
           <p className="section-note">
-            Different places, not nearby recommendations. Check the distances
-            and transport before combining them in one journey.
+            Check travel times before combining these places.
           </p>
           <div className="experience-grid">
             {elsewhere.slice(0, 3).map((item) => (

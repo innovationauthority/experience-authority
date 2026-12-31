@@ -24,8 +24,9 @@ export function CityEditPicker({ edits }: { edits: CityEditView[] }) {
     <section className="city-edits" aria-labelledby="city-edit-heading">
       <div className="section-heading">
         <div>
-          <p className="eyebrow">Your kind of {edit.name}</p>
-          <h2 id="city-edit-heading">One city. More than one way in.</h2>
+          <h2 id="city-edit-heading">
+            {edits.length === 1 ? "A route" : "Routes"} through {edit.name}
+          </h2>
         </div>
       </div>
       <div
@@ -46,7 +47,7 @@ export function CityEditPicker({ edits }: { edits: CityEditView[] }) {
       <div className="city-edit-intro">
         <p aria-live="polite">{edit.intro}</p>
         <Link className="button button-dark" href={`/plan?edit=${edit.slug}`}>
-          Build this into my days ↗
+          Open in planner →
         </Link>
       </div>
       <div className="chapter-preview-grid">
@@ -60,7 +61,7 @@ export function CityEditPicker({ edits }: { edits: CityEditView[] }) {
                 <Photo
                   src={stop.photo.src}
                   alt={stop.photo.alt}
-                  sizes="(max-width: 700px) 100vw, 33vw"
+                  sizes="(max-width: 600px) 34vw, (max-width:850px) 48vw, 33vw"
                 />
               </Link>
               <ImageCredit preview media={stop.photo} />
@@ -80,7 +81,7 @@ export function CityEditPicker({ edits }: { edits: CityEditView[] }) {
         for travel between locations.
       </p>
       <a className="text-link" href="#local-guides">
-        All experiences in {edit.name} ↓
+        Back to guides ↑
       </a>
     </section>
   );

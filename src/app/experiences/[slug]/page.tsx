@@ -161,7 +161,7 @@ export default async function Experience({ params, searchParams }: Props) {
   const { from } = await searchParams;
   const destinationHref =
     typeof from === "string" &&
-    /^\/places\/[a-z0-9-]+(?:\/[a-z0-9-]+)?(?:\?[a-z0-9&=-]+)?#local-guides$/.test(
+    /^\/places\/[a-z0-9-]+(?:\/[a-z0-9-]+)?(?:\?[a-z0-9&=-]+)?#local-guides(?:-[1-9][0-9]{0,3})?$/.test(
       from,
     )
       ? from
@@ -335,16 +335,10 @@ export default async function Experience({ params, searchParams }: Props) {
             using this page.
           </div>
         ) : item.guideReview ? (
-          <aside
-            className="guide-disclosure"
-            aria-labelledby="guide-provenance"
-          >
+          <aside className="guide-disclosure" aria-label="About this guide">
             <div className="guide-disclosure-intro">
               <span className="guide-disclosure-slash" aria-hidden="true" />
               <div className="guide-disclosure-copy">
-                <p id="guide-provenance" className="guide-disclosure-label">
-                  About this guide
-                </p>
                 <p>
                   <strong>Independent public-source guide.</strong> No EA visit,
                   local validation or provider partnership. Checked{" "}
@@ -363,12 +357,12 @@ export default async function Experience({ params, searchParams }: Props) {
               </div>
             </div>
             <a href="#sources" className="text-link">
-              Sources & scope <span aria-hidden="true">↘</span>
+              Sources <span aria-hidden="true">↘</span>
             </a>
           </aside>
         ) : null}
         <nav className="guide-section-nav" aria-label="In this guide">
-          <a href="#the-experience">The experience</a>
+          <a href="#the-experience">What to notice</a>
           <a href="#before-you-go">Before you go</a>
           {item.rootedness !== item.summary && <a href="#why-here">Why here</a>}
           {accessFact &&
@@ -440,7 +434,7 @@ export default async function Experience({ params, searchParams }: Props) {
             )}
             {item.shift !== item.summary && item.shift !== item.rootedness && (
               <details className="story-section">
-                <summary>What might stay with you</summary>
+                <summary>After your visit</summary>
                 <p>{item.shift}</p>
                 {item.humanReturn !== item.kernel && <p>{item.humanReturn}</p>}
               </details>
@@ -485,13 +479,7 @@ export default async function Experience({ params, searchParams }: Props) {
                   ))}
                 </ol>
                 <div className="correction-inline">
-                  <div>
-                    <strong>Spotted something we should revisit?</strong>
-                    <p>
-                      A changed programme, a missing detail or a photo concern
-                      helps us keep this guide useful.
-                    </p>
-                  </div>
+                  <strong>Something changed?</strong>
                   <Link
                     className="text-link"
                     href={`/corrections?experience=${item.slug}`}
@@ -500,8 +488,7 @@ export default async function Experience({ params, searchParams }: Props) {
                   </Link>
                 </div>
                 <p className="small-note">
-                  An official public offer is not guaranteed availability.
-                  Please recheck before travelling.{" "}
+                  Confirm availability before travelling.{" "}
                   <Link href="/method" className="text-link">
                     Our method ↗
                   </Link>

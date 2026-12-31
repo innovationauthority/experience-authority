@@ -74,9 +74,11 @@ export function Header() {
     <header className="front-header">
       <div className="front-width front-bar">
         <Wordmark />
-        {pathname !== "/explore" && (
-          <HomeDiscovery key={pathname} closeMenu={() => setOpen(false)} />
-        )}
+        {pathname !== "/explore" &&
+          pathname !== "/places" &&
+          pathname !== "/plan" && (
+            <HomeDiscovery key={pathname} closeMenu={() => setOpen(false)} />
+          )}
         <Link
           href="/passport"
           className="front-passport"
@@ -122,7 +124,7 @@ export function Header() {
             ...links,
             ["/today", "Today"],
             ["/new", "New guides"],
-            ["/plan", "Plan a journey"],
+            ["/plan", "Plan"],
           ].map(([href, label]) => (
             <Link
               key={href}
@@ -132,9 +134,7 @@ export function Header() {
                   ? "page"
                   : undefined
               }
-              className={
-                href === "/new" || href === "/plan" ? "front-mobile" : undefined
-              }
+              className={href === "/new" ? "front-mobile" : undefined}
               onClick={() => setOpen(false)}
             >
               {label}
@@ -183,8 +183,8 @@ export function Footer({
           <Link href="/plan">
             Plan a journey <ArrowRight size={15} />
           </Link>
-          <Link href="/journal">
-            Journal <ArrowRight size={15} />
+          <Link href="/new">
+            New guides <ArrowRight size={15} />
           </Link>
           <Link href="/suggest">
             Suggest an experience <ArrowRight size={15} />

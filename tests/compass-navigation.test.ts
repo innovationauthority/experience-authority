@@ -3,11 +3,27 @@ import assert from "node:assert/strict";
 import { canPublishGuide } from "../src/lib/publication";
 import { publicGuides } from "../src/lib/public-guides";
 import {
+  finderLimit,
   finderUrl,
   compassReturnHref,
   matchesFinder,
   readFinderQuery,
 } from "../src/lib/experience-finder";
+
+test("Compass shows nine guides at a time and restores previous page sizes", () => {
+  for (const shown of [undefined, "-9", "8", "17", "9.5", "2007"]) {
+    assert.equal(finderLimit(shown), 9);
+  }
+  for (const shown of ["9", "18", "27", "36"]) {
+    const query = readFinderQuery((key) =>
+      key === "shown" ? shown : undefined,
+    );
+    assert.equal(
+      finderUrl(query),
+      shown === "9" ? "/explore" : "/explore?shown=" + shown,
+    );
+  }
+});
 
 test("Compass retains filters and loaded cards in a return link", () => {
   const values = new URLSearchParams("q=jazz&place=japan&shown=36&view=list");

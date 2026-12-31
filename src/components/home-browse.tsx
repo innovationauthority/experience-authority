@@ -127,13 +127,7 @@ function Pick({
   );
 }
 
-export function HomeBrowse({
-  groups,
-  shortVisits,
-}: {
-  groups: HomeBrowseGroup[];
-  shortVisits: boolean;
-}) {
+export function HomeBrowse({ groups }: { groups: HomeBrowseGroup[] }) {
   const params = useSearchParams();
   const request = useRef(0);
   const [pending, setPending] = useState<string>();
@@ -300,14 +294,6 @@ export function HomeBrowse({
         )}
         <Link href={group.href} className="front-link front-mobile">
           {nextLabel} <ArrowRight size={17} aria-hidden="true" />
-        </Link>
-        {shortVisits && (
-          <Link className="front-link" href="/explore?time=hour">
-            Have an hour? <ArrowRight size={17} aria-hidden="true" />
-          </Link>
-        )}
-        <Link href="/new" className="front-link front-desktop">
-          New guides <ArrowRight size={17} aria-hidden="true" />
         </Link>
       </div>
     </section>

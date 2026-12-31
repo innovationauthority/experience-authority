@@ -352,6 +352,8 @@ export function NewGuideBrowser({
             <ProgressiveGrid
               key={`${date}:${period}:${interest}:${country}:${region}:${personal}`}
               heading={`Guides published ${label}`}
+              initialCount={6}
+              step={6}
               surface={`new-guides-${date}`}
             >
               {group.map((item, position) => (

@@ -30,9 +30,7 @@ export default async function Passport({
     : "all";
   return (
     <div className="wrap page-section index-edition passport-page">
-      <PageIntro eyebrow="Saved in this browser" title="My Passport">
-        <p>Compare up to three guides, then choose what goes into your day.</p>
-      </PageIntro>
+      <PageIntro eyebrow="Saved in this browser" title="My Passport" />
       <PassportView view={view} pick={pick && toCardExperience(pick.item)} />
     </div>
   );

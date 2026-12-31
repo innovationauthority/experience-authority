@@ -1,4 +1,5 @@
 "use client";
+import { DayPicker, type DayOption } from "./day-picker";
 import { publicCatalogue } from "@/lib/passport-catalogue-client";
 import { matchDay } from "@/lib/day-guidance";
 import { useDayGuidance } from "./use-day-guidance";
@@ -41,6 +42,7 @@ export function TripPlanner({
   initialItems,
   catalogueIncluded = false,
   startingPlaces,
+  plans,
   suggestedItemId,
   proposal,
 }: {
@@ -48,6 +50,7 @@ export function TripPlanner({
   initialItems: PlanExperience[];
   catalogueIncluded?: boolean;
   startingPlaces?: ReactNode;
+  plans?: DayOption[];
   suggestedItemId?: string;
   proposal?: JourneyProposal;
 }) {
@@ -247,25 +250,22 @@ export function TripPlanner({
     return (
       <section className="journey-start" aria-labelledby="journey-start-title">
         <div className="journey-start-intro">
-          <h2 id="journey-start-title">Where would you like to begin?</h2>
-          <p>
-            Choose a place, pick the experiences that draw you in and give each
-            a day.
-          </p>
+          <h2 id="journey-start-title">Start with a day plan</h2>
+          <p>Pick a place, then keep the stops you like.</p>
         </div>
-        {startingPlaces}
+        {plans?.length ? (
+          <DayPicker plans={plans}>{startingPlaces}</DayPicker>
+        ) : (
+          startingPlaces
+        )}
         <div className="journey-start-actions">
-          <Link className="button button-dark" href="/places">
-            Choose a destination ↗
-          </Link>
           <Link className="text-link" href="/explore">
-            Start with an experience ↗
+            Build your own from individual guides →
           </Link>
         </div>
         <p className="small-note">
-          Private in this browser, with no account needed. This is a planning
-          space, not a booking service. Check availability and book directly
-          with each host.
+          Plans stay in this browser. Check availability and book directly with
+          each host.
         </p>
         {message && <p role="status">{message}</p>}
       </section>
@@ -1004,6 +1004,12 @@ export function TripPlanner({
         {message ||
           "Your plan stays on this device. Download a copy to keep it elsewhere."}
       </p>
+      {!!plans?.length && (
+        <details className="other-plans">
+          <summary>Browse other day plans</summary>
+          <DayPicker key={proposal?.slug} plans={plans} />
+        </details>
+      )}
     </section>
   );
 }

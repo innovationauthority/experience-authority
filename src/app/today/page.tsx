@@ -134,13 +134,12 @@ export default async function Today({ searchParams }: Props) {
         </div>
       </article>
       <div className="daily-question">
-        <p className="eyebrow">A question to take with you</p>
         <h2>{current.question}</h2>
         <ShareButton
           title={current.title}
           text={`${current.question} An EA discovery for ${editionDate(current.date)}.`}
           url={`${SITE_ORIGIN}/today?date=${current.date}`}
-          label="Send to someone curious"
+          label="Share this discovery"
         />
       </div>
       {duo && <DiscoveryPair pair={duo.pair} exclude={item.id} />}
@@ -171,17 +170,17 @@ export default async function Today({ searchParams }: Props) {
         aria-labelledby="archive-title"
       >
         <SectionHeading
-          eyebrow="Keep the thread"
-          title="The discoveries so far."
+          title="Past discoveries"
           href="/new"
-          link="See newly published guides"
+          link="New guides"
         />
-        <p id="archive-title" className="section-note">
+        <p id="archive-title" className="sr-only">
           Explore earlier discoveries and share the ones you want to keep.
         </p>
         {previous.length ? (
           <RevealList
             className="archive-links"
+            initial={3}
             label="Show earlier discoveries"
           >
             {previous.map((edition) => {

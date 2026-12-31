@@ -1,9 +1,7 @@
 import { photoFocus } from "@/lib/photo-focus";
 import { imageSource } from "@/lib/image-revisions";
-import { DiscoveryPair } from "@/components/discovery-pair";
-import { dailyPair, companion } from "@/lib/discovery-pairs";
+import { companion } from "@/lib/discovery-pairs";
 import { connection } from "next/server";
-import { fitsHour } from "@/lib/visit-time";
 import Link from "next/link";
 import { portraitDestinations, type CityCard } from "@/lib/city-photography";
 import { ArrowRight } from "lucide-react";
@@ -14,22 +12,16 @@ import {
   type HomeBrowseGroup,
 } from "@/components/home-browse";
 import { HomeHero } from "@/components/home-hero";
-import { FrontShortcuts, PassportReturn } from "@/components/passport-return";
+import { FrontShortcuts } from "@/components/passport-return";
 import {
   browseInterests as interests,
   type PublicExperience,
 } from "@/lib/catalog";
 import { toCardExperience } from "@/lib/catalog-projections";
-import {
-  curateHome,
-  orderExperienceDirectory,
-  selectHomeHero,
-} from "@/lib/home-curation";
+import { orderExperienceDirectory, selectHomeHero } from "@/lib/home-curation";
 import { allHomeCovers as homeCovers } from "@/lib/home-covers";
 import { guideMediaFor } from "@/lib/media";
-import { publishedEditorialPathways as editorialPathways } from "@/lib/editorial-pathways";
 import { getExperiences } from "@/lib/data";
-import { getJournalArticles } from "@/lib/journal";
 import { currentDiscovery } from "@/lib/daily-discovery";
 import {
   chapterHref,
@@ -101,9 +93,6 @@ function prepareEdition(today: string) {
   const localPair =
     relatedStop && free(relatedStop.item) ? relatedStop : undefined;
   if (localPair) reserve(localPair.item);
-  const duo = dailyPair(experiences, today, free);
-  duo?.stops.forEach(reserve);
-
   const portraits = portraitDestinations(experiences.filter(isDiscoverable));
   const offset =
     Math.floor(Date.parse(today) / 86400000) % Math.max(1, portraits.length);
@@ -111,13 +100,7 @@ function prepareEdition(today: string) {
   const cityCards: CityCard[] = [];
   const bySlug = new Map(experiences.map((item) => [item.slug, item]));
   const frontPlaces = new Set(
-    [
-      lead,
-      ...companions,
-      day?.photoItem,
-      discovery?.item,
-      ...(duo?.stops ?? []),
-    ].flatMap((item) =>
+    [lead, ...companions, day?.photoItem, discovery?.item].flatMap((item) =>
       item ? [item.countrySlug + "/" + item.regionSlug] : [],
     ),
   );
@@ -184,22 +167,6 @@ function prepareEdition(today: string) {
     frontPlaces,
   );
   picks.forEach(reserve);
-  const { homePathways } = curateHome(
-    experiences.filter((item) => free(item) && !edit.includes(item)),
-    editorialPathways,
-    lead ? [lead, ...companions] : [],
-    today,
-    [...used, ...edit.flatMap((item) => item.image ?? [])],
-  );
-  for (const { item } of homePathways) reserve(item);
-  // Rotate a separate reading slot without repeating any of the day's photographs.
-  const stories = getJournalArticles(experiences).filter(
-    (article) => !used.has(article.media.src),
-  );
-  const story = stories.length
-    ? stories[Math.floor(Date.parse(today) / 86400000) % stories.length]
-    : undefined;
-  if (story) used.add(story.media.src);
   const pool: PublicExperience[] = [];
   const seen = new Set<string>();
   for (const item of [
@@ -253,13 +220,9 @@ function prepareEdition(today: string) {
     localPair,
     discovery,
     groups,
-    duo,
     day,
     dayPhoto,
     cityCards,
-    story,
-    homePathways,
-    shortVisits: experiences.some((item) => fitsHour(item.slug)),
   };
 }
 let edition:
@@ -275,13 +238,9 @@ export default async function Home() {
     localPair,
     discovery,
     groups,
-    duo,
     day,
     dayPhoto,
     cityCards,
-    story,
-    homePathways,
-    shortVisits,
   } = edition.data;
   return (
     <div className="front-page front-width">
@@ -295,8 +254,7 @@ export default async function Home() {
             : undefined
         }
       />
-      <HomeBrowse groups={groups} shortVisits={shortVisits} />
-      {duo && <DiscoveryPair pair={duo} />}
+      <HomeBrowse groups={groups} />
       {day && dayPhoto && (
         <section
           className="front-day front-section"
@@ -390,96 +348,6 @@ export default async function Home() {
           </div>
         </section>
       )}
-      {story && (
-        <section
-          className="front-section front-today"
-          aria-labelledby="front-reading"
-        >
-          <figure className="front-visual">
-            <Link
-              href={"/journal/" + story.slug}
-              className="front-photo"
-              aria-label={"Read " + story.title}
-            >
-              <Photo
-                src={story.media.src}
-                alt={story.media.alt}
-                sizes="(max-width:740px) 40vw, 31vw"
-              />
-            </Link>
-            <ImageCredit preview media={story.media} />
-          </figure>
-          <div>
-            <div className="front-kicker">
-              <strong>Journal</strong>{" "}
-              <span>{story.readingMinutes} min read</span>
-            </div>
-            <h2 id="front-reading">
-              <Link href={"/journal/" + story.slug}>{story.title}</Link>
-            </h2>
-            <p>{story.summary}</p>
-          </div>
-          <div className="front-today-actions">
-            <Link href={"/journal/" + story.slug} className="front-link">
-              Read the story <ArrowRight size={21} aria-hidden="true" />
-            </Link>
-            <Link href="/journal" className="front-link">
-              All stories <ArrowRight size={17} aria-hidden="true" />
-            </Link>
-          </div>
-        </section>
-      )}
-      {homePathways.length > 0 && (
-        <section
-          className="front-section front-collections"
-          aria-labelledby="front-collections"
-        >
-          <div className="front-heading">
-            <h2 id="front-collections">Collections</h2>
-            <Link className="front-link" href="/collections">
-              All collections <ArrowRight size={19} aria-hidden="true" />
-            </Link>
-          </div>
-          <div className="front-grid">
-            {homePathways.map(({ pathway, item }) => {
-              const media = guideMediaFor(item.id);
-              const href = "/collections/" + pathway.slug;
-              if (!media) return null;
-              return (
-                <article className="front-card" key={pathway.slug}>
-                  <figure className="front-visual">
-                    <Link
-                      href={href}
-                      className="front-photo"
-                      aria-label={`Explore ${pathway.title}`}
-                    >
-                      <Photo
-                        src={media.src}
-                        alt={media.alt}
-                        sizes="(max-width:740px) 40vw, 31vw"
-                      />
-                    </Link>
-                    <ImageCredit preview media={media} />
-                  </figure>
-                  <div className="front-caption">
-                    <h3>
-                      <Link href={href}>{pathway.title}</Link>
-                    </h3>
-                    <p>{pathway.promise}</p>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        </section>
-      )}
-      <PassportReturn />
-      <div className="front-notes">
-        <span>Independent guides with practical details and sources.</span>{" "}
-        <Link href="/method" className="front-link">
-          Our method <ArrowRight size={16} aria-hidden="true" />
-        </Link>
-      </div>
     </div>
   );
 }

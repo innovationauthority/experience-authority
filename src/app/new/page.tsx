@@ -98,9 +98,7 @@ export default function NewGuides() {
         releaseCount={count}
       />
       <p className="section-note">
-        This release log starts with the 12 September 2026 edition. Earlier
-        guides remain in Compass. A source check is not counted as a new
-        publication.
+        Editions since 12 September 2026. Updates appear separately below.
       </p>
       <Link href="/explore" className="text-link">
         Browse all guides ↗

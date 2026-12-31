@@ -1,7 +1,7 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef } from "react";
 import { interestForSlug, matchesInterest } from "@/lib/catalog";
 import {
   discoveryProfiles,
@@ -33,16 +33,38 @@ export function DestinationBrowser({
   const rawMode = params.get("mode");
   const mode =
     participationModes.find((entry) => entry.value === rawMode)?.value ?? "";
-  const [limit, setLimit] = useState(9);
-  function filterHref(interest: string, time: string, mode: string) {
+  const pageSize = 6;
+  const requested = Number(params.get("shown"));
+  const limit =
+    Number.isSafeInteger(requested) &&
+    requested >= pageSize &&
+    requested % pageSize === 0 &&
+    requested < items.length + pageSize
+      ? requested
+      : pageSize;
+  const pending = useRef<number | null>(null);
+  useEffect(() => {
+    const index = pending.current;
+    pending.current = null;
+    if (index !== null && index < limit)
+      document
+        .querySelectorAll<HTMLAnchorElement>("#local-guides .card-photo-link")
+        [index]?.focus();
+  }, [limit]);
+  function filterHref(
+    interest: string,
+    time: string,
+    mode: string,
+    count = pageSize,
+  ) {
     const query = new URLSearchParams();
     if (interest) query.set("interest", interest);
     if (time) query.set("time", time);
     if (mode) query.set("mode", mode);
+    if (count > pageSize) query.set("shown", String(count));
     return basePath + (query.size ? `?${query}` : "") + "#local-guides";
   }
   function changeFilters(interest: string, time: string, mode: string) {
-    setLimit(9);
     const href = filterHref(interest, time, mode);
     if (href !== location.pathname + location.search + location.hash)
       window.history.pushState(null, "", href);
@@ -74,6 +96,22 @@ export function DestinationBrowser({
   );
   return (
     <div className="destination-browser" id="local-guides">
+      {categories.length > 1 && (
+        <label className="local-interest">
+          Interest
+          <select
+            value={selected}
+            onChange={(e) => changeFilters(e.currentTarget.value, time, mode)}
+          >
+            <option value="">All experiences ({items.length})</option>
+            {categories.map((c) => (
+              <option key={c.slug} value={c.slug}>
+                {c.name} ({c.count})
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
       <nav
         className="destination-categories"
         aria-label="Experiences here by interest"
@@ -108,7 +146,7 @@ export function DestinationBrowser({
           open={time || mode ? true : undefined}
         >
           <summary>
-            Refine by time or participation
+            Time and participation
             {time || mode ? " · filters active" : ""}
           </summary>
           <div className="local-planning-filters">
@@ -155,8 +193,7 @@ export function DestinationBrowser({
       )}
       <p className="destination-result" aria-live="polite" aria-atomic="true">
         {visible.length} {visible.length === 1 ? "experience" : "experiences"}
-        {interest ? ` for ${interest.name.toLowerCase()}` : " to explore here"}.
-        {visible.length > 0 && " Save a guide to add it to your Passport."}
+        {interest ? ` for ${interest.name.toLowerCase()}` : ""}
       </p>
       {visible.length ? (
         <>
@@ -171,7 +208,11 @@ export function DestinationBrowser({
                   basePath ===
                     "/places/" + item.countrySlug + "/" + item.regionSlug,
                 )}
-                returnTo={filterHref(selected, time, mode)}
+                returnTo={
+                  filterHref(selected, time, mode, limit) + "-" + (index + 1)
+                }
+                rowOnPhone
+                anchor={"local-guides-" + (index + 1)}
               />
             ))}
           </div>
@@ -183,7 +224,14 @@ export function DestinationBrowser({
               <button
                 className="button button-outline"
                 type="button"
-                onClick={() => setLimit(limit + 9)}
+                onClick={() => {
+                  pending.current = limit;
+                  window.history.replaceState(
+                    null,
+                    "",
+                    filterHref(selected, time, mode, limit + pageSize),
+                  );
+                }}
               >
                 Show more experiences
               </button>

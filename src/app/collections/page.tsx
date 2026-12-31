@@ -14,11 +14,11 @@ export default function Collections() {
     <div className="wrap page-section index-edition">
       <PageIntro eyebrow="EA Collections" title="One idea, many places.">
         <p>
-          Follow a craft across borders, taste a landscape or find a slower way
-          to spend the afternoon. Save any guide on its own.
+          Explore a craft, a flavour or a way of spending an afternoon across
+          different places.
         </p>
       </PageIntro>
-      <div className="collection-grid">
+      <div className="collection-grid collection-index">
         <h2 className="sr-only">Explore the collections</h2>
         {editorialPathways.map((pathway, index) => {
           const { guides } = collectionOpening(pathway, items);
@@ -32,6 +32,7 @@ export default function Collections() {
               }}
               item={item}
               index={index}
+              showNumber={false}
             />
           ) : null;
         })}

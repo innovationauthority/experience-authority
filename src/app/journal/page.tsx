@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, BookOpen } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { ImageCredit, PageIntro, Photo } from "@/components/editorial";
 import { getExperiences } from "@/lib/data";
 import { getJournalArchive } from "@/lib/journal-archive";
@@ -37,12 +37,9 @@ export default function JournalPage() {
 
       {articles.length > 0 && (
         <section className="wrap" aria-labelledby="journal-stories">
-          <div className="journal-index-rule">
-            <h2 id="journal-stories">From the editors</h2>
-            <span>
-              {articles.length} {articles.length === 1 ? "article" : "articles"}
-            </span>
-          </div>
+          <h2 className="sr-only" id="journal-stories">
+            From the editors
+          </h2>
           <div className="journal-grid">
             {articles.map((article, index) => (
               <article
@@ -69,9 +66,6 @@ export default function JournalPage() {
                     />
                   </Link>
                   <ImageCredit preview media={article.media} />
-                  <span className="journal-card-number">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
                 </div>
                 <div className="journal-card-copy">
                   <p className="journal-card-meta">
@@ -85,12 +79,6 @@ export default function JournalPage() {
                     </Link>
                   </h2>
                   <p>{article.summary}</p>
-                  <footer>
-                    <time dateTime={article.publishedOn}>
-                      {displayDate(article.publishedOn)}
-                    </time>
-                    <span>{article.guides.length} guide examples</span>
-                  </footer>
                 </div>
               </article>
             ))}
@@ -121,25 +109,6 @@ export default function JournalPage() {
           </ul>
         </section>
       )}
-
-      {articles.length > 0 && (
-        <aside className="wrap journal-index-note">
-          <BookOpen size={25} strokeWidth={1.4} aria-hidden="true" />
-          <p>
-            Open a guide in any full article to check how to visit and see the
-            original sources.
-          </p>
-        </aside>
-      )}
-      <aside className="journal-index-close">
-        <div className="wrap">
-          <p className="eyebrow">Keep looking</p>
-          <h2>Ideas become useful when they meet a real place.</h2>
-          <Link className="button button-paper" href="/explore">
-            Open Compass <ArrowUpRight size={18} aria-hidden="true" />
-          </Link>
-        </div>
-      </aside>
     </div>
   );
 }

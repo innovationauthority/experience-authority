@@ -59,14 +59,15 @@ export type FinderQuery = {
   surprise?: string;
   shown?: string;
 };
+export const finderPageSize = 9;
 export function finderLimit(value?: string) {
   const count = Number(value);
   return Number.isInteger(count) &&
-    count >= 18 &&
+    count >= finderPageSize &&
     count <= 2000 &&
-    count % 18 === 0
+    count % finderPageSize === 0
     ? count
-    : 18;
+    : finderPageSize;
 }
 
 // Only suggest an explicit change of scope. Never silently drop other terms.
@@ -280,7 +281,7 @@ export function readFinderQuery(
     query.place = country;
     query.region = region;
   }
-  query.shown = finderLimit(query.shown) > 18 ? query.shown : "";
+  query.shown = finderLimit(query.shown) > finderPageSize ? query.shown : "";
   return query;
 }
 

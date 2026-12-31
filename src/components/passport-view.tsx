@@ -311,8 +311,8 @@ export function PassportView({
           <div>
             <h2>Save your first guide.</h2>
             <p>
-              Tap the bookmark on any guide to keep it here. No sign-in is
-              needed. Clearing this browser’s data will erase your saves.
+              Use the bookmark on any guide. Your saves stay here until you
+              remove them or clear this browser’s data.
             </p>
             <Link href="/explore" className="button button-dark">
               Explore all guides ↗
