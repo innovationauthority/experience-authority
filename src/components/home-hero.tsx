@@ -51,8 +51,10 @@ export function HomeHero({
       <div className="front-copy">
         <div className="front-meta-row">
           <div className="front-kicker">
-            <ExperienceMark />
-            <strong>{card.category}</strong>
+            <strong>
+              <ExperienceMark />
+              {card.category}
+            </strong>
             <span>
               <Link href={destination}>{cover?.place ?? item.place}</Link>
             </span>

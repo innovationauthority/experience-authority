@@ -202,11 +202,16 @@
 .front-cover .front-kicker::before {
   content: none;
 }
-.front-cover .front-kicker > svg {
-  position: absolute;
-  left: 0;
-  top: 50%;
-  transform: translateY(-50%);
+/* Centre the mark on the first line of capitals, even when the location wraps. */
+.front-cover .front-kicker strong > svg {
+  display: inline-block;
+  margin: 0 12px 0 -24px;
+  width: 12px;
+  height: 14px;
+  vertical-align: middle;
+  vertical-align: calc(0.5cap - 7px);
+  /* Compensate for the visual weight of the two lower strokes. */
+  transform: translateY(-0.4px);
 }
 .front-cover .front-kicker a {
   text-decoration: underline;
