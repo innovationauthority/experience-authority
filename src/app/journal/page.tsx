@@ -27,10 +27,10 @@ export default function JournalPage() {
   return (
     <div className="journal-page page-section">
       <header className="wrap journal-index-header">
-        <PageIntro eyebrow="EA Journal" title="Good reasons to go.">
+        <PageIntro eyebrow="EA Journal" title="The stories behind the stops.">
           <p>
-            City combinations, remarkable meals and ideas worth making time for.
-            Read the story, explore the experiences and build your own version.
+            Where do you go after the gallery closes? Follow an idea through a
+            city, then save the stops you want to try.
           </p>
         </PageIntro>
       </header>
@@ -38,7 +38,7 @@ export default function JournalPage() {
       {articles.length > 0 && (
         <section className="wrap" aria-labelledby="journal-stories">
           <div className="journal-index-rule">
-            <h2 id="journal-stories">Fresh perspectives. Practical ways in.</h2>
+            <h2 id="journal-stories">From the editors</h2>
             <span>
               {articles.length} {articles.length === 1 ? "article" : "articles"}
             </span>

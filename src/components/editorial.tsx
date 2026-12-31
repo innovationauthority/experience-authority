@@ -64,12 +64,14 @@ export function PathwayCard({
             <GuideArt item={item} />
           )}
         </Link>
-        {showNumber && (
-          <span>Pathway {String(index + 1).padStart(2, "0")}</span>
-        )}
         {media && <ImageCredit preview media={media} />}
       </div>
       <div className="collection-card-copy">
+        <small>
+          {showNumber && <b>{String(index + 1).padStart(2, "0")} / </b>}
+          {pathway.guideSlugs.length}{" "}
+          {pathway.guideSlugs.length === 1 ? "guide" : "guides"}
+        </small>
         <h3>
           <Link href={`/collections/${pathway.slug}`}>
             {pathway.title}
@@ -77,7 +79,6 @@ export function PathwayCard({
           </Link>
         </h3>
         <p>{pathway.promise}</p>
-        <small>{pathway.guideSlugs.length} connected guides</small>
       </div>
     </article>
   );

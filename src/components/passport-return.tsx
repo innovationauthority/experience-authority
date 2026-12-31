@@ -68,7 +68,7 @@ export function FrontShortcuts({
       )}
       {today && !(trip && hasTripDraft(trip)) && (
         <Link className="past-days" href="/today#past-days">
-          Past days
+          Archive
         </Link>
       )}
       {trip && hasTripDraft(trip) && (
@@ -99,14 +99,14 @@ export function PassportReturn() {
             ? "Your day so far"
             : ready && count
               ? "Your saved experiences"
-              : "Make a day of it."}
+              : "Put a day together."}
         </h2>
         <p>
           {hasJourney
             ? "Return to your stops, notes and plans on this device."
             : ready && count
               ? `You have ${count} saved ${count === 1 ? "guide" : "guides"}. Choose what goes into your day.`
-              : "Save guides to your Passport, put them in order and share a day with friends. No account needed."}
+              : "Save guides in this browser. Put your stops in order and share a link without your notes."}
         </p>
       </div>
       <div>

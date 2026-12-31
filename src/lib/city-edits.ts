@@ -316,12 +316,12 @@ export const cityEdits: CityEdit[] = [
     name: "Kyoto",
     title: "Tea, scent and a garden’s borrowed view.",
     intro:
-      "Keep the tea session as a booked anchor. Add scent or a garden when opening hours, travel and your energy leave room.",
+      "Book Flower Teahouse first. If you have time for one more stop, choose between incense at Kunjyukan and the stream at Murin-an.",
     stops: [
       {
         slug: "a-bowl-of-attention",
         role: "Begin with a reservation",
-        note: "Confirm the tea session and language. Arrive for the booked time rather than treating it as a café stop.",
+        note: "The shared introduction takes 45 minutes. Check the Ninenzaka address on your booking. Camellia has a second teahouse across town.",
       },
       {
         slug: "find-a-place-through-its-scent",
@@ -331,7 +331,7 @@ export const cityEdits: CityEdit[] = [
       {
         slug: "follow-water-through-murin-ans-borrowed-landscape",
         role: "A garden choice",
-        note: "Check admission and any reservation requirements. The garden is a separate visit, not part of the tea session.",
+        note: "Allow about an hour in the garden. Check entry times separately before fixing the rest of the day.",
       },
     ],
   },

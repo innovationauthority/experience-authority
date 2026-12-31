@@ -1,4 +1,5 @@
 "use client";
+import { readCard, type CardRow } from "@/lib/card-wire";
 import { sensitiveRequest } from "@/lib/normalize-search";
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -35,12 +36,13 @@ import {
 } from "@/lib/experience-finder";
 import { trackEaEvent } from "@/lib/analytics";
 import { SurpriseDiscovery, type SurpriseDetails } from "./surprise-discovery";
-import type { CardExperience } from "@/lib/catalog-projections";
+
 import { ExperienceCardView } from "./experience-card";
 
 const pageSize = 18;
 
-export function CompassBrowser({ items }: { items: CardExperience[] }) {
+export function CompassBrowser({ rows }: { rows: CardRow[] }) {
+  const items = useMemo(() => rows.map(readCard), [rows]);
   // Next's router restores these parameters on browser Back and Forward.
   const parameters = useSearchParams();
   const applied = useMemo(

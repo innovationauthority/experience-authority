@@ -72,6 +72,22 @@ export async function generateMetadata({ params }: Props) {
     ),
   );
 }
+// These lines only appear when both corresponding itineraries are publishable.
+const cityIntroductions: Record<string, string> = {
+  Kyoto:
+    "Follow a fold through indigo cloth, or watch a whisk turn matcha to foam. Leave time for the river or a quiet garden.",
+  Tokyo:
+    "Follow an artwork through a gallery, cut a line into glass or take a seat for a live set in Aoyama.",
+  Singapore:
+    "Start at a hawker table. Then choose between a mountain of plants and a wax drawing in Kampong Gelam.",
+  London:
+    "Step backstage before the audience arrives, set a line of type by hand or hear a concert on your lunch break.",
+  "Porto and Gaia":
+    "Choose a pattern to paint, a room to hear music in or a cellar where you can taste what time does to Port.",
+  Paris:
+    "Find a seat in the oval reading room, a table at a bouillon or a jazz club where the music is close enough to watch.",
+};
+
 export default async function Place({ params }: Props) {
   const segments = (await params).segments;
   const [country, region] = segments;
@@ -139,6 +155,15 @@ export default async function Place({ params }: Props) {
           (edit.regions.includes(region) || edit.chapter === area?.slug),
       )
     : [];
+  // Show the complementary route first. Keep each itinerary in travel order.
+  if (duo && localEdits.length > 1) {
+    const featured = new Set(duo.stops.map((stop) => stop.slug));
+    const overlap = (route: (typeof localEdits)[number]) =>
+      route.stops.filter((stop) => featured.has(stop.slug)).length;
+    localEdits.sort((a, b) => overlap(a) - overlap(b));
+  }
+  const cityIntroduction =
+    localEdits.length === 2 ? cityIntroductions[localEdits[0].name] : undefined;
   const openingItem =
     openingChapter?.stops.find(({ item }) => guideMediaFor(item.id))?.item ||
     items[0];
@@ -185,20 +210,25 @@ export default async function Place({ params }: Props) {
       <div className={openingMedia ? "destination-opening" : undefined}>
         <PageIntro
           eyebrow={
-            demoMode ? "A research direction" : "A specific way into a place"
+            demoMode
+              ? "A research direction"
+              : localEdits.length
+                ? "Local guides & day plans"
+                : "Local guides"
           }
-          title={`${placeName}.`}
+          title={placeName}
         >
           <p>
-            {featuredDay
-              ? featuredDay.intro.split(/(?<=[.!?])\s+/)[0]
-              : localEdits.length
-                ? `Explore ${placeName} through ${items.length === 1 ? "one experience" : items.length + " experiences"}. ${localEdits.length === 1 ? "Start with our suggested route or choose your own stops." : "Choose from " + localEdits.length + " suggested routes or pick your own stops."}`
-                : openingChapter
-                  ? openingChapter.intro.split(/(?<=[.!?])\s+/)[0]
-                  : planForArea && openingItem
-                    ? openingItem.summary
-                    : place.intro}
+            {cityIntroduction ??
+              (featuredDay
+                ? featuredDay.intro.split(/(?<=[.!?])\s+/)[0]
+                : localEdits.length
+                  ? `Explore ${placeName} through ${items.length === 1 ? "one experience" : items.length + " experiences"}. ${localEdits.length === 1 ? "Start with our suggested route or choose your own stops." : "Choose from " + localEdits.length + " suggested routes or pick your own stops."}`
+                  : openingChapter
+                    ? openingChapter.intro.split(/(?<=[.!?])\s+/)[0]
+                    : planForArea && openingItem
+                      ? openingItem.summary
+                      : place.intro)}
           </p>
           {items.length > 2 && (
             <nav
@@ -207,7 +237,12 @@ export default async function Place({ params }: Props) {
             >
               <a href="#destination-guides">See all {items.length} guides ↓</a>
               {localEdits.length > 0 && (
-                <a href="#city-edit-heading">Choose a route ↓</a>
+                <a href="#city-edit-heading">
+                  {localEdits.length === 1
+                    ? "See the route"
+                    : "Compare " + localEdits.length + " routes"}{" "}
+                  ↓
+                </a>
               )}
             </nav>
           )}

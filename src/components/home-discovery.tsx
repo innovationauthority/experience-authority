@@ -37,6 +37,7 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
   const matches = useMemo<
     (Pick<SearchEntry, "slug" | "title" | "place" | "country" | "photo"> & {
       destination?: string;
+      correction?: boolean;
     })[]
   >(
     () => (query.trim() ? searchSuggestions(index, query) : startingPoints),
@@ -218,7 +219,11 @@ export function HomeDiscovery({ closeMenu }: { closeMenu: () => void }) {
                     )}
                     <span>
                       <strong>
-                        {item.destination ? item.place : item.title}
+                        {item.correction
+                          ? "Did you mean " + item.place + "?"
+                          : item.destination
+                            ? item.place
+                            : item.title}
                       </strong>
                       <small>
                         {item.destination

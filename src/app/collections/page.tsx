@@ -11,12 +11,11 @@ export const metadata = pageMetadata(
 export default function Collections() {
   const items = getExperiences();
   return (
-    <div className="wrap page-section">
-      <PageIntro eyebrow="EA Collections" title="Explore by theme.">
+    <div className="wrap page-section index-edition">
+      <PageIntro eyebrow="EA Collections" title="One idea, many places.">
         <p>
-          Curated pathways that connect places through a question, a way of
-          moving or the kind of day you want. Editorial sequences, never
-          rankings or paid placements.
+          Follow a craft across borders, taste a landscape or find a slower way
+          to spend the afternoon. Save any guide on its own.
         </p>
       </PageIntro>
       <div className="collection-grid">

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ViewTransition } from "react";
-import { ArrowRight, LockKeyhole } from "lucide-react";
+import { ArrowRight, Clock3, LockKeyhole } from "lucide-react";
 import type { CardExperience } from "@/lib/catalog-projections";
 import { GuideArt, Photo, ImageCredit, StatusBadge } from "./editorial-ui";
 import { ExperienceActions } from "./passport-provider";
@@ -12,6 +12,7 @@ export function ExperienceCardView({
   compact = false,
   eager = false,
   animatePhoto = false,
+  local = false,
 }: {
   item: CardExperience;
   index?: number;
@@ -19,8 +20,17 @@ export function ExperienceCardView({
   compact?: boolean;
   eager?: boolean;
   animatePhoto?: boolean;
+  local?: boolean;
 }) {
   const { media, planning } = item;
+  const place = item.place.split(",")[0].trim();
+  // Within a city, the venue or neighbourhood distinguishes neighbouring guides.
+  const site = local ? item.place.split(",")[1]?.trim() : undefined;
+  const location =
+    site ||
+    (item.countrySlug && place !== item.country
+      ? [place, item.country].join(", ")
+      : place);
   const href =
     `/experiences/${item.slug}` +
     (returnTo ? `?from=${encodeURIComponent(returnTo)}` : "");
@@ -75,15 +85,14 @@ export function ExperienceCardView({
         </Link>
         {media && <ImageCredit preview media={media} />}
         {item.demo && <span className="image-demo">Illustrative · demo</span>}
-        <ExperienceActions item={item} compact />
       </div>
       <div className="card-content">
-        <div className="card-meta">
-          <span>{item.category}</span>
-          <span>
-            {item.place}
-            {item.countrySlug && `, ${item.country}`}
-          </span>
+        <div className="card-byline">
+          <div className="card-meta">
+            <span title={item.place}>{location}</span>
+            <span>{item.category}</span>
+          </div>
+          <ExperienceActions item={item} compact />
         </div>
         <h3>
           <Link href={href}>
@@ -96,15 +105,16 @@ export function ExperienceCardView({
           <dl className="card-planning" aria-label="Plan your visit">
             {planning.time && (
               <div>
-                <dt className={compact ? "sr-only" : undefined}>
-                  Time to allow
-                </dt>
-                <dd>{planning.time}</dd>
+                <dt className="sr-only">Time to allow</dt>
+                <dd>
+                  <Clock3 size={15} strokeWidth={1.7} aria-hidden="true" />
+                  {planning.time}
+                </dd>
               </div>
             )}
             {!compact && planning.mode && (
               <div>
-                <dt>Your experience</dt>
+                <dt className="sr-only">Your experience</dt>
                 <dd>{planning.mode}</dd>
               </div>
             )}

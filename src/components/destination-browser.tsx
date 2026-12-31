@@ -156,7 +156,7 @@ export function DestinationBrowser({
       <p className="destination-result" aria-live="polite" aria-atomic="true">
         {visible.length} {visible.length === 1 ? "experience" : "experiences"}
         {interest ? ` for ${interest.name.toLowerCase()}` : " to explore here"}.
-        Save the ones you want to build a day around.
+        {visible.length > 0 && " Save a guide to add it to your Passport."}
       </p>
       {visible.length ? (
         <>
@@ -166,6 +166,11 @@ export function DestinationBrowser({
                 key={item.id}
                 item={item}
                 index={index}
+                local={Boolean(
+                  item.regionSlug &&
+                  basePath ===
+                    "/places/" + item.countrySlug + "/" + item.regionSlug,
+                )}
                 returnTo={filterHref(selected, time, mode)}
               />
             ))}
@@ -187,11 +192,8 @@ export function DestinationBrowser({
         </>
       ) : (
         <div className="finder-empty">
-          <h3>No published guide here fits all three choices yet.</h3>
-          <p>
-            Keep this destination and try a different rhythm or way to take
-            part.
-          </p>
+          <h3>No guides match these filters.</h3>
+          <p>Try a different duration or activity.</p>
           <button
             className="button button-outline"
             type="button"

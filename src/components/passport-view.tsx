@@ -1,12 +1,17 @@
 "use client";
+import { restoreCredit } from "@/lib/passport-wire";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { usePassport } from "./passport-provider";
-import { EmptyState, StatusBadge } from "./editorial-ui";
+import { AddToDay } from "./add-to-day";
+import { EmptyState, Photo, ImageCredit } from "./editorial-ui";
 import { ExperienceCardView as ExperienceCard } from "./experience-card";
 import { passportStages, type PassportStage } from "@/lib/passport";
-import type { PassportExperience } from "@/lib/catalog-projections";
+import type {
+  PassportExperience,
+  CardExperience,
+} from "@/lib/catalog-projections";
 import { TripPlanner } from "./trip-planner";
 const names: Record<PassportStage, string> = {
   saved: "Saved",
@@ -14,7 +19,13 @@ const names: Record<PassportStage, string> = {
   experienced: "Experienced",
   "return-to": "Return to",
 };
-export function PassportView({ view }: { view: string }) {
+export function PassportView({
+  view,
+  pick,
+}: {
+  view: string;
+  pick?: CardExperience;
+}) {
   const router = useRouter();
   const { data, ready, message, setStage, toggleCompare } = usePassport();
   const needsCatalogue =
@@ -29,13 +40,13 @@ export function PassportView({ view }: { view: string }) {
     if (!needsCatalogue || catalogue) return;
     const controller = new AbortController();
     // Every reader fetches the same public data. Saved IDs stay in the browser.
-    fetch("/api/passport-catalogue", { signal: controller.signal })
+    fetch("/api/passport-catalogue?view=compact", { signal: controller.signal })
       .then((response) => {
         if (!response.ok) throw new Error("Passport catalogue unavailable");
         return response.json() as Promise<PassportExperience[]>;
       })
       .then((items) => {
-        if (!controller.signal.aborted) setCatalogue(items);
+        if (!controller.signal.aborted) setCatalogue(items.map(restoreCredit));
       })
       .catch(() => {
         if (!controller.signal.aborted) setFailed(true);
@@ -64,10 +75,10 @@ export function PassportView({ view }: { view: string }) {
   const showStatusFilter =
     ready && isSavedView && (availableStages.length > 1 || isStageView);
   const tabs = [
-    ["all", "Saved experiences"],
-    ["plan", "My journey"],
+    ["all", "Saved"],
+    ["plan", "My plan"],
     ...(data.compare.length || view === "compare"
-      ? [["compare", `Compare (${data.compare.length}/3)`]]
+      ? [["compare", `Compare (${data.compare.length})`]]
       : []),
   ];
   return (
@@ -128,101 +139,93 @@ export function PassportView({ view }: { view: string }) {
       ) : view === "compare" ? (
         compared.length ? (
           <>
-            <p className="section-note">
-              Which experience fits your plans? Compare time, participation and
-              access before deciding. This is not a quality ranking.
-            </p>
+            <h2 className="sr-only">Compare experiences</h2>
             <div
-              className="compare-scroll"
-              tabIndex={0}
-              role="region"
-              aria-label="Experience comparison"
+              className="compare-table passport-comparison"
+              data-count={compared.length}
             >
-              <table className="compare-table">
-                <thead>
-                  <tr>
-                    <th scope="col">At a glance</th>
-                    {compared.map((e) => (
-                      <th scope="col" key={e.id}>
-                        <Link href={`/experiences/${e.slug}`}>{e.title} ↗</Link>
-                        <button
-                          className="remove-compare"
-                          aria-label={`Remove ${e.title} from comparison`}
-                          onClick={() => toggleCompare(e.id)}
+              {compared.map((e) => (
+                <article key={e.id}>
+                  <header>
+                    {e.image && (
+                      <div className="compare-image">
+                        <Link
+                          href={"/experiences/" + e.slug}
+                          aria-label={"Open " + e.title}
                         >
-                          Remove
-                        </button>
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">Place</th>
-                    {compared.map((e) => (
-                      <td key={e.id}>
-                        {e.place}
-                        {e.countrySlug && `, ${e.country}`}
-                      </td>
-                    ))}
-                  </tr>
-                  <tr>
-                    <th scope="row">Experience</th>
-                    {compared.map((e) => (
-                      <td key={e.id}>{e.category}</td>
-                    ))}
-                  </tr>
-                  <tr>
-                    <th scope="row">Time needed</th>
-                    {compared.map((e) => (
-                      <td key={e.id}>{e.duration}</td>
-                    ))}
-                  </tr>
-                  <tr>
-                    <th scope="row">What you do</th>
-                    {compared.map((e) => (
-                      <td key={e.id}>{e.participation}</td>
-                    ))}
-                  </tr>
-                  <tr>
-                    <th scope="row">Guide status</th>
-                    {compared.map((e) => (
-                      <td key={e.id}>
-                        <StatusBadge status={e.status} demo={e.demo} />
-                      </td>
-                    ))}
-                  </tr>
-                  <tr>
-                    <th scope="row">The shift</th>
-                    {compared.map((e) => (
-                      <td key={e.id}>{e.shift}</td>
-                    ))}
-                  </tr>
-                  <tr>
-                    <th scope="row">Access</th>
-                    {compared.map((e) => (
-                      <td key={e.id}>{e.access}</td>
-                    ))}
-                  </tr>
-                  <tr>
-                    <th scope="row">Evidence</th>
-                    {compared.map((e) => (
-                      <td key={e.id}>
-                        {e.guideReview
-                          ? `Public sources checked ${e.guideReview.checkedOn}. No on-site review.`
-                          : e.evidence}
-                      </td>
-                    ))}
-                  </tr>
-                </tbody>
-              </table>
+                          <Photo
+                            src={e.image}
+                            alt=""
+                            sizes="(max-width:740px) 86px, 30vw"
+                          />
+                        </Link>
+                        {e.media && <ImageCredit preview media={e.media} />}
+                      </div>
+                    )}
+                    <div>
+                      <p className="eyebrow">{e.category}</p>
+                      <h3>
+                        <Link href={"/experiences/" + e.slug}>{e.title}</Link>
+                      </h3>
+                    </div>
+                  </header>
+                  <div className="compare-fact">
+                    <strong>Place</strong>
+                    <p>
+                      {e.place}
+                      {e.countrySlug && ", " + e.country}
+                    </p>
+                  </div>
+                  <div className="compare-fact">
+                    <strong>Time</strong>
+                    <p>{e.duration}</p>
+                  </div>
+                  <div className="compare-fact">
+                    <strong>Your role</strong>
+                    <p>{e.participation}</p>
+                  </div>
+                  <details>
+                    <summary>Access &amp; sources</summary>
+                    <p>{e.shift}</p>
+                    <p>{e.access}</p>
+                    {e.guideReview ? (
+                      <p>
+                        <a
+                          className="text-link"
+                          href={e.guideReview.accessUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Visitor information ↗
+                          <span className="sr-only"> (opens in a new tab)</span>
+                        </a>
+                        <br />
+                        Public sources checked {e.guideReview.checkedOn}. No
+                        on-site review.
+                      </p>
+                    ) : (
+                      <p>{e.evidence}</p>
+                    )}
+                  </details>
+                  <div className="compare-actions">
+                    <AddToDay id={e.id} />
+                    <button
+                      className="remove-compare"
+                      aria-label={"Remove " + e.title + " from comparison"}
+                      onClick={() => toggleCompare(e.id)}
+                    >
+                      Remove
+                    </button>
+                  </div>
+                </article>
+              ))}
             </div>
           </>
         ) : (
-          <EmptyState title="Put your curiosities side by side.">
+          <EmptyState title="Which one fits your day?">
             <p>
-              Open a guide and choose Compare. You can keep up to three
-              experiences here.
+              Select Compare on a guide or in your saved list. You can compare
+              up to three.
             </p>
             <Link href="/explore" className="button">
               Find an experience ↗
@@ -307,19 +310,29 @@ export function PassportView({ view }: { view: string }) {
           </Link>
         </EmptyState>
       ) : (
-        <EmptyState title="A blank page. A world of possibilities.">
-          <p>
-            Use the bookmark on any experience to keep it here. Your Passport is
-            stored only in this browser. Clearing its data will remove it.
-          </p>
-          <Link href="/explore" className="button">
-            Find your first experience ↗
-          </Link>
-        </EmptyState>
+        <section className="passport-start">
+          <div>
+            <h2>Save your first guide.</h2>
+            <p>
+              Tap the bookmark on any guide to keep it here. No sign-in is
+              needed. Clearing this browser’s data will erase your saves.
+            </p>
+            <Link href="/explore" className="button button-dark">
+              Explore all guides ↗
+            </Link>
+          </div>
+          {pick && (
+            <div>
+              <p className="eyebrow">One to start with</p>
+              <ExperienceCard item={pick} compact />
+            </div>
+          )}
+        </section>
       )}
       <p className="passport-message" role="status">
         {message ||
-          "Saved in this browser. No account or cloud sync. Your private plan is not sent to EA."}
+          (needsCatalogue &&
+            "Saved only in this browser. Clearing its data removes your saves. There’s no account or cloud sync.")}
       </p>
     </>
   );

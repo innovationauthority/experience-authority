@@ -29,6 +29,7 @@ import "@/styles/reading.css";
 import "@/styles/horizon.css";
 import "@/styles/guide-flow.css";
 import "@/styles/pairs.css";
+import "@/styles/edition.css";
 import { Header, Footer } from "@/components/chrome";
 import { PassportProvider } from "@/components/passport-provider";
 import { demoMode, getExperiences } from "@/lib/data";

@@ -13,14 +13,14 @@ const on = (day: string) =>
   publicGuides.filter((item) => canPublishGuide(item, day));
 
 test("archive notes keep known URLs useful without republishing expired visit instructions", () => {
-  const current = getJournalArticles(on(date));
+  const current = getJournalArticles(on(date), date);
   assert.equal(current.length, 12);
   assert.deepEqual(getJournalArchive(current, date), []);
   assert.deepEqual(getJournalArchive([], "2026-01-01"), []);
   const archive = getJournalArchive([], date);
   assert.deepEqual(
     archive.map((a) => a.slug),
-    journalArticles.map((a) => a.slug),
+    journalArticles.filter((a) => a.publishedOn <= date).map((a) => a.slug),
   );
   assert.equal(new Set(archive.map((a) => a.excerpt)).size, archive.length);
   for (const note of archive) {
@@ -37,6 +37,7 @@ test("archive notes keep known URLs useful without republishing expired visit in
   for (const story of current) {
     const remaining = getJournalArticles(
       on(date).filter((item) => item.slug !== story.leadGuide.slug),
+      date,
     );
     assert.ok(!remaining.some((item) => item.slug === story.slug));
     const archived = getJournalArchive(remaining, date);
@@ -89,7 +90,9 @@ test("December checks preserve history, uncover complete days and cannot extend 
   );
   assert.equal(review.sources[0].url, review.accessUrl);
   assert.ok(
-    review.sources.some((source) => source.url === "https://castellscat.cat/en/schedule"),
+    review.sources.some(
+      (source) => source.url === "https://castellscat.cat/en/schedule",
+    ),
     "Keep the live calendar available without a fixed month",
   );
   assert.equal(canPublishGuide(tower, "2026-12-15"), false);

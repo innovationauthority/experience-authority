@@ -174,6 +174,8 @@ export const activityVocabulary: Record<string, string> = {
     "mexico city canal canals boat water xochimilco breakfast floating gardens",
   "let-the-fado-room-fall-quiet": "listen hear fado music live",
   "dip-a-farton-into-alborayas-horchata": "drink horchata",
+  "find-a-victorian-painters-world-behind-a-london-door":
+    "art museum painter studio Leighton House",
   "a-bowl-of-attention": "drink tea ceremony matcha",
   "fukuoka-follow-a-silk-thread-on-a-hakata-loom":
     "silk loom weave weaving demonstration",
@@ -191,6 +193,26 @@ export const activityVocabulary: Record<string, string> = {
   "singapore-bukit-timah-rail-corridor": "walk walking rail corridor",
 };
 
+// Distinguish visitors asking to watch or eat from people booking a class.
+// A city-only query is deliberately unaffected.
+export function servesIntent(slug: string, query: string) {
+  if (slug === "stretch-the-dough-before-tasting-naples")
+    return (
+      !/\b(eat|order|pizzeria|restaurant|dinner|lunch)\b/.test(query) ||
+      /\b(make|learn|class|workshop|cook)\b/.test(query)
+    );
+  if (slug === "draw-a-small-shape-in-flame")
+    return (
+      !/\b(see|watch|demonstration|observe)\b/.test(query) ||
+      /\b(learn|class|workshop|myself)\b/.test(query)
+    );
+  if (
+    slug ===
+    "copenhagen-take-the-four-storey-slide-through-copenhagens-architecture-centre"
+  )
+    return !/\b(danish design|design museum|furniture)\b/.test(query);
+  return true;
+}
 export function searchTerms(search: string) {
   const words =
     normalizeSearch(search)
@@ -204,6 +226,7 @@ export function searchTerms(search: string) {
       .replace(/\bmarbled paper\b/g, "paper marbling")
       .replace(/\b(?:go for a|take a) (walk|swim|ride)\b/g, "$1")
       .replace(/\btokio\b/g, "tokyo")
+      .replace(/\bnyc\b/g, "new york city")
       .replace(/\bmake my own\b/g, "make")
       .replace(/\bsee (?:a |an )?(concert|show|performance)\b/g, "$1")
       .replace(/\b(?:listen to|hear) (?:live )?jazz\b/g, "jazz")
@@ -222,6 +245,7 @@ const families = [
   ["printing", "print", "printed"],
   ["pottery", "ceramics", "ceramic"],
   ["garden", "gardens"],
+  ["museum", "museums"],
   ["boat", "boats", "boating"],
   ["ride", "riding"],
   ["photography", "photograph", "photographs"],
@@ -270,11 +294,33 @@ export function tokens(value: string) {
   return new Set(value.match(/[\p{L}\p{N}]+/gu) ?? []);
 }
 export function searchDuration(input: string) {
-  const d = input.match(/\b(1|one|an|2|two)\s*(?:hours?|hrs?|h)\b/i);
+  const d = input.match(
+    /\b(?:(under|less than)\s+)?(1|one|an|2|two)\s*(?:hours?|hrs?|h)\b/i,
+  );
   return {
-    time: d ? (/^(2|two)$/i.test(d[1]) ? "two-hours" : "hour") : undefined,
+    time: d ? (/^(2|two)$/i.test(d[2]) ? "two-hours" : "hour") : undefined,
+    strict: Boolean(d?.[1]),
     text: d ? input.replace(d[0], " ").trim() : input,
   };
 }
 export const sensitiveRequest =
   /\b(?:wheelchair|step[- ]free|accessible|vegan|gluten|allergy|children|child|kids|free|tonight|tomorrow|today|open now|without booking)\b/i;
+
+// Both search surfaces offer a destination correction, never an automatic redirect.
+export function citySpellingMatch(word: string, name: string) {
+  if (!/^[\p{L}]{4,32}$/u.test(word) || sensitiveRequest.test(word))
+    return false;
+  const candidate = normalizeSearch(name);
+  if (candidate === word || Math.abs(candidate.length - word.length) > 1)
+    return false;
+  let i = 0;
+  while (candidate[i] === word[i]) i++;
+  return (
+    candidate.slice(i + 1) === word.slice(i) ||
+    candidate.slice(i) === word.slice(i + 1) ||
+    candidate.slice(i + 1) === word.slice(i + 1) ||
+    (candidate[i] === word[i + 1] &&
+      candidate[i + 1] === word[i] &&
+      candidate.slice(i + 2) === word.slice(i + 2))
+  );
+}

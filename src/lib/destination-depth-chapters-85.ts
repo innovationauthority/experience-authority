@@ -473,7 +473,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Look for three ways to catch light in Waterford, through a slit in a stone wall, a cut in crystal and a stitch of gold.",
     pace: "Half day, about 2h 40 at the stops. In January 2027 choose Wednesday to Friday from 6 January, subject to all three openings.",
     planning:
-      "Book a late morning crystal tour first. Leave 40 minutes in the tower before your check-in and an hour for the vestments afterwards. If the tower is closed, walk the quay instead. Check the museum’s last entry separately.",
+      "In January 2027, choose a Wednesday, Thursday or Friday from 6 January for all three stops. Reserve a late morning crystal tour, allow 40 minutes at the tower first and leave an hour for the museum after lunch. The factory resumes weekday tours on 4 January. Until the tower reopens, walk the quay instead. Check the museum’s last entry separately.",
     stops: [
       {
         slug: "waterford-find-the-prison-inside-a-viking-tower",
@@ -504,7 +504,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Follow Milwaukee east from a brewer’s house to a fish counter and the moving wings on the lakefront.",
     pace: "About 2h 15 on site. Check the museum’s wing schedule and conditions before fixing lunch.",
     planning:
-      "Tour the mansion in the morning. Travel east to the Third Ward for lunch, then time the walk to the lake for a scheduled movement of the museum wings, weather permitting.",
+      "Tour the mansion in the morning. Travel east to the Third Ward for lunch, then time the walk to the lake for a scheduled movement of the museum wings, weather permitting. On Sundays check the fish counter’s earlier closing time. If the mansion tour runs late, shorten the lake walk.",
     stops: [
       {
         slug: "milwaukee-look-behind-the-reception-rooms-at-pabst-mansion",
@@ -566,7 +566,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Watch a machine copy a wooden shoe, then see what a turning mill can do with pigment.",
     pace: "About 2h 20 on site. Check the mill and house calendars before travelling between Zaanse Schans and Zaandam.",
     planning:
-      "Watch the clog machinery first. Walk to De Kat while the mill is open and allow a separate trip into Zaandam for the little house before closing.",
+      "Watch the clog machinery first. Walk to De Kat while the mill is open and allow a separate trip into Zaandam for the little house before closing. The Tsar Peter House normally closes on Mondays. On that day, keep both stops at Zaanse Schans and omit the trip into Zaandam.",
     stops: [
       {
         slug: "zaandam-see-a-wooden-shoe-copied-from-a-turning-model",
@@ -597,7 +597,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Compare Shanghai in miniature with the scale of a garden path. Keep the Bund for the evening set.",
     pace: "About 3h 30 at the three stops with a long break before the music. Confirm the set and table first.",
     planning:
-      "Find the old town on the model before visiting the garden. Allow a meal and the journey to the Bund before a confirmed evening set. Avoid Wednesday.",
+      "Find the old town on the model before visiting the garden. Allow a meal and the journey to the Bund before a confirmed evening set. Avoid Wednesday. The planning centre usually closes on Wednesdays and last entry is at 4pm. On a closed day, go straight to the garden and leave more time for the Bund.",
     stops: [
       {
         slug: "shanghai-follow-the-huangpu-around-a-miniature-shanghai",
@@ -628,7 +628,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Walk a vineyard in daylight, find that light in paint and step into a tropical afternoon indoors.",
     pace: "About 3h 15 on site. Leave time to cross Potsdam twice before last admission.",
     planning:
-      "Walk the park early and travel back towards the centre for the Barberini. Keep the final stop for a confirmed waterfall opening. Avoid Tuesday.",
+      "Walk the park early and travel back towards the centre for the Barberini. Keep the final stop for a confirmed waterfall opening. Avoid Tuesday. If you have only half a day, walk the terraces and keep the museum booking. Drop the last stop first.",
     stops: [
       {
         slug: "potsdam-climb-through-the-vines-at-sanssouci",
@@ -659,7 +659,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Two railways give you different views of the valley. Ride above the Wupper and pedal along a former track.",
     pace: "About 3h 15 at the stops. Add bike collection and return, and keep the ride in daylight.",
     planning:
-      "Ride the suspended railway into Elberfeld. Visit the collection after opening, then transfer to Mirke for a short daylight ride with a planned bike return.",
+      "Ride the suspended railway into Elberfeld. Visit the collection after opening, then transfer to Mirke for a short daylight ride with a planned bike return. If there is no bike available, walk a short section out and back from Mirke before returning to the railway.",
     stops: [
       {
         slug: "wuppertal-follow-the-wupper-from-a-train-hanging-over-the-river",
@@ -690,7 +690,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Look across volcanic ground from a cabin, then compare the old lakeside checkpoint with a painter’s view of the water.",
     pace: "A lake day with 1h 50 for the checkpoint and museum. Check ropeway service and the return connection first.",
     planning:
-      "Start with the ropeway only if it is running. Travel to the checkpoint while the grounds are open and finish in Moto-Hakone before the last return connection.",
+      "Start with the ropeway only if it is running. Travel to the checkpoint while the grounds are open and finish in Moto-Hakone before the last return connection. If wind interrupts the ropeway, choose the checkpoint and museum around Moto-Hakone and check the last bus first.",
     stops: [
       {
         slug: "hakone-see-the-steam-vents-from-above-the-hakone-valley",
@@ -721,7 +721,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Start at a reading desk on Deansgate and finish in the Northern Quarter, where a market hall and a small stage fill up towards evening.",
     pace: "Allow 1h 45 before the gig, plus the walk and the set. For the library choose Wednesday to Saturday after 6 January 2027.",
     planning:
-      "Check public visiting hours on Deansgate. Reader appointments from 4 January do not include sightseeing. If the library is shut, start with supper at Mackie Mayor and check doors and age limits for the gig.",
+      "Check public visiting hours on Deansgate. Reader appointments from 4 January do not include sightseeing. If the library is shut, start with supper at Mackie Mayor and check doors and age limits for the gig. Mackie Mayor closes on Mondays. Choose another lunch stop if the library date is fixed.",
     stops: [
       {
         slug: "manchester-follow-daylight-along-a-gothic-reading-desk",
@@ -752,7 +752,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "See the sea painted in a circle, let Escher unsettle the floor and finish among sculptures by the dunes.",
     pace: "About 3h 15 on site. Add the journey to Scheveningen and check final entry.",
     planning:
-      "Begin at the panorama and allow a city-centre walk to the palace. Take transport to Scheveningen after lunch, leaving time for the sculpture galleries.",
+      "Begin at the panorama and allow a city-centre walk to the palace. Take transport to Scheveningen after lunch, leaving time for the sculpture galleries. Both the palace and the sculpture museum normally close on Mondays. Choose another day for the indoor route.",
     stops: [
       {
         slug: "hague-find-where-the-real-sand-ends-in-a-painted-seaside-town",
@@ -783,7 +783,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Move from a museum case to the terraces of the library and out to the stone edge of the harbour.",
     pace: "About 3h 15 on site. Check public viewing times at the library before planning the harbour ride.",
     planning:
-      "Start at the national museum. Check when visitors can see the library reading room and leave time for a separate ride along the harbour to Qaitbay before last admission.",
+      "Start at the national museum. Check when visitors can see the library reading room and leave time for a separate ride along the harbour to Qaitbay before last admission. If the citadel terraces close, stay on the Corniche and give the national museum more time.",
     stops: [
       {
         slug: "alexandria-follow-one-material-through-alexandrias-history",
@@ -938,7 +938,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Swim behind a terrace, walk out over the Avon and descend to the hull of an ocean liner.",
     pace: "About 3h 15 on site. Add changing time and the transfer down to the harbour.",
     planning:
-      "Keep the booked swim first. Cross the gorge on foot and allow transport to the harbour after lunch, well before final boarding.",
+      "Keep the booked swim first. Cross the gorge on foot and allow transport to the harbour after lunch, well before final boarding. On a wet day, prioritise the ship and leave the bridge crossing until the pedestrian path is clear.",
     stops: [
       {
         slug: "bristol-break-a-bristol-morning-with-a-swim-behind-cliftons-terraces",
@@ -1092,7 +1092,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Look over the Kraichgau from a castle, climb into two supersonic aircraft and finish beneath palms.",
     pace: "About 4h 15 on site. Check pool entry rules for your date before reserving.",
     planning:
-      "Reach Steinsberg first by road. Return to Sinsheim for the aircraft and leave the final hours for a separately booked pool session.",
+      "Reach Steinsberg first by road. Return to Sinsheim for the aircraft and leave the final hours for a separately booked pool session. Confirm the age rules for your pool date before reserving. If needed, keep the castle and museum as a shorter day.",
     stops: [
       {
         slug: "sinsheim-count-vineyard-rows-from-an-eight-sided-tower",
@@ -1309,7 +1309,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Stay in Balboa Park and change scale from aircraft engines to organ pipes and artists’ benches.",
     pace: "About 3 hours on site. Choose a confirmed Sunday recital and check the studios’ closing times.",
     planning:
-      "Choose a Sunday with a confirmed recital. Visit the aircraft first and check studio hours so the working artists are still receiving visitors after the music.",
+      "Choose a Sunday with a confirmed recital. Visit the aircraft first and check studio hours so the working artists are still receiving visitors after the music. On Sundays fix the recital before arranging museum time. On other days choose a longer museum visit if there is no performance.",
     stops: [
       {
         slug: "san-diego-look-for-a-pilots-view-past-the-spirits-nose",
@@ -1464,7 +1464,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Start at a trading counter and follow a wall of tiny literary tributes to a museum where even the staircase asks for attention.",
     pace: "About 2h 05 at the stops. Choose a trading morning when MO also opens.",
     planning:
-      "Start near the station on a trading morning. Walk through the old town to the literary wall and time the last stop for MO’s gallery opening.",
+      "Start near the station on a trading morning. Walk through the old town to the literary wall and time the last stop for MO’s gallery opening. Arrive at Halės in the morning. On Mondays start the walk in the old town and save the market for a trading day.",
     stops: [
       {
         slug: "vilnius-make-breakfast-from-the-stalls-at-hales",
@@ -1526,7 +1526,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Look at the curve of a dance hall from across the lake before moving from a modernist house to a museum of metals.",
     pace: "About 2h 45 on site. Allow travel from Pampulha into the centre.",
     planning:
-      "Follow the lake between the dance hall and house. Leave the afternoon for the drive into central Belo Horizonte and the museum at Praça da Liberdade.",
+      "Follow the lake between the dance hall and house. Leave the afternoon for the drive into central Belo Horizonte and the museum at Praça da Liberdade. If the Pampulha transfer runs long, check last entry at the metals museum before heading to Praça da Liberdade.",
     stops: [
       {
         slug: "belo-horizonte-follow-the-curve-of-a-former-dance-hall-on-pampulha",
@@ -1681,7 +1681,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Follow daylight through a watchmaking town, from the spacing of its streets to a painter’s use of a window.",
     pace: "A museum day. Reserve 45 minutes for the grid and an hour for art, then fit the clock collection around its opening hours.",
     planning:
-      "Walk the grid in morning light. Move indoors for mechanical time and leave the afternoon for the art museum on a shared opening day.",
+      "Walk the grid in morning light. Move indoors for mechanical time and leave the afternoon for the art museum on a shared opening day. If the galleries are closed, extend the daylight walk to a second pair of parallel streets.",
     stops: [
       {
         slug: "la-chaux-de-fonds-look-for-a-watchmakers-light-between-two-streets",
@@ -2053,7 +2053,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Compare the angles in cooling basalt with the lines of bathhouse roofs from above town. Choose an open bath on the way down.",
     pace: "Allow 1h 45 for the park and ropeway plus transfers and bathing. Verify the last descent and bath rota.",
     planning:
-      "Arrange the outward and return journey to Genbudo first. Aim for an afternoon ropeway ride before the last descent and leave the bath circuit for evening.",
+      "Arrange the outward and return journey to Genbudo first. Aim for an afternoon ropeway ride before the last descent and leave the bath circuit for evening. Check the park’s rockfall notice and winter closure days before arranging the transfer. If the viewpoints are inaccessible, stay in town for the ropeway and baths.",
     stops: [
       {
         slug: "kinosaki-compare-two-directions-of-cooling-stone",
@@ -2146,7 +2146,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Make something small in hot glass, compare it with work in a museum and look for craft in the windows along Market Street.",
     pace: "Keep 1h 35 for the museum and street after the studio. Ask when your piece can be collected.",
     planning:
-      "Choose a morning glass session and ask when the piece can be collected. Cross to the Rockwell and return along Market Street. Arrange shipping or a later pickup if cooling takes overnight.",
+      "Choose a morning glass session and ask when the piece can be collected. Cross to the Rockwell and return along Market Street. Arrange shipping or a later pickup if cooling takes overnight. The Rockwell closes for renovation from 4 to 22 January 2027. During the closure, use the studio and Market Street as a shorter day.",
     stops: [
       {
         slug: "corning-shape-glass-at-the-museum",
@@ -2177,7 +2177,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Try the timing of a ski jump and trace the signal that could carry it into a living room. Finish by the lake.",
     pace: "About 2h 30 on site. Check simulator availability and public access at the hall.",
     planning:
-      "Start at the ski museum, transfer to Mastola and continue to the harbour while the foyer is open. Check both museum closing days and event restrictions.",
+      "Start at the ski museum, transfer to Mastola and continue to the harbour while the foyer is open. Check both museum closing days and event restrictions. Use the harbour exterior if an event closes the foyer. Keep the uphill walk to Mastola in daylight.",
     stops: [
       {
         slug: "lahti-ski-jump-simulator",
@@ -2208,7 +2208,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Compare the ribs of a cactus with the lines of a car body before walking towards a royal burial mound.",
     pace: "About 2h 55 at the stops plus travel and check-in. Avoid Monday and check last admission to the grounds.",
     planning:
-      "Visit the greenhouse in the morning and keep the Motorstudio reservation fixed. Travel across Goyang for the tombs with daylight before the last admission. Avoid Monday.",
+      "Visit the greenhouse in the morning and keep the Motorstudio reservation fixed. Travel across Goyang for the tombs with daylight before the last admission. Avoid Monday. Skip Monday for the cactus house. Allow a full transfer between the royal tombs and the lake park.",
     stops: [
       {
         slug: "goyang-compare-the-spines-of-two-living-barrels",
@@ -2332,7 +2332,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Watch water spread into a curtain, settle into a mirror and end the day in a warm outdoor pool.",
     pace: "About 2h 20 to 2h 50 on site. Confirm the bus back from the falls before committing to the bath.",
     planning:
-      "Confirm the return bus from Shiraito first. Keep the pond walk short enough to allow travel to the forest bath and check its last admission.",
+      "Confirm the return bus from Shiraito first. Keep the pond walk short enough to allow travel to the forest bath and check its last admission. Choose the return bus from Shiraito first. On a short day, stay in town and make the pond the main walk.",
     stops: [
       {
         slug: "karuizawa-find-the-separate-threads-of-shiraito-falls",
@@ -2642,7 +2642,7 @@ export const destinationDepthChapters85: readonly CityChapter[] = [
       "Start with a villa on the hillside and end with water at a shrine, either side of a reserved whisky visit.",
     pace: "Allow 3h 05 on site plus travel from Ōyamazaki to Shimamoto. Fix the distillery booking first and use rail if tasting.",
     planning:
-      "Check villa opening first and reserve the distillery tour. Reach Minase before dusk and use the train if tasting.",
+      "Check villa opening first and reserve the distillery tour. For water collection, reach Minase Jingū before 5pm. Use the train if tasting.",
     stops: [
       {
         slug: "shimamoto-descend-from-a-hillside-villa-into-andos-gallery",

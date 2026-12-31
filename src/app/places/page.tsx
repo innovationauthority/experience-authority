@@ -9,7 +9,7 @@ import { PlaceDirectory } from "@/components/place-directory";
 import { chapterHref } from "@/lib/city-chapters";
 export const metadata = pageMetadata(
   "Places",
-  "Find a way into experiences through their relationship to place and local knowledge.",
+  "Find a city, region or country and choose local experiences to build a day around.",
   "/places",
 );
 export default function Places() {
@@ -73,11 +73,11 @@ export default function Places() {
     return coverage || a.name.localeCompare(b.name);
   });
   return (
-    <div className="wrap page-section">
-      <PageIntro eyebrow="Destinations" title="Where would you like to go?">
+    <div className="wrap page-section index-edition">
+      <PageIntro eyebrow="Destinations" title="Where are you going?">
         <p>
-          Search for a place or start with a city. Save the experiences you like
-          and put them together in your Passport.
+          Pick a place to see what you can do in an hour or how to spend a whole
+          day.
         </p>
       </PageIntro>
       <PlaceDirectory

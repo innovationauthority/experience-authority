@@ -618,7 +618,7 @@ const records: Omit<
     summary:
       "From the north end of the Maschsee, Hannover seems to have drawn the same lake twice.",
     kernel:
-      "Start on the northern promenade. Look along the eastern edge, then walk west until you lose sight of the next section of bank.",
+      "Start on the northern promenade. Look along the eastern edge, then walk west until you lose sight of the next section of bank. Turn around at the first bend. Which shore still looks as if someone drew it with a ruler?",
     rootedness:
       "The long straight eastern shore and the bends on the west give this city lake two quite different relationships with the streets behind it.",
     shift: "Where does the city disappear first at eye level?",
@@ -631,7 +631,7 @@ const records: Omit<
     duration: "EA suggests 30 to 45 minutes.",
     participation: "Explore independently.",
     access:
-      "Use the north shore for a short out-and-back walk. Check local diversions and daylight. The walk needs no boat connection.",
+      "Use the north shore for a short out-and-back walk. Check local diversions and daylight. The walk needs no boat connection. Keep the north end as your meeting point, particularly during Maschseefest when the lakeside fills with people.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -1454,7 +1454,7 @@ const records: Omit<
     summary:
       "A step to the left can make a gold figure disappear into the cloth.",
     kernel:
-      "Move sideways in front of the vestments and watch which threads light up first.",
+      "Move sideways in front of the vestments and watch which threads light up first. Step back until the gold resolves into a figure, then move in again to see what the stitching does to light.",
     rootedness:
       "Metal thread gave Waterford’s fifteenth-century church garments a brilliance that changes with the viewer.",
     shift:
@@ -1466,7 +1466,8 @@ const records: Omit<
       "The linked sources describe Medieval Museum, Waterford and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Book the Medieval Museum separately and check gallery access.",
+    access:
+      "Book the Medieval Museum separately and check gallery access. Ask for the cloth-of-gold vestments before buying a ticket if they are the reason for your visit.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://waterfordtreasures.com/museum/medieval-museum/",
@@ -1499,7 +1500,7 @@ const records: Omit<
     summary:
       "At a counter in the Third Ward, a Friday night in Wisconsin fits on a lunch tray.",
     kernel:
-      "Break through the crust while the fish is hot and try the first bite before adding anything.",
+      "Break through the crust while the fish is hot and try the first bite before adding anything. Try a second piece with the usual accompaniments. Listen for the difference between the edge and the centre of the coating.",
     rootedness:
       "The public market brings a Wisconsin Friday supper tradition to a Third Ward counter.",
     shift:
@@ -1511,7 +1512,8 @@ const records: Omit<
       "The linked sources describe St. Paul Fish Company, Milwaukee Public Market and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Order on site.",
-    access: "Check the fish fry menu and counter hours.",
+    access:
+      "Check the fish fry menu and counter hours. Find the fish counter inside Milwaukee Public Market. Sunday trading finishes earlier than on Saturday.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl:
@@ -1547,7 +1549,7 @@ const records: Omit<
     summary:
       "There are two houses here. One was designed to be seen, the other to keep the first one running.",
     kernel:
-      "Trace the distance from a room made for entertaining to the nearest service door.",
+      "Trace the distance from a room made for entertaining to the nearest service door. Try drawing the route a plate would take to the table. Which door keeps most of that journey out of sight?",
     rootedness:
       "The brewing family’s house depended on a second pattern of movement almost invisible to guests.",
     shift:
@@ -1559,7 +1561,8 @@ const records: Omit<
       "The linked sources describe Pabst Mansion and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Choose the regular house visit and confirm accessible floors.",
+    access:
+      "Choose the regular house visit and confirm accessible floors. Ask which rooms the chosen tour enters. Plan around the tour start if you are walking over from downtown Milwaukee.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.pabstmansion.com/faqs-2/",
@@ -1591,7 +1594,7 @@ const records: Omit<
     place: "Cork City Gaol",
     summary: "How many doors can you see without turning your head?",
     kernel:
-      "From the centre look along each gallery and find the doors visible from a single position.",
+      "From the centre look along each gallery and find the doors visible from a single position. Now pick a doorway at the far end. How much of the same building could a person see from there?",
     rootedness:
       "The radial layout of Cork City Gaol made sightlines an instrument of supervision.",
     shift:
@@ -1603,7 +1606,8 @@ const records: Omit<
       "The linked sources describe Cork City Gaol and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Choose guided or independent admission.",
+    access:
+      "Choose guided or independent admission. If the galleries matter to you, ask which levels you can reach on the route you choose before paying.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://corkcitygaol.com/visit-us/",
@@ -1636,7 +1640,7 @@ const records: Omit<
     summary:
       "The best map of Cork’s low ground might be the one you see over a battlement.",
     kernel:
-      "Walk the open rampart and use the cathedral to orient yourself above the falling streets.",
+      "Walk the open rampart and use the cathedral to orient yourself above the falling streets. Follow a single roofline downhill until another street cuts across it. Find the same junction again at street level.",
     rootedness:
       "Elizabeth Fort guarded the southern approach to a city built low along the Lee.",
     shift:
@@ -1649,7 +1653,8 @@ const records: Omit<
       "The linked sources describe Elizabeth Fort, Cork and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Check opening and weather restrictions.",
+    access:
+      "Check opening and weather restrictions. The high walk is the point of this visit. Confirm the walls are open before making the climb up Barrack Street.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.corkcity.ie/en/elizabeth-fort",
@@ -1681,7 +1686,7 @@ const records: Omit<
     place: "De Kat, Zaanse Schans",
     summary: "A Dutch windmill can give a painter a whole palette.",
     kernel:
-      "Find the pigment barrels and trace the drive from the sails down to the grinding stones.",
+      "Find the pigment barrels and trace the drive from the sails down to the grinding stones. Look for the point where turning motion changes direction. Imagine what would happen to the stones if the wind dropped.",
     rootedness:
       "At De Kat the Zaan’s industrial wind power turns raw material into painters’ colour.",
     shift:
@@ -1694,7 +1699,8 @@ const records: Omit<
       "The linked sources describe De Kat, Zaanse Schans and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Get mill admission separately.",
+    access:
+      "Get mill admission separately. Look up Verfmolen De Kat specifically. Its regular day ends at 4.30pm and special hours can apply.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -1728,7 +1734,7 @@ const records: Omit<
     summary:
       "In Zaandam, a building shelters a much smaller building with a surprisingly famous lodger.",
     kernel:
-      "Stand between the two buildings and look up to see where the older roof stops.",
+      "Stand between the two buildings and look up to see where the older roof stops. Follow a single wall down to its base. The gap around the house tells you how small the original rooms are.",
     rootedness:
       "The modest shipworker’s house where Peter the Great lodged in Zaandam acquired an entire protective building.",
     shift:
@@ -1741,7 +1747,7 @@ const records: Omit<
     duration: "EA suggests 35 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "Check Zaans Museum’s separate house calendar and holiday closures.",
+      "Check Zaans Museum’s separate house calendar and holiday closures. The house is in Zaandam. Its usual Tuesday to Sunday opening makes Monday a poor choice for a detour from the mills.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://zaansmuseum.nl/en/tsar-peter-house/",
@@ -1774,7 +1780,7 @@ const records: Omit<
     summary:
       "Find a bend in the Huangpu indoors. Then go outside and see how much city fits inside that curve.",
     kernel:
-      "Use the bend in the river to locate the old town, then try to pick out a street you know.",
+      "Use the bend in the river to locate the old town, then try to pick out a street you know. Start at the Bund. Turn your back on the model and sketch the river bend before looking again.",
     rootedness:
       "The city model compresses the distance between Shanghai’s older core and the towers across the water.",
     shift:
@@ -1786,7 +1792,8 @@ const records: Omit<
       "The linked sources describe Shanghai Urban Planning Exhibition Center and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check admission arrangements and model availability.",
+    access:
+      "Check admission arrangements and model availability. The centre lists a 4pm last entry and normally closes on Wednesdays. Leave time to orient yourself before closing.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.supec.org.cn/index-en.html",
@@ -1820,7 +1827,7 @@ const records: Omit<
     summary:
       "Spend a set listening for the moment a hotel bar starts to sound like a ballroom.",
     kernel:
-      "Follow the last few notes of one solo into the next instrument’s first phrase.",
+      "Follow the last few notes of one solo into the next instrument’s first phrase. At the next handover listen to the rhythm section instead. Which player signals that the conversation is moving on?",
     rootedness:
       "The Peace Hotel’s Old Jazz Band keeps a strand of Shanghai ballroom music audible in a hotel bar.",
     shift:
@@ -1833,7 +1840,8 @@ const records: Omit<
       "The linked sources describe Jazz Bar, Fairmont Peace Hotel and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Join a scheduled visit or session.",
-    access: "Reserve for the named set.",
+    access:
+      "Reserve for the named set. Ask the Peace Hotel for the musicians, start time and minimum spend. A table elsewhere in the hotel gives you a different evening.",
     guideReview: {
       scope: "public_programme",
       accessUrl:
@@ -1866,7 +1874,7 @@ const records: Omit<
     place: "Museum Barberini",
     summary: "Try to tell the time of day from the shadows in two paintings.",
     kernel:
-      "Choose two Impressionist landscapes and compare the colour of the shadows before looking at the labels.",
+      "Choose two Impressionist landscapes and compare the colour of the shadows before looking at the labels. Cover the bright part of each view with your hand at a distance. How much colour is left in the darkest passages?",
     rootedness:
       "Potsdam’s reconstructed riverside palace houses a collection especially rich in French Impressionism.",
     shift:
@@ -1879,7 +1887,8 @@ const records: Omit<
       "The linked sources describe Museum Barberini and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Book museum admission and check the display list.",
+    access:
+      "Book museum admission and check the display list. Use the Barberini collection listings to find a painter you want to compare. Temporary shows may change the route.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.museum-barberini.de/de/besuch/692/besuch-planen",
@@ -1912,7 +1921,7 @@ const records: Omit<
     summary:
       "Before you look up at the palace, look along a single row of vines.",
     kernel:
-      "Follow the central axis up the terraces and turn at each landing to watch the garden widen.",
+      "Follow the central axis up the terraces and turn at each landing to watch the garden widen. On the way down, follow one line of planting as it disappears behind the lip of each terrace.",
     rootedness:
       "The slope below Frederick’s palace was built as a terraced vineyard, with cultivation folded into the architecture.",
     shift:
@@ -1924,7 +1933,8 @@ const records: Omit<
       "The linked sources describe Sanssouci and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Independent visit.",
-    access: "Check park access and step-free alternatives.",
+    access:
+      "Check park access and step-free alternatives. Allow a separate time slot for the palace interior. For a garden walk, pick a return route before starting up the steps.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -1958,7 +1968,7 @@ const records: Omit<
     summary:
       "Inside Elberfeld’s old town hall, try to see the city through its collectors’ eyes.",
     kernel:
-      "Choose a street scene and compare its colours with the façades outside the old town hall.",
+      "Choose a street scene and compare its colours with the façades outside the old town hall. Pick a colour that seems exaggerated. Look for its nearest match in a reflection or a shop window in Elberfeld.",
     rootedness:
       "Elberfeld’s former seat of government became a gallery shaped by the valley’s collecting families.",
     shift:
@@ -1971,7 +1981,8 @@ const records: Omit<
       "The linked sources describe Von der Heydt-Museum and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check the current hang and ticket options.",
+    access:
+      "Check the current hang and ticket options. Ask which galleries currently show the collection. A temporary exhibition can change where you start this exercise.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://von-der-heydt-museum.de/besuchen/informationen/",
@@ -2004,7 +2015,7 @@ const records: Omit<
     summary:
       "A railway engineer has already done the hardest part of this cycle ride.",
     kernel:
-      "Pick a signed section near Mirke and notice how little the gradient changes as the ground drops away.",
+      "Pick a signed section near Mirke and notice how little the gradient changes as the ground drops away. Look sideways at roof height, then back at the track ahead. The old railway makes the climb almost disappear.",
     rootedness:
       "Freight trains needed a level line across Wuppertal’s steep neighbourhoods. Cyclists inherited it.",
     shift:
@@ -2016,7 +2027,8 @@ const records: Omit<
       "The linked sources describe Nordbahntrasse, Wuppertal and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Independent visit.",
-    access: "Arrange a bike, lights and helmet separately.",
+    access:
+      "Arrange a bike, lights and helmet separately. Choose your turning point before entering the first tunnel and leave enough daylight for the ride back to Mirke.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.naturparkbergischesland.de/tour/nordbahntrasse",
@@ -2049,7 +2061,7 @@ const records: Omit<
     summary:
       "At Lake Ashi, the view beyond the glass deserves as much time as the paintings.",
     kernel:
-      "Look through the lounge window before choosing a landscape in the galleries. Compare where each horizon sits.",
+      "Look through the lounge window before choosing a landscape in the galleries. Compare where each horizon sits. Come back to the glass after seeing the paintings. Which part of the view would you leave outside your own frame?",
     rootedness:
       "The museum sets modern Japanese painting against a broad view across Hakone’s crater lake.",
     shift:
@@ -2061,7 +2073,8 @@ const records: Omit<
       "The linked sources describe Narukawa Art Museum and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check museum admission and transport from Moto-Hakone.",
+    access:
+      "Check museum admission and transport from Moto-Hakone. From the Moto-Hakone sightseeing boat landing the museum lists a three-minute walk. Allow for the uphill approach.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.narukawamuseum.co.jp/en/about/access.html",
@@ -2094,7 +2107,7 @@ const records: Omit<
     summary:
       "What would an official have seen before a traveller even reached the gate?",
     kernel:
-      "Trace the old road between the gates and find where a guard could see both land and water.",
+      "Trace the old road between the gates and find where a guard could see both land and water. Walk the same short stretch in reverse. Notice how early a traveller would have become visible from the post.",
     rootedness:
       "The reconstructed checkpoint recalls the controls on travel along the Tōkaidō through Hakone.",
     shift:
@@ -2107,7 +2120,8 @@ const records: Omit<
       "The linked sources describe Hakone Checkpoint and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 50 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check seasonal admission and last entry.",
+    access:
+      "Check seasonal admission and last entry. Use the checkpoint calendar when planning around a lake boat. The last museum entry may determine which crossing to take.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.hakonesekisyo.jp/userguide/index.html",
@@ -2190,7 +2204,7 @@ const records: Omit<
     summary:
       "One roof, several kitchens. Agree on a table before anyone decides what to eat.",
     kernel:
-      "Take a lap before ordering and compare the kitchens you can reach from one communal table.",
+      "Take a lap before ordering and compare the kitchens you can reach from one communal table. Ask one person to choose something to share while the others find seats. See which dishes arrive first.",
     rootedness:
       "The old Smithfield market building still gathers independent food traders under one span.",
     shift:
@@ -2202,7 +2216,8 @@ const records: Omit<
       "The linked sources describe Mackie Mayor, Manchester and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Order on site.",
-    access: "Check each kitchen’s last orders and allergen information.",
+    access:
+      "Check each kitchen’s last orders and allergen information. Mackie Mayor normally closes on Monday. Look up individual traders before travelling for a particular plate.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl: "https://mackie-mayor.co.uk/",
@@ -2235,7 +2250,7 @@ const records: Omit<
     summary:
       "Walk up a real staircase before trying to make sense of one of Escher’s.",
     kernel:
-      "Pick a route through an Escher print and follow every landing until the levels stop agreeing.",
+      "Pick a route through an Escher print and follow every landing until the levels stop agreeing. Put your finger in the air where the first staircase ought to end. Try starting from the opposite corner.",
     rootedness:
       "A former royal palace in The Hague provides real stairs against which to test the artist’s invented ones.",
     shift:
@@ -2248,7 +2263,8 @@ const records: Omit<
       "The linked sources describe Escher in Het Paleis and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check palace admission and displays.",
+    access:
+      "Check palace admission and displays. The palace normally opens Tuesday to Sunday. Leave time to return to the print that fooled you on the first pass.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.escherinhetpaleis.nl/bezoek/openingstijden",
@@ -2281,7 +2297,7 @@ const records: Omit<
     summary:
       "Leave the promenade and look for the museum tucked into the sand.",
     kernel:
-      "From the promenade look for the entrance, then trace the return of daylight around the sculptures.",
+      "From the promenade look for the entrance, then trace the return of daylight around the sculptures. Take one slow circuit of a figure. Watch where light from above separates a shoulder or a face from the background.",
     rootedness:
       "Beelden aan Zee fits galleries into the dune behind the busy Scheveningen seafront.",
     shift:
@@ -2293,7 +2309,8 @@ const records: Omit<
       "The linked sources describe Museum Beelden aan Zee and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check museum hours and terrace access.",
+    access:
+      "Check museum hours and terrace access. Plan for a Tuesday to Sunday visit in Scheveningen. On a windy day make the indoor galleries your starting point.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.beeldenaanzee.nl/tickets",
@@ -2326,7 +2343,7 @@ const records: Omit<
     summary:
       "Stand at the turn of the harbour and look along the line a ship would have to take.",
     kernel:
-      "Find an opening facing the harbour and another facing open water. Compare the surface on each side.",
+      "Find an opening facing the harbour and another facing open water. Compare the surface on each side. Find a place where the wall is thick enough to cut the sea into a narrow strip. From a secure spot, look for where the horizon vanishes.",
     rootedness:
       "At the end of the former island of Pharos the citadel marks a turning point on Alexandria’s waterfront.",
     shift:
@@ -2338,7 +2355,8 @@ const records: Omit<
       "The linked sources describe Qaitbay Citadel and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check monument tickets and open levels.",
+    access:
+      "Check monument tickets and open levels. Allow for the exposed approach at the end of the Corniche. Ask which seaward rooms are open before climbing.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://egymonuments.gov.eg/en/monuments/qaitbay-fort/",
@@ -2371,7 +2389,7 @@ const records: Omit<
     summary:
       "Choose one object small enough to hold and follow it back to the Alexandria that made it.",
     kernel:
-      "Pick glass, stone or metal and look for it in objects from two different periods.",
+      "Pick glass, stone or metal and look for it in objects from two different periods. Look for a change in the way the material fits a hand. Does the shape suggest a different use?",
     rootedness:
       "A former private palace holds a collection spanning successive versions of the Mediterranean city.",
     shift:
@@ -2383,7 +2401,8 @@ const records: Omit<
       "The linked sources describe Alexandria National Museum and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check ministry hours, tickets and open rooms.",
+    access:
+      "Use the listing for the National Museum on Fouad Street. Other Alexandria collections have separate tickets and opening hours.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -2417,7 +2436,7 @@ const records: Omit<
     summary:
       "Two neighbouring shopfronts are enough to spot the rules behind a whole street.",
     kernel:
-      "Compare two adjacent upper façades before stepping back to see the repeated pattern down the street.",
+      "Compare two adjacent upper façades before stepping back to see the repeated pattern down the street. Pick out one window surround. Follow it along the block until a different colour makes the same moulding look deeper.",
     rootedness:
       "The Spanish Mission shopfronts were planned as an ensemble in Christchurch’s centre.",
     shift:
@@ -2429,7 +2448,8 @@ const records: Omit<
       "The linked sources describe New Regent Street, Christchurch and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 25 minutes.",
     participation: "Independent visit.",
-    access: "Stay clear of tram tracks and use public footways.",
+    access:
+      "Stay clear of tram tracks and use public footways. Use the ends of the street for long views. Wait for a clear pavement before stopping to photograph the upper floors.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.heritage.org.nz/list-details/4385/Listing",
@@ -2462,7 +2482,7 @@ const records: Omit<
     summary:
       "A few steps through a glass door can change the climate of a Christchurch walk.",
     kernel:
-      "Walk in from the riverside planting and pause just inside an open conservatory to feel the change in humidity.",
+      "Walk in from the riverside planting and pause just inside an open conservatory to feel the change in humidity. Find two leaves at eye level, one on either side of the door. Compare their thickness, sheen and size.",
     rootedness:
       "Christchurch’s garden uses glass to sustain plants that could hardly share a border outdoors.",
     shift:
@@ -2474,7 +2494,8 @@ const records: Omit<
       "The linked sources describe Christchurch Botanic Gardens and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Independent visit.",
-    access: "Check conservatory access separately from the grounds.",
+    access:
+      "Check conservatory access separately from the grounds. Choose the glasshouse first if arriving late. Keep the riverside path for the part of the visit after the doors shut.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.gardens.org.nz/visit/christchurch-botanic-garden",
@@ -2506,7 +2527,7 @@ const records: Omit<
     place: "Parc de la Ligue Arabe, Casablanca",
     summary: "Follow one line of shade through the middle of Casablanca.",
     kernel:
-      "Follow the water channels towards the former cathedral and notice where shade begins to cross the central axis.",
+      "Follow the water channels towards the former cathedral and notice where shade begins to cross the central axis. Walk one stretch under the palms and another beside the water. Notice where the paths fill up first.",
     rootedness:
       "The park makes an unusually long green corridor through central Casablanca.",
     shift:
@@ -2518,7 +2539,8 @@ const records: Omit<
       "The linked sources describe Parc de la Ligue Arabe, Casablanca and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Use public paths during opening hours.",
+    access:
+      "Use public paths during opening hours. The city lists a 7am opening. Early light makes the spacing of the trunks easier to read across the paths.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://visitcasablanca.ma/en/pois/parc-de-la-ligue-arabe/",
@@ -2551,7 +2573,7 @@ const records: Omit<
     summary:
       "Step back for the shape of the square, then get close enough to see the work around a doorway.",
     kernel:
-      "Use the fountain as a pivot and look for the same curve framed by different geometric borders.",
+      "Use the fountain as a pivot and look for the same curve framed by different geometric borders. Trace one arch from spring to crown. Then look for the smallest version of it on a neighbouring building.",
     rootedness:
       "Casablanca’s civic buildings brought local decorative craft into a formal administrative square.",
     shift:
@@ -2564,7 +2586,8 @@ const records: Omit<
       "The linked sources describe Place Mohammed V, Casablanca and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 30 minutes.",
     participation: "Independent visit.",
-    access: "Stay in the public square.",
+    access:
+      "Stay in the public square. The exercise works from the square. Leave entrances to the civic buildings clear and observe any restrictions on photography.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://visitcasablanca.ma/pois/place-mohammed-5/",
@@ -2644,7 +2667,7 @@ const records: Omit<
     summary:
       "In Warsaw you can still take a seat at a machine that gives a flat photograph depth.",
     kernel:
-      "Take a seat around the wooden drum and wait for the next pair of images to click into place.",
+      "Take a seat around the wooden drum and wait for the next pair of images to click into place. Close one eye briefly, then reopen it. Watch the foreground separate from the rest of the street in a single instant.",
     rootedness:
       "Warsaw’s Fotoplastikon gives several people different views of the same rotating photographic programme.",
     shift:
@@ -2656,7 +2679,8 @@ const records: Omit<
       "The linked sources describe Fotoplastikon Warszawski and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check the day’s subject, opening and ticketing.",
+    access:
+      "Check the day’s subject, opening and ticketing. The Warsaw programme distinguishes the permanent show from changing exhibitions. Tuesday is normally closed.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://fotoplastikonwarszawski.pl/",
@@ -2689,7 +2713,7 @@ const records: Omit<
     summary:
       "A jeepney has room for a great deal of personality between its headlights.",
     kernel:
-      "From the visitor area compare the repeated metal body with the first piece of decoration that belongs to one vehicle alone.",
+      "From the visitor area compare the repeated metal body with the first piece of decoration that belongs to one vehicle alone. Look for a point where a painted line meets a piece of folded metal. How much of the design follows the bodywork?",
     rootedness:
       "The Sarao works in Las Piñas helped make the jeepney a canvas for its owner’s choices.",
     shift:
@@ -2702,7 +2726,8 @@ const records: Omit<
       "The linked sources describe Sarao Motors, Las Piñas and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Confirm weekday visitor access directly before travelling.",
+    access:
+      "Confirm weekday visitor access directly before travelling. Ask whether visitors can actually see work under way. Without confirmation, leave the factory out of your Las Piñas itinerary.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://laspinascity.gov.ph/lifestyle/21/index.html",
@@ -2735,7 +2760,7 @@ const records: Omit<
     summary:
       "Your first decision is what to buy. Your second is what you want the kitchen to do with it.",
     kernel:
-      "Agree on weight and price with the market seller, then ask a nearby kitchen how it would cook the catch.",
+      "Agree on weight and price with the market seller, then ask a nearby kitchen how it would cook the catch. Ask whether you can split the catch between two preparations before you order. Taste the simpler one first.",
     rootedness:
       "Pasay’s dampa separates buying seafood from paying someone to prepare it.",
     shift:
@@ -2748,7 +2773,7 @@ const records: Omit<
     duration: "EA suggests 90 minutes.",
     participation: "Order on site.",
     access:
-      "Confirm cooking charges, allergens and portions before handing over the purchase.",
+      "Confirm cooking charges, allergens and portions before handing over the purchase. Settle the seafood price and the kitchen fee separately. Ask what is included in each quote while you can still change the order.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl: "https://pasay.gov.ph/tourism-spots/seaside-dampa-macapagal/",
@@ -2780,7 +2805,7 @@ const records: Omit<
     place: "Clifton Suspension Bridge",
     summary: "Follow a suspension chain until it disappears into the hillside.",
     kernel:
-      "Cross on the pedestrian path and turn on the Leigh Woods side to see how the chains descend into the hillside.",
+      "Cross on the pedestrian path and turn on the Leigh Woods side to see how the chains descend into the hillside. Pick out one vertical hanger halfway across. Compare its length with one nearer the tower as you return.",
     rootedness:
       "Bristol’s suspension bridge relies on the rock beyond the towers as much as the span above the Avon.",
     shift:
@@ -2792,7 +2817,8 @@ const records: Omit<
       "The linked sources describe Clifton Suspension Bridge and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Check path restrictions and visitor centre hours separately.",
+    access:
+      "Check path restrictions and visitor centre hours separately. Choose the Clifton end for a return walk from the village. Leave time on the far side if visiting the museum.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://cliftonbridge.org.uk/visit-explore/museum/",
@@ -2824,7 +2850,7 @@ const records: Omit<
     place: "SS Great Britain, Bristol",
     summary: "Stand beneath the hull of an ocean liner without getting wet.",
     kernel:
-      "Descend beside the hull and look towards the propeller from below the ship’s working waterline.",
+      "Descend beside the hull and look towards the propeller from below the ship’s working waterline. Follow the curve of the plates back towards the bow. At what point does the ship begin to look like a building?",
     rootedness:
       "The dry dock in Bristol exposes the part of Brunel’s steamship that once did its work out of sight.",
     shift:
@@ -2836,7 +2862,8 @@ const records: Omit<
       "The linked sources describe SS Great Britain, Bristol and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 90 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Book ship admission and check dry dock and lift access.",
+    access:
+      "Book ship admission and check dry dock and lift access. Allow time for the lower route at the Bristol dockyard. Ask about the way back up before descending beside the ship.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -2869,7 +2896,7 @@ const records: Omit<
     place: "A Casa do Rio Vermelho",
     summary: "Look past the books for what two writers chose to live with.",
     kernel:
-      "Choose one room and match a detail from the projections to an object in the house.",
+      "Choose one room and match a detail from the projections to an object in the house. Follow that object into the next part of the story. Whose version of the house have you been following?",
     rootedness:
       "Jorge Amado and Zélia Gattai made this Rio Vermelho address both a home and a meeting place.",
     shift:
@@ -2881,7 +2908,8 @@ const records: Omit<
       "The linked sources describe A Casa do Rio Vermelho and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check the house calendar, projection languages and ticketing.",
+    access:
+      "Check the house calendar, projection languages and ticketing. Look for the Rio Vermelho address in Salvador. Ask which displays depend on spoken Portuguese if visiting without a speaker.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -2915,7 +2943,7 @@ const records: Omit<
     summary:
       "Pick a sound you want to hear again and find the part of Salvador it comes from.",
     kernel:
-      "Pick two neighbourhoods at the listening stations and follow the percussion through both recordings.",
+      "Pick two neighbourhoods at the listening stations and follow the percussion through both recordings. Replay the opening bars. Tap the pulse silently and see which sounds fall just ahead of it.",
     rootedness:
       "Cidade da Música da Bahia maps a city through sounds made in very different streets and gathering places.",
     shift:
@@ -2928,7 +2956,7 @@ const records: Omit<
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "Check municipal museum admission and available listening stations.",
+      "Check municipal museum admission and available listening stations. Allow extra time to repeat tracks. Ask about subtitles and listening equipment if you want to follow the spoken introductions.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -2962,7 +2990,7 @@ const records: Omit<
     summary:
       "In a city of busy lanes, a succession of quiet rooms holds a family history.",
     kernel:
-      "From the edge of the chamber compare the carved tops of the tombs with the domes overhead.",
+      "From the edge of the chamber compare the carved tops of the tombs with the domes overhead. Look for a border that repeats above and below eye level. Let your eyes follow the carving without approaching the graves.",
     rootedness:
       "Tourbet El Bey gathers generations of Tunis’s ruling household into a sequence of burial rooms.",
     shift:
@@ -2975,7 +3003,7 @@ const records: Omit<
     duration: "EA suggests 40 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "Confirm opening and accessible chambers before crossing the medina.",
+      "Confirm opening and accessible chambers before crossing the medina. Plan this as a quiet visit to a burial place. Ask before taking pictures and give anyone paying respects room to pass.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -3009,7 +3037,7 @@ const records: Omit<
     summary:
       "Order a drink in Sidi Bou Saïd and look down for the detail that named the café.",
     kernel:
-      "Climb the steps and look at the woven surfaces along the walls before ordering tea.",
+      "Climb the steps and look at the woven surfaces along the walls before ordering tea. Look down the steps from your seat. The climb that seemed like an approach to a café is now part of its view.",
     rootedness:
       "The mats gave Café des Nattes its name. This is the village café at the top of the main street.",
     shift:
@@ -3021,7 +3049,8 @@ const records: Omit<
       "The linked sources describe Café des Nattes, Sidi Bou Saïd and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Order on site.",
-    access: "Check service on arrival and ask which teas are available.",
+    access:
+      "Check service on arrival and ask which teas are available. If the stairs present a barrier, check seating access before ordering. Ask about the tea preparation and price at the table.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl:
@@ -3055,7 +3084,7 @@ const records: Omit<
     summary:
       "Find the point where the slope falls away and the view takes over.",
     kernel:
-      "Stand on the public terrace and follow the long line of the former gardens towards the city beyond.",
+      "Stand on the public terrace and follow the long line of the former gardens towards the city beyond. Find a nearby tree that lines up with a distant building. Take five steps sideways and watch the alignment come apart.",
     rootedness:
       "The observatory occupies the heights of a royal estate with a commanding view of the Seine valley.",
     shift:
@@ -3067,7 +3096,8 @@ const records: Omit<
       "The linked sources describe Terrasse de l’Observatoire, Meudon and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Check terrace gates and weather.",
+    access:
+      "Check terrace gates and weather. Aim for the public overlook. Entry to the observatory buildings is a separate matter and unnecessary for this walk.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -3101,7 +3131,7 @@ const records: Omit<
     place: "Domaine national de Saint-Cloud",
     summary: "A hillside does much of the work in this garden’s water display.",
     kernel:
-      "Descend between terraces and turn back to see how much height the water has to lose.",
+      "Descend between terraces and turn back to see how much height the water has to lose. Pick one basin as your turning point. Even with the fountains still, follow the route water would take down the slope.",
     rootedness:
       "At Saint-Cloud the hillside above the Seine is part of the engineering of the formal garden.",
     shift:
@@ -3113,7 +3143,8 @@ const records: Omit<
       "The linked sources describe Domaine national de Saint-Cloud and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Independent visit.",
-    access: "Check estate entrances and seasonal hours.",
+    access:
+      "Check estate entrances and seasonal hours. The park gates close much earlier in winter. Check the gate you intend to leave by and budget for the climb back.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -3146,7 +3177,7 @@ const records: Omit<
     place: "Victoria Butterfly Gardens",
     summary: "Wait beside one leaf long enough to see what lands on it.",
     kernel:
-      "Watch one resting insect until it opens its wings. Compare the pattern above with the camouflage below.",
+      "Watch one resting insect until it opens its wings. Compare the pattern above with the camouflage below. Wait for the second opening. Which marking would have given away the butterfly’s position while the wings were folded?",
     rootedness:
       "The indoor habitat at Brentwood Bay lets visitors observe tropical species through a Vancouver Island winter.",
     shift:
@@ -3159,7 +3190,8 @@ const records: Omit<
       "The linked sources describe Victoria Butterfly Gardens and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check admission and humidity suitability.",
+    access:
+      "Check admission and humidity suitability. Leave time for a cool pause outside afterwards. If heat is a concern, ask the gardens about conditions inside before buying admission.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://butterflygardens.com/pages/faq",
@@ -3192,7 +3224,7 @@ const records: Omit<
     summary:
       "A walk through trees ends at the remains of a working waterfront.",
     kernel:
-      "Follow the forest trail towards the inlet and look for straight edges among the trees at the water.",
+      "Follow the forest trail towards the inlet and look for straight edges among the trees at the water. Try extending one of those lines in your mind. How far would it have run before reaching the inlet?",
     rootedness:
       "The quiet shore retains traces of the cement works connected to the quarry at nearby Butchart Gardens.",
     shift:
@@ -3205,7 +3237,8 @@ const records: Omit<
       "The linked sources describe Tod Inlet and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Independent visit.",
-    access: "Use the BC Parks trailhead and check conditions.",
+    access:
+      "Use the BC Parks trailhead and check conditions. Check the Tod Inlet approach in Gowlland Tod Park. Several trails share the park name and lead to very different walks.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://bcparks.ca/gowlland-tod-park/",
@@ -3238,7 +3271,7 @@ const records: Omit<
     summary:
       "How many turns does it take to walk around a tower with eight sides?",
     kernel:
-      "Circle the keep and compare how the rows run across each slope below.",
+      "Circle the keep and compare how the rows run across each slope below. Pick a single vineyard row. Follow it downhill until the next field changes direction and the pattern breaks.",
     rootedness:
       "Steinsberg’s octagonal tower rises above a vineyard landscape shaped by the hill itself.",
     shift:
@@ -3251,7 +3284,8 @@ const records: Omit<
       "The linked sources describe Burg Steinsberg and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Check tower opening and stair access.",
+    access:
+      "Check tower opening and stair access. Use the castle circuit as a shorter option if the keep is closed. Check the return path to Weiler before dusk.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -3285,7 +3319,7 @@ const records: Omit<
     summary:
       "Take an afternoon under palms without leaving the hills around Sinsheim.",
     kernel:
-      "From the water follow the roof ribs over the palms to the point where the panels meet.",
+      "From the water follow the roof ribs over the palms to the point where the panels meet. Wait for the reflection to settle. Find the point where the roof grid seems to continue under the water.",
     rootedness:
       "Sinsheim’s bathing hall builds a sheltered palm garden around a warm lagoon.",
     shift:
@@ -3298,7 +3332,8 @@ const records: Omit<
       "The linked sources describe Palmenparadies, Sinsheim and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 120 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Book the correct pool area.",
+    access:
+      "Book the correct pool area. Check the date-specific age rules for Palmenparadies in Sinsheim before buying family tickets. Sauna access has separate conditions.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.badewelt-sinsheim.de/sinsheim/de/palmenparadies/",
@@ -3331,7 +3366,7 @@ const records: Omit<
     summary:
       "Ask what arrived at the pier before deciding whether today is a sea urchin day.",
     kernel:
-      "Ask which urchins are available and how the counter prepares them. Compare the five orange sections in an opened shell.",
+      "Ask which urchins are available and how the counter prepares them. Compare the five orange sections in an opened shell. Try a small piece on its own first. Notice how quickly the firm edge gives way to a creamy centre.",
     rootedness:
       "At Redondo Beach the fish market and the place to eat share the pier.",
     shift:
@@ -3344,7 +3379,8 @@ const records: Omit<
       "The linked sources describe Quality Seafood, Redondo Beach and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Order on site.",
-    access: "Confirm availability, price and preparation.",
+    access:
+      "Confirm availability, price and preparation. Sea urchin is a catch-dependent order. Ask for the price per shell and discuss shellfish allergies before the counter opens one.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl: "https://redondopier.com/directory/name/quality-seafood/",
@@ -3377,7 +3413,7 @@ const records: Omit<
     summary:
       "Step inside a surviving piece of the ranch that once stretched across this part of Los Angeles County.",
     kernel:
-      "On a house tour trace the route from the shaded veranda to the rooms where daily work happened.",
+      "On a house tour trace the route from the shaded veranda to the rooms where daily work happened. Look back through a doorway to see how far shade reaches into the house. Imagine doing the same walk at noon.",
     rootedness:
       "The adobe at Rancho Dominguez preserves an earlier pattern of land use in the Los Angeles basin.",
     shift:
@@ -3390,7 +3426,8 @@ const records: Omit<
       "The linked sources describe Dominguez Rancho Adobe Museum and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Join a scheduled visit or session.",
-    access: "Confirm a Wednesday, Saturday or Sunday tour and language.",
+    access:
+      "Confirm the tour language. Sunday tours require reservations. The museum also lists afternoon starts on Wednesdays and Saturdays, so check the date before driving over.",
     guideReview: {
       scope: "public_programme",
       accessUrl: "https://dominguezrancho.org/visit-adobe-rancho-museum/",
@@ -3423,7 +3460,7 @@ const records: Omit<
     summary:
       "Start with a letter high above Dortmund and follow it into a former brewery.",
     kernel:
-      "Follow the old brewery building upwards and pick out the rail lines from the highest open public level.",
+      "Follow the old brewery building upwards and pick out the rail lines from the highest open public level. Find the same rails again from street level. The change in height makes a useful map of central Dortmund.",
     rootedness:
       "The U on Dortmund’s skyline survived the conversion of a beer complex into a cultural centre.",
     shift:
@@ -3435,7 +3472,8 @@ const records: Omit<
       "The linked sources describe Dortmunder U and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check exhibition hours and roof access separately.",
+    access:
+      "Check exhibition hours and roof access separately. Avoid Monday for gallery visits. Choose an exhibition first if cloud or wind puts the view in doubt.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://dortmunder-u.de/oeffnungszeiten/",
@@ -3468,7 +3506,7 @@ const records: Omit<
     summary:
       "Walk along a waterline that would have looked quite out of place in the steelworks.",
     kernel:
-      "Walk the harbour edge until the Thomasbirne comes into view. Imagine the vessel tipping towards the works floor.",
+      "Walk the harbour edge until the Thomasbirne comes into view. Imagine the vessel tipping towards the works floor. Walk around the steel converter until its opening comes into view. What would it take to turn that weight?",
     rootedness:
       "Phoenix-See occupies ground once given over to steel production in Hörde.",
     shift:
@@ -3480,7 +3518,8 @@ const records: Omit<
       "The linked sources describe Phoenix-See and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Use signed lakeside paths and check diversions.",
+    access:
+      "Use signed lakeside paths and check diversions. Start at the harbour in Hörde. For a short visit, use the converter as the turning point instead of circling the lake.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -3514,7 +3553,7 @@ const records: Omit<
     summary:
       "Read the same stretch of hillside from the village lane and from the police station.",
     kernel:
-      "Take a section of the marked heritage trail and look back from the former station towards the villages below.",
+      "Take a section of the marked heritage trail and look back from the former station towards the villages below. Pick one roof below you. See how long it takes to lose your bearings once you return to the lanes.",
     rootedness:
       "Ping Shan puts clan buildings and a colonial police post on the same walking map.",
     shift:
@@ -3527,7 +3566,8 @@ const records: Omit<
       "The linked sources describe Ping Shan Heritage Trail and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Independent visit.",
-    access: "Check the gallery calendar separately.",
+    access:
+      "Check the gallery calendar separately. Allow for the uphill section to the former police station. Use the seasonal gallery timetable if you want to go inside.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -3561,7 +3601,7 @@ const records: Omit<
     summary:
       "Notice how many thresholds separate the street from a family’s formal rooms.",
     kernel:
-      "Compare the open courtyard with the decorated shelter just inside the entrance.",
+      "Compare the open courtyard with the decorated shelter just inside the entrance. Turn back towards the light and find the smallest decorated surface you can see from the threshold.",
     rootedness:
       "The mansion in San Tin made status visible in the transition from plain open ground to richly finished rooms.",
     shift:
@@ -3574,7 +3614,8 @@ const records: Omit<
       "The linked sources describe Tai Fu Tai Mansion and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check heritage office hours and holidays.",
+    access:
+      "Check heritage office hours and holidays. Tai Fu Tai closes between 1 and 2pm. Avoid arriving just before the break or on the listed holiday closures.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -3608,7 +3649,7 @@ const records: Omit<
     summary:
       "A shortcut through the centre of Sheffield can take you under a canopy of leaves.",
     kernel:
-      "Walk from the street into the planted hall and notice how quickly the noise and air change.",
+      "Walk from the street into the planted hall and notice how quickly the noise and air change. Stop halfway, close your eyes briefly and listen for the street. Repeat the test by the opposite entrance.",
     rootedness:
       "The Winter Garden turns a route through central Sheffield into a sheltered growing space.",
     shift:
@@ -3620,7 +3661,8 @@ const records: Omit<
       "The linked sources describe Sheffield Winter Garden and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 25 minutes.",
     participation: "Independent visit.",
-    access: "Check public opening and events.",
+    access:
+      "Check public opening and events. The garden lists a shorter Sunday, 10am to 5pm. Use it as a sheltered crossing while the doors are open.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -3654,7 +3696,7 @@ const records: Omit<
     summary:
       "Walk the length of the glass and notice what changes from one growing space to the next.",
     kernel:
-      "Walk the length of the pavilions outside before comparing the planting under glass.",
+      "Walk the length of the pavilions outside before comparing the planting under glass. Follow a single pane up to the roof, then look for the plant closest to touching it from inside.",
     rootedness:
       "The botanical gardens use a long glazed sweep to link growing spaces across the slope.",
     shift:
@@ -3666,7 +3708,8 @@ const records: Omit<
       "The linked sources describe Sheffield Botanical Gardens and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Independent visit.",
-    access: "Check pavilion hours separately from garden gates.",
+    access:
+      "Check pavilion hours separately from garden gates. Leave the open beds for afterwards. A walk through the grounds is still possible on some days when the glasshouses are shut.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.sbg.org.uk/opening-times",
@@ -3698,7 +3741,7 @@ const records: Omit<
     place: "Morian Hall of Paleontology, Houston",
     summary: "Try to work out which foot a dinosaur would put down next.",
     kernel:
-      "Pick a raised foot and follow the angle of the hips to see where the animal’s weight would fall.",
+      "Pick a raised foot and follow the angle of the hips to see where the animal’s weight would fall. Try matching that stance with your own feet. Which way would you need to lean before taking the next step?",
     rootedness:
       "Houston’s Morian Hall stages fossil mounts in motion, making posture part of the interpretation.",
     shift:
@@ -3710,7 +3753,8 @@ const records: Omit<
       "The linked sources describe Morian Hall of Paleontology, Houston and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check permanent hall admission and final entry.",
+    access:
+      "Check permanent hall admission and final entry. Look for Morian Hall at the Houston Museum of Natural Science. Check that the ticket you select includes the permanent galleries.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.hmns.org/visit/",
@@ -3743,7 +3787,7 @@ const records: Omit<
     summary:
       "In a room built to hold water, listen to how long a single sound stays in the air.",
     kernel:
-      "On a guided visit listen to the last syllable of the guide’s voice after the group falls silent.",
+      "On a guided visit listen to the last syllable of the guide’s voice after the group falls silent. Count how long the sound takes to fade. Use the next turn to see how many rows of columns disappear into the gloom.",
     rootedness:
       "Buffalo Bayou Park’s former drinking water reservoir carries sound through a grid of columns.",
     shift:
@@ -3756,7 +3800,7 @@ const records: Omit<
     duration: "EA suggests 40 minutes.",
     participation: "Join a scheduled visit or session.",
     access:
-      "Reserve a history visit and confirm age, language and low-light access.",
+      "Reserve a history visit and confirm age, language and low-light access. Look for the history tour on the Cistern calendar. An art installation visit can have different sound, lighting and timing.",
     guideReview: {
       scope: "public_programme",
       accessUrl: "https://www.buffalobayou.org/location/the-cistern/",
@@ -3789,7 +3833,7 @@ const records: Omit<
     summary:
       "Look for the industrial North East in a piece of glass as well as in a landscape.",
     kernel:
-      "Choose a work in Northern Spirit and look for the local trade behind its materials or subject.",
+      "Choose a work in Northern Spirit and look for the local trade behind its materials or subject. Compare the artist’s treatment of the material with the way it appears in the gallery itself. Is it still in use?",
     rootedness:
       "The Laing brings decorative craft into the same account of Tyneside as painting and industry.",
     shift:
@@ -3801,7 +3845,8 @@ const records: Omit<
       "The linked sources describe Laing Art Gallery, Newcastle and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check gallery opening and current displays.",
+    access:
+      "Check gallery opening and current displays. The Laing normally opens Monday to Saturday. Ask for Northern Spirit at the desk if a particular work brought you here.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.northeastmuseums.org.uk/laing/visit",
@@ -3834,7 +3879,7 @@ const records: Omit<
     summary:
       "A familiar Newcastle drink turns up in an unexpected part of lunch.",
     kernel:
-      "Ask a pie seller whether the beef and local ale filling is on today, then find a seat under the market roof.",
+      "Ask a pie seller whether the beef and local ale filling is on today, then find a seat under the market roof. Let the first piece cool just enough to taste the gravy. Can you pick out the ale under the pastry?",
     rootedness:
       "Grainger Market brings a beer associated with the city into the lunch trade.",
     shift:
@@ -3846,7 +3891,8 @@ const records: Omit<
       "The linked sources describe Grainger Market, Newcastle and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Order on site.",
-    access: "Check the trader directory and opening times.",
+    access:
+      "Check the trader directory and opening times. Check the baker’s own counter hours. Come early enough to choose a filling while there is still a choice.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl: "https://ourgraingermarket.co.uk/eat",
@@ -3879,7 +3925,7 @@ const records: Omit<
     summary:
       "Look for what a pilot could see from the cockpit of a plane built to cross the Atlantic.",
     kernel:
-      "Stand beside the replica and trace a sightline from the cockpit towards the front of the aircraft.",
+      "Stand beside the Spirit of St. Louis replica and trace a sightline from the cockpit towards the front of the aircraft. Step to one side and imagine trying to land from that seat. Where would you have to look instead?",
     rootedness:
       "San Diego built the original Spirit of St Louis. The museum’s replica makes the unusual forward view easier to understand.",
     shift:
@@ -3891,7 +3937,8 @@ const records: Omit<
       "The linked sources describe San Diego Air & Space Museum and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check museum admission and display status.",
+    access:
+      "Check museum admission and display status. Ask for the Spirit of St. Louis when entering the Balboa Park museum. Displays can move between galleries.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://sandiegoairandspace.org/visit/",
@@ -3923,7 +3970,7 @@ const records: Omit<
     place: "Spreckels Organ Pavilion",
     summary: "Hear the lowest note of an organ travel across an open square.",
     kernel:
-      "Take a bench in the pavilion and hear how the lowest notes travel beyond the seating.",
+      "Take a bench in the pavilion and hear how the lowest notes travel beyond the seating. Try the same piece near the back. Listen for the point where a sustained note starts to blend with the park.",
     rootedness:
       "Balboa Park makes a concert instrument usually enclosed by stone walls part of an outdoor public space.",
     shift:
@@ -3935,7 +3982,8 @@ const records: Omit<
       "The linked sources describe Spreckels Organ Pavilion and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Join a scheduled visit or session.",
-    access: "Check the free Sunday recital calendar and weather.",
+    access:
+      "Check the free Sunday recital calendar and weather. Look for the outdoor programme in Balboa Park. Arrive before the first piece if you want a choice of benches.",
     guideReview: {
       scope: "public_programme",
       accessUrl:
@@ -3968,7 +4016,7 @@ const records: Omit<
     place: "Falls of Clyde, Corra Linn",
     summary: "Follow the mill’s power supply upstream until you can hear it.",
     kernel:
-      "Follow the signed path from the mill towards the sound of the falls. Watch how the river narrows before dropping.",
+      "Follow the signed path from the mill towards the sound of the falls. Watch how the river narrows before dropping. Pause on the approach and put a distance to the sound. See how close you actually are when the falls appear.",
     rootedness:
       "The Clyde’s changing level helps explain why cotton machinery once crowded this stretch of valley.",
     shift:
@@ -3981,7 +4029,8 @@ const records: Omit<
       "The linked sources describe Falls of Clyde, Corra Linn and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 70 minutes.",
     participation: "Independent visit.",
-    access: "Allow 20 to 30 minutes each way plus stops.",
+    access:
+      "Allow 20 to 30 minutes each way plus stops. Turn back at Corra Linn for the shorter outing. Bonnington Linn is another 20 to 30 minutes farther each way.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://newlanark.org/your-visit/what-to-see/falls-of-clyde/",
@@ -4014,7 +4063,7 @@ const records: Omit<
     summary:
       "Walk uphill from the planned mill village to the much older town that gave it a name.",
     kernel:
-      "Use the heritage map at the Tolbooth to locate the sites associated with William Wallace between today’s shops.",
+      "Use the heritage map at the Tolbooth to locate the sites associated with William Wallace between today’s shops. Find where the modern shopfront ends and the older street line starts. What would someone following the trail miss at eye level?",
     rootedness:
       "Lanark’s burgh history predates the planned mill settlement down the hill.",
     shift:
@@ -4027,7 +4076,8 @@ const records: Omit<
       "The linked sources describe The Tolbooth and High Street, Lanark and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Download the trail if the Tolbooth is shut.",
+    access:
+      "Download the trail if the Tolbooth is shut. Keep a copy of the map on your phone. The street route works even when the building itself is closed.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -4062,7 +4112,7 @@ const records: Omit<
     summary:
       "Give the opening in the rock a minute to turn the city into a picture.",
     kernel:
-      "Follow the official trail around the sandstone and wait for the skyline to appear in the opening.",
+      "Follow the official trail around the sandstone and wait for the skyline to appear in the opening. Compare the slice of city you can see from the path with the view framed by the rock. Keep clear of the edge.",
     rootedness:
       "The eroded chamber in Papago Park turns a short climb into a frame for Phoenix.",
     shift:
@@ -4075,7 +4125,8 @@ const records: Omit<
       "The linked sources describe Hole-in-the-Rock, Papago Park and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Check heat closures and park notices.",
+    access:
+      "Check heat closures and park notices. Choose a cool part of the day and carry water. Skip the climb if park alerts or hot rock make the approach unsafe.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -4109,7 +4160,7 @@ const records: Omit<
     summary:
       "Pick an instrument you have never heard and listen before reading its label.",
     kernel:
-      "Listen to one filmed performance and find a related instrument visitors can try in the Experience Gallery.",
+      "Listen to one filmed performance and find a related instrument visitors can try in the Experience Gallery. Copy the simplest movement you saw in the film. Vary only the strength of the stroke and listen to what changes.",
     rootedness:
       "Phoenix’s instrument museum connects objects in cases to recordings of the people who play them.",
     shift:
@@ -4121,7 +4172,8 @@ const records: Omit<
       "The linked sources describe Musical Instrument Museum (Phoenix) and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 120 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check admission and hands-on gallery hours.",
+    access:
+      "Check admission and hands-on gallery hours. Try the public instruments marked for playing. Keep time for the geographical galleries before heading to the hands-on part.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://mim.org/plan-your-visit/",
@@ -4154,7 +4206,7 @@ const records: Omit<
     summary:
       "Ask the roaster which flavour makes the most unexpected partner for a nut.",
     kernel:
-      "Ask which nut is available in both a sweet and a savoury batch. Compare the first crunch before the seasoning takes over.",
+      "Ask which nut is available in both a sweet and a savoury batch. Compare the first crunch before the seasoning takes over. Try the savoury one first. After the sweet one, go back to it and see whether the salt tastes stronger.",
     rootedness:
       "A family roaster sells its changing combinations at Boston Public Market.",
     shift:
@@ -4167,7 +4219,8 @@ const records: Omit<
       "The linked sources describe Q’s Nuts, Boston Public Market and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 25 minutes.",
     participation: "Order on site.",
-    access: "Find the counter at 100 Hanover Street.",
+    access:
+      "Find the counter at 100 Hanover Street. Ask whether samples are available or buy two small bags to share. Check cross-contact with other nuts before tasting.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl: "https://bostonpublicmarket.org/vendors/qs-nuts/",
@@ -4199,7 +4252,7 @@ const records: Omit<
     place: "Trinity Church, Copley Square",
     summary: "In Copley Square you can see a stone church twice from one spot.",
     kernel:
-      "Line up the stone church with its reflection in the glass tower before walking inside.",
+      "Line up the stone church with its reflection in the glass tower before walking inside. Find the same outline from a second corner of the square. How much of the church can one sheet of glass hold?",
     rootedness:
       "The contrast between Richardson’s masonry and the mirrored façade puts two eras of Boston on one square.",
     shift:
@@ -4211,7 +4264,8 @@ const records: Omit<
       "The linked sources describe Trinity Church, Copley Square and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check visitor tickets and service times.",
+    access:
+      "Check visitor tickets and service times. The exterior comparison works even on a service day. For the interior, choose a visiting window on the Copley Square church calendar.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://trinitychurchboston.org/tours/",
@@ -4291,7 +4345,7 @@ const records: Omit<
     summary:
       "Use the flat line of the lake to pick out the first folds of the foothills.",
     kernel:
-      "Choose a short open trail and compare the skyline from the shore and a little higher up.",
+      "Choose a short open trail and compare the skyline from the shore and a little higher up. Pick a ridge and keep it in sight as you climb. See which foreground features disappear first.",
     rootedness:
       "The Lakewood reservoir puts a strip of flat water right against the first folds of the Front Range.",
     shift:
@@ -4303,7 +4357,8 @@ const records: Omit<
       "The linked sources describe Bear Creek Lake Park, Lakewood and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Independent visit.",
-    access: "Check vehicle admission, trail status and storms.",
+    access:
+      "Check vehicle admission, trail status and storms. Choose your trail from the park’s current map. Budget for the return to your entrance and turn back early if weather changes.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -4337,7 +4392,7 @@ const records: Omit<
     summary:
       "On the walk from the station to the old town, leave room for breakfast under a steel roof.",
     kernel:
-      "Follow the produce aisles until the first counters serving prepared food. Ask what has just come out warm.",
+      "Follow the produce aisles until the first counters serving prepared food. Ask what has just come out warm. Take one warm item and one fresh ingredient back to the same table. Would you have put them together at home?",
     rootedness:
       "The steel-roofed market serves the stretch of Vilnius between the railway station and the old town.",
     shift:
@@ -4350,7 +4405,7 @@ const records: Omit<
     duration: "EA suggests 40 minutes.",
     participation: "Order on site.",
     access:
-      "Choose a Tuesday to Saturday morning and verify individual stall hours.",
+      "Choose a Tuesday to Saturday morning and verify individual stall hours. The market opens from 7am on regular trading days. Sunday ends earlier, and a particular kitchen may keep different hours.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl: "https://halesturgaviete.lt/en/for-visitors/",
@@ -4383,7 +4438,7 @@ const records: Omit<
     summary:
       "A writer’s memorial in Vilnius can be small enough to miss at arm’s length.",
     kernel:
-      "Choose one small object set into the wall and look for the name that explains its shape.",
+      "Choose one small object set into the wall and look for the name that explains its shape. Look along the next stretch for a completely different material doing the job of a portrait. Try reading it before finding the name.",
     rootedness:
       "Literatų Street remembers people connected to Lithuanian writing through individual works embedded in the masonry.",
     shift:
@@ -4396,7 +4451,8 @@ const records: Omit<
       "The linked sources describe Literatų gatvė, Vilnius and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 25 minutes.",
     participation: "Independent visit.",
-    access: "Visit on foot in daylight.",
+    access:
+      "Visit on foot in daylight. Enter the lane from the old town and step aside to read. Leave space by doorways along the narrower stretches.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -4430,7 +4486,7 @@ const records: Omit<
     summary:
       "Stand beneath the dome and see what happens to a painted figure when you move.",
     kernel:
-      "Look up from two sides of the chapel and see when the figure in flames seems to turn.",
+      "Look up from two sides of the chapel and see when the figure in flames seems to turn. Drop your gaze before crossing the floor, then look up again from the far side. Has the figure changed direction?",
     rootedness:
       "Orozco painted the curved surfaces of a former Guadalajara hospice, giving the viewer’s position an unusually active role.",
     shift:
@@ -4442,7 +4498,8 @@ const records: Omit<
       "The linked sources describe Museo Cabañas, Guadalajara and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "The cultural register lists Tuesday to Sunday from 10am to 5pm.",
+    access:
+      "The cultural register lists Tuesday to Sunday from 10am to 5pm. Ask for access to the Orozco murals when you arrive. Build in a few quiet minutes in the chapel before the last admission.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -4476,7 +4533,7 @@ const records: Omit<
     summary:
       "At lunch in Guadalajara, pay as much attention to the broth as to the beef.",
     kernel:
-      "Ask a cook which accompaniments go into the broth and which stay on the side. Taste before adding them.",
+      "Ask a cook which accompaniments go into the broth and which stay on the side. Taste before adding them. Keep one spoonful plain. Mix in one accompaniment at a time and decide which changes the aroma most.",
     rootedness:
       "This Jalisco beef dish makes the cooking juices the centre of the bowl.",
     shift:
@@ -4489,7 +4546,7 @@ const records: Omit<
     duration: "EA suggests 45 minutes.",
     participation: "Order on site.",
     access:
-      "Find an open food counter and confirm the dish, meat ingredients, allergens and price.",
+      "Find an open food counter and confirm the dish, meat ingredients, allergens and price. Ask for the price of a single portion and the name of the broth. Recipes can differ even between neighbouring counters.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl:
@@ -4524,7 +4581,7 @@ const records: Omit<
     summary:
       "See how a lakeside architect’s grand gestures work at the scale of a living room.",
     kernel:
-      "Stand outside the living space and find the point where the roof starts to frame the planting.",
+      "Stand outside the living space and find the point where the roof starts to frame the planting. Move inside and look out along the same line. Does the garden seem closer from the chair or the doorway?",
     rootedness:
       "Pampulha’s modernism took a domestic turn at the house built for Juscelino Kubitschek.",
     shift:
@@ -4536,7 +4593,8 @@ const records: Omit<
       "The linked sources describe Casa Kubitschek, Belo Horizonte and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check municipal museum hours and open rooms.",
+    access:
+      "Check municipal museum hours and open rooms. Use the Pampulha address when arranging transport. Check whether the house interior is included on the day you plan to visit.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -4570,7 +4628,7 @@ const records: Omit<
     summary:
       "Choose a mineral and follow it as far as a finished piece of metal.",
     kernel:
-      "Pick a specimen and seek out its processed counterpart in the metals displays.",
+      "Pick a specimen and seek out its processed counterpart in the metals displays. Look at the surface that first caught your eye. Did the metal gain that shine in the ground or in a workshop?",
     rootedness:
       "In the capital of Minas Gerais the collection brings the state’s mining history inside a former government building.",
     shift:
@@ -4582,7 +4640,8 @@ const records: Omit<
       "The linked sources describe MM Gerdau, Belo Horizonte and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check the MM Gerdau calendar and admission procedure.",
+    access:
+      "Check the MM Gerdau calendar and admission procedure. The museum lists a later Thursday session. Confirm the last entry for your chosen day at Praça da Liberdade.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://mmgerdau.org.br/visita-presencial/",
@@ -4615,7 +4674,7 @@ const records: Omit<
     summary:
       "Ask a spice seller which blend they would put into the dish you want to cook.",
     kernel:
-      "Tell a spice merchant what you intend to cook and ask how the mix would change for a different main ingredient.",
+      "Tell a spice merchant what you intend to cook and ask how the mix would change for a different main ingredient. Ask when the spices go into the pan and which go in last. Write the answer on the packet with the quantity for one pot.",
     rootedness:
       "The spice counters at Victoria Street Market keep Durban’s Indian Ocean food connections in everyday use.",
     shift:
@@ -4628,7 +4687,8 @@ const records: Omit<
       "The linked sources describe Victoria Street Market, Durban and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Order on site.",
-    access: "Check trading hours and ingredients.",
+    access:
+      "Check trading hours and ingredients. Agree on the amount before buying. If carrying spices home, check the import rules at your destination.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl: "https://www.victoriastreetmarket.co.za/",
@@ -4661,7 +4721,7 @@ const records: Omit<
     summary:
       "Walk above the surf on a structure with a second job beneath your feet.",
     kernel:
-      "Follow the arching forms out towards the point where the beach disappears from your peripheral vision.",
+      "Follow the arching forms out towards the point where the beach disappears from your peripheral vision. Turn back and see how the arch nearest you frames the ones behind. Try the same view from the shore.",
     rootedness:
       "The pier turns part of the coast’s drainage infrastructure into a public walk above the surf.",
     shift:
@@ -4673,7 +4733,8 @@ const records: Omit<
       "The linked sources describe uMhlanga Pier and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 30 minutes.",
     participation: "Independent visit.",
-    access: "Use the promenade in daylight.",
+    access:
+      "Use the promenade in daylight. Keep to the public walking route. If waves or a barrier close the pier, use the beachside view from the promenade.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://visitdurban.travel/space/umhlanga-pier",
@@ -4706,7 +4767,7 @@ const records: Omit<
     summary:
       "Turn around just inside the gate to see what arriving in Hondarribia used to mean.",
     kernel:
-      "Walk under the arch into Calle Mayor and turn around to compare the town side with the outer face.",
+      "Walk under the arch into Calle Mayor and turn around to compare the town side with the outer face. Look for a change in paving that tells you where the approach ends and the town begins.",
     rootedness:
       "Santa María compresses the transition between open ground and the old walled streets into a single doorway.",
     shift:
@@ -4718,7 +4779,8 @@ const records: Omit<
       "The linked sources describe Puerta de Santa María, Hondarribia and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 25 minutes.",
     participation: "Independent visit.",
-    access: "Use the public passage and keep clear of traffic.",
+    access:
+      "Use the public passage and keep clear of traffic. Follow the old town signs to the gate. If you have luggage, allow for the climb on Calle Mayor.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -4752,7 +4814,7 @@ const records: Omit<
     summary:
       "Look for the place where a hillside starts to behave like a fortress.",
     kernel:
-      "Follow a guide alongside the ditch and look for the earth above the storage rooms.",
+      "Follow a guide alongside the ditch and look for the earth above the storage rooms. Look back across the ditch and try to work out how much of the building someone approaching from higher ground would see.",
     rootedness:
       "Guadalupe was built to blend into high ground overlooking the borderlands near Hondarribia.",
     shift:
@@ -4765,7 +4827,7 @@ const records: Omit<
     duration: "EA suggests 75 minutes.",
     participation: "Join a scheduled visit or session.",
     access:
-      "Book with Arma Plaza and confirm dates, language, uneven surfaces and transport.",
+      "Book with Arma Plaza and confirm dates, language, uneven surfaces and transport. Arrange the trip back down from Jaizkibel before committing to a start time. Use the meeting point on the booking.",
     guideReview: {
       scope: "public_programme",
       accessUrl:
@@ -4799,7 +4861,7 @@ const records: Omit<
     summary:
       "Follow the copper pipework through rooms once used for a very different purpose.",
     kernel:
-      "Ask the guide to trace the path from the heated vessel to the point where the spirit runs clear.",
+      "Ask the guide to trace the path from the heated vessel to the point where the spirit runs clear. Look for the first place the equipment cools after heating. Ask how the team decides which part to keep.",
     rootedness:
       "Twelve moved a distilling operation into the upper village of Laguiole beneath Saint-Matthieu.",
     shift:
@@ -4812,7 +4874,7 @@ const records: Omit<
     duration: "EA suggests 60 minutes.",
     participation: "Join a scheduled visit or session.",
     access:
-      "Reserve an individual place and confirm language and legal tasting age.",
+      "Reserve an individual place and confirm language and legal tasting age. The distillery lists a 45-minute tour below the church. Arrange a driver who will skip the tasting.",
     guideReview: {
       scope: "public_programme",
       accessUrl: "https://whiskytwelve.fr/visites/",
@@ -4844,7 +4906,7 @@ const records: Omit<
     place: "Esplanade de l’église, Laguiole",
     summary: "The climb to the church makes a compact village easier to read.",
     kernel:
-      "Walk to the church esplanade and look back towards the lower roofs and countryside beyond.",
+      "Walk to the church esplanade and look back towards the lower roofs and countryside beyond. Follow the slope back down with your eyes. Can you trace your own route up from the centre between the buildings?",
     rootedness:
       "The climb reveals how tightly the old village gathered on higher ground above the Aubrac pastures.",
     shift:
@@ -4857,7 +4919,8 @@ const records: Omit<
       "The linked sources describe Esplanade de l’église, Laguiole and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Use public streets in daylight.",
+    access:
+      "Use public streets in daylight. Use the esplanade as your destination even if the church is closed. Leave the steeper descent for good light.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -4891,7 +4954,7 @@ const records: Omit<
     summary:
       "Find the line where an ordinary town walk meets the edge of a stronghold.",
     kernel:
-      "Follow the open garden path beside the fortress and look for the point where defensive masonry meets town streets.",
+      "Follow the open garden path beside the fortress and look for the point where defensive masonry meets town streets. Pick an angle of the wall and see how long it stays visible as you follow the curve of the garden.",
     rootedness: "Rocca Rangoni marked the edge of a settlement on the Panaro.",
     shift: "Rocca Rangoni marked the edge of a settlement on the Panaro.",
     humanReturn:
@@ -4901,7 +4964,8 @@ const records: Omit<
       "The linked sources describe Rocca Rangoni, Spilamberto and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 30 minutes.",
     participation: "Independent visit.",
-    access: "Confirm seasonal park hours and restoration restrictions.",
+    access:
+      "Confirm seasonal park hours and restoration restrictions. The public park and the interior have different arrangements. Check the Comune’s notice for the garden gate on your date.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://artbonus.gov.it/rocca-rangoni-di-spilamberto.html",
@@ -4933,7 +4997,7 @@ const records: Omit<
     place: "Rocca di Vignola",
     summary: "Leave the heavy walls behind for a painted story overhead.",
     kernel:
-      "Choose one figure and follow its gaze across the ribs into the next panel.",
+      "Choose one figure and follow its gaze across the ribs into the next panel. Return to the first face and try following the direction of a hand instead. Does the story travel the same way?",
     rootedness:
       "The Contrari family chapel gives Vignola’s fortified residence an unexpectedly intricate painted interior.",
     shift:
@@ -4945,7 +5009,8 @@ const records: Omit<
       "The linked sources describe Rocca di Vignola and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 50 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Verify chapel access when choosing admission.",
+    access:
+      "Watch for the midday interval at the fortress. Ask for the chapel before starting a longer circuit of the rooms.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.roccadivignola.it/info-e-orari/",
@@ -4977,7 +5042,7 @@ const records: Omit<
     place: "Urbanisme horloger, La Chaux-de-Fonds",
     summary: "Measure the width of a street in hours of useful daylight.",
     kernel:
-      "Walk two parallel blocks and compare the width and position of the upper windows.",
+      "Walk two parallel blocks and compare the width and position of the upper windows. Compare two floors of the same façade. Where would you put a bench for the finest work on a watch?",
     rootedness:
       "The regular plan of La Chaux-de-Fonds helped distribute daylight to watchmaking workspaces.",
     shift:
@@ -4990,7 +5055,8 @@ const records: Omit<
       "The linked sources describe Urbanisme horloger, La Chaux-de-Fonds and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Stay on public streets and respect homes.",
+    access:
+      "Stay on public streets and respect homes. Begin in daylight with the town plan. Keep to the pavement on the other side for a view of the top storeys.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -5024,7 +5090,7 @@ const records: Omit<
     summary:
       "After a walk past watchmakers’ windows, see what a gallery does with the same light.",
     kernel:
-      "Pause in the first gallery and locate the light source before choosing a painting to study.",
+      "Pause in the first gallery and locate the light source before choosing a painting to study. Look for the direction of light inside the picture. What happens when the two sources seem to agree?",
     rootedness:
       "The purpose-built museum offers another answer to a local question about getting even light indoors.",
     shift:
@@ -5036,7 +5102,8 @@ const records: Omit<
       "The linked sources describe Musée des beaux-arts, La Chaux-de-Fonds and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check exhibitions, closures and admission.",
+    access:
+      "Check exhibitions, closures and admission. The museum is a short walk from the railway station. Check the current hang before going for a particular artist.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.mbac.ch/visite/",
@@ -5117,7 +5184,7 @@ const records: Omit<
     summary:
       "Find a line in a window frame and see how far it travels into the furniture.",
     kernel:
-      "Choose a curve in the joinery and follow its relatives through the furnishings and garden view.",
+      "Choose a curve in the joinery and follow its relatives through the furnishings and garden view. Try finding the smallest version of it. Does the shape still work when it has to fit a hand?",
     rootedness:
       "Henry van de Velde designed the Chemnitz textile manufacturer’s home as a continuous composition.",
     shift:
@@ -5129,7 +5196,8 @@ const records: Omit<
       "The linked sources describe Villa Esche and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 50 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check house opening days, accessible rooms and tour languages.",
+    access:
+      "Check house opening days, accessible rooms and tour languages. Confirm that Villa Esche itself is open. An admission time at another Chemnitz museum does not settle the villa schedule.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -5163,7 +5231,7 @@ const records: Omit<
     summary:
       "Take in the town from the old castle site before losing the view in its lanes.",
     kernel:
-      "Climb to Le Chapitre and use the fragments of wall to frame the roofs beside the Creuse.",
+      "Climb to Le Chapitre and use the fragments of wall to frame the roofs beside the Creuse. Locate the river crossing you used earlier or choose one for the walk down. See how much of it the roofs conceal.",
     rootedness:
       "The former stronghold offers a plan of Aubusson that disappears once you return to its narrow streets.",
     shift:
@@ -5175,7 +5243,8 @@ const records: Omit<
       "The linked sources describe Le Chapitre, Aubusson and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Check the public approach in daylight.",
+    access:
+      "Check the public approach in daylight. Keep the climb for dry conditions and allow time for the descent. The riverside is the easier option if footing is poor.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -5209,7 +5278,7 @@ const records: Omit<
     summary:
       "From the bridge, imagine getting a workshop’s worth of dyed yarn back up the bank.",
     kernel:
-      "Look from the bridge towards the riverside houses and count how few steps separate a workshop wall from the current.",
+      "Look from the bridge towards the riverside houses and count how few steps separate a workshop wall from the current. Follow the bank with your eyes to the next bend. Where would a long piece of wet cloth have been easiest to handle?",
     rootedness:
       "The Terrade quarter links Aubusson’s weaving trade to the water its dyers needed.",
     shift:
@@ -5222,7 +5291,8 @@ const records: Omit<
       "The linked sources describe Pont de la Terrade, Aubusson and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 25 minutes.",
     participation: "Independent visit.",
-    access: "Use the public crossing.",
+    access:
+      "Use the public crossing. Use the bridge to join the two banks on foot. Keep workshop entrances clear and treat the riverside houses as private.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -5256,7 +5326,7 @@ const records: Omit<
     summary:
       "Choose a ridge in the distance and follow it until the road drops out of sight.",
     kernel:
-      "From an open terrace follow the valleys until the wooded slopes give way to cultivated ground.",
+      "From an open terrace follow the valleys until the wooded slopes give way to cultivated ground. Pick one ridge and look for the easiest way across it. Move to a second opening to test your choice.",
     rootedness:
       "The castle’s high position made distant routes through northern Jordan visible to its defenders.",
     shift:
@@ -5268,7 +5338,8 @@ const records: Omit<
       "The linked sources describe Ajloun Castle and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check seasonal opening, entry arrangements and stair access.",
+    access:
+      "Check seasonal opening, entry arrangements and stair access. Leave enough time to get back down before the site closes. Ask which viewpoints are accessible from the entrance that day.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.jordanpass.jo/Contents/Opening_Hours.aspx",
@@ -5301,7 +5372,7 @@ const records: Omit<
     summary:
       "Walk from the curve of a colonnade into the straight line of a Roman street.",
     kernel:
-      "Walk the curve of the colonnade until the columns align with the long street beyond.",
+      "Walk the curve of the colonnade until the columns align with the long street beyond. Turn towards the centre and work out where the next column ought to stand. Keep walking until the apparent spacing changes.",
     rootedness:
       "Jerash’s Oval Plaza joins two different directions in the ancient city without a sharp corner.",
     shift:
@@ -5313,7 +5384,8 @@ const records: Omit<
       "The linked sources describe Oval Plaza, Jerash and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 70 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Arrange separate archaeological admission and travel from Ajloun.",
+    access:
+      "Arrange separate archaeological admission and travel from Ajloun. Allow for the walk from the entrance to the plaza. Decide how far to follow the long street before heading back.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -5347,7 +5419,7 @@ const records: Omit<
     summary:
       "Follow a single copper bend to see how a Cape Breton still fits into its building.",
     kernel:
-      "Ask where vapour leaves the still and where it becomes liquid again.",
+      "Ask where vapour leaves the still and where it becomes liquid again. Follow one pipe with your eyes until it disappears from view. Ask what the team can tell about the spirit at that point.",
     rootedness:
       "A working malt distillery in the Cape Breton valley gives a familiar island connection with Scotland a different expression.",
     shift:
@@ -5359,7 +5431,8 @@ const records: Omit<
       "The linked sources describe Glenora, Glenville and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Join a scheduled visit or session.",
-    access: "Confirm the seasonal tour, usually offered in warmer months.",
+    access:
+      "Confirm the seasonal tour, usually offered in warmer months. The standard tour is listed at about 20 minutes. Confirm the last departure and arrange a non-tasting driver before visiting.",
     guideReview: {
       scope: "public_programme",
       accessUrl: "https://glenoradistillery.com/distillery/",
@@ -5392,7 +5465,7 @@ const records: Omit<
     summary:
       "The shape of the waves gives away the position of an island offshore.",
     kernel:
-      "From the end of the boardwalk compare the water facing the island with the more exposed reach of shore.",
+      "From the end of the boardwalk compare the water facing the island with the more exposed reach of shore. Watch where the smallest waves break and where they reach the beach intact. Try matching each pattern to the outline of the island.",
     rootedness:
       "The island changes the way waves reach this stretch of Cape Breton’s west coast.",
     shift:
@@ -5405,7 +5478,8 @@ const records: Omit<
       "The linked sources describe Port Hood Station Provincial Park and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Check park season and boardwalk access.",
+    access:
+      "Check park season and boardwalk access. The comparison can be made from land. Check the status of the park entrance before committing to a coastal detour.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -5486,7 +5560,7 @@ const records: Omit<
     summary:
       "Keep the church in view as you walk and see how its outline changes across the lake.",
     kernel:
-      "Take the lakeside path and watch how the visible faces of the church change with your position.",
+      "Take the lakeside path and watch how the visible faces of the church change with your position. Notice when the tower seems to slide free of the rest of the building. Mark that bend for the return walk.",
     rootedness:
       "The unusual plan of Tranemo’s church makes it a useful point of reference along the water.",
     shift:
@@ -5498,7 +5572,8 @@ const records: Omit<
       "The linked sources describe Tranemosjön, Tranemo and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Use a short return section of the 5.5 km route.",
+    access:
+      "Use a short return section of the 5.5 km route. A full circuit takes a different amount of time. Choose a bend you can reach and retrace before dark.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -5532,7 +5607,7 @@ const records: Omit<
     summary:
       "A climb in Spoorpark gives you a quick lesson in the size of Tilburg.",
     kernel:
-      "Follow the open staircase and locate the rail corridor each time you come round to the same side.",
+      "Follow the open staircase and locate the rail corridor each time you come round to the same side. On the second turn look for the platform you started from. How many different pieces of railway can you now see?",
     rootedness:
       "The 37-metre Kempentoren makes the scale of Tilburg’s former railway land visible from inside the park.",
     shift:
@@ -5545,7 +5620,8 @@ const records: Omit<
       "The linked sources describe Kempentoren, Tilburg and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 30 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check weather and opening hours.",
+    access:
+      "Check weather and opening hours. Closing times change with the season. Check the last climb and leave time to descend before the gate shuts.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://spoorparktilburg.nl/parkpartners/kempentoren/",
@@ -5578,7 +5654,7 @@ const records: Omit<
     summary:
       "Find a quiet reading spot in a room large enough for locomotives.",
     kernel:
-      "Stand beside a reading desk and look up to see how far the old steel beams span beyond it.",
+      "Stand beside a reading desk and look up to see how far the old steel beams span beyond it. Find a second use for the same stretch of floor. How many reading spaces could fit beneath a single bay?",
     rootedness:
       "Tilburg’s LocHal keeps a railway workshop’s enormous volume in use as a library.",
     shift:
@@ -5591,7 +5667,8 @@ const records: Omit<
       "The linked sources describe LocHal, Tilburg and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Check library hours and public zones.",
+    access:
+      "Check library hours and public zones. Weekend hours differ, with a later start on Sundays. Keep calls and photographs away from occupied desks.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.infointilburg.com/nl/location/lochal",
@@ -5624,7 +5701,7 @@ const records: Omit<
     summary:
       "Start above the workshops and see where pottery enters the public life of the town.",
     kernel:
-      "Start where the street widens and trace the paired openings across the civic building.",
+      "Start where the street widens and trace the paired openings across the civic building. Pick out one piece of ceramic decoration and see whether it follows the rhythm of the windows or interrupts it.",
     rootedness:
       "The old centre sits uphill from many of the pottery outlets that visitors see first.",
     shift:
@@ -5637,7 +5714,8 @@ const records: Omit<
       "The linked sources describe Piazza dei Consoli, Deruta and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 25 minutes.",
     participation: "Independent visit.",
-    access: "Visit the square on foot.",
+    access:
+      "Visit the square on foot. Stay outside for this first reading of the square. Check separate hours for any museum or workshop you want to add.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://comune.deruta.pg.it/luoghi/2032436/borgo-storico",
@@ -5670,7 +5748,7 @@ const records: Omit<
     summary:
       "On one small tile, a moment of danger and a rescue share the same frame.",
     kernel:
-      "Look for a painted scene in which a small gesture explains what danger someone survived.",
+      "Look for a painted scene in which a small gesture explains what danger someone survived. Look at the size of the people beside the object or animal in the scene. Which detail carries the story?",
     rootedness:
       "The votive tiles at Madonna del Bagno put Deruta’s ceramic craft to a deeply personal use.",
     shift:
@@ -5682,7 +5760,8 @@ const records: Omit<
       "The linked sources describe Madonna del Bagno, Casalina and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Check the sanctuary’s midday break and services.",
+    access:
+      "Check the sanctuary’s midday break and services. Leave the lunch interval free. Ask which painted offerings you can view and give worshippers priority in the smaller spaces.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.madonnadelbagno.it/orario-e-celebrazioni/",
@@ -5715,7 +5794,7 @@ const records: Omit<
     summary:
       "Look for signs of the animals that once shared British woodland with people.",
     kernel:
-      "Follow the raised path and compare what is visible on the woodland floor with the screen of leaves above.",
+      "Follow the raised path and compare what is visible on the woodland floor with the screen of leaves above. Wait where the canopy thins. Listen for movement before trying to locate it among the branches, and let an empty stretch of forest be part of the walk.",
     rootedness:
       "The Bristol Zoo Project uses a surviving wood to explore species once found in British forests.",
     shift:
@@ -5728,7 +5807,8 @@ const records: Omit<
       "The linked sources describe Bear Wood, Bristol Zoo Project and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Reserve admission separately from surfing.",
+    access:
+      "Reserve admission separately from surfing. Choose Bristol Zoo Project at Wild Place. Allow for a slow woodland circuit even if you have another timed activity nearby.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -5762,7 +5842,7 @@ const records: Omit<
     summary:
       "Stand under Concorde at the airfield where its last flight ended.",
     kernel:
-      "Compare the narrow cabin with the breadth of the wing visible from the hangar floor.",
+      "Compare the narrow cabin with the breadth of the wing visible from the hangar floor. From the aisle, imagine where the edge of that wing ought to be. Check your estimate once you are back beside Concorde.",
     rootedness:
       "The aircraft ended its flying life at Filton, where the Bristol aerospace industry helped build it.",
     shift:
@@ -5775,7 +5855,7 @@ const records: Omit<
     duration: "EA suggests 90 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "Check Aerospace Bristol admission and onboard access, especially for mobility needs.",
+      "Check Aerospace Bristol admission and onboard access, especially for mobility needs. Ask whether the aircraft is open for boarding on your date. Keep the hangar view in mind if the cabin is inaccessible.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://aerospacebristol.org/opening-times",
@@ -5807,7 +5887,7 @@ const records: Omit<
     place: "Diyatha Uyana, Battaramulla",
     summary: "Listen for the change in pace where the city meets the water.",
     kernel:
-      "Find a public seat where leaves and the reflected skyline occupy the same strip of water.",
+      "Find a public seat where leaves and the reflected skyline occupy the same strip of water. Pick out a reflected building and wait for a ripple to reach it. Watch how long the straight lines take to return.",
     rootedness:
       "Diyatha Uyana brings a busy urban edge right up to the wetlands of Battaramulla.",
     shift:
@@ -5819,7 +5899,8 @@ const records: Omit<
       "The linked sources describe Diyatha Uyana, Battaramulla and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Use the public lakeside paths during opening hours.",
+    access:
+      "Use the public lakeside paths during opening hours. Choose the Battaramulla entrance for the park. Keep the water beside you on the way out for a simple return walk.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.lankapradeepa.com/2022/04/diyatha-uyana.html",
@@ -5852,7 +5933,7 @@ const records: Omit<
     summary:
       "Step into the shade and follow a row of pillars all the way to the light.",
     kernel:
-      "Walk the outside line of columns and watch the shadow change as the roof comes over you.",
+      "Walk the outside line of columns and watch the shadow change as the roof comes over you. Pick out a carving in full light and compare it with one along the shaded side. How does the depth change?",
     rootedness:
       "The commemorative hall draws on the open audience hall tradition of Kandy.",
     shift:
@@ -5865,7 +5946,7 @@ const records: Omit<
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
     access:
-      "Confirm access to the square and portico around official ceremonies.",
+      "Confirm access to the square and portico around official ceremonies. Keep to the public forecourt if the hall is in use. The museum below has its own admission arrangements.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.uda.gov.lk/uda-facilities/facility-10.html",
@@ -5898,7 +5979,7 @@ const records: Omit<
     summary:
       "Notice the first moment you are looking into the crown of a tree.",
     kernel:
-      "Follow the rising ramp and compare the texture of a trunk near its base with the thinner branches at eye level higher up.",
+      "Follow the rising ramp and compare the texture of a trunk near its base with the thinner branches at eye level higher up. Look across at the next tree and estimate how many turns it will take to reach the height of its crown.",
     rootedness:
       "The Black Forest walkway uses a gradual incline to move visitors through the layers of the Sommerberg.",
     shift:
@@ -5910,7 +5991,8 @@ const records: Omit<
       "The linked sources describe Baumwipfelpfad Schwarzwald and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check admission, path status and last return transport.",
+    access:
+      "Check admission, path status and last return transport. Use the Sommerberg timetable for the return. Check special evening dates separately if you plan to stay past daylight.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.bad-wildbad.de/de/veranstaltungen/18306/",
@@ -5943,7 +6025,7 @@ const records: Omit<
     summary:
       "Halfway across, the bridge itself changes how much of the other side you can see.",
     kernel:
-      "Walk steadily towards the middle and notice when the deck starts to fall away again.",
+      "Walk steadily towards the middle and notice when the deck starts to fall away again. Look out across the hollow and back towards the entrance. The high point is surprisingly hard to place when you are on it.",
     rootedness:
       "The suspension bridge rises towards its centre, changing the usual profile of a crossing over a valley.",
     shift:
@@ -5955,7 +6037,8 @@ const records: Omit<
       "The linked sources describe WildLine, Bad Wildbad and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Confirm separate entry, wind restrictions and rules for children.",
+    access:
+      "Confirm separate entry, wind restrictions and rules for children. Allow for a pause on solid ground before returning. Check the bridge operator’s own cut-off, particularly on short winter days.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.bad-wildbad.de/de/wildline/",
@@ -5988,7 +6071,7 @@ const records: Omit<
     summary:
       "Look for the work a child would have done before setting off into the mountains.",
     kernel:
-      "In the village house find an everyday tool and work out which part of the day required it.",
+      "In the village house find an everyday tool and work out which part of the day required it. Find the nearest door to the outside and imagine carrying the tool through it. Which part of the story suddenly looks like work?",
     rootedness:
       "Above Maienfeld the literary setting is interpreted through domestic life in an Alpine household.",
     shift:
@@ -6001,7 +6084,8 @@ const records: Omit<
       "The linked sources describe Heididorf, Maienfeld and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check the seasonal calendar and ticketed buildings.",
+    access:
+      "Check the seasonal calendar and ticketed buildings. Distinguish a walk to the village from a visit inside the house. Opening days change around the winter break.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.heididorf.ch/oeffnungszeiten/",
@@ -6034,7 +6118,7 @@ const records: Omit<
     summary:
       "Find the point on the path where you can see the full sweep of the arch.",
     kernel:
-      "Choose a signed viewpoint on the Pfäfers to Wartenstein route and follow the arch down to its footing.",
+      "Choose a signed viewpoint on the Pfäfers to Wartenstein route and follow the arch down to its footing. Try drawing the curve in the air. Where does the rock first begin to hide the structure supporting the road?",
     rootedness:
       "The road crosses the gorge high above the water that shaped the valley below.",
     shift:
@@ -6046,7 +6130,8 @@ const records: Omit<
       "The linked sources describe Taminabrücke, Pfäfers and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Check gradient, ice and trail closures.",
+    access:
+      "Check gradient, ice and trail closures. Choose the walking route before setting out. Roadside stops are a poor substitute for a marked viewpoint above the gorge.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.graubuenden.ch/en/attractions/tamina-bridge",
@@ -6079,7 +6164,7 @@ const records: Omit<
     summary:
       "From the ropeway, follow the line of the canal through the roofs of the bath town.",
     kernel:
-      "Follow the canal from the cabin until the roofs merge into the rest of Kinosaki.",
+      "Follow the canal from the cabin until the roofs merge into the rest of Kinosaki. Choose a bend and try to find it again from the top. On the descent, notice which building first gives the town its scale back.",
     rootedness:
       "The short ascent towards Mount Daishi reveals how the hot spring town fits into a narrow valley.",
     shift:
@@ -6091,7 +6176,8 @@ const records: Omit<
       "The linked sources describe Kinosaki Onsen Ropeway and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Verify maintenance days, wind conditions and last descent.",
+    access:
+      "Verify maintenance days, wind conditions and last descent. Read the separate ropeway timetable before fixing a bath reservation. Leave a margin for the queue on the way down.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.kinosaki-spa.gr.jp/en/news/30832/",
@@ -6123,7 +6209,7 @@ const records: Omit<
     place: "Genbudo Park, Toyooka",
     summary: "Compare the angle of two sets of stone columns in the same park.",
     kernel:
-      "Stand at the marked viewpoints for Genbudo and Seiryudo and follow the bends in the basalt columns.",
+      "Stand at the marked viewpoints for Genbudo and Seiryudo and follow the bends in the basalt columns. Find the point where a fan of lines turns almost vertical. Compare it with the closest straight run of stone.",
     rootedness:
       "Cooling lava fractured into a pattern that now gives the Toyooka outcrop its distinctive geometry.",
     shift:
@@ -6136,7 +6222,8 @@ const records: Omit<
       "The linked sources describe Genbudo Park, Toyooka and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check winter notices and return transport.",
+    access:
+      "A December rockfall notice closed the Byakkodō and both Suzakudo areas. Check the park map and today’s restrictions before travelling. Stay behind barriers. Confirm the last return connection.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://genbudo-park.jp/",
@@ -6169,7 +6256,7 @@ const records: Omit<
     summary:
       "Try to imagine two crew members passing each other in the narrowest passage.",
     kernel:
-      "Follow the audio route aboard Espadon and look for instruments that stood in for a view outside.",
+      "Follow the audio route aboard Espadon and look for instruments that stood in for a view outside. Pick a dial and listen for the moment the audio mentions its job. How could a crew member tell whether the submarine was turning?",
     rootedness:
       "The retired submarine in Saint-Nazaire lets visitors see how tightly navigation and living space fitted together.",
     shift:
@@ -6182,7 +6269,8 @@ const records: Omit<
       "The linked sources describe Sous-marin Espadon, Saint-Nazaire and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Reserve a timed entry.",
+    access:
+      "Reserve a timed entry. Use the address for the fortified lock when finding the boat. Ask about narrow passages and stairs before committing to a slot.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -6217,7 +6305,7 @@ const records: Omit<
     summary:
       "Stand on the beach and try to frame a scene from a Jacques Tati holiday.",
     kernel:
-      "Use the film walk to match the buildings behind the beach to the angle of the promenade.",
+      "Use the film walk to match the buildings behind the beach to the angle of the promenade. Frame the same view from a few steps farther along. Which change makes the beach start to look like a stage set?",
     rootedness:
       "Saint-Marc-sur-Mer supplied the seaside village for Jacques Tati’s holiday comedy.",
     shift:
@@ -6229,7 +6317,8 @@ const records: Omit<
       "The linked sources describe Saint-Marc-sur-Mer, plage de Monsieur Hulot and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Use public paths and check the tide before going near the sand.",
+    access:
+      "Use public paths and check the tide before going near the sand. Follow the Saint-Marc markers from the promenade. There is no need to enter private buildings to recognise a scene.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -6265,7 +6354,7 @@ const records: Omit<
     summary:
       "Face the water from a corner of the fort and try to place the older shoreline.",
     kernel:
-      "Compare the views from two open corners and look for the line the fort once protected.",
+      "Compare the views from two open corners and look for the line the fort once protected. Step away from the parapet and see how fast that long view shrinks to the size of a single opening.",
     rootedness:
       "Changing shorelines around Muharraq have altered the distance between its defences and the water.",
     shift:
@@ -6277,7 +6366,8 @@ const records: Omit<
       "The linked sources describe Arad Fort, Muharraq and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check seasonal opening and exposed stair access.",
+    access:
+      "Check seasonal opening and exposed stair access. Choose a cooler hour in Muharraq. Ask at the entrance which part of the wall is open on the day.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.bahrain.com/en/arad-fort",
@@ -6310,7 +6400,7 @@ const records: Omit<
     summary:
       "A mark small enough to press into clay could travel a very long way.",
     kernel:
-      "In the Dilmun galleries compare the scale of a seal with that of a vessel used to move goods.",
+      "In the Dilmun galleries compare the scale of a seal with that of a vessel used to move goods. Look for a motif small enough to fit on your fingertip. Imagine using that mark to identify a whole shipment.",
     rootedness:
       "Small marks of ownership help explain Bahrain’s place in maritime exchange.",
     shift:
@@ -6323,7 +6413,7 @@ const records: Omit<
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "Check museum admission and weekly closures before crossing to Manama.",
+      "Check museum admission and weekly closures before crossing to Manama. Ask for the Dilmun rooms by name if time is short. Keep the crossing back to Muharraq separate from gallery time.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.bahrain.com/en/bahrain-national-museum",
@@ -6356,7 +6446,7 @@ const records: Omit<
     summary:
       "See how two artists choose to tell different stories about the American West.",
     kernel:
-      "Choose two landscapes and compare whose presence the artists chose to show.",
+      "Choose two landscapes and compare whose presence the artists chose to show. Look for signs of use in the land, such as a path or a fence. Read the captions again to see whose story is named.",
     rootedness:
       "Corning’s former civic building now houses competing accounts of the American experience.",
     shift:
@@ -6368,7 +6458,8 @@ const records: Omit<
       "The linked sources describe The Rockwell Museum, Corning and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check individual tickets and current galleries.",
+    access:
+      "The Rockwell Museum has announced a renovation closure from 4 to 22 January 2027. Before making a special trip, confirm the reopening date, admission and which galleries you can visit.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://rockwellmuseum.org/visit/",
@@ -6401,7 +6492,7 @@ const records: Omit<
     summary:
       "Look above the shop signs for the street that earlier generations of shoppers knew.",
     kernel:
-      "Walk a block looking only at rooflines, then return to the same shops at pavement level.",
+      "Pause along one block to study the rooflines, then return to the same shops at pavement level. Try to pair a doorway with a detail high above it. Where does the modern shopfront stop matching the older building?",
     rootedness:
       "The upper storeys preserve much of the character restored after flooding in Corning.",
     shift:
@@ -6413,7 +6504,8 @@ const records: Omit<
       "The linked sources describe Market Street, Corning and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Use public sidewalks in daylight.",
+    access:
+      "Use public sidewalks in daylight. Pick two crossings as the limits of your walk. The upper façades are easiest to compare from the opposite pavement.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -6447,7 +6539,7 @@ const records: Omit<
     summary:
       "Look for the old industrial building inside a concert hall made for music.",
     kernel:
-      "From the public foyer trace the line where brick gives way to large timber supports.",
+      "From the public foyer trace the line where brick gives way to large timber supports. Find a second junction where the materials meet. Stand beneath the roof and look for the path its weight takes to the ground.",
     rootedness:
       "The concert complex keeps a fragment of Lahti’s industrial waterfront inside its new structure.",
     shift:
@@ -6459,7 +6551,8 @@ const records: Omit<
       "The linked sources describe Sibelius Hall, Lahti and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 30 minutes.",
     participation: "Independent visit.",
-    access: "Confirm public foyer hours before travelling.",
+    access:
+      "Confirm public foyer hours before travelling. A concert ticket and a visit to the public spaces follow different schedules. Ask about any event restrictions on the foyer.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.sibeliustalo.fi/sibeliustalo/kavijainfo/",
@@ -6492,7 +6585,7 @@ const records: Omit<
     summary:
       "Follow a signal from the masts outside into the back of a radio set.",
     kernel:
-      "Compare the space occupied by an older receiver with the equipment used to send a signal.",
+      "Compare the space occupied by an older receiver with the equipment used to send a signal. Find the controls a listener would actually touch. What work had to happen elsewhere for a turn of that dial to produce a voice?",
     rootedness:
       "Mastola sits below the masts that made Lahti a familiar name on radio tuning scales.",
     shift:
@@ -6505,7 +6598,8 @@ const records: Omit<
       "The linked sources describe Radio and TV Museum Mastola and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check museum hours and gallery access.",
+    access:
+      "Check museum hours and gallery access. Use the Mastola listing for Radio Hill. Leave time for the uphill approach from central Lahti before the last admission.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -6539,7 +6633,7 @@ const records: Omit<
     summary:
       "Two almost identical round plants look remarkably different up close.",
     kernel:
-      "Look down between the ribs of neighbouring cacti and compare how the spines shade their surfaces.",
+      "Look down between the ribs of neighbouring cacti and compare how the spines shade their surfaces. Pick one patch of sunlight and follow the fine bars of shadow towards the base. Compare a round specimen with a tall one.",
     rootedness:
       "A greenhouse beside Ilsan’s artificial lake houses plants adapted to an almost opposite water supply.",
     shift:
@@ -6551,7 +6645,8 @@ const records: Omit<
       "The linked sources describe Goyang Cactus Botanical Garden, Ilsan and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Visit during public opening hours.",
-    access: "The city lists 9.30am to 5.30pm except Monday.",
+    access:
+      "The city lists 9.30am to 5.30pm on regular opening days, with Mondays closed. Look for the cactus house in Ilsan Lake Park. The city also lists closures on New Year’s Day and the days of Seollal and Chuseok.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.goyang.go.kr/park/park02/park02_3.jsp",
@@ -6584,7 +6679,7 @@ const records: Omit<
     summary:
       "Watch how the path tells you when to slow down on the approach to a royal tomb.",
     kernel:
-      "Start at the ceremonial gate and notice how the approach divides before reaching the buildings.",
+      "Start at the ceremonial gate and notice how the approach divides before reaching the buildings. Look for a change in paving that signals who would have walked where. Follow the visitor signs along the allowed route.",
     rootedness:
       "At Seooreung the layout of a Joseon royal burial site still directs the movement of visitors.",
     shift:
@@ -6597,7 +6692,8 @@ const records: Omit<
       "The linked sources describe Seooreung, Goyang and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Independent visit.",
-    access: "Check heritage admission and seasonal hours.",
+    access:
+      "Check heritage admission and seasonal hours. The royal tombs use seasonal closing times. Leave enough daylight to walk back through the grounds and avoid entering restricted paths.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -6678,7 +6774,7 @@ const records: Omit<
     summary:
       "Wait for a wave to erase the boundary between the pool and the ocean.",
     kernel:
-      "Stay on the dry promenade between the beaches and watch where a wave briefly erases the pool wall.",
+      "Stay on the dry promenade between the beaches and watch where a wave briefly erases the pool wall. Count a few waves to see whether the same section goes under each time. Notice when the still water inside begins to move.",
     rootedness:
       "Cronulla’s ocean pools hold a geometric edge against an irregular rock shelf.",
     shift:
@@ -6690,7 +6786,8 @@ const records: Omit<
       "The linked sources describe Cronulla Ocean Pools and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 30 minutes.",
     participation: "Independent visit.",
-    access: "Check surf warnings and keep off wet rocks.",
+    access:
+      "Check surf warnings and keep off wet rocks. This is a shore walk. If spray is crossing the promenade, stay well back and choose a sheltered route inland.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -6723,7 +6820,7 @@ const records: Omit<
     place: "Ascona, Lungolago",
     summary: "A narrow lane ends in a sudden expanse of lake and sky.",
     kernel:
-      "Choose a narrow lane opening onto Piazza Giuseppe Motta and watch the view widen in the last few steps.",
+      "Choose a narrow lane opening onto Piazza Giuseppe Motta and watch the view widen in the last few steps. Turn back towards the lane from the water. Notice how small the entrance to the old town now looks against the façades.",
     rootedness:
       "Ascona’s waterfront puts a broad public space directly against the compressed streets of the village.",
     shift:
@@ -6735,7 +6832,8 @@ const records: Omit<
       "The linked sources describe Ascona, Lungolago and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Use the public promenade in daylight.",
+    access:
+      "Use the public promenade in daylight. Start a block inland to get the full effect. Use the lakeside for your return if the lanes are crowded.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.ticino.ch/it/destinazioni/villaggi/ascona",
@@ -6768,7 +6866,7 @@ const records: Omit<
     summary:
       "Start at lake level and watch the town arrange itself below the carriage.",
     kernel:
-      "Face the lake and follow the retreating street grid as the carriage climbs to Orselina.",
+      "Look back towards the lake and follow the retreating street grid as the carriage climbs to Orselina. Pick one rooftop as a marker. When it drops out of sight, look for the edge of the old town against the water.",
     rootedness:
       "The funicular connects the lakeside city with the hillside near Madonna del Sasso.",
     shift:
@@ -6781,7 +6879,8 @@ const records: Omit<
       "The linked sources describe Madonna del Sasso Locarno funicular and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Confirm service, maintenance breaks and return fares.",
+    access:
+      "Confirm service, maintenance breaks and return fares. Check the uphill and downhill columns separately. Leave time for the walk from the upper station if visiting the sanctuary.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.funicolarelocarno.ch/orari-e-tariffe",
@@ -6864,7 +6963,7 @@ const records: Omit<
     summary:
       "Choose breakfast by walking past the fish counters on the way to the kitchen.",
     kernel:
-      "Walk the narrow aisle and pick out one ingredient you recognise on a kitchen menu before ordering.",
+      "Walk the narrow aisle and pick out one ingredient you recognise on a kitchen menu before ordering. Look for the same ingredient on a second menu. Is the difference in the cut, the portion or the way it is cooked?",
     rootedness:
       "Sankaku Market brings fish sellers and breakfast counters together beside Otaru station.",
     shift:
@@ -6877,7 +6976,7 @@ const records: Omit<
     duration: "EA suggests 40 minutes.",
     participation: "Order on site.",
     access:
-      "Check individual kitchen hours, queues, raw ingredients and allergens.",
+      "Check individual kitchen hours, queues, raw ingredients and allergens. A market stall can be open before breakfast service. The market lists food counters from 7am with individual variations.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl: "https://otaru.gr.jp/shop/otarusankakuichiba",
@@ -6910,7 +7009,7 @@ const records: Omit<
     summary:
       "Look for the source of a waterfall that seems to start everywhere at once.",
     kernel:
-      "Follow the low cliff with your eyes to find where individual streams emerge from the rock.",
+      "Follow the low cliff with your eyes to find where individual streams emerge from the rock. Choose two threads of water and follow them down until they become part of the same pool. Try counting the gaps between them.",
     rootedness:
       "Water appears across the broad face of the forest slope rather than pouring from one high lip.",
     shift:
@@ -6923,7 +7022,7 @@ const records: Omit<
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "Check the bus from Karuizawa, roughly 25 minutes each way, plus the walk.",
+      "Check the bus from Karuizawa, roughly 25 minutes each way, plus the walk. Note the next return departure before leaving the bus stop. Use the Karuizawa timetable for this waterfall.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.town.karuizawa.lg.jp/site/kanko/1193.html",
@@ -6956,7 +7055,7 @@ const records: Omit<
     summary:
       "Choose a branch and wait for its reflection to settle back into place.",
     kernel:
-      "Walk until the reflection of the trees meets the real trunk without a visible ripple between them.",
+      "Walk until the reflection of the trees meets the real trunk without a visible ripple between them. Wait for a breeze and watch which part of the reflected canopy breaks up first. Try the opposite bank if the light is flat.",
     rootedness:
       "The small pond concentrates Karuizawa’s wooded landscape into a walk close to town.",
     shift:
@@ -6969,7 +7068,8 @@ const records: Omit<
       "The linked sources describe Kumoba Pond, Karuizawa and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Check path conditions and local transport.",
+    access:
+      "Check path conditions and local transport. Use the town’s Kumoba Pond bus directions. Decide whether to complete the circuit after seeing how crowded the path is.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.town.karuizawa.lg.jp/page/2006.html",
@@ -7001,7 +7101,7 @@ const records: Omit<
     place: "Karato, Teshima",
     summary: "Trace a single line of water across a hillside of rice fields.",
     kernel:
-      "From the roadside trace a narrow bank to the point where one field meets the level below.",
+      "From the roadside trace a narrow bank to the point where one field meets the level below. Find the next bank below it. Notice how the shape of the hillside survives in each narrow strip of cultivated ground.",
     rootedness:
       "The stepped paddies hold water on a slope facing the Inland Sea.",
     shift: "The stepped paddies hold water on a slope facing the Inland Sea.",
@@ -7012,7 +7112,8 @@ const records: Omit<
       "The linked sources describe Karato, Teshima and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 30 minutes.",
     participation: "Independent visit.",
-    access: "Stay on the public margin and give farm vehicles room.",
+    access:
+      "Stay on the public margin and give farm vehicles room. Choose a safe stopping point before looking across the fields. Leave the banks, crops and irrigation channels to the growers.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.my-kagawa.jp/shimatabi/feature/shimatabi/teshima",
@@ -7045,7 +7146,7 @@ const records: Omit<
     summary:
       "The distance on the island map tells you very little about the climb ahead.",
     kernel:
-      "Start at the port and notice how long the sea disappears behind houses before the road opens again.",
+      "Start at the port and notice how long the sea disappears behind houses before the road opens again. Choose a turn you will recognise from the other direction. Stop off the road when the harbour comes back into view.",
     rootedness:
       "The island’s short distances conceal substantial climbs between settlements.",
     shift:
@@ -7058,7 +7159,8 @@ const records: Omit<
       "The linked sources describe Ieura, Teshima and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Independent visit.",
-    access: "Reserve a bike and helmet ahead.",
+    access:
+      "Reserve a bike and helmet ahead. Match the rental return to your sailing from Ieura. Check the ferry company directly around holidays and in unsettled weather.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://teshimaespo.com/access/",
@@ -7137,7 +7239,7 @@ const records: Omit<
     place: "La Hoya, Laguardia",
     summary: "Walk between two foundations to find the street they once faced.",
     kernel:
-      "Look for the interruption in a house wall that marks the way into a shared lane.",
+      "Look for the interruption in a house wall that marks the way into a shared lane. Trace the outline of one room from the visitor path. How many times would someone have turned to get from there to the next home?",
     rootedness:
       "The settlement below Laguardia preserves a street plan from before Roman rule.",
     shift:
@@ -7150,7 +7252,8 @@ const records: Omit<
       "The linked sources describe La Hoya, Laguardia and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "The listed window is Thursday through Sunday from 11am to 2pm.",
+    access:
+      "The listed window is Thursday through Sunday from 11am to 2pm. Plan around the short morning session. Confirm the archaeological site itself is open before leaving the centre of Laguardia.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -7184,7 +7287,7 @@ const records: Omit<
     summary:
       "Look at the light in a painted landscape before stepping back into the Danish countryside.",
     kernel:
-      "Choose two available landscapes and compare the amount of canvas given to sky and water.",
+      "Choose two available landscapes and compare the amount of canvas given to sky and water. Follow the horizon through both paintings. Which painter gives a small strip of land the greater visual weight?",
     rootedness:
       "Nivaagaard places older European painting in a collection that also brings Danish artists into view.",
     shift:
@@ -7196,7 +7299,8 @@ const records: Omit<
       "The linked sources describe Nivaagaards Malerisamling, Nivå and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check the current hang and exhibition ticket.",
+    access:
+      "Check the current hang and exhibition ticket. The museum normally closes on Mondays. Ask for the collection rooms first if you are choosing between exhibitions.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://nivaagaard.dk/praktisk-info/",
@@ -7229,7 +7333,7 @@ const records: Omit<
     summary:
       "Take the harbour at the pace of someone checking a line tied to a boat.",
     kernel:
-      "Follow the public waterfront out from the small houses and look back across the harbour entrance.",
+      "Follow the public waterfront out from the small houses and look back across the harbour entrance. Look for the line where masts give way to chimneys. How much of the village can you see from the water’s edge?",
     rootedness:
       "Sletten keeps the scale of a fishing settlement on the same coast as Louisiana’s galleries.",
     shift:
@@ -7241,7 +7345,8 @@ const records: Omit<
       "The linked sources describe Sletten Havn, Humlebæk and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Visit during daylight in settled weather.",
+    access:
+      "Visit during daylight in settled weather. Use the public harbour paths. Keep off private stages and leave the working edge free when boats come in.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -7275,7 +7380,7 @@ const records: Omit<
     summary:
       "Start with a boat small enough to sit in the town centre before heading to the shipyard.",
     kernel:
-      "Pause at successive crossings and compare the shapes of the vessels moored along the Hauptkanal.",
+      "Pause at successive crossings and compare the shapes of the vessels moored along the Hauptkanal. Choose two bows and look at the waterline beneath each. Which looks better suited to turning in confined water?",
     rootedness:
       "Papenburg’s centre preserves an older scale of shipping than the liners assembled in today’s yard.",
     shift:
@@ -7287,7 +7392,8 @@ const records: Omit<
       "The linked sources describe Hauptkanal, Papenburg and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Use public banks and check bridge works.",
+    access:
+      "Use public banks and check bridge works. Begin near a canal crossing in the centre. Seeing the ships from the bank requires no access to the vessels.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -7320,7 +7426,7 @@ const records: Omit<
     place: "Gut Altenkamp, Aschendorf",
     summary: "Find a doorway in a wall made entirely of leaves.",
     kernel:
-      "Follow a straight garden axis to its end and then turn alongside the tightly cut hedge.",
+      "Follow a straight garden axis to its end and then turn alongside the tightly cut hedge. Look back through the opening. The house that occupied the centre of the view a moment ago can disappear behind a single corner.",
     rootedness:
       "The formal grounds at Aschendorf use living walls to divide open land into rooms.",
     shift:
@@ -7333,7 +7439,8 @@ const records: Omit<
       "The linked sources describe Gut Altenkamp, Aschendorf and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "The regional guide lists free garden access.",
+    access:
+      "The regional guide lists free garden access. Check seasonal access in Aschendorf before travelling from Papenburg. The house and its exhibitions have separate arrangements.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.emsland.com/poi/gartenanlage-gut-altenkamp",
@@ -7366,7 +7473,7 @@ const records: Omit<
     summary:
       "Let an ordinary family object introduce a much larger migration story.",
     kernel:
-      "Pick an object carried by a family and read what it was used for after arrival.",
+      "Pick an object carried by a family and read what it was used for after arrival. Look for the first place name on the label and the last. What part of that journey could you have guessed from the object alone?",
     rootedness:
       "Dearborn’s Arab American National Museum gives the history of migration the scale of household objects.",
     shift:
@@ -7378,7 +7485,8 @@ const records: Omit<
       "The linked sources describe Arab American National Museum, Dearborn and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check regular Wednesday to Sunday admission and current displays.",
+    access:
+      "Check regular Wednesday to Sunday admission and current displays. Confirm which collection galleries are open in Dearborn. Give yourself time to read the personal accounts alongside the objects.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://arabamericanmuseum.org/visit/",
@@ -7412,7 +7520,7 @@ const records: Omit<
     place: "Fair Lane, Dearborn",
     summary: "Follow the water through the grounds of Henry Ford’s home.",
     kernel:
-      "Follow an open estate path towards the Rouge and look for the relationship between water level and powerhouse.",
+      "Follow an open estate path towards the Rouge and look for the relationship between water level and powerhouse. Look for a point where the river changes height. Imagine choosing a position for machinery that had to draw energy from that change.",
     rootedness:
       "At Fair Lane, Henry Ford applied engineering to the energy needs of his home.",
     shift:
@@ -7425,7 +7533,8 @@ const records: Omit<
       "The linked sources describe Fair Lane, Dearborn and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Check free grounds access and river conditions.",
+    access:
+      "Check free grounds access and river conditions. Use the indicated estate entrance. Access to the paths gives you an exterior view even when the house is unavailable.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://henryfordfairlane.org/visitus",
@@ -7458,7 +7567,7 @@ const records: Omit<
     summary:
       "Follow the narrow edge of a woven belt back to the hands that made it.",
     kernel:
-      "Compare the edges of two belts and ask a seller how the pattern changes where the weaver turns.",
+      "Compare the edges of two belts and ask a seller how the pattern changes where the weaver turns. Trace a single coloured thread with your eyes to the end of one repeat. Ask how many passes it takes to bring that colour back.",
     rootedness:
       "Santo Tomás Jalieza is a place to see the narrow, densely patterned work associated with backstrap looms.",
     shift:
@@ -7471,7 +7580,8 @@ const records: Omit<
       "The linked sources describe Santo Tomás Jalieza, Oaxaca and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Use public market hours.",
+    access:
+      "Use public market hours. Arrange a return from the village. Ask before handling a belt or taking a photograph and agree the price directly with its maker.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -7505,7 +7615,7 @@ const records: Omit<
     summary:
       "A potter can draw a line on black clay without changing its colour.",
     kernel:
-      "Move around an available vessel and look for the point where a polished surface stops catching the light.",
+      "Move around an available vessel and look for the point where a polished surface stops catching the light. Watch the reflected line travel around the pot as you shift your weight. Look for an incised area that breaks the reflection.",
     rootedness:
       "In San Bartolo Coyotepec a potter can build a pattern from contrasting finishes on the same clay.",
     shift:
@@ -7518,7 +7628,8 @@ const records: Omit<
       "The linked sources describe Museo Estatal de Arte Popular, San Bartolo Coyotepec and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 50 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Confirm MEAPO exhibition dates and the presence of barro negro.",
+    access:
+      "Confirm MEAPO exhibition dates and the presence of barro negro. Ask about the specific pottery on display. A museum visit and an invitation to watch work in a private studio are separate things.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -7554,7 +7665,7 @@ const records: Omit<
     summary:
       "Look down into the floor for the strongest clue to how this building was used.",
     kernel:
-      "Walk the permitted perimeter and compare the depth of the basin with the later fittings around it.",
+      "Walk the permitted perimeter and compare the depth of the basin with the later fittings around it. Find the point where someone would have stepped down into the water. Imagine how the room worked when the basin was in use.",
     rootedness:
       "The surviving pool at Saint-Jean records a form of baptism that required room for immersion.",
     shift:
@@ -7566,7 +7677,8 @@ const records: Omit<
       "The linked sources describe Baptistère Saint-Jean, Poitiers and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check the limited winter window, listed as 2pm to 4pm.",
+    access:
+      "Check the limited winter window, listed as 2pm to 4pm. From October to April the regular window runs Tuesday to Sunday. Make this the first afternoon stop in Poitiers.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -7600,7 +7712,7 @@ const records: Omit<
     summary:
       "Count the fireplaces at one end of the hall before looking back at its full length.",
     kernel:
-      "Look from the hearths up to the timber roof and count the bays across the hall.",
+      "Look from the hearths up to the timber roof and count the bays across the hall. Try counting again from the opposite end. Notice how the fireplaces divide a space that feels almost continuous under the roof.",
     rootedness:
       "The scale of the former palace at Poitiers becomes clear when three separate fires share one end wall.",
     shift:
@@ -7613,7 +7725,8 @@ const records: Omit<
       "The linked sources describe Palais de Poitiers and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Confirm public access to the Salle des pas perdus.",
+    access:
+      "Confirm public access to the Salle des pas perdus. Events can change the public route. Ask specifically about the great hall before arranging a visit around the other palace spaces.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -7647,7 +7760,7 @@ const records: Omit<
     summary:
       "Climb just far enough to see how the village fitted itself between river and cliff.",
     kernel:
-      "Follow the stone lanes uphill and look back each time a gap opens between the roofs.",
+      "Follow the stone lanes uphill and look back each time a gap opens between the roofs. Stop where you first see the broad bend in the Dordogne. Compare it with the view before the last turn uphill.",
     rootedness:
       "The route from the river to the upper village reveals the vertical organisation of trade along the Dordogne.",
     shift:
@@ -7659,7 +7772,8 @@ const records: Omit<
       "The linked sources describe Beynac-et-Cazenac, Dordogne and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Allow roughly 20 minutes uphill and time to descend.",
+    access:
+      "Allow roughly 20 minutes uphill and time to descend. Wear shoes suited to steep stone lanes. Leave extra time after rain and check separate castle admission if continuing inside.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.dordognetourisme.com/beynac-et-cazenac/",
@@ -7692,7 +7806,7 @@ const records: Omit<
     summary:
       "See how little water a boat needed to carry goods along the Dordogne.",
     kernel:
-      "Watch from the low deck as the houses narrow to a strip between cliff and river.",
+      "Watch from the low deck as the houses narrow to a strip between cliff and river. Choose one roof and follow it until the river bends. Which part of the village is hidden first on the return?",
     rootedness:
       "The shape of the excursion boat recalls the shallow vessels that carried goods on the Dordogne.",
     shift:
@@ -7706,7 +7820,7 @@ const records: Omit<
     duration: "EA suggests 50 minutes.",
     participation: "Join a scheduled visit or session.",
     access:
-      "Confirm the 50-minute circuit, boarding, language and water level.",
+      "Confirm the 50-minute circuit, boarding, language and water level. Check which departure you are buying. Longer trips also operate, so allow for the full advertised circuit before planning another stop.",
     guideReview: {
       scope: "public_programme",
       accessUrl:
@@ -7739,7 +7853,8 @@ const records: Omit<
     place: "Beauchamp Falls, Otways",
     summary:
       "On the descent to the falls, pause when the tops of the ferns are level with your eyes.",
-    kernel: "Listen for the drop before the track opens onto white water.",
+    kernel:
+      "Listen for the drop before the track opens onto white water. At the viewpoint, follow the water from the lip down to where it breaks against the rock. Listen again on the climb back through the ferns.",
     rootedness:
       "The walk down puts the crowns of tree ferns at eye level before you pass beneath them.",
     shift:
@@ -7750,7 +7865,8 @@ const records: Omit<
       "The linked sources describe Beauchamp Falls, Otways and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 90 minutes.",
     participation: "Independent visit.",
-    access: "Check track closures and forest roads.",
+    access:
+      "Check track closures and forest roads. The three-kilometre return walk starts by the campground picnic area. Allow about an hour of walking plus stops, and check Otways road alerts before driving in.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -7783,7 +7899,8 @@ const records: Omit<
     place: "The Redwoods, Beech Forest",
     summary:
       "Look down the gaps between trunks for the signature of a planted forest.",
-    kernel: "Look along one straight row, then turn towards the ferns.",
+    kernel:
+      "Look along one straight row, then turn towards the ferns. Try counting the spaces between the trunks before the light closes them up. From the path, compare that regular spacing with the way the understorey spreads.",
     rootedness:
       "The regular spacing gives away a planted forest inside the Otways.",
     shift: "The regular spacing gives away a planted forest inside the Otways.",
@@ -7793,7 +7910,8 @@ const records: Omit<
       "The linked sources describe The Redwoods, Beech Forest and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Check forest road access.",
+    access:
+      "Check forest road access. Look for the Redwoods near Beech Forest in the Otways. Keep to established tracks and avoid walking over roots to line up a photograph.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -7827,7 +7945,7 @@ const records: Omit<
     summary:
       "Follow a change in daylight from an old hillside villa into a modern gallery.",
     kernel:
-      "Follow the change from timber and garden views to enclosed concrete.",
+      "Follow the change from timber and garden views to enclosed concrete. Turn at the point where the outside view disappears. Look for the next place daylight reaches the route and notice how it has changed direction.",
     rootedness:
       "At Oyamazaki the extension changes the way daylight reaches the art.",
     shift:
@@ -7839,7 +7957,8 @@ const records: Omit<
       "The linked sources describe Asahi Group Oyamazaki Villa Museum of Art and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Usually closed Mondays.",
+    access:
+      "Usually closed Mondays. Check exhibition changeovers and holiday exceptions before making the uphill trip. Allow time to return to the station before a booked Yamazaki visit.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -7957,7 +8076,7 @@ const records: Omit<
     place: "Kagawa-ke Nagayamon, Iwakuni",
     summary: "How much of a household could you run from a gate?",
     kernel:
-      "Stand to one side to see how far the roof runs beyond the opening.",
+      "Stand to one side to see how far the roof runs beyond the opening. Follow the eaves with your eyes from the gate to the far corner. Try to fit the whole length into a single view from across the path.",
     rootedness:
       "In Iwakuni the gatehouse forms a substantial stretch of the boundary itself.",
     shift:
@@ -7969,7 +8088,8 @@ const records: Omit<
       "The linked sources describe Kagawa-ke Nagayamon, Iwakuni and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 25 minutes.",
     participation: "Independent visit.",
-    access: "View from public paths in Kikkō Park.",
+    access:
+      "View from public paths in Kikkō Park. Combine the exterior with the park side of Kintai Bridge. Look up bus times to Iwakuni station before leaving the river.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://dive-hiroshima.com/en/explore/2387/",
@@ -8047,7 +8167,7 @@ const records: Omit<
     summary:
       "In Fabriano, the quickest way to understand the palace is to walk straight through it.",
     kernel:
-      "Walk around the Sturinalto fountain until the arch frames the next street.",
+      "Walk around the Sturinalto fountain until the arch frames the next street. Move a few steps to one side and see what replaces the street inside the arch. Use the rim of the fountain to mark where you stood.",
     rootedness: "The palace leaves a route through the middle of the square.",
     shift: "The palace leaves a route through the middle of the square.",
     humanReturn:
@@ -8057,7 +8177,8 @@ const records: Omit<
       "The linked sources describe Piazza del Comune, Fabriano and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 25 minutes.",
     participation: "Independent visit.",
-    access: "Stay on open public passages.",
+    access:
+      "Stay on open public passages. Approach the square on foot from central Fabriano. Leave the route through the arch clear while you look back towards the fountain.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.italia.it/it/marche/ancona/fabriano",
@@ -8089,7 +8210,8 @@ const records: Omit<
     place: "Agung Rai Museum of Art, Ubud",
     summary:
       "A single corner of a Batuan painting can keep you busy for several minutes.",
-    kernel: "Pick one figure and follow its gaze into the next scene.",
+    kernel:
+      "Pick one figure and follow its gaze into the next scene. Look at the hands of the next figure. Are they answering the first gesture or setting a different action in motion? Find a third figure that settles it.",
     rootedness:
       "Batuan painters can bring several moments into one crowded landscape.",
     shift:
@@ -8100,7 +8222,8 @@ const records: Omit<
       "The linked sources describe Agung Rai Museum of Art, Ubud and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Ask which works are on view at ARMA.",
+    access:
+      "Ask which works are on view at ARMA. Start with a painting that gathers several people in one scene. Ask staff which rooms are open before crossing the grounds in Ubud.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.armamuseumubud.com/en",
@@ -8132,7 +8255,8 @@ const records: Omit<
     place: "Setia Darma House of Mask and Puppets, Mas",
     summary:
       "Compare a face worn by a performer with one made to cast a shadow.",
-    kernel: "Look at each nose in profile and imagine its outline on a screen.",
+    kernel:
+      "Look at each nose in profile and imagine its outline on a screen. Look again from the front and see which expression changes most. Compare the shape of the eyes with the way a puppet might turn towards an audience.",
     rootedness:
       "Setia Darma brings two ways of giving a character a face into one collection.",
     shift:
@@ -8144,7 +8268,8 @@ const records: Omit<
       "The linked sources describe Setia Darma House of Mask and Puppets, Mas and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Confirm daytime opening before 4pm.",
+    access:
+      "The venue lists daytime hours from 8am to 4pm. Leave time to move between buildings in Mas and arrange your return journey.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.maskandpuppets.com/",
@@ -8224,7 +8349,7 @@ const records: Omit<
     summary:
       "Walk around the pavilion until you lose track of where the garden ends.",
     kernel:
-      "Follow the slope beside Landscape Formation One and double back along the opposite side.",
+      "Follow the slope beside Landscape Formation One and double back along the opposite side. Look for the point where the roof and the ground seem to change places. Follow the same edge from the other direction to see how the illusion works.",
     rootedness:
       "The pavilion makes the boundary between building and garden hard to place.",
     shift:
@@ -8236,7 +8361,8 @@ const records: Omit<
       "The linked sources describe Dreiländergarten, Weil am Rhein and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Use public paths in Dreiländergarten.",
+    access:
+      "Use public paths in Dreiländergarten. Use the park paths for an exterior walk. Access to rooms inside the building is separate and unnecessary for following its profile.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -8269,7 +8395,8 @@ const records: Omit<
     place: "Bindeballe Købmandsgård",
     summary:
       "Ask what a grocer could get by rail before choosing something from the shelves.",
-    kernel: "Compare a label on sale with one preserved on a shelf.",
+    kernel:
+      "Compare a label on sale with one preserved on a shelf. Find the smallest unit of sale on each package. What would somebody have had to ask the grocer to weigh out by hand?",
     rootedness:
       "Bindeballe’s shop and museum show how goods travelled through a small railway settlement.",
     shift:
@@ -8281,7 +8408,7 @@ const records: Omit<
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "Go to the old grocer’s shop at Bindeballe. Check the museum’s own opening days and admission before leaving Billund.",
+      "Go to the old grocer’s shop at Bindeballe. Check the museum’s own opening days and admission before leaving Billund. Leave time for both the working counter and the displays.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -8315,7 +8442,7 @@ const records: Omit<
     summary:
       "Start with the smaller of the two Jelling stones and let it set the scale.",
     kernel:
-      "Walk around the stones to see how much surface each inscription occupies.",
+      "Walk around the stones to see how much surface each inscription occupies. Pick a single line of carving and follow it to the edge of the stone. How does the shape of the rock change the direction of the marks?",
     rootedness:
       "The difference in scale between the two monuments is easiest to see from the side.",
     shift:
@@ -8327,7 +8454,8 @@ const records: Omit<
       "The linked sources describe Jelling stones and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Respect the churchyard.",
+    access:
+      "Respect the churchyard. See the monuments from the public paths and leave room for services. Check the visitor centre timetable separately before planning an indoor stop.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://kongernesjelling.dk/en/experiences/jelling-stones",
@@ -8359,7 +8487,8 @@ const records: Omit<
     place: "Loonse en Drunense Duinen",
     summary:
       "Follow the moment when a forest path gives way to loose sand underfoot.",
-    kernel: "Look for the line where roots begin to hold the dunes still.",
+    kernel:
+      "Look for the line where roots begin to hold the dunes still. Compare the footsteps that remain in sheltered sand with those fading on the open slope. Look back from the next marker to see where the vegetation begins again.",
     rootedness:
       "The Brabant landscape alternates between sheltered forest and exposed inland sand.",
     shift:
@@ -8370,7 +8499,8 @@ const records: Omit<
       "The linked sources describe Loonse en Drunense Duinen and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 105 minutes.",
     participation: "Independent visit.",
-    access: "Follow the marked 5.5 km route.",
+    access:
+      "Follow the marked 5.5 km route. Allow more time than the distance suggests for stretches of soft sand. Check the reserve notice and keep to the permitted trail through the dunes.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -8404,7 +8534,7 @@ const records: Omit<
     summary:
       "A shoe begins with a solid object in the shape of the space your foot will occupy.",
     kernel:
-      "Compare the solid model of a foot with the curve of a finished shoe.",
+      "Compare the solid model of a foot with the curve of a finished shoe. Follow the outline from the heel towards the toe, then find the seam that makes the material turn around the form. Imagine taking the model back out.",
     rootedness:
       "Waalwijk’s collection makes the hidden form behind local leatherwork visible.",
     shift:
@@ -8416,7 +8546,8 @@ const records: Omit<
       "The linked sources describe Schoenenkwartier, Waalwijk and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Usually closed Mondays.",
+    access:
+      "Usually closed Mondays. Check opening times for the Waalwijk museum on your date. A making session requires its own programme listing and may need advance booking.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://schoenenkwartier.nl/openingstijden/",
@@ -8448,7 +8579,8 @@ const records: Omit<
     place: "Charlestown Harbour, Cornwall",
     summary:
       "Follow a cargo of white clay to the narrow stretch of water where it went to sea.",
-    kernel: "Look down the length of the harbour from the public approach.",
+    kernel:
+      "Look down the length of the harbour from the public approach. Follow the edges from the inner basin out towards the sea. Try judging how much room a ship would have to turn by comparing the width of the entrance with the length of a hull.",
     rootedness:
       "The narrow basin brought shipping close to Cornwall’s inland clay industry.",
     shift:
@@ -8460,7 +8592,8 @@ const records: Omit<
       "The linked sources describe Charlestown Harbour, Cornwall and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Check quay access and keep clear of edges.",
+    access:
+      "Check quay access and keep clear of edges. Choose the landward approach if the working quay is closed. Check access on the day, especially during filming, harbour operations or heavy weather.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://charlestownharbour.com/visit/",
@@ -8492,7 +8625,8 @@ const records: Omit<
     place: "Lost Gardens of Heligan",
     summary:
       "Look down the rows of vegetables and try to picture the kitchen that needed this much food.",
-    kernel: "Look for the walls that shelter crops and hold warmth.",
+    kernel:
+      "Look for the walls that shelter crops and hold warmth. Stand just inside an opening and notice where the breeze drops. Find a plant growing close to the brickwork and compare its shelter with the open beds farther out.",
     rootedness:
       "Vegetable beds reveal the labour behind a Victorian estate garden.",
     shift: "Vegetable beds reveal the labour behind a Victorian estate garden.",
@@ -8502,7 +8636,8 @@ const records: Omit<
       "The linked sources describe Lost Gardens of Heligan and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 90 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check seasonal opening and paths.",
+    access:
+      "Check seasonal opening and paths. Use the garden map to find the productive gardens first. Winter last entry can fall early in the afternoon, well before the site shuts.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -8535,7 +8670,8 @@ const records: Omit<
     place: "Gadastatt to Zerfreila via Frunt, Vals",
     summary:
       "Use a pyramid of rock to keep your bearings high above the valley.",
-    kernel: "Watch for the first glimpse of the reservoir behind the chapel.",
+    kernel:
+      "Watch for the first glimpse of the reservoir behind the chapel. Stop at Frunt and find the line of the path you have just followed. From here the last descent looks deceptively short against the scale of the water.",
     rootedness:
       "The pyramid of the Zerfreilahorn gives the high route a fixed point above the water.",
     shift:
@@ -8548,7 +8684,8 @@ const records: Omit<
       "The linked sources describe Gadastatt to Zerfreila via Frunt, Vals and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 150 minutes.",
     participation: "Independent visit.",
-    access: "Allow about 2½ hours for 5.4 km.",
+    access:
+      "Allow about 2½ hours for 5.4 km. Confirm summer path conditions, lift operation and the trip back from Zerfreila before ascending. In snow, seek a current winter route locally.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -8580,7 +8717,8 @@ const records: Omit<
     title: "Look along the stone roofs of Vals",
     place: "Vals village",
     summary: "In Vals the material under your feet also keeps the rain out.",
-    kernel: "Find an angle where several roofs overlap against the mountain.",
+    kernel:
+      "Find an angle where several roofs overlap against the mountain. Find a single slab at the eaves and trace the overlapping rows back up to the ridge. Compare the colour at the edge with a patch of exposed rock beyond.",
     rootedness:
       "Local stone changes from massive blocks at street level to thin courses overhead.",
     shift:
@@ -8594,7 +8732,7 @@ const records: Omit<
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
     access:
-      "Walk the public lanes in the village in daylight. Look at rooflines from the street and keep private doorways clear.",
+      "Walk the public lanes in the village in daylight. Look at rooflines from the street and keep private doorways clear. Try a second lane on the return to see the stones from below.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://vals.ch/erkunden/architektur/",
@@ -8625,7 +8763,8 @@ const records: Omit<
     title: "Follow the volcanic ridge up to Riegersburg",
     place: "Riegersburg, Styria",
     summary: "At which gate does the volcanic ridge become part of the wall?",
-    kernel: "Look back at the approach from each successive gate.",
+    kernel:
+      "Look back at the approach from each successive gate. From just inside one entrance, find the last place you stood. Which turn would have slowed down a cart, and which one blocks your view of the road below?",
     rootedness: "The rock itself forms part of the fortress defences.",
     shift: "The rock itself forms part of the fortress defences.",
     humanReturn: "Look back at the approach from each successive gate.",
@@ -8634,7 +8773,8 @@ const records: Omit<
       "The linked sources describe Riegersburg, Styria and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 90 minutes.",
     participation: "Visit during public opening hours.",
-    access: "The operator lists 20 March for the 2027 season opening.",
+    access:
+      "The operator lists 20 March for the 2027 season opening. For the sequence of gates, check access to the walking approach. A lift journey takes a different route up the rock.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.dieriegersburg.at/preise-und-oeffnungszeiten/",
@@ -8758,7 +8898,8 @@ const records: Omit<
     place: "Rakugo Museum, Ikeda",
     summary:
       "How many objects can a seated storyteller conjure from a single fan?",
-    kernel: "Look for the shift in gaze as the speaker changes sides.",
+    kernel:
+      "Look for the shift in gaze as the speaker changes sides. Try following one exchange without listening for names. How few movements does a seated storyteller need to make two characters distinct?",
     rootedness:
       "In rakugo even a folded fan can stand in for several everyday objects.",
     shift:
@@ -8770,7 +8911,7 @@ const records: Omit<
     duration: "EA suggests 50 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "Free collection from 11am to 7pm, closed Tuesdays and over New Year.",
+      "Free collection from 11am to 7pm, closed Tuesdays and over New Year. Ask when recorded or live storytelling is available. Performances have their own schedule and understanding spoken Japanese makes a difference.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.city.ikeda.osaka.jp/kanko_bunka/bunka/13221.html",
@@ -8801,7 +8942,8 @@ const records: Omit<
     title: "Look for the 1930s in a single chair",
     place: "Musée des Années Trente",
     summary: "Pull a decade into focus through the proportions of a chair.",
-    kernel: "Compare a piece of furniture with the interior around it.",
+    kernel:
+      "Compare a piece of furniture with the interior around it. Find a repeated line in a chair back, a handle or a table leg. Picture the same piece against a bare wall and decide what it borrows from the room.",
     rootedness:
       "The Boulogne collection connects decorative objects to the rooms they were designed for.",
     shift:
@@ -8812,7 +8954,8 @@ const records: Omit<
       "The linked sources describe Musée des Années Trente and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 65 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Confirm open galleries and museum hours.",
+    access:
+      "Confirm open galleries and museum hours. Use the Espace Landowski address in Boulogne-Billancourt. Ask where the decorative arts are displayed if furniture is the focus of your visit.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -8845,7 +8988,8 @@ const records: Omit<
     place: "Jardin Bellini, Île Seguin",
     summary:
       "Follow the Seine from a garden growing on the roof of a concert hall.",
-    kernel: "Walk around Jardin Bellini to see the island narrow beneath you.",
+    kernel:
+      "Walk around Jardin Bellini to see the island narrow beneath you. Follow the Seine around the ends of La Seine Musicale. Pick a point on each bank and see how quickly one of them disappears behind the building.",
     rootedness:
       "The garden turns the roof of La Seine Musicale into a public viewpoint.",
     shift:
@@ -8857,7 +9001,8 @@ const records: Omit<
       "The linked sources describe Jardin Bellini, Île Seguin and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Winter hours are Wednesday to Sunday from 11am to 5pm.",
+    access:
+      "Winter hours are Wednesday to Sunday from 11am to 5pm. Check the roof garden before leaving the mainland. An evening performance ticket can be much later than the final garden access.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.laseinemusicale.com/le-jardin-bellini/",
@@ -8889,7 +9034,8 @@ const records: Omit<
     place: "Museum Martena",
     summary:
       "Meet a scholar through the rooms and objects of a Franeker town house.",
-    kernel: "Ask where the museum tells the scholar’s story.",
+    kernel:
+      "Ask where the museum tells the scholar’s story. Look for an example of Anna Maria van Schurman’s own work. Choose a detail that tells you something about how she learned, then see whether the label gives the same impression.",
     rootedness:
       "A city mansion in Franeker gives a domestic scale to a history of learning.",
     shift:
@@ -8902,7 +9048,7 @@ const records: Omit<
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "In winter choose Tuesday to Sunday and check Sunday hours. The museum closes on Mondays until April and on New Year’s Day.",
+      "In winter choose Tuesday to Sunday and check Sunday hours. The museum closes on Mondays until April and on New Year’s Day. Ask for the Van Schurman room on arrival.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -8935,7 +9081,8 @@ const records: Omit<
     place: "Stadhuis Franeker",
     summary:
       "Stand in the square and compare the building that ran the town with its neighbours.",
-    kernel: "Follow the windows up to the point where the gable narrows.",
+    kernel:
+      "Follow the windows up to the point where the gable narrows. Find the last pair that fits and compare the width of the masonry above with the openings at ground level. Step to one side to see how shallow the apparent steps are.",
     rootedness:
       "The Renaissance facade gives the civic square a rhythm quite unlike the nearby houses.",
     shift:
@@ -8946,7 +9093,8 @@ const records: Omit<
       "The linked sources describe Stadhuis Franeker and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 20 minutes.",
     participation: "Independent visit.",
-    access: "Use the public square.",
+    access:
+      "Use the public square. Take the longer view across the square first. This walk works entirely outside, including days when civic business limits entry to the town hall.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.waadhoeke.nl/stadhuis",
@@ -8979,7 +9127,7 @@ const records: Omit<
     summary:
       "Look for the details that made a pair of skis useful long before a race began.",
     kernel:
-      "Compare the long wooden profiles with the equipment used for racing.",
+      "Compare the long wooden profiles with the equipment used for racing. Start with the tip of a ski and follow the curve back towards the binding. Which pair looks easiest to steer and which might carry a load over soft snow?",
     rootedness:
       "Snow travel in the Krkonoše had a practical purpose before skiing became a sport.",
     shift:
@@ -8991,7 +9139,8 @@ const records: Omit<
       "The linked sources describe Krkonošské muzeum, Jilemnice and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check castle museum hours.",
+    access:
+      "Check castle museum hours. From September to June the museum lists Tuesday to Sunday hours with a noon to 1pm break. Check the ski displays before climbing to the castle.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -9025,7 +9174,7 @@ const records: Omit<
     summary:
       "Look down the lane from both ends to see why the houses refuse to line up.",
     kernel:
-      "Stand at the end of Zvědavá ulička and see which windows peek past the next wall.",
+      "Stand at the end of Zvědavá ulička and see which windows peek past the next wall. Walk back from the other end. Notice how the staggered frontages that opened up the view on the way in now seem to close ranks.",
     rootedness:
       "Each offset gives another timber house a view down the street.",
     shift: "Each offset gives another timber house a view down the street.",
@@ -9037,7 +9186,7 @@ const records: Omit<
     duration: "EA suggests 25 minutes.",
     participation: "Independent visit.",
     access:
-      "Walk Zvědavá ulička from the public street in Jilemnice. The timber houses are occupied. Leave the yards to residents.",
+      "Walk Zvědavá ulička from the public street in Jilemnice. The timber houses are occupied. Leave the yards to residents. Keep your attention on the building line and avoid photographing through windows.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.krkonose.eu/zvedava-ulicka",
@@ -9069,7 +9218,8 @@ const records: Omit<
     place: "PMQ, Aberdeen Street, Central",
     summary:
       "Pick a doorway across the courtyard and follow the open corridors to reach it.",
-    kernel: "Look across the courtyard and pick out the repeated doorways.",
+    kernel:
+      "Look across the courtyard and pick out the repeated doorways. Choose one level and follow its open gallery. At the second turn look back and see how the display at each threshold changes the rhythm of the building.",
     rootedness:
       "Former police quarters now give small design studios a common address on Aberdeen Street.",
     shift:
@@ -9081,7 +9231,7 @@ const records: Omit<
     duration: "EA suggests 50 minutes.",
     participation: "Independent visit.",
     access:
-      "Start in the courtyard on Aberdeen Street. Check PMQ’s directory for the studios you want to enter. Individual opening hours vary.",
+      "Start in the courtyard on Aberdeen Street. Check PMQ’s directory for the studios you want to enter. Individual opening hours vary. Pick a second studio on the same level in case the first is shut.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.pmq.org.hk/the-site/feature-facilities/",
@@ -9162,7 +9312,8 @@ const records: Omit<
     title: "Walk from Oeiras marina towards the beach",
     place: "Passeio Marítimo de Oeiras, Praia da Torre",
     summary: "Follow the coast until a fort changes the shape of the horizon.",
-    kernel: "Follow the edge where the promenade bends around the rocks.",
+    kernel:
+      "Follow the edge where the promenade bends around the rocks. Pause where the view opens towards the mouth of the Tagus. Watch one set of waves reach a sheltered patch and the exposed rocks a few metres away.",
     rootedness:
       "A change in the shoreline brings the fort into view from the water’s edge.",
     shift:
@@ -9173,7 +9324,8 @@ const records: Omit<
       "The linked sources describe Passeio Marítimo de Oeiras, Praia da Torre and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Use open promenade sections.",
+    access:
+      "Use open promenade sections. Start at Praia da Torre. Turn back at barriers or spray across the path and check the return connection before extending your walk east.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -9205,7 +9357,8 @@ const records: Omit<
     title: "Follow the water through the palace garden in Oeiras",
     place: "Jardins do Palácio do Marquês de Pombal, Oeiras",
     summary: "Watch how a garden gives moving water a cast of characters.",
-    kernel: "Trace the garden axis from the palace towards the cascade.",
+    kernel:
+      "Trace the garden axis from the palace towards the cascade. From one side, look for the small changes of level that give the water room to fall. Stand back on the central line and see which of those steps disappears.",
     rootedness:
       "The sculpted Cascata dos Poetas gives moving water a theatrical backdrop.",
     shift:
@@ -9216,7 +9369,8 @@ const records: Omit<
       "The linked sources describe Jardins do Palácio do Marquês de Pombal, Oeiras and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 50 minutes.",
     participation: "Independent visit.",
-    access: "Confirm garden opening and access to the cascade.",
+    access:
+      "Confirm garden opening and access to the cascade. Check the gardens separately from the interior tour. The stone channels can be read even on a day when the water is off.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -9250,7 +9404,8 @@ const records: Omit<
     place: "Museo Lamborghini Sant'Agata Bolognese",
     summary:
       "Start with the line above the driver’s head and see how much it changes between two cars.",
-    kernel: "Stand side on to see where each windscreen meets the roof.",
+    kernel:
+      "Stand side on to see where each windscreen meets the roof. Try the same sightline on a second car. Which has the longer unbroken line from bonnet to roof, and what does that leave the driver able to see?",
     rootedness:
       "The museum makes decades of changes in a low silhouette visible in one room.",
     shift:
@@ -9261,7 +9416,8 @@ const records: Omit<
       "The linked sources describe Museo Lamborghini Sant'Agata Bolognese and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Confirm museum entry.",
+    access:
+      "Confirm museum entry. Book Sant’Agata Bolognese as a separate journey from Bologna. The museum and factory tour have different arrangements, and the museum’s last entry precedes closing.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -9294,7 +9450,8 @@ const records: Omit<
     place: "Museo del Patrimonio Industriale, Bologna",
     summary:
       "Follow a thread back to the machinery that helped Bologna make silk.",
-    kernel: "Follow the transmission from moving water to spinning thread.",
+    kernel:
+      "Follow the transmission from moving water to spinning thread. Choose one wheel in the silk machinery and look for the part that would turn next. Follow the movement until many fine threads depend on that single rotation.",
     rootedness:
       "The industrial museum puts the story of silk machinery inside an old brickworks.",
     shift:
@@ -9306,7 +9463,8 @@ const records: Omit<
       "The linked sources describe Museo del Patrimonio Industriale, Bologna and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check public opening hours.",
+    access:
+      "Check public opening hours. Check whether the model will be demonstrated on your date. Early weekday closing can make this a better first stop than an afternoon detour.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -9340,7 +9498,7 @@ const records: Omit<
     place: "Broek in Waterland wooden houses",
     summary: "Which side of a house is the front when the street is a canal?",
     kernel:
-      "Watch how a narrow strip of garden separates each house from the canal.",
+      "Watch how a narrow strip of garden separates each house from the canal. Follow the edge of one plot as it turns towards the street. How much of the front door can you still see from the opposite bank?",
     rootedness:
       "Water determines which side of a house feels like the front here.",
     shift: "Water determines which side of a house feels like the front here.",
@@ -9351,7 +9509,8 @@ const records: Omit<
       "The linked sources describe Broek in Waterland wooden houses and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Stay on public paths.",
+    access:
+      "Stay on public paths. Choose a short section through Broek before setting out on a longer Waterland route. Leave bridges to private homes clear and use public crossings.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -9385,7 +9544,7 @@ const records: Omit<
     summary:
       "Start beneath the tower and look for the goods that once passed through town.",
     kernel:
-      "Start with the tower from the street and follow the town story indoors.",
+      "Start with the tower from the street and follow the town story indoors. Find a model or image of Monnickendam indoors. Locate the tower again and use it to pick out a street you could walk after leaving the museum.",
     rootedness:
       "The Speeltoren marks the commercial centre of a former Zuiderzee port.",
     shift:
@@ -9399,7 +9558,7 @@ const records: Omit<
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "From 30 October to 1 April aim for Saturday or Sunday, 11am to 5pm. Check school holiday exceptions and tower access separately.",
+      "From 30 October to 1 April aim for Saturday or Sunday, 11am to 5pm. Check school holiday exceptions and tower access separately. Ask whether your visit includes any part of the bell tower.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.despeeltoren.nl/bezoek/openingstijden-prijzen/",
@@ -9480,7 +9639,7 @@ const records: Omit<
     place: "Ruine Stein, Baden",
     summary: "Climb just far enough to see the bend in the Limmat as a whole.",
     kernel:
-      "Follow the steps to Stein and pick out the old town between the roofs and the Limmat.",
+      "Follow the steps to Stein and pick out the old town between the roofs and the Limmat. Choose a bend of the river and see which street leads towards it. Try finding your own starting point before descending through the old town.",
     rootedness:
       "The ruins give the river bend a shape that disappears at street level.",
     shift:
@@ -9492,7 +9651,8 @@ const records: Omit<
       "The linked sources describe Ruine Stein, Baden and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Use the outside stairs in dry conditions.",
+    access:
+      "Use the outside stairs in dry conditions. Leave enough light for the return over the same steps. Choose a river-level walk if the stairs are icy or difficult underfoot.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -9526,7 +9686,7 @@ const records: Omit<
     summary:
       "From higher ground, look for the channels that divide a single sheet of blue.",
     kernel:
-      "Compare the colours either side of the sandbanks from the granite rise.",
+      "Compare the colours either side of the sandbanks from the granite rise. Find the darkest continuous channel and trace it towards the lagoon entrance. Compare the water beside the channel with the pale patches near the shore.",
     rootedness:
       "The high viewpoint reveals channels invisible from a low bird hide.",
     shift:
@@ -9538,7 +9698,8 @@ const records: Omit<
       "The linked sources describe Seeberg, West Coast National Park and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Confirm road access and park fees.",
+    access:
+      "Confirm road access and park fees. Use the park’s current visitor map for Seeberg. Leave enough daylight to reach the exit gate and respect closures of tracks off the main road.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -9572,7 +9733,8 @@ const records: Omit<
     place: "Geelbek, West Coast National Park",
     summary:
       "Wait at the edge of the mud for a feeding bird to come into view.",
-    kernel: "Watch the first exposed strip of mud as the tide turns.",
+    kernel:
+      "Watch the first exposed strip of mud as the tide turns. Stay in the hide and watch where the first birds stop to feed. Pick one spot on the exposed ground and count how many different bills work it.",
     rootedness:
       "Two hides at Geelbek let visitors see feeding grounds from the edge of the lagoon.",
     shift:
@@ -9583,7 +9745,8 @@ const records: Omit<
       "The linked sources describe Geelbek, West Coast National Park and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check boardwalk conditions and tides.",
+    access:
+      "Check boardwalk conditions and tides. Check which Geelbek hide is accessible at your proposed hour. Use the marked approach, keep voices low and leave a clear line of sight for others.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -9617,7 +9780,7 @@ const records: Omit<
     summary:
       "Look up into the shadows where a column meets the roof of the temple.",
     kernel:
-      "Start at the edge of the courtyard and look where the columns meet the roof.",
+      "Start at the edge of the courtyard and look where the columns meet the roof. Pick a single carved support and trace the load from the overhanging eave to the ground. Now look along the whole side and see how closely those supports stand together.",
     rootedness:
       "The brackets carry the eye from the open square to the carved underside of the temple.",
     shift:
@@ -9629,7 +9792,8 @@ const records: Omit<
       "The linked sources describe Indreshwar, Panauti and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Respect worship and signs at the threshold.",
+    access:
+      "Respect worship and signs at the threshold. Ask locally where visitors may stand and whether a ticket is required. Keep the entrance free and put the camera away during rites.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.panauti.com.np/",
@@ -9661,7 +9825,8 @@ const records: Omit<
     place: "Namo Buddha, Kavre",
     summary:
       "Begin at the small shrine below the monastery and give worshippers room to pass.",
-    kernel: "Take time at the lower shrine before looking up to the monastery.",
+    kernel:
+      "Take time at the lower shrine before looking up to the monastery. From a permitted stopping place, follow the path of the people arriving on foot. Let the distance between the two sites set the pace of your own visit.",
     rootedness:
       "The pilgrimage site has a much smaller centre than its skyline suggests.",
     shift:
@@ -9673,7 +9838,8 @@ const records: Omit<
       "The linked sources describe Namo Buddha, Kavre and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 55 minutes.",
     participation: "Independent visit.",
-    access: "Follow local directions on worship and photography.",
+    access:
+      "Follow local directions on worship and photography. Arrange the return from the hill before setting out. Ask which spaces welcome visitors that day, particularly during teachings, and leave ceremonies undisturbed.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://ntb.gov.np/namobuddha--kavre-",
@@ -9705,7 +9871,7 @@ const records: Omit<
     place: "Matapa Chasm, Niue",
     summary: "Follow the thin strip of sky between the walls of the chasm.",
     kernel:
-      "Look up from the waterline to the sliver of sky above the rock walls.",
+      "Look up from the waterline to the sliver of sky above the rock walls. Trace the gap towards the sea and notice where reflected light first reaches the lower wall. The changing colour of the rock is worth the walk even on a dry visit.",
     rootedness:
       "The narrow cleft concentrates the light into a moving band of colour.",
     shift:
@@ -9718,7 +9884,8 @@ const records: Omit<
       "The linked sources describe Matapa Chasm, Niue and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Confirm track and sea conditions locally.",
+    access:
+      "Confirm track and sea conditions locally. Use the signed track and check local notices before leaving Hikutavake. Turn back in unsafe conditions and never assume the water is suitable for entry.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.niueisland.com/see-and-do/tracks-walks-and-caves",
@@ -9751,7 +9918,7 @@ const records: Omit<
     summary:
       "From a safe point on the path, find the sea through two openings in the rock.",
     kernel:
-      "From the sheltered opening look towards the span standing out at sea.",
+      "From the sheltered opening look towards the span standing out at sea. Find the space beneath the curve where water shows through. Watch a wave cross that opening from a safe point on the marked approach, then retrace your steps.",
     rootedness:
       "Niue’s raised limestone coast reveals a second arch through the first.",
     shift:
@@ -9763,7 +9930,8 @@ const records: Omit<
       "The linked sources describe Talava Arches, Niue and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 90 minutes.",
     participation: "Independent visit.",
-    access: "Choose low tide, sturdy shoes and daylight.",
+    access:
+      "Use daylight, sturdy footwear and local tide advice. Ask about current access and the tide window before setting out. Keep sufficient time to return over rough limestone. Stay clear of exposed reef.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.niueisland.com/see-and-do/tracks-walks-and-caves",
@@ -9795,7 +9963,7 @@ const records: Omit<
     place: "River Path, Cockscomb Basin",
     summary: "Listen for the river before it appears between the trees.",
     kernel:
-      "Stop where the canopy parts and listen for water moving under the leaves.",
+      "Stop where the canopy parts and listen for water moving under the leaves. Listen for a second sound at a different height. Wait quietly for it to repeat before walking on. How far does the river remain audible once the path turns inland?",
     rootedness:
       "The short riverside trail brings the forest edge close to the visitor centre.",
     shift:
@@ -9807,7 +9975,8 @@ const records: Omit<
       "The linked sources describe River Path, Cockscomb Basin and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Ask staff about current trail conditions and entry requirements.",
+    access:
+      "Ask staff about current trail conditions and entry requirements. Choose the River Path with the sanctuary team on arrival. Confirm a return time with your driver and turn back if rain changes the route.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -9841,7 +10010,7 @@ const records: Omit<
     summary:
       "Ride a short stretch of seafront slowly enough to notice where a village street meets the sand.",
     kernel:
-      "Start at the central junction and look for the gaps where the sea comes back into view.",
+      "Start at the central junction and look for the gaps where the sea comes back into view. At one public opening stop and look along the shore, then get back on the village road. Compare the distance along the beach with the ride between two junctions.",
     rootedness:
       "The village stretches along a thin strip of coast, an easy shape to miss from one beach.",
     shift:
@@ -9853,7 +10022,8 @@ const records: Omit<
       "The linked sources describe Hopkins seafront and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Confirm bicycle hire, brakes and a helmet locally.",
+    access:
+      "Confirm bicycle hire, brakes and a helmet locally. Ride in daylight and leave space for pedestrians. Find a public beach entrance rather than taking a shortcut through a home or hotel.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.hopkinsinn.bz/whattodoinhopkins.html",
@@ -9886,7 +10056,7 @@ const records: Omit<
     summary:
       "Let the guide pick out the first movement high in the branches. Then try to follow it yourself.",
     kernel:
-      "Follow the guide’s gaze to the first branches that move against the wind.",
+      "Follow the guide’s gaze to the first branches that move against the wind. Wait for a second movement beside the first. A flash of white can be easier to follow than a whole animal against the leaves. Let the guide decide when to move on.",
     rootedness:
       "A separate tracking departure at Gisakura starts close to the forest edge.",
     shift:
@@ -9898,7 +10068,8 @@ const records: Omit<
       "The linked sources describe Gisakura, Nyungwe and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 120 minutes.",
     participation: "Join a scheduled visit or session.",
-    access: "Book the permit and confirm meeting time at camp reception.",
+    access:
+      "Book the permit and confirm meeting time at camp reception. Ask which Gisakura meeting point applies to your permit. Sightings are uncertain. Keep the distance set by staff and leave the animals a clear route.",
     guideReview: {
       scope: "public_programme",
       accessUrl: "https://visitnyungwe.org/day-visitors",
@@ -9931,7 +10102,7 @@ const records: Omit<
     summary:
       "Walk out at the height of the branches you have been looking up at from the trail.",
     kernel:
-      "Watch the ground fall away as you step from the trail onto the suspension bridge.",
+      "Watch the ground fall away as you step from the trail onto the suspension bridge. Pick out a single tree and look for the level where its branches start spreading above the others. See how different that same crown looks once you reach the far side.",
     rootedness:
       "The walkway brings the upper layers of Nyungwe forest alongside the path.",
     shift:
@@ -9943,7 +10114,8 @@ const records: Omit<
       "The linked sources describe Canopy Walkway, Nyungwe and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 120 minutes.",
     participation: "Join a scheduled visit or session.",
-    access: "Confirm guided departure, age limits and weather at Uwinka.",
+    access:
+      "Confirm guided departure, age limits and weather at Uwinka. Include the approach and return walk in your timing. Ask staff about current trail conditions and discuss any difficulty with heights before setting out.",
     guideReview: {
       scope: "public_programme",
       accessUrl: "https://visitrwanda.com/interests/canopy-walkway/",
@@ -9976,7 +10148,7 @@ const records: Omit<
     summary:
       "Look for the histories of the people whose work kept Snee Farm running.",
     kernel:
-      "Use the park account of enslaved labour to read the spaces between buildings.",
+      "Use the park account of enslaved labour to read the spaces between buildings. Find the work the text describes and look for its location on the site plan. Which parts of the labour that sustained the plantation can still be located on the ground?",
     rootedness:
       "The surviving landscape records only part of the work that sustained the plantation.",
     shift:
@@ -9989,7 +10161,7 @@ const records: Omit<
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
     access:
-      "Check park notices before leaving the island. The grounds at Snee Farm have separate access when the visitor centre is closed.",
+      "Check park notices before leaving the island. The grounds at Snee Farm have separate access when the visitor centre is closed. Check the National Park Service gate hours separately from building access.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.nps.gov/chpi/planyourvisit/index.htm",
@@ -10023,7 +10195,7 @@ const records: Omit<
     place: "Shem Creek Park, Mount Pleasant",
     summary: "A shrimp boat takes up more space than its hull suggests.",
     kernel:
-      "Follow the boardwalk to where the marsh opens onto the working channel.",
+      "Follow the boardwalk to where the marsh opens onto the working channel. Stand back where the view is wide enough to take in the wake of a passing boat. Follow the ripples until the grass breaks them apart at the edge of the creek.",
     rootedness:
       "The outriggers show how much width a shrimp boat needs away from its berth.",
     shift:
@@ -10035,7 +10207,8 @@ const records: Omit<
       "The linked sources describe Shem Creek Park, Mount Pleasant and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Independent visit.",
-    access: "Stay on the public boardwalk.",
+    access:
+      "Stay on the public boardwalk. Choose an open section from the park entrance. Fishing docks and working decks have separate access. Leave space for crews and watch for wet boards.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -10069,7 +10242,8 @@ const records: Omit<
     place: "Naryn city audio walk",
     summary:
       "Put on the audio walk and let the course of the river explain the shape of town.",
-    kernel: "Use the walking recording to follow the long axis of the town.",
+    kernel:
+      "Use the walking recording to follow the long axis of the town. Pause the audio when you first get a clear line to the river. Take in the width of the valley, then use the next spoken direction to find the approach to Asma.",
     rootedness:
       "The river and slopes leave Naryn a narrow corridor to grow along.",
     shift: "The river and slopes leave Naryn a narrow corridor to grow along.",
@@ -10080,7 +10254,8 @@ const records: Omit<
       "The linked sources describe Naryn city audio walk and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Independent visit.",
-    access: "Check recording availability and crossing access.",
+    access:
+      "Check recording availability and crossing access. Load the audio and map before leaving a connection. Confirm the bridge is open locally and keep a return route on the same bank.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://izi.travel/en/8500-naryn-city-walking-tour/en",
@@ -10113,7 +10288,7 @@ const records: Omit<
     summary:
       "One cut through two colours of felt gives you the beginnings of two patterns.",
     kernel:
-      "Watch how the shape cut from one colour fits the opening left in another.",
+      "Watch how the shape cut from one colour fits the opening left in another. Lay the two shapes side by side before stitching. Swap their positions and see how a single cut gives two panels the same outline with their colours reversed.",
     rootedness:
       "A small stitched sample shows how paired motifs spread across a Kyrgyz rug.",
     shift:
@@ -10126,7 +10301,8 @@ const records: Omit<
       "The linked sources describe CBT Naryn and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Join a scheduled visit or session.",
-    access: "Book with CBT Naryn.",
+    access:
+      "Book with CBT Naryn. Request a shyrdak session with a local maker. Agree on the language, duration, materials and what you can finish or take away in the time available.",
     guideReview: {
       scope: "public_programme",
       accessUrl: "https://www.cbt-naryn.com/craft.html",
@@ -10159,7 +10335,7 @@ const records: Omit<
     summary:
       "Pick out one narrow field and follow it towards the nearest farm.",
     kernel:
-      "Look across the slopes from Javorinka near Kešovka and follow one terrace to its end.",
+      "Look across the slopes from Javorinka near Kešovka and follow one terrace to its end. Look for the next strip of cultivated ground above it. Does it follow the same contour or turn towards a different cluster of houses? Try following the pattern down to the valley floor.",
     rootedness:
       "Small cultivated strips separate the scattered settlements of Podpoľanie.",
     shift:
@@ -10171,7 +10347,8 @@ const records: Omit<
       "The linked sources describe Javorinka, Hriňová and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Follow marked public approaches in clear weather.",
+    access:
+      "Follow marked public approaches in clear weather. Check the route from Kešovka before starting. Keep off cultivated strips and leave gates and farm tracks free for the people working the land.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -10204,7 +10381,8 @@ const records: Omit<
     place: "Vígľaš, Zámok",
     summary:
       "Follow the line of an older fortification through the castle you can enter today.",
-    kernel: "Look for the change from enclosed passage to open courtyard.",
+    kernel:
+      "Look for the change from enclosed passage to open courtyard. Turn around in the courtyard and find the narrowest part of the entrance. Ask the guide which parts of that sequence survived and which were rebuilt.",
     rootedness:
       "The castle tour traces the limits of an earlier fortified residence.",
     shift:
@@ -10215,7 +10393,8 @@ const records: Omit<
       "The linked sources describe Vígľaš, Zámok and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Join a scheduled visit or session.",
-    access: "Confirm the 11am weekday tour and request a language ahead.",
+    access:
+      "Confirm the 11am weekday tour and request a language ahead. The castle also lists later weekday departures. Confirm the actual start and meeting point before arranging travel, particularly when events are taking place.",
     guideReview: {
       scope: "public_programme",
       accessUrl: "https://zamokviglas.sk/prehliadka-zamku",
@@ -10248,7 +10427,7 @@ const records: Omit<
     summary:
       "Watch an incoming wave change direction in a fissure in the rock.",
     kernel:
-      "Wait on the designated platform and follow the surge into the rock inlet.",
+      "Wait on the designated platform and follow the surge into the rock inlet. Listen for the gap between the sound below and the spray above Boka Pistol. Wait through several waves to see how differently the same opening behaves each time.",
     rootedness:
       "A narrow channel on Curaçao’s north coast redirects the incoming water.",
     shift:
@@ -10261,7 +10440,8 @@ const records: Omit<
       "The linked sources describe Shete Boka National Park and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 40 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check park admission and closures.",
+    access:
+      "Check park admission and closures. Ask at the entrance whether Boka Pistol is accessible. Use only the marked viewing area and follow staff directions if spray or sea conditions change.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.shetebokapark.org/nl_NL/opening-hours",
@@ -10294,7 +10474,7 @@ const records: Omit<
     summary:
       "Start the history of the 1795 uprising at the plantation where Tula took his stand.",
     kernel:
-      "Read the museum account in the former plantation house before looking back at the grounds.",
+      "Read the museum account in the former plantation house before looking back at the grounds. Locate the places named in the story of Tula and the 1795 uprising. Whose movements can you trace across the landscape, and whose account of them has survived?",
     rootedness:
       "The location anchors the history of resistance to slavery in Curaçao in a specific place.",
     shift:
@@ -10307,7 +10487,8 @@ const records: Omit<
       "The linked sources describe Museo Tula, Landhuis Kenepa and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "The museum lists 10am to 2pm.",
+    access:
+      "The museum lists 10am to 2pm. Confirm the visiting day and language in advance. Reach Kenepa early enough to read the interpretation fully and ask permission before photographing exhibits.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://fundashonmuseotula.com/?lang=en&page=contact",
@@ -10340,7 +10521,7 @@ const records: Omit<
     summary:
       "Look from the ground for the join that holds a stone lintel in place.",
     kernel:
-      "Follow the upper stone to the points where it meets the two uprights.",
+      "Follow the upper stone to the points where it meets the two uprights. Look for the joint from one end and then from the side. Which face of the stone shows how the weight sits above the opening? Step back to see the whole frame again.",
     rootedness:
       "The fit of the stones can be studied without settling the debate over the monument’s purpose.",
     shift:
@@ -10352,7 +10533,8 @@ const records: Omit<
       "The linked sources describe Haʻamonga ʻa Maui, Tongatapu and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 30 minutes.",
     participation: "Independent visit.",
-    access: "Stay on permitted ground.",
+    access:
+      "Stay on permitted ground. Check visitor arrangements near Niutōua before making the trip across Tongatapu. Follow the custodian’s instructions and leave the stones untouched.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.tongatourism.travel/our-islands/tongatapu",
@@ -10383,7 +10565,8 @@ const records: Omit<
     title: "Buy a small pile of fruit at Talamahu Market",
     place: "Talamahu Market, Nukuʻalofa",
     summary: "Before choosing any fruit, find out what counts as one purchase.",
-    kernel: "Ask whether the price covers one piece or the whole heap.",
+    kernel:
+      "Ask whether the price covers one piece or the whole heap. Choose a pile small enough to finish and ask which fruit is ready today. Notice how much information a seller can give you from the colour and feel of a single piece.",
     rootedness:
       "The way produce is grouped tells you how a morning purchase works in Nukuʻalofa.",
     shift:
@@ -10394,7 +10577,8 @@ const records: Omit<
       "The linked sources describe Talamahu Market, Nukuʻalofa and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Order on site.",
-    access: "Check morning trading and skip Sunday.",
+    access:
+      "Check morning trading and skip Sunday. Go to the produce stalls with small change and your own bag. Ask before handling fruit or taking pictures at a stall.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl:
@@ -10427,7 +10611,7 @@ const records: Omit<
     place: "Talmaza, Lower Dniester",
     summary: "Follow the change in height between the wells and the fields.",
     kernel:
-      "Walk the village streets until the slope opens towards the lower Dniester.",
+      "Walk the village streets until the slope opens towards the lower Dniester. Pick a tree line below you and work out where the river could be turning behind it. Move to the next public junction and see which folds of land were hidden before.",
     rootedness:
       "The change in level places the wells and cultivated slopes in the same landscape.",
     shift:
@@ -10439,7 +10623,8 @@ const records: Omit<
       "The linked sources describe Talmaza, Lower Dniester and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 35 minutes.",
     participation: "Independent visit.",
-    access: "Use public streets in daylight.",
+    access:
+      "Use public streets in daylight. Check local directions for a viewpoint in Talmaza and the return journey. A village walk gives no permission to enter fields, wetlands or restricted riverside areas.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://lower-dniester.org/halls/26?lang=en",
@@ -10472,7 +10657,7 @@ const records: Omit<
     summary:
       "After a morning among the vines, see what decisions are still to come in the cellar.",
     kernel:
-      "Ask where the fruit is sorted and how the next stage changes the juice.",
+      "Ask where the fruit is sorted and how the next stage changes the juice. Taste a small pour if you wish and try to name a texture that could come from the stage you just saw. Ask the guide how that changes between varieties.",
     rootedness:
       "A cellar visit gives a second perspective on vineyard work in Ștefan Vodă.",
     shift:
@@ -10485,7 +10670,7 @@ const records: Omit<
     duration: "EA suggests 60 minutes.",
     participation: "Join a scheduled visit or session.",
     access:
-      "Reserve separately and check language, duration and tasting inclusions.",
+      "Reserve separately and check language, duration and tasting inclusions. Confirm which production spaces are open and arrange a non-tasting driver or return transfer before you choose a time.",
     guideReview: {
       scope: "public_programme",
       accessUrl: "https://www.chateau-purcari.com/tours/",
@@ -10565,7 +10750,7 @@ const records: Omit<
     place: "Canadian Museum of History, Gatineau",
     summary: "Watch the museum change shape as you walk along the river.",
     kernel:
-      "Study the museum from the bank before following the walls towards the entrance.",
+      "Study the museum from the bank before following the walls towards the entrance. Follow one curve with your eyes until the building hides the water. As you approach the door, look back for the first place the Ottawa riverbank reappears.",
     rootedness:
       "The Canadian Museum of History changes profile with each bend in the approach.",
     shift:
@@ -10577,7 +10762,8 @@ const records: Omit<
       "The linked sources describe Canadian Museum of History, Gatineau and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 90 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check museum tickets and open galleries.",
+    access:
+      "Check museum tickets and open galleries. The museum is in Gatineau. If starting across the river in Ottawa, check the crossing and allow for the return trip as well as time inside.",
     guideReview: {
       scope: "public_admission",
       accessUrl:
@@ -10610,7 +10796,8 @@ const records: Omit<
     place: "Lauwersmeer National Park",
     summary:
       "Look for a trace of salt water in a landscape that is now a lake.",
-    kernel: "Watch where open water gives way to reeds beside the shore.",
+    kernel:
+      "Watch where open water gives way to reeds beside the shore. Pick one small patch and wait until you can distinguish wind moving through the stems from something moving behind them. Listen again a few steps farther along the path.",
     rootedness:
       "A former sea inlet has become a lake with new habitats along its margins.",
     shift:
@@ -10621,7 +10808,8 @@ const records: Omit<
       "The linked sources describe Lauwersmeer National Park and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Check public trail access and seasonal closures.",
+    access:
+      "Check public trail access and seasonal closures. Choose a signed walk from the park map and bring binoculars if you have them. Keep to the trail and give feeding and nesting birds space.",
     guideReview: {
       scope: "public_observation",
       accessUrl:
@@ -10699,7 +10887,7 @@ const records: Omit<
     summary:
       "From above the locks, try to follow the course of a single waterway.",
     kernel:
-      "Follow the channels towards the sluices from the observation level.",
+      "Follow the channels towards the sluices from the observation level. Locate the narrow point where one channel can be shut off. Follow it back towards the town, then use the exhibition to understand how water changed the front line in 1914.",
     rootedness:
       "The geometry of the waterways helps explain how flooding became a wartime defence.",
     shift:
@@ -10711,7 +10899,8 @@ const records: Omit<
       "The linked sources describe Westfront, Nieuwpoort and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 60 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check visitor centre and viewpoint access separately.",
+    access:
+      "Check visitor centre and viewpoint access separately. Last ticket sales can precede closing by an hour. Allow time for the exhibition as well as the view over the Ganzepoot complex.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.nieuwpoort.be/westfront-nieuwpoort",
@@ -10744,7 +10933,7 @@ const records: Omit<
     summary:
       "Part of the route from a dune to a drinking glass starts under your feet.",
     kernel:
-      "Look for the low ground between the ridges where water can filter through sand.",
+      "Look for the low ground between the ridges where water can filter through sand. Look across a hollow at the next ridge. Which plants occupy the bottom and which ones hold the exposed crest? Take that difference back to the centre’s account of drinking water.",
     rootedness: "The coastal dunes form part of a working water supply system.",
     shift: "The coastal dunes form part of a working water supply system.",
     humanReturn:
@@ -10755,7 +10944,7 @@ const records: Omit<
     duration: "EA suggests 50 minutes.",
     participation: "Independent visit.",
     access:
-      "Check visitor centre opening and follow the permitted public route.",
+      "Check visitor centre opening and follow the permitted public route. Check which walking circuit is open in the water catchment. Ask for a route map at the centre and stay outside fenced sections even where paths look continuous.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://www.aquaduin.be/nl/bezoekerscentrum-de-doornpanne",
@@ -10787,7 +10976,7 @@ const records: Omit<
     place: "Ribe Cathedral",
     summary: "Find the last tiled roof before the marsh takes over.",
     kernel:
-      "Look for the point where the red roofs give way to flat grassland.",
+      "Look for the point where the red roofs give way to flat grassland. From the tower, follow a single road past the edge of town. See how far you can trace it towards the marshes before the land and sky merge.",
     rootedness:
       "The view sets the compact medieval town against the breadth of the marsh.",
     shift:
@@ -10799,7 +10988,8 @@ const records: Omit<
       "The linked sources describe Ribe Cathedral and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check tower opening, stairs and service times.",
+    access:
+      "Check tower opening, stairs and service times. Ask specifically about the tower climb at Ribe Cathedral. A service can affect visitor access and the final ascent can be earlier than the building’s closing time.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.ribe-domkirke.dk/ribe-domsogn/aabningstider",
@@ -10831,7 +11021,7 @@ const records: Omit<
     place: "Vadehavscentret, Vester Vedsted",
     summary: "Follow the thatch down from the roof until it becomes the wall.",
     kernel:
-      "Stand beneath the eaves and see where the roof material turns the corner.",
+      "Stand beneath the eaves and see where the roof material turns the corner. Follow the thatch down the wall and compare its rough cut ends with the smooth sweep of the roof. Where does a material from the marsh begin to look like a building?",
     rootedness:
       "Reeds bring the texture of the surrounding marsh into the building itself.",
     shift:
@@ -10843,7 +11033,8 @@ const records: Omit<
       "The linked sources describe Vadehavscentret, Vester Vedsted and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 75 minutes.",
     participation: "Visit during public opening hours.",
-    access: "Check exhibition hours.",
+    access:
+      "Check exhibition hours. Allow time outside the Wadden Sea Centre before your ticketed visit. Excursions on the tidal flats require separate planning with the centre.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.vadehavscentret.dk/en/info/opening-hours/",
@@ -10876,7 +11067,7 @@ const records: Omit<
     summary:
       "Look back towards the shore to see just how narrow the way in has become.",
     kernel:
-      "Pause on the climb and watch the shoreline separate the churches from the mainland.",
+      "Pause on the climb and watch the shoreline separate the churches from the mainland. Look back at the lake from a safe landing. Find the narrowest connection to the shore and see if you can trace the old outline of an island.",
     rootedness:
       "The peninsula’s narrow connection is easiest to see from above.",
     shift: "The peninsula’s narrow connection is easiest to see from above.",
@@ -10887,7 +11078,8 @@ const records: Omit<
       "The linked sources describe Sevanavank, Sevan and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "Expect steps and winter ice.",
+    access:
+      "Expect steps and winter ice. Check weather and access before leaving Sevan. Give services priority and follow local photography rules. Choose the shore instead if ice makes the climb unsafe.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://sevan-park.am/en/2019/05/17/sevanavank/",
@@ -10920,7 +11112,7 @@ const records: Omit<
     summary:
       "Find two carved crosses with the same motif and see where the hands that made them differed.",
     kernel:
-      "Find the same leaf or knot on two stones and follow the cuts in different directions.",
+      "Find the same leaf or knot on two stones and follow the cuts in different directions. Look for a change in the depth of the shadow inside the pattern. Step aside and notice where the same cut almost disappears as the angle of the light changes.",
     rootedness:
       "Small variations in the khachkars reveal individual decisions within a shared tradition.",
     shift:
@@ -10932,7 +11124,8 @@ const records: Omit<
       "The linked sources describe Noratus, Gegharkunik and its setting. EA has not visited or confirmed availability for a particular date.",
     duration: "EA suggests 45 minutes.",
     participation: "Independent visit.",
-    access: "This is a cemetery.",
+    access:
+      "This is a cemetery. Use existing paths and give families privacy. Keep off graves, leave the carved stones untouched and ask before taking photographs near other visitors.",
     guideReview: {
       scope: "public_observation",
       accessUrl: "https://sevan-park.am/en/2019/05/17/noratus-cemetery/",

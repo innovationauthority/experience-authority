@@ -95,6 +95,11 @@ function prepareEdition(today: string) {
   const cover = homeCovers.find((row) => row.slug === lead?.slug);
   if (lead) reserve(lead);
   companions.forEach(reserve);
+  // Reserve the illustrated companion before choosing the other front-page images.
+  const relatedStop = lead && companion(lead, experiences);
+  const localPair =
+    relatedStop && free(relatedStop.item) ? relatedStop : undefined;
+  if (localPair) reserve(localPair.item);
   const duo = dailyPair(experiences, today, free);
   duo?.stops.forEach(reserve);
 
@@ -218,7 +223,6 @@ function prepareEdition(today: string) {
     })),
   ].filter((group) => group.items.length > 0);
 
-  const localPair = lead && companion(lead, experiences);
   const sameDay =
     lead &&
     chapters.find((c) => c.stops.some((stop) => stop.item.id === lead.id));
@@ -269,11 +273,7 @@ export default async function Home() {
   } = edition.data;
   return (
     <div className="front-page front-width">
-      <HomeHero
-        item={lead}
-        planHref={localPlan}
-        pairCity={localPair?.pair.city}
-      />
+      <HomeHero item={lead} planHref={localPlan} companion={localPair?.item} />
       <FrontShortcuts
         title={discovery?.title}
         date={discovery?.date}
@@ -339,7 +339,7 @@ export default async function Home() {
           aria-labelledby="front-cities"
         >
           <div className="front-heading">
-            <h2 id="front-cities">Explore by city</h2>
+            <h2 id="front-cities">A day in the city</h2>
             <Link className="front-link" href="/places">
               All destinations <ArrowRight size={19} aria-hidden="true" />
             </Link>
@@ -418,7 +418,7 @@ export default async function Home() {
               Read the story <ArrowRight size={21} aria-hidden="true" />
             </Link>
             <Link href="/today#past-days" className="front-link">
-              Past days <ArrowRight size={17} aria-hidden="true" />
+              Past discoveries <ArrowRight size={17} aria-hidden="true" />
             </Link>
             <Link href="/new" className="front-link">
               New guides <ArrowRight size={17} aria-hidden="true" />

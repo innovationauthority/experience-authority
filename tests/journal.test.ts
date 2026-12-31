@@ -7,9 +7,9 @@ import {
   journalArticleStructuredData,
 } from "../src/lib/journal";
 
-test("journal is a twelve-article edition with useful depth and distinct leads", () => {
+test("journal is a thirteen-article edition with useful depth and distinct leads", () => {
   const articles = getJournalArticles(publicGuides);
-  assert.equal(articles.length, 12);
+  assert.equal(articles.length, 13);
   assert.equal(
     new Set(articles.map((article) => article.slug)).size,
     articles.length,

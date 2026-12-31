@@ -912,12 +912,12 @@ export function TripPlanner({
               className="button button-paper"
               onClick={download}
             >
-              Download my plan ↓
+              Download my plan with notes ↓
             </button>
             {sharedStops && (
               <p className="small-note">
-                Anyone with the link can see the available stops in order. Your
-                private notes stay here.
+                The link shows your stops in order. Only the download includes
+                your notes by default.
               </p>
             )}
             <details className="trip-share-preview">
@@ -946,7 +946,6 @@ export function TripPlanner({
                 text={tripText(trip, items, includeNotes)}
                 label="Share as text"
               />
-              <p className="small-note">Downloads include your notes.</p>
               <details className="trip-share-preview">
                 <summary>Preview the text to share</summary>
                 <pre>{tripText(trip, items, includeNotes)}</pre>

@@ -127,3 +127,20 @@ test("the guest page requires a complete day and the two documented cover licenc
     undefined,
   );
 });
+
+test("winter closures hide the full day only while a required stop is closed", () => {
+  for (const [region, start, end, reopen] of [
+    ["bath", "2027-01-04", "2027-01-29", "2027-01-30"],
+    ["aubusson", "2027-01-01", "2027-01-31", "2027-02-01"],
+    ["corning", "2027-01-04", "2027-01-22", "2027-01-23"],
+  ]) {
+    const open = (date: string) =>
+      resolveCityChapters(
+        catalogueGuides.filter((g) => canPublishGuide(g, "2026-12-31")),
+        date,
+      ).some((c) => c.regions.includes(region));
+    assert.ok(open("2026-12-31"), region);
+    assert.ok(!open(start) && !open(end), region);
+    assert.ok(open(reopen), region);
+  }
+});

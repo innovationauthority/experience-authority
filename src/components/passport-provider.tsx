@@ -92,7 +92,12 @@ export function PassportProvider({
     );
     trackEaEvent(stage ? "passport_save" : "passport_remove", {
       guide_id: id,
-      ...(stage ? { passport_stage: stage } : {}),
+      ...(stage
+        ? {
+            passport_stage: stage,
+            first_in_passport: Object.keys(data.saved).length === 0,
+          }
+        : {}),
     });
     persist({ ...data, saved });
   }
@@ -142,25 +147,27 @@ export function PassportProvider({
       <div className="sr-only" role="status" aria-live="polite">
         {message}
       </div>
-      {data.compare.length > 0 && pathname !== "/passport" && (
-        <aside className="compare-tray" aria-label="Your comparison">
-          <span>
-            <Columns3 size={18} aria-hidden="true" />{" "}
-            <strong>{data.compare.length} / 3</strong>
-            <span className="tray-label"> to compare</span>
-          </span>
-          <Link href="/passport?view=compare" className="button button-small">
-            Compare <span aria-hidden="true">↗</span>
-          </Link>
-          <button
-            className="icon-button"
-            aria-label="Clear comparison"
-            onClick={() => persist({ ...data, compare: [] })}
-          >
-            <X size={18} />
-          </button>
-        </aside>
-      )}
+      {data.compare.length > 0 &&
+        pathname !== "/passport" &&
+        !pathname.startsWith("/plan") && (
+          <aside className="compare-tray" aria-label="Your comparison">
+            <span>
+              <Columns3 size={18} aria-hidden="true" />{" "}
+              <strong>{data.compare.length} / 3</strong>
+              <span className="tray-label"> to compare</span>
+            </span>
+            <Link href="/passport?view=compare" className="button button-small">
+              Compare <span aria-hidden="true">↗</span>
+            </Link>
+            <button
+              className="icon-button"
+              aria-label="Clear comparison"
+              onClick={() => persist({ ...data, compare: [] })}
+            >
+              <X size={18} />
+            </button>
+          </aside>
+        )}
     </PassportContext.Provider>
   );
 }
@@ -196,10 +203,11 @@ export function ExperienceActions({
         />
         {!compact && (saved ? "Saved to Passport" : "Save to Passport")}
       </button>
-      {!compact && !guidePrimary && (
+      {!compact && guidePrimary && <AddToDay key={item.id} id={item.id} />}
+      {!compact && (
         <button
           disabled={!ready}
-          className="button button-outline"
+          className={guidePrimary ? "guide-compare" : "button button-outline"}
           aria-pressed={compared}
           onClick={() => toggleCompare(item.id)}
         >
@@ -207,7 +215,6 @@ export function ExperienceActions({
           {compared ? "In comparison" : "Compare"}
         </button>
       )}
-      {!compact && guidePrimary && <AddToDay key={item.id} id={item.id} />}
       {!compact && !guidePrimary && saved && (
         <Link
           className="text-link"

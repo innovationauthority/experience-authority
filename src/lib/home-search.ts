@@ -1,13 +1,15 @@
 import {
   normalizeSearch,
+  servesIntent,
   activityVocabulary,
   searchTerms,
   tokens,
   termMatches,
   searchDuration,
+  citySpellingMatch,
 } from "./normalize-search";
 
-import { fitsHour, fitsTwoHours } from "./visit-time";
+import { withinSearchTime } from "./visit-time";
 export type SearchEntry = {
   slug: string;
   title: string;
@@ -24,6 +26,7 @@ type Suggestion = Pick<
   "slug" | "title" | "place" | "country" | "photo"
 > & {
   destination?: string;
+  correction?: boolean;
 };
 
 export function searchIndex(entries: SearchEntry[]) {
@@ -55,6 +58,7 @@ export function searchIndex(entries: SearchEntry[]) {
     return {
       item,
       identity,
+      activity: tokens(activityVocabulary[item.slug] ?? ""),
       words: tokens(
         identity +
           " " +
@@ -83,7 +87,7 @@ export function searchSuggestions(
     value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const word = (v: string) =>
     new RegExp(`(^|[^a-z0-9])${escape(v)}([^a-z0-9]|$)`, "i");
-  const { time, text } = searchDuration(needle);
+  const { time, text, strict } = searchDuration(needle);
   const terms = searchTerms(text);
   if (!terms.length && !time) return [];
   const phrase = word(needle);
@@ -95,12 +99,9 @@ export function searchSuggestions(
     return 0;
   };
   const matches = index.guides
-    .flatMap(({ item, identity, words }) => {
-      if (
-        time &&
-        !(time === "hour" ? fitsHour(item.slug) : fitsTwoHours(item.slug))
-      )
-        return [];
+    .flatMap(({ item, identity, words, activity }) => {
+      if (!servesIntent(item.slug, needle)) return [];
+      if (time && !withinSearchTime(item.slug, time, strict)) return [];
       const full = terms.every((term) => termMatches(words, term));
       if (
         !full &&
@@ -116,6 +117,7 @@ export function searchSuggestions(
           item,
           score:
             localScore(item.place, item.area) +
+            (terms.some((term) => termMatches(activity, term)) ? 2 : 0) +
             (identity === needle
               ? 50
               : phrase.test(identity)
@@ -150,6 +152,24 @@ export function searchSuggestions(
       destination: href,
       title: `${area.count} ${area.count === 1 ? "experience" : "experiences"} in ${area.country}`,
     }));
+  if (!matches.length && !places.length && !time && terms.length === 1) {
+    const alternatives = [...index.areas].filter(([, area]) =>
+      citySpellingMatch(needle, area.name),
+    );
+    if (alternatives.length === 1) {
+      const [href, area] = alternatives[0];
+      return [
+        {
+          slug: href,
+          place: area.name,
+          country: area.country,
+          correction: true,
+          destination: href,
+          title: `${area.count} ${area.count === 1 ? "experience" : "experiences"} in ${area.country}`,
+        },
+      ];
+    }
+  }
   const exactPlaces = places.filter(({ score }) => score >= 40);
   return [
     ...exactPlaces,

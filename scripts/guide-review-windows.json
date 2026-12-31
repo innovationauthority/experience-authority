@@ -3744,8 +3744,8 @@
     "regionSlug": "kamakura"
   },
   "/experiences/follow-a-cartoon-into-an-aubusson-tapestry": {
-    "availableFrom": "2026-12-27",
-    "reviewBy": "2026-12-31",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-02-01",
     "countrySlug": "france",
     "regionSlug": "aubusson"
   },
@@ -4164,8 +4164,8 @@
     "regionSlug": "matsuyama"
   },
   "/experiences/bath-herschel-garden-uranus": {
-    "availableFrom": "2026-12-27",
-    "reviewBy": "2027-01-03",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-01-30",
     "countrySlug": "united-kingdom",
     "regionSlug": "bath"
   },
@@ -4428,7 +4428,7 @@
     "regionSlug": "stockholm"
   },
   "/experiences/hong-kong-mplus-everyday-design": {
-    "availableFrom": "2026-12-27",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-01-10",
     "countrySlug": "hong-kong",
     "regionSlug": "kowloon"
@@ -5268,7 +5268,7 @@
     "regionSlug": "barcelona"
   },
   "/experiences/follow-video-art-into-the-room-in-amsterdam": {
-    "availableFrom": "2026-12-27",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-01-10",
     "countrySlug": "netherlands",
     "regionSlug": "amsterdam"

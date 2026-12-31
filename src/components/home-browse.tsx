@@ -194,7 +194,7 @@ export function HomeBrowse({
       aria-labelledby="where-next"
     >
       <div className="front-heading">
-        <h2 id="where-next">Where next?</h2>
+        <h2 id="where-next">Explore</h2>
         <label className="front-choice">
           <span aria-hidden="true">
             {groups.find((entry) => entry.slug === pending)?.name ??

@@ -1,9 +1,12 @@
 import { PageIntro } from "@/components/editorial";
+import { currentDiscovery } from "@/lib/daily-discovery";
+import { getExperiences } from "@/lib/data";
+import { toCardExperience } from "@/lib/catalog-projections";
 import { PassportView } from "@/components/passport-view";
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
   "My Passport",
-  "Your device-local collection of curiosities, future journeys and experiences to return to.",
+  "Keep guides in this browser, compare up to three and plan a day.",
   "/passport",
   true,
 );
@@ -13,6 +16,7 @@ export default async function Passport({
   searchParams: Promise<{ view?: string }>;
 }) {
   const params = await searchParams;
+  const pick = currentDiscovery(getExperiences());
   const view = [
     "all",
     "saved",
@@ -25,13 +29,11 @@ export default async function Passport({
     ? params.view!
     : "all";
   return (
-    <div className="wrap page-section">
-      <PageIntro eyebrow="Your way through the world" title="My Passport.">
-        <p>
-          Save experiences, compare your favourites and plan your days.
-        </p>
+    <div className="wrap page-section index-edition passport-page">
+      <PageIntro eyebrow="Saved in this browser" title="My Passport">
+        <p>Compare up to three guides, then choose what goes into your day.</p>
       </PageIntro>
-      <PassportView view={view} />
+      <PassportView view={view} pick={pick && toCardExperience(pick.item)} />
     </div>
   );
 }

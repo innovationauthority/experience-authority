@@ -23,8 +23,8 @@ export const homeCovers = [
   },
   {
     slug: "give-a-green-mill-jazz-set-your-attention",
-    title: "The sound of Uptown.",
-    place: "Chicago",
+    title: "Who answers the solo?",
+    place: "Uptown, Chicago",
     position: "50% 42%",
     description:
       "At the Green Mill, pick one instrument to follow through a jazz set. Listen for the moment another player answers it.",
@@ -271,11 +271,11 @@ export const homeCovers = [
   },
   {
     slug: "a-bowl-of-attention",
-    title: "A bowl of tea in Kyoto.",
-    place: "Higashiyama",
+    title: "Whisk matcha in Kyoto.",
+    place: "Higashiyama, Kyoto",
     position: "50% 31%",
     description:
-      "Watch your host prepare matcha at the Flower Teahouse. Then take the whisk and see how a small change of pace alters the foam.",
+      "Watch the host’s wrist at Flower Teahouse. Then take the bamboo whisk and see how a change of pace alters the foam.",
     time: "45 minutes",
     related: [
       {

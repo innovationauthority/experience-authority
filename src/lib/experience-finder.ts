@@ -14,11 +14,13 @@ import {
 import {
   searchTerms,
   activityVocabulary,
+  servesIntent,
   termMatches,
   tokens,
   searchDuration,
+  citySpellingMatch,
 } from "./normalize-search";
-import { fitsHour, fitsTwoHours } from "./visit-time";
+import { fitsHour, fitsTwoHours, withinSearchTime } from "./visit-time";
 
 export const timeFits = [
   { value: "hour", label: "About an hour or less" },
@@ -120,20 +122,7 @@ export function suggestedCity(items: FinderItem[], query: FinderQuery) {
       item.regionSlug,
       item.place,
     );
-    const candidate = normalizeSearch(name);
-    if (candidate === word || Math.abs(candidate.length - word.length) > 1)
-      continue;
-    let i = 0;
-    while (candidate[i] === word[i]) i++;
-    if (
-      candidate.slice(i + 1) === word.slice(i) ||
-      candidate.slice(i) === word.slice(i + 1) ||
-      candidate.slice(i + 1) === word.slice(i + 1) ||
-      (candidate[i] === word[i + 1] &&
-        candidate[i + 1] === word[i] &&
-        candidate.slice(i + 2) === word.slice(i + 2))
-    )
-      names.add(name);
+    if (citySpellingMatch(word, name)) names.add(name);
   }
   if (names.size === 1) return [...names][0];
 }
@@ -195,8 +184,10 @@ export function matchesFinder(item: FinderItem, query: FinderQuery) {
   )
     return false;
   const input = (query.q ?? "").trim();
-  const { time: requested, text: search } = searchDuration(input);
-  if (requested && !matchesTime(item.slug, requested)) return false;
+  if (input && !servesIntent(item.slug, input.toLowerCase())) return false;
+  const { time: requested, text: search, strict } = searchDuration(input);
+  if (requested && !withinSearchTime(item.slug, requested, strict))
+    return false;
   const isNewYorkCityAlias = search.toLowerCase() === "nyc";
   const profile = discoveryProfiles[item.slug];
   const interest = interestForSlug(query.interest);
@@ -222,6 +213,7 @@ export function orderFinderMatches<T extends FinderItem>(
   const matches = items.filter((item) => matchesFinder(item, query));
   const needle = normalizeSearch(query.q ?? "").trim();
   if (!needle) return matches;
+  const intent = searchTerms(needle);
   const ranked = matches.map((item) => {
     const area = normalizeSearch(
       item.regionSlug
@@ -238,7 +230,9 @@ export function orderFinderMatches<T extends FinderItem>(
           : title.includes(needle)
             ? 1
             : 0;
-    return { item, score };
+    const activity = tokens(activityVocabulary[item.slug] ?? "");
+    const specific = intent.some((term) => termMatches(activity, term));
+    return { item, score, specific };
   });
   // A named destination wins over unrelated text fragments (Porto vs Porto Novo).
   const local = ranked.some(({ score }) => score === 3);
@@ -247,7 +241,9 @@ export function orderFinderMatches<T extends FinderItem>(
       ({ score, item }) =>
         !local || score === 3 || normalizeSearch(item.country) === needle,
     )
-    .sort((a, b) => b.score - a.score)
+    .sort(
+      (a, b) => b.score - a.score || Number(b.specific) - Number(a.specific),
+    )
     .map(({ item }) => item);
 }
 

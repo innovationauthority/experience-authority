@@ -1,13 +1,11 @@
 import Link from "next/link";
+export const metadata = { robots: { index: false, follow: false } };
 export default function NotFound() {
   return (
     <div className="wrap not-found">
-      <p className="eyebrow">404 / A path not on the map</p>
-      <h1>A different way in.</h1>
-      <p>
-        This page may have moved, may not be public, or may never have been
-        published. Protected and unpublished stories do not provide access here.
-      </p>
+      <p className="eyebrow">Error 404</p>
+      <h1>We can’t find that page.</h1>
+      <p>Try searching for the place or activity in Compass.</p>
       <Link href="/explore" className="button">
         Return to Compass ↗
       </Link>

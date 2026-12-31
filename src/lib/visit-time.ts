@@ -238,6 +238,56 @@ const excludingQueues = new Map<string, readonly [number, number]>([
 ]);
 export const visitMinutes = new Map<string, readonly [number, number]>([
   ...excludingQueues,
+  ["kyoto-listen-for-the-koto-before-the-stage-changes-in-gion", [60, 60]],
+  // Whole on-site visits supported by each guide's public duration. No transfers.
+  ["a-bowl-of-attention", [45, 45]],
+  ["shape-a-kyoto-season-in-sweet-paste", [75, 75]],
+  ["play-the-wall-in-biarritz", [90, 90]],
+  ["paint-the-pattern-you-noticed", [120, 120]],
+  ["compare-buildings-on-foot-at-the-vitra-campus", [120, 120]],
+  ["find-a-victorian-painters-world-behind-a-london-door", [60, 90]],
+  ["follow-water-through-murin-ans-borrowed-landscape", [60, 60]],
+  ["sit-with-tea-and-a-question-at-shunkoin", [120, 120]],
+  ["braid-a-small-kyoto-cord-one-crossing-at-a-time", [50, 60]],
+  ["draw-kyoto-in-wax-before-the-indigo-arrives", [90, 120]],
+  ["give-kyoto-one-unhurried-pond-loop", [45, 75]],
+  ["london-f1-arcade-first-simulator-race", [60, 60]],
+  ["seoul-magok-botanic-park-glasshouse", [60, 90]],
+  ["paris-bourse-rotunda", [90, 90]],
+  ["tokyo-origami-kaikan-mini", [20, 30]],
+  ["singapore-altitudex-first-flight", [90, 90]],
+  ["seoul-myeongdong-nanta", [90, 90]],
+  ["biarritz-taste-what-the-fish-hall-has-today", [45, 75]],
+  ["lift-a-pattern-from-the-water", [120, 120]],
+  ["lift-a-sheet-of-paper-from-water-in-tokyo", [45, 45]],
+  ["zagreb-tesla-demonstration-lab", [60, 60]],
+  ["mainz-find-a-roman-sanctuary-below-a-shopping-street", [40, 65]],
+  ["kobarid-follow-the-valley-across-a-museum-map", [60, 90]],
+  ["grasse-read-a-provence-table-through-ceramics", [45, 65]],
+  ["sharjah-follow-the-sky-from-astrolabe-to-dome", [70, 100]],
+  ["cambridge-move-the-cursor-on-an-old-screen", [75, 100]],
+  ["lausanne-follow-a-repeat-in-the-art-brut-collection", [75, 100]],
+  ["garden-route-follow-the-wheels-under-a-steam-engine", [60, 90]],
+  ["nassau-pick-a-bahamian-artist-and-go-back", [60, 90]],
+  ["baku-follow-a-carpet-to-its-edges", [60, 90]],
+  ["barbados-read-a-prison-yard-at-the-garrison", [60, 90]],
+  ["nice-follow-a-colour-through-the-matisse-collection", [60, 90]],
+  ["reykjavik-vesturbaejarlaug-neighbourhood-pool", [45, 75]],
+  ["basel-paper-mill-pull-a-sheet", [60, 90]],
+  ["las-vegas-pinball-hall-machines", [45, 90]],
+  ["tokyo-mori-mariko-mori-all-that-shines", [60, 90]],
+  ["buenos-aires-malba-art", [60, 90]],
+  ["ghent-design-museum-new-wing", [60, 90]],
+  ["seoul-hikr-kpop-playground", [45, 90]],
+  ["leave-bangkoks-hurry-at-the-edge-of-a-wetland", [45, 90]],
+  ["meet-the-capes-plants-on-a-gentler-city-walk", [45, 90]],
+  ["find-the-stone-inside-a-florentine-picture", [60, 90]],
+  ["read-valencias-trading-history-in-a-stone-forest", [45, 75]],
+  ["give-chicago-an-hour-under-glass", [60, 90]],
+  ["pause-by-the-loch-in-dr-neils-garden", [45, 75]],
+  ["turn-the-world-around-in-vienna", [45, 90]],
+  ["pause-where-kowloons-towers-meet-a-garden", [45, 90]],
+
   // Edition 85. On-site allowances only. The half-day desert circuit stays unbounded.
   ["falkirk-step-inside-the-horse-that-bows-over-the-canal", [25, 25]],
   ["falkirk-read-a-country-house-from-its-kitchen", [45, 60]],
@@ -809,4 +859,15 @@ export function visitTimeLabel(slug: string) {
     : min === 120
       ? "About 2 hours"
       : "About " + min + " min";
+}
+
+// “Under” is a hard upper bound. Exclude visits with an unknown queue.
+export function withinSearchTime(slug: string, time: string, strict: boolean) {
+  if (!strict) return time === "hour" ? fitsHour(slug) : fitsTwoHours(slug);
+  const range = visitMinutes.get(slug);
+  return (
+    !!range &&
+    !excludingQueues.has(slug) &&
+    range[1] < (time === "hour" ? 60 : 120)
+  );
 }

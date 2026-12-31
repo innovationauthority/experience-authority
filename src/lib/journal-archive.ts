@@ -5,6 +5,10 @@ import { journalArticles, type ResolvedJournalArticle } from "./journal";
 // practical instructions, photographs or unresolved guide references.
 const notes = new Map<string, string>([
   [
+    "kyoto-a-calendar-in-one-bite",
+    "A maker can suggest the season with the bend of a petal. Try describing the smallest gesture that turns a piece of sweet paste into something you recognise. Then look for the same shape outside.",
+  ],
+  [
     "tokyo-art-dinner-and-a-live-set",
     "An exhibition can overrun in the best possible way. A band has a downbeat to keep. In Tokyo, choose which of the two you want to linger over, then look for dinner within a short walk of that door. Save the cross-city trip for an evening of its own.",
   ],

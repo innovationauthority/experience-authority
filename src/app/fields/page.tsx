@@ -26,11 +26,11 @@ export default function Fields() {
     "shared-rituals": "stay-for-the-session",
   };
   return (
-    <div className="wrap page-section fields-page">
-      <PageIntro eyebrow="Eight ways in" title="Follow your curiosity.">
+    <div className="wrap page-section index-edition fields-page">
+      <PageIntro eyebrow="Eight ways in" title="What do you feel like?">
         <p>
-          Start with what you feel like doing. Find the place through the
-          experience.
+          Choose an interest, then narrow the guides by place and the time you
+          have.
         </p>
       </PageIntro>
       <div className="place-card-grid">

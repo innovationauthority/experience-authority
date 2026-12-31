@@ -334,7 +334,18 @@ export default async function Experience({ params, searchParams }: Props) {
                 </p>
                 <p>
                   <strong>Independent public-source guide.</strong> No EA visit,
-                  local validation or provider partnership.
+                  local validation or provider partnership. Checked{" "}
+                  <time dateTime={item.guideReview.checkedOn}>
+                    {new Intl.DateTimeFormat("en-GB", {
+                      day: "numeric",
+                      month: "short",
+                      year: "numeric",
+                      timeZone: "UTC",
+                    }).format(
+                      new Date(item.guideReview.checkedOn + "T12:00:00Z"),
+                    )}
+                  </time>
+                  .
                 </p>
               </div>
             </div>

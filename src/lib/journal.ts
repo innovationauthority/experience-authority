@@ -46,7 +46,9 @@ export type ResolvedJournalArticle = JournalArticle & {
   readingMinutes: number;
 };
 
+import { kyotoSweets } from "./journal-kyoto";
 export const journalArticles = [
+  kyotoSweets,
   ...cityJournal,
   coastalJournal,
   {
@@ -631,10 +633,12 @@ const wordCount = (article: JournalArticle) =>
  */
 export function getJournalArticles(
   activeGuides: readonly PublicExperience[],
+  asOf = new Date().toISOString().slice(0, 10),
 ): ResolvedJournalArticle[] {
   const bySlug = new Map(activeGuides.map((guide) => [guide.slug, guide]));
 
   return journalArticles.flatMap((article) => {
+    if (article.publishedOn > asOf) return [];
     const guides = article.guideSlugs.flatMap((slug) => {
       const guide = bySlug.get(slug);
       return guide ? [guide] : [];

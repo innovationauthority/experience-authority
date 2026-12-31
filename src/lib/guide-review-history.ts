@@ -27486,3 +27486,102 @@ const dec28History: Record<string, GuideReview> = {
 for (const [slug, review] of Object.entries(dec28History)) {
   (guideReviewHistory[slug] ??= []).push(review);
 }
+
+const beforeDec31: Record<string,GuideReview> = {
+  "follow-a-cartoon-into-an-aubusson-tapestry": {
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27",
+    "scope": "public_programme",
+    "reviewBy": "2026-12-31",
+    "accessUrl": "https://www.cite-tapisserie.fr/le-musee/expositions",
+    "sources": [
+      {
+        "title": "Cité internationale de la tapisserie: exhibition calendar",
+        "url": "https://www.cite-tapisserie.fr/le-musee/expositions",
+        "note": "Exhibition listings and seasonal closure. Check the current hang directly with the museum."
+      },
+      {
+        "title": "Aubusson: the Miyazaki works",
+        "url": "https://www.cite-tapisserie.fr/fr/programmation/dark-turquoise/l-imaginaire-de-hayao-miyazaki-en-tapisserie-d-aubusson",
+        "note": "The museum describes the series, a loan to Angers and the annual January closure."
+      },
+      {
+        "title": "Cité: weaving Miyazaki",
+        "url": "https://www.cite-tapisserie.fr/le-musee/les-aventures-tissees/l-imaginaire-de-hayao-miyazaki",
+        "note": "Film stills, weaving workshops and the progress of the six commissions."
+      },
+      {
+        "title": "Cité: visitor information",
+        "url": "https://www.cite-tapisserie.fr/en/vous-etes/visiteur",
+        "note": "Winter hours, midday break and weekly closure."
+      }
+    ]
+  },
+  "bath-herschel-garden-uranus": {
+    "reviewBy": "2027-01-03",
+    "scope": "public_admission",
+    "accessUrl": "https://herschelmuseum.org.uk/visit/",
+    "sources": [
+      {
+        "title": "Herschel Museum of Astronomy: visit",
+        "url": "https://herschelmuseum.org.uk/visit/",
+        "note": "Current seasonal hours, admissions and access information for the townhouse."
+      },
+      {
+        "title": "Herschel Museum of Astronomy: explore the museum",
+        "url": "https://herschelmuseum.org.uk/about/explore/",
+        "note": "Workshop, garden and telescope replica."
+      },
+      {
+        "title": "Visit Bath: Herschel Museum of Astronomy",
+        "url": "https://www.visitbath.co.uk/things-to-do/herschel-museum-of-astronomy-p26431",
+        "note": "Local visitor listing and context for the Herschels’ house."
+      }
+    ],
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  },
+  "hong-kong-mplus-everyday-design": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27",
+    "reviewBy": "2027-01-10",
+    "accessUrl": "https://www.mplus.org.hk/en/exhibitions/design-ah-experience-the-wonder-of-everyday-design/",
+    "sources": [
+      {
+        "title": "Design Ah! at M+",
+        "url": "https://www.mplus.org.hk/en/exhibitions/design-ah-experience-the-wonder-of-everyday-design/",
+        "note": "Official final date for this exhibition and the exhibition-specific ticket."
+      },
+      {
+        "title": "M+ visitor information",
+        "url": "https://www.mplus.org.hk/en/plan-your-visit/",
+        "note": "Opening, access and ticket information."
+      }
+    ]
+  },
+  "follow-video-art-into-the-room-in-amsterdam": {
+    "basis": "public_sources",
+    "scope": "public_admission",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27",
+    "reviewBy": "2027-01-10",
+    "accessUrl": "https://nxtmuseum.com/exhibition/pioneers-of-media-art",
+    "sources": [
+      {
+        "title": "Nxt: Pioneers of Media Art",
+        "url": "https://nxtmuseum.com/exhibition/pioneers-of-media-art",
+        "note": "The specific exhibition closes on 10 January 2027. Other programmes use a separate listing."
+      },
+      {
+        "title": "Nxt: plan your visit",
+        "url": "https://nxtmuseum.com/planyourvisit",
+        "note": "Address, tickets and visitor preparation."
+      }
+    ]
+  }
+};
+for(const [slug,review] of Object.entries(beforeDec31)){(guideReviewHistory[slug]??=[]).push(review)}

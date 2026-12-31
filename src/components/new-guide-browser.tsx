@@ -1,7 +1,8 @@
 "use client";
+import { readCard, type CardRow } from "@/lib/card-wire";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import {
   browseInterests as interests,
   interestForSlug,
@@ -35,12 +36,14 @@ const releaseDate = new Intl.DateTimeFormat("en-GB", {
 });
 
 export function NewGuideBrowser({
-  items,
+  rows,
+  releaseCount,
   allPlaces,
   today,
   reviewedPlaces = [],
 }: {
-  items: ReleaseItem[];
+  releaseCount: number;
+  rows: (readonly [CardRow, string])[];
   allPlaces: Pick<DiscoveryChoice, "id" | "countrySlug" | "regionSlug">[];
   today: string;
   reviewedPlaces?: {
@@ -51,12 +54,53 @@ export function NewGuideBrowser({
     regionSlug: string;
   }[];
 }) {
+  const first = useMemo<ReleaseItem[]>(
+    () => rows.map(([row, date]) => ({ ...readCard(row), date })),
+    [rows],
+  );
+  const [archive, setArchive] = useState<ReleaseItem[]>([]);
+  const [loading, setLoading] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const items = useMemo(() => first.concat(archive), [first, archive]);
+  const complete =
+    archive.length > 0 ||
+    new Set(first.map((i) => i.date)).size >= releaseCount;
+  async function loadArchive() {
+    if (complete || loading) return;
+    setLoading(true);
+    setFailed(false);
+    try {
+      const response = await fetch("/api/release-archive", {
+        credentials: "omit",
+        cache: "no-store",
+      });
+      if (!response.ok) throw Error();
+      const payload = await response.json();
+      if (
+        payload.today !== today ||
+        payload.latest !== first[0]?.date ||
+        payload.count !== releaseCount ||
+        !payload.rows?.length
+      )
+        throw Error();
+      setArchive(
+        payload.rows.map(([row, date]: readonly [CardRow, string]) => ({
+          ...readCard(row),
+          date,
+        })),
+      );
+    } catch {
+      setFailed(true);
+    } finally {
+      setLoading(false);
+    }
+  }
   const { data, ready } = usePassport();
   const [editionCount, setEditionCount] = useState(1);
   const [filters, setFilters] = useState(allReleases);
   const { period, interest, country, region, personal } = filters;
   const saved = Object.keys(data.saved);
-  const areas = savedAreas(allPlaces, saved);
+  const areas = savedAreas([...first, ...allPlaces], saved);
   const weekCount = items.filter((item) =>
     withinPublicationWeek(item.date, today),
   ).length;
@@ -125,91 +169,104 @@ export function NewGuideBrowser({
             </p>
           </div>
         )}
-        <details className="new-filter-disclosure">
+        <details
+          className="new-filter-disclosure"
+          onToggle={(e) => {
+            if (e.currentTarget.open) void loadArchive();
+          }}
+        >
           <summary>
             Filter by date, interest or place
             {hasFilters ? " · filters active" : ""}
           </summary>
-          <div className="local-planning-filters new-guide-filters">
-            <label>
-              Published
-              <select
-                value={period}
-                onChange={(event) =>
-                  change({ ...filters, period: event.target.value })
-                }
-              >
-                <option value="">All publication dates</option>
-                <option value="week">Past 7 days</option>
-              </select>
-            </label>
-            <label>
-              What interests you
-              <select
-                value={interest}
-                onChange={(event) =>
-                  change({ ...filters, interest: event.target.value })
-                }
-              >
-                <option value="">All interests</option>
-                {interests
-                  .filter((entry) =>
-                    items.some((item) => matchesInterest(item, entry)),
-                  )
-                  .map((entry) => (
-                    <option value={entry.slug} key={entry.slug}>
-                      {entry.name}
-                    </option>
-                  ))}
-              </select>
-            </label>
-            <label>
-              Country or territory
-              <select
-                value={country}
-                onChange={(event) =>
-                  change({
-                    ...filters,
-                    country: event.target.value,
-                    region: "",
-                  })
-                }
-              >
-                <option value="">Anywhere</option>
-                {countries.map(([slug, name]) => (
-                  <option value={slug} key={slug}>
-                    {name}
-                  </option>
-                ))}
-              </select>
-            </label>
-            {cityOptions.length > 0 && (
+          {complete ? (
+            <div className="local-planning-filters new-guide-filters">
               <label>
-                City or area
+                Published
                 <select
-                  value={region ? `${country}|${region}` : ""}
-                  onChange={(event) => {
-                    const [selectedCountry, selectedRegion = ""] =
-                      event.target.value.split("|");
+                  value={period}
+                  onChange={(event) =>
+                    change({ ...filters, period: event.target.value })
+                  }
+                >
+                  <option value="">All publication dates</option>
+                  <option value="week">Past 7 days</option>
+                </select>
+              </label>
+              <label>
+                What interests you
+                <select
+                  value={interest}
+                  onChange={(event) =>
+                    change({ ...filters, interest: event.target.value })
+                  }
+                >
+                  <option value="">All interests</option>
+                  {interests
+                    .filter((entry) =>
+                      items.some((item) => matchesInterest(item, entry)),
+                    )
+                    .map((entry) => (
+                      <option value={entry.slug} key={entry.slug}>
+                        {entry.name}
+                      </option>
+                    ))}
+                </select>
+              </label>
+              <label>
+                Country or territory
+                <select
+                  value={country}
+                  onChange={(event) =>
                     change({
                       ...filters,
-                      country: selectedCountry || country,
-                      region: selectedRegion,
-                    });
-                  }}
+                      country: event.target.value,
+                      region: "",
+                    })
+                  }
                 >
-                  <option value="">
-                    {country ? "Every area here" : "Anywhere"}
-                  </option>
-                  {cityOptions.map(({ key, label }) => (
-                    <option key={key} value={key}>
-                      {label}
+                  <option value="">Anywhere</option>
+                  {countries.map(([slug, name]) => (
+                    <option value={slug} key={slug}>
+                      {name}
                     </option>
                   ))}
                 </select>
               </label>
-            )}
-          </div>
+              {cityOptions.length > 0 && (
+                <label>
+                  City or area
+                  <select
+                    value={region ? `${country}|${region}` : ""}
+                    onChange={(event) => {
+                      const [selectedCountry, selectedRegion = ""] =
+                        event.target.value.split("|");
+                      change({
+                        ...filters,
+                        country: selectedCountry || country,
+                        region: selectedRegion,
+                      });
+                    }}
+                  >
+                    <option value="">
+                      {country ? "Every area here" : "Anywhere"}
+                    </option>
+                    {cityOptions.map(({ key, label }) => (
+                      <option key={key} value={key}>
+                        {label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
+            </div>
+          ) : (
+            <p role="status">
+              {failed
+                ? "Filters unavailable. Refresh to try again."
+                : "Loading all editions…"}
+            </p>
+          )}
         </details>
         {ready && areas.size > 0 && (
           <div className="new-personal">
@@ -289,20 +346,49 @@ export function NewGuideBrowser({
               heading={`Guides published ${label}`}
               surface={`new-guides-${date}`}
             >
-              {group.map((item) => (
-                <ExperienceCardView key={item.id} item={item} />
+              {group.map((item, position) => (
+                <ExperienceCardView
+                  key={item.id}
+                  item={item}
+                  eager={date === dates[0] && position < 3}
+                />
               ))}
             </ProgressiveGrid>
           </section>
         );
       })}
+      {failed && (
+        <p role="alert">
+          The archive could not load. <a href="/new">Refresh this page</a> to
+          try again.
+        </p>
+      )}
+      {editionCount >= dates.length && !complete && !personal && (
+        <button
+          className="button button-outline"
+          type="button"
+          disabled={loading}
+          onClick={async () => {
+            await loadArchive();
+            setEditionCount(dates.length + 1);
+          }}
+        >
+          {loading
+            ? "Loading editions…"
+            : "Show earlier edition (" +
+              (releaseCount - dates.length) +
+              " remaining)"}
+        </button>
+      )}
       {editionCount < dates.length && (
         <button
           className="button button-outline"
           type="button"
           onClick={() => setEditionCount(editionCount + 1)}
         >
-          Show earlier edition ({dates.length - editionCount} remaining)
+          Show earlier edition (
+          {(complete || personal ? dates.length : releaseCount) - editionCount}{" "}
+          remaining)
         </button>
       )}
     </div>

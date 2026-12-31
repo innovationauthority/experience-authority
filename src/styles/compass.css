@@ -215,48 +215,11 @@
   font-size: 13px;
   white-space: nowrap;
 }
-.compass-results-frame {
-  background: var(--ea-night);
-  padding: clamp(10px, 1.4vw, 22px);
-}
 .compass-results-frame .experience-grid {
-  gap: clamp(12px, 1.4vw, 22px);
   margin: 0;
 }
 .compass-filters-jump {
   display: none;
-}
-.experience-card {
-  background: #fff;
-  border: 1px solid #d5dadd;
-  min-width: 0;
-}
-.experience-card .card-image {
-  aspect-ratio: var(--ea-photo-card);
-}
-.experience-card .card-content {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  align-items: stretch;
-  padding: clamp(14px, 1.6vw, 24px);
-}
-.experience-card .card-meta {
-  font-size: 11px;
-  line-height: 1.32;
-}
-.experience-card .card-content p {
-  margin-bottom: 16px;
-}
-.experience-card .card-content h3 {
-  font-size: clamp(23px, 2vw, 30px);
-}
-.experience-card .card-content .card-planning {
-  margin-top: auto;
-  border-color: #d5dadd;
-}
-.experience-card .card-content .card-planning:has(> :only-child) {
-  grid-template-columns: 1fr;
 }
 .compass-results-frame .experience-card a,
 .compass-results-frame .experience-card button {
@@ -321,13 +284,6 @@
   }
   .compass-results-bar {
     scroll-margin-top: 10px;
-  }
-  .compass-results-frame {
-    padding: 0;
-    background: transparent;
-  }
-  .compass-results-frame .experience-grid {
-    gap: 20px;
   }
 }
 .compass-title h1,
