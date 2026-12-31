@@ -144,7 +144,7 @@ export const guideBatch38: PublicExperience[] = [
     humanReturn:
       "The basket you carry away may matter less as an object than as a measure of the maker's fluency.",
     responsibility:
-      "Confirm the current Thursday date, instructor, materials, accessibility, age limit, capacity, price and cancellation policy. Credit the maker when showing your work and do not copy or commercialise a design. Ask before photographing the instructor. The image shows a named maker with finished baskets, not the current class in progress or an EA visit.",
+      "Confirm the current Thursday date, instructor, materials, accessibility, age limit, capacity, price and cancellation policy. Credit the maker when showing your work and do not copy or commercialise a design. Ask before photographing the instructor. The maker photographed at Charleston City Market illustrates the craft. The class takes place separately at Sweetgrass Inn.",
     evidence:
       "Explore Charleston currently lists a two-hour Thursday class at Sweetgrass Inn from 16 September 2026 to 28 January 2027. National Park Service context locates sweetgrass basketry within Gullah Geechee heritage. These sources support the dated public class and its cultural context. They do not independently verify the instructor for each date, material provenance, benefit distribution or EA attendance.",
     duration:
@@ -165,7 +165,7 @@ export const guideBatch38: PublicExperience[] = [
         {
           title: "Explore Charleston: Sweetgrass Basket Making Class",
           url: "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
-          note: "Current official destination listing with dates, venue, duration, price, age guidance and contact. It is also the exact photograph source.",
+          note: "Current official destination listing with dates, venue, duration, price, age guidance and contact.",
         },
         {
           title:

@@ -58,6 +58,11 @@ try {
       ["/plan", ".journey-place-photo", width <= 700 ? 1 : 1.5],
       ["/plan?chapter=miami", ".trip-proposal-choice .trip-guide-photo"],
       [
+        "/experiences/hear-the-drum-after-sunset",
+        ".prototype-detail-photo",
+        1.25,
+      ],
+      [
         "/experiences/portland-rise-from-the-waterfront-in-a-tram",
         ".prototype-detail-photo",
         1.25,
@@ -127,6 +132,22 @@ try {
           );
           const badge = box.querySelector("a.image-source-badge");
           if (detail && !badge) errors.push(label + " missing in-image credit");
+          if (badge && frame.matches(".prototype-detail-photo")) {
+            const creditRect = badge.getBoundingClientRect();
+            const context = frame.querySelector(".context-photo-label");
+            if (
+              context &&
+              context.getBoundingClientRect().bottom > creditRect.top - 3
+            )
+              errors.push(label + " photo note too close to credit");
+            if (
+              creditRect.left < rect.left ||
+              creditRect.top < rect.top ||
+              Math.abs(rect.right - creditRect.right - 8) > 1 ||
+              Math.abs(rect.bottom - creditRect.bottom - 8) > 1
+            )
+              errors.push(label + " credit outside bottom right inset");
+          }
           if (!detail && badge && !badge.href.includes("53443110493"))
             errors.push(label + " unexpected preview badge");
           const credit =

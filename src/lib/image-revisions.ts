@@ -393,8 +393,7 @@ export const imageRevisions: Record<string, string> = {
     "3cacdc721360",
   "/images/guides/belo-horizonte-follow-the-curve-of-a-former-dance-hall-on-pampulha.jpg":
     "34494a2793e3",
-  "/images/guides/dubai-ride-a-short-section-of-the-al-qudra-cycle-track.jpg":
-    "5cf7d15d6ec0",
+  "/images/guides/dubai-ride-a-short-section-of-the-al-qudra-cycle-track.jpg": "b4ade2102b0e",
   "/images/guides/mumbai-hear-live-music-behind-a-restored-mumbai-proscenium.jpg":
     "0ecc40e29b9a",
   "/images/guides/yokohama-design-a-cup-and-choose-the-soup-inside-it.jpg":
@@ -1016,7 +1015,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/doha-national-museum-desert-rose.jpg": "043c9ecbcbe3",
   "/images/guides/milan-triennale-italian-design.jpg": "eae335a34347",
   "/images/guides/dessau-bauhaus-building-workshop-wing.jpg": "a2b5fd88374d",
-  "/images/guides/aarhus-dokk1-public-library-tour.jpg": "78440954870e",
+  "/images/guides/aarhus-dokk1-public-library-tour.jpg": "e59cc6180bac",
   "/images/guides/chiang-mai-naenna-backstrap-weaving.jpg": "a01b717b8c47",
   "/images/guides/hampton-court-rsn-embroidery-day.jpg": "7f2386e64901",
   "/images/guides/paris-lecole-gouache-jewelry-light.jpg": "da8a0abf8a83",
@@ -1146,7 +1145,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/paarl-babylonstoren-garden.jpg": "f17e5d18a11a",
   "/images/guides/berlin-vabali-sauna.jpg": "b987d098a2fb",
   "/images/guides/milan-qc-tram-sauna.jpg": "9493c04d0d43",
-  "/images/guides/tokyo-blue-note-live.jpg": "aaa04864df66",
+  "/images/guides/tokyo-blue-note-live.jpg": "2f326925299b",
   "/images/guides/reykjavik-harpa-symphony.jpg": "f228a83ea645",
   "/images/guides/singapore-labyrinth.jpg": "482900686048",
   "/images/guides/barcelona-disfrutar.jpg": "f54b52e10d91",
@@ -1246,7 +1245,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/ikeda-chicken-ramen-making.jpg": "ff24b6236804",
   "/images/guides/jaipur-blue-pottery-making.jpg": "1050dc3ac91a",
   "/images/guides/vancouver-seabus-crossing.jpg": "0c60bd09c430",
-  "/images/guides/san-francisco-golden-gate-cycle.jpg": "b76f53f8e1cf",
+  "/images/guides/san-francisco-golden-gate-cycle.jpg": "f61883ce0510",
   "/images/guides/barcelona-montjuic-cable-car.jpg": "9f5a641a56e9",
   "/images/guides/paris-carnavalet-shop-signs.jpg": "7c194e57a50d",
   "/images/guides/prague-klementinum-meridian.jpg": "f2b73ad37cd7",
@@ -1443,7 +1442,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/takaoka-nousaku.jpg": "0301d744c1d2",
   "/images/guides/hoi-an-thanh-truc-lantern.jpg": "842952da2585",
   "/images/guides/chiang-mai-silver-ring.jpg": "157354fb24e5",
-  "/images/guides/berlin-tempelhofer-cycle.jpg": "855690c811aa",
+  "/images/guides/berlin-tempelhofer-cycle.jpg": "0a53868bf523",
   "/images/guides/auckland-cup-sailing.jpg": "d736491d78f5",
   "/images/guides/new-york-governors-cycle.jpg": "1e447def19cc",
   "/images/guides/madrid-beti-jai.jpg": "05a228a9e150",
@@ -1549,10 +1548,10 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/chinchero-weaving-demonstration.jpg": "a127fb4d931e",
   "/images/guides/niue-uga-forest.jpg": "556852e30b17",
   "/images/guides/mindelo-le-metalo-live.webp": "ec83948222cb",
-  "/images/guides/wadi-rum-camp-night.jpg": "fae483e97cd1",
+  "/images/guides/wadi-rum-camp-night.jpg": "4047caf619ce",
   "/images/guides/hopkins-garifuna-hudut.jpg": "ee4bd23d277d",
   "/images/guides/gisakura-tea.jpg": "10c8f01615a6",
-  "/images/guides/charleston-sweetgrass.png": "fd5e8f07bc6e",
+  "/images/guides/charleston-sweetgrass.jpg": "319ffc9d351d",
   "/images/guides/kyrgyz-yurt-installation.jpg": "32703b737aa3",
   "/images/guides/dili-tais-workshop.jpg": "1daa52fdb0cf",
   "/images/guides/prague-sokol-house.jpg": "7418b926aa9b",
@@ -1565,7 +1564,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/sarajevo-sevdah-house.jpg": "ed2ef1ff3a20",
   "/images/guides/prizren-filigree-workbench.jpg": "5c16dce48d38",
   "/images/guides/faroe-chain-dance.jpg": "edfac11c20d5",
-  "/images/guides/seychelles-moutya-night.png": "35e71db8b8a9",
+  "/images/guides/seychelles-moutya-night.jpg": "f6244fc7565a",
   "/images/guides/barbados-road-tennis.jpg": "25a88d27996d",
   "/images/guides/nassau-educulture-junkanoo.jpg": "7308b3dd137b",
   "/images/guides/heeia-fishpond-workday.jpg": "5e65d51bf12c",
@@ -2259,7 +2258,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "a0eca1d4ea98";
+export const imageEdition = "5c19b7ca7eac";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

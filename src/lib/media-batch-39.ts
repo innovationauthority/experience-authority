@@ -93,23 +93,23 @@ export const mediaBatch39: readonly GuideMedia[] = [
   {
     guideId: "wadi-rum-real-bedouin-camp",
     src: "/images/guides/wadi-rum-camp-night.jpg",
-    alt: "A dense field of stars hangs above the dark sandstone silhouettes surrounding a camp in Wadi Rum.",
-    title: "Night above Real Bedouin Experience camp",
-    photographer:
-      "Real Bedouin Experience Tours and Camp. Individual photographer not named",
-    sourceUrl: "https://www.wadirum-jordan.com/overnight-stay.html",
-    licenseName:
-      "Official operator photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.wadirum-jordan.com/overnight-stay.html",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-09-19",
+    title: "Wadi Rum in the last light",
+    alt: "Tents sit below layers of sandstone turning pink across the valley floor in Wadi Rum.",
+    photographer: "Shashi Ghosh",
+    sourceUrl:
+      "https://unsplash.com/photos/desert-camp-in-wadi-rum-mountains-quWGLHpZyzU",
+    licenseName: "Unsplash License",
+    licenseUrl: "https://unsplash.com/license",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-31",
+    firstPublishedOn: "2026-09-19",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-19",
+      checkedOn: "2026-12-31",
       rationale:
-        "The restrained night exposure leaves the rock mass intact and avoids the overprocessed Milky Way cliché. It gives the overnight guide a quiet, credible sense of scale.",
+        "The shaded foreground and receding mountains make the change in light visible even at thumbnail size.",
     },
     depiction:
-      "The night sky above the named Wadi Rum camp in an operator photograph. It does not guarantee visibility, weather, light levels, room conditions or a future stay and does not prove an EA visit. Reuse rights have not been independently cleared.",
+      "A view across Wadi Rum in Jordan. The tents in the distance do not identify the featured accommodation. Resized for web display. Cropped responsively.",
   },
 ];

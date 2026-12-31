@@ -208,25 +208,24 @@ export const mediaBatch68: readonly GuideMedia[] = [
   {
     guideId: "aarhus-dokk1-public-library-tour",
     src: "/images/guides/aarhus-dokk1-public-library-tour.jpg",
-    title:
-      "The public information and reception area inside Aarhus’s Dokk1 library.",
-    alt: "The public information and reception area inside Aarhus’s Dokk1 library.",
+    title: "A harbour view through Dokk1",
+    alt: "Shelves of books meet tall windows overlooking the harbour at Dokk1 in Aarhus.",
     photographer: "Zorro2212",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:DOKK1_library_in_Aarhus,_Denmark_interior_10.jpg",
+      "https://commons.wikimedia.org/wiki/File:DOKK1_library_in_Aarhus,_Denmark_interior_07.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-11-04",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-11-04",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-04",
+      checkedOn: "2026-12-31",
       rationale:
-        "The frame depicts the documented subject or its named venue. The public information and reception area inside Aarhus’s Dokk1 library.",
+        "The frame connects the books with the working waterfront beyond the glass.",
     },
     depiction:
-      "The public information and reception area inside Aarhus’s Dokk1 library. Resized for web display.",
+      "The library interior in April 2016. Shelving, displays and the route of a guided visit may change. Resized for web display. Cropped responsively. Crops under CC BY-SA 4.0.",
   },
   {
     guideId: "chiang-mai-naenna-backstrap-weaving",

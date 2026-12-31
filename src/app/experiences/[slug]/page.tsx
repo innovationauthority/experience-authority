@@ -81,6 +81,15 @@ export async function generateMetadata({ params }: Props) {
     },
   };
 }
+const photoContext: Readonly<Record<string, string>> = {
+  "a-bowl-of-attention": "Tea preparation · context photograph",
+  "london-lee-valley-track-cycling-taster": "Six Day London · 2016 race",
+  "coil-the-lowcountry-one-stitch-at-a-time":
+    "Charleston City Market · craft context",
+  "hear-the-drum-after-sunset": "Moutya · daytime performance",
+  "stay-until-the-desert-loses-its-colour": "Wadi Rum · landscape view",
+};
+
 function ExpiredGuide({
   location,
 }: {
@@ -245,18 +254,17 @@ export default async function Experience({ params, searchParams }: Props) {
               </span>
             </div>
           )}
-          {item.slug === "a-bowl-of-attention" && (
-            <figcaption className="context-photo-label">
-              Tea preparation · context photograph
-            </figcaption>
-          )}
-          {item.slug === "london-lee-valley-track-cycling-taster" && (
-            <figcaption className="context-photo-label">
-              Six Day London · 2016 race
-            </figcaption>
-          )}
           {media && <PhotoViewer media={media} />}
-          {media && <ImageCredit media={media} />}
+          {media && (
+            <figcaption className="guide-photo-caption">
+              {photoContext[item.slug] && (
+                <span className="context-photo-label">
+                  {photoContext[item.slug]}
+                </span>
+              )}
+              <ImageCredit media={media} />
+            </figcaption>
+          )}
         </figure>
         <header className="prototype-detail-copy">
           <div className="prototype-detail-kicker">

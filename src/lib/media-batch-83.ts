@@ -1708,25 +1708,25 @@ export const mediaBatch83: GuideMedia[] = [
   },
   {
     guideId: "dubai-ride-a-short-section-of-the-al-qudra-cycle-track",
-    title: "A paved cycle track running through the desert at Al Qudra",
     src: "/images/guides/dubai-ride-a-short-section-of-the-al-qudra-cycle-track.jpg",
-    alt: "A paved cycle track running through the desert at Al Qudra.",
+    title: "A lone cyclist on the Al Qudra track",
+    alt: "A cyclist follows a dashed white line into the low desert light on Dubai’s Al Qudra cycle track.",
     photographer: "Nicor",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Al_Qudra_cycle_path_2018_09.jpg",
+      "https://commons.wikimedia.org/wiki/File:Al_Qudra_cycle_path_2018_15.jpg",
     licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-24",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-12-24",
-    depiction:
-      "A paved cycle track running through the desert at Al Qudra. The frame identifies the setting for this guide. Web copy resized with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-24",
+      checkedOn: "2026-12-31",
       rationale:
-        "A paved cycle track running through the desert at Al Qudra. The frame identifies the setting for this guide. Web copy resized with responsive display crops.",
+        "The lone rider and converging lines make the distances on the desert track visible.",
     },
+    depiction:
+      "A section of the Al Qudra path. The photograph does not mark a starting point or establish current conditions. Resized for web display. Cropped responsively. Crops under CC BY-SA 4.0.",
   },
   {
     guideId: "mumbai-hear-live-music-behind-a-restored-mumbai-proscenium",

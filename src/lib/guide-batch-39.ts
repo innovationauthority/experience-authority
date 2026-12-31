@@ -252,7 +252,7 @@ export const guideBatch39: PublicExperience[] = [
     humanReturn:
       "The desert may become most specific when colour disappears and your attention has to move from horizon to sound, temperature and sky.",
     responsibility:
-      "Confirm the current camp, transfer point, room type, bathroom, meals, dietary needs, water, power, temperature, clothing, mobility, child policy, price and cancellation terms. Stay with agreed routes and minimise light and noise. Ask before photographing staff or other guests. The image shows the named camp's night sky, not guaranteed visibility, accommodation conditions or an EA stay.",
+      "Confirm the current camp, transfer point, room type, bathroom, meals, dietary needs, water, power, temperature, clothing, mobility, child policy, price and cancellation terms. Stay with agreed routes and minimise light and noise. Ask before photographing staff or other guests. The photograph shows the wider valley. Confirm the camp location and sleeping arrangements directly.",
     evidence:
       "Real Bedouin Experience currently publishes an overnight camp with transfers, dinner, breakfast, tea and listed accommodation. Jordan Tourism provides protected-area planning context. These sources support a named public stay. They do not guarantee stars or weather, independently assess safety or benefit distribution, verify every amenity on every date or prove EA attendance.",
     duration:
@@ -272,7 +272,7 @@ export const guideBatch39: PublicExperience[] = [
         {
           title: "Real Bedouin Experience Tours and Camp: overnight stay",
           url: "https://www.wadirum-jordan.com/overnight-stay.html",
-          note: "Current direct camp page with accommodation, transfers, dinner, breakfast, tea, price structure and the exact night photograph.",
+          note: "Current direct camp page with accommodation, transfers, dinner, breakfast, tea and pricing.",
         },
         {
           title: "Jordan Tourism Board: Wadi Rum",

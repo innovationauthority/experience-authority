@@ -153,23 +153,24 @@ export const mediaBatch56: readonly GuideMedia[] = [
   {
     guideId: "san-francisco-golden-gate-cycle",
     src: "/images/guides/san-francisco-golden-gate-cycle.jpg",
-    title: "Golden Gate Bridge from the southern tower",
-    alt: "The Golden Gate Bridge's red suspension cables and side path seen beside its southern tower",
-    photographer: "Supercarwaar",
+    title: "A cyclist on the Golden Gate Bridge",
+    alt: "A cyclist rides beside the red railing of the Golden Gate Bridge with the suspension tower behind.",
+    photographer: "Sharon Mollerus",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_from_southern_tower.jpg",
-    licenseName: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      "https://commons.wikimedia.org/wiki/File:Cycling_in_San_Francisco_(167603503).jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-10-21",
+    rightsCheckedOn: "2026-12-31",
+    firstPublishedOn: "2026-10-21",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-10-21",
+      checkedOn: "2026-12-31",
       rationale:
-        "A high-resolution contemporary documentary view shows the actual bridge structure and side-path relationship. It gives a grounded sense of scale without using an old access sign as current routing advice.",
+        "The rider and traffic show the scale of the bridge and the distinction between the sidewalk and the road.",
     },
     depiction:
-      "A view from the bridge near its southern tower. The photograph does not establish which sidewalk is currently open to bicycles. Resized and responsively cropped under the stated licence. No EA attendance, partnership or future conditions are implied.",
+      "A crossing in June 2006. Use the bridge authority’s current rules to choose the correct sidewalk. Cropped responsively.",
   },
   {
     guideId: "barcelona-montjuic-cable-car",

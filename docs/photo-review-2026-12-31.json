@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-31",
+  "scope": "Review of 1,500 public guide thumbnails. Selected originals and responsive crops checked separately.",
+  "replacements": [
+    {
+      "id": "berlin-tempelhofer-cycle",
+      "slug": "cycle-the-runway-that-became-a-berlin-park",
+      "previousSource": "https://commons.wikimedia.org/wiki/File:Runway_Tempelhofer_Feld_2024-05-05_01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tempelhofer_Park_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tempelhofer_Park_1.jpg",
+      "photographer": "Robert Aehnelt",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dimensions": [
+        1595,
+        894
+      ],
+      "focus": "34% 72%",
+      "depiction": "Tempelhofer Park in May 2010. Follow the current signs for cycling and shared access. Cropped responsively. Crops under CC BY-SA 3.0.",
+      "rationale": "The bikes give the stripes a scale that was missing from the empty runway."
+    },
+    {
+      "id": "san-francisco-golden-gate-cycle",
+      "slug": "feel-the-scale-of-the-golden-gate-bridge-by-bike",
+      "previousSource": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_from_southern_tower.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cycling_in_San_Francisco_(167603503).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Cycling_in_San_Francisco_%28167603503%29.jpg",
+      "photographer": "Sharon Mollerus",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "dimensions": [
+        2097,
+        1285
+      ],
+      "focus": "100% 87%",
+      "depiction": "A crossing in June 2006. Use the bridge authority’s current rules to choose the correct sidewalk. Cropped responsively.",
+      "rationale": "The rider and traffic show the scale of the bridge and the distinction between the sidewalk and the road."
+    },
+    {
+      "id": "dubai-ride-a-short-section-of-the-al-qudra-cycle-track",
+      "slug": "dubai-ride-a-short-section-of-the-al-qudra-cycle-track",
+      "previousSource": "https://commons.wikimedia.org/wiki/File:Al_Qudra_cycle_path_2018_09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Qudra_cycle_path_2018_15.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/Al_Qudra_cycle_path_2018_15.jpg",
+      "photographer": "Nicor",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dimensions": [
+        4032,
+        2268
+      ],
+      "focus": "64% 51%",
+      "depiction": "A section of the Al Qudra path. The photograph does not mark a starting point or establish current conditions. Resized for web display. Cropped responsively. Crops under CC BY-SA 4.0.",
+      "rationale": "The lone rider and converging lines make the distances on the desert track visible."
+    },
+    {
+      "id": "aarhus-dokk1-public-library-tour",
+      "slug": "aarhus-dokk1-public-library-tour",
+      "previousSource": "https://commons.wikimedia.org/wiki/File:DOKK1_library_in_Aarhus,_Denmark_interior_10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DOKK1_library_in_Aarhus,_Denmark_interior_07.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5b/DOKK1_library_in_Aarhus%2C_Denmark_interior_07.jpg",
+      "photographer": "Zorro2212",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dimensions": [
+        3872,
+        2592
+      ],
+      "focus": "53% 55%",
+      "depiction": "The library interior in April 2016. Shelving, displays and the route of a guided visit may change. Resized for web display. Cropped responsively. Crops under CC BY-SA 4.0.",
+      "rationale": "The frame connects the books with the working waterfront beyond the glass."
+    },
+    {
+      "id": "isle-of-palms-sweetgrass-class",
+      "slug": "coil-the-lowcountry-one-stitch-at-a-time",
+      "previousSource": "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sweetgrass_Basket_Maker.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/59/Sweetgrass_Basket_Maker.jpg",
+      "photographer": "Mattstone911",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dimensions": [
+        1432,
+        1728
+      ],
+      "focus": "54% 32%",
+      "depiction": "Charleston City Market, July 2012. The maker is demonstrating the regional craft in a different setting. This is not a photograph of the instructor or the class at Sweetgrass Inn. Cropped responsively. Crops under CC BY-SA 3.0.",
+      "rationale": "The open coil and strands show the maker’s handwork. A location label distinguishes the market from the class."
+    },
+    {
+      "id": "mahe-cap-lazare-moutya",
+      "slug": "hear-the-drum-after-sunset",
+      "previousSource": "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moutya_dance_Seychelles.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Moutya_dance_Seychelles.jpg",
+      "photographer": "Gerard Larose, Seychelles Tourism Board",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "dimensions": [
+        640,
+        427
+      ],
+      "focus": "91% 46%",
+      "depiction": "Moutya in Seychelles in daylight, photographed in 2018. This image of the tradition is separate from the evening at Cap Lazare. Cropped responsively.",
+      "rationale": "The footwork, drum and fire are all visible without a promotional caption printed on the photograph."
+    },
+    {
+      "id": "wadi-rum-real-bedouin-camp",
+      "slug": "stay-until-the-desert-loses-its-colour",
+      "previousSource": "https://www.wadirum-jordan.com/overnight-stay.html",
+      "sourceUrl": "https://unsplash.com/photos/desert-camp-in-wadi-rum-mountains-quWGLHpZyzU",
+      "original": "https://images.unsplash.com/photo-1795090352295-9b7422bfbd7a",
+      "photographer": "Shashi Ghosh",
+      "licenseName": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "focus": "50% 51%",
+      "depiction": "A view across Wadi Rum in Jordan. The tents in the distance do not identify the featured accommodation. Resized for web display. Cropped responsively.",
+      "rationale": "The shaded foreground and receding mountains make the change in light visible even at thumbnail size."
+    },
+    {
+      "id": "tokyo-blue-note-live",
+      "slug": "make-an-evening-of-live-jazz-in-aoyama",
+      "previousSource": "https://www.bluenote.co.jp/jp/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Note_Jazz_Club_Tokyo,_Minami-Aoyama_-_Oct_20,_2024.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Blue_Note_Jazz_Club_Tokyo%2C_Minami-Aoyama_-_Oct_20%2C_2024.jpg",
+      "photographer": "Kazuhisa OTSUBO",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "dimensions": [
+        1440,
+        1440
+      ],
+      "focus": "54% 57%",
+      "depiction": "The club entrance in October 2024. The façade does not establish a performance date or line-up. Cropped responsively.",
+      "rationale": "The street view makes the entrance recognisable, without the black bands in the former stage image."
+    }
+  ],
+  "focus": [
+    {
+      "id": "sevres-follow-porcelain-through-two-working-ateliers-at-sevres",
+      "position": "50% 6%"
+    },
+    {
+      "id": "norrkoping-find-an-ordinary-object-in-a-museum-of-work",
+      "position": "50% 37%"
+    },
+    {
+      "id": "vila-franca-read-the-islet-from-the-hillside-steps",
+      "position": "50% 60%"
+    },
+    {
+      "id": "brno-read-the-arches-in-the-water-tanks",
+      "position": "50% 84%"
+    },
+    {
+      "id": "linz-ride-line-50-up-postlingberg",
+      "position": "50% 62%"
+    },
+    {
+      "id": "kobarid-walk-into-the-limestone-room-at-kozjak",
+      "position": "50% 67%"
+    },
+    {
+      "id": "grasse-look-for-fragonard-in-the-cathedral",
+      "position": "50% 55%"
+    },
+    {
+      "id": "delft-find-the-lean-in-the-oude-kerk",
+      "position": "50% 45%"
+    },
+    {
+      "id": "johannesburg-hear-a-live-voice-in-newtown",
+      "position": "50% 74%"
+    },
+    {
+      "id": "dubrovnik-find-the-grain-holes-at-rupe",
+      "position": "50% 69%"
+    },
+    {
+      "id": "beppu-cook-lunch-over-kannawas-steam",
+      "position": "50% 65%"
+    },
+    {
+      "id": "tartu-read-a-garment-across-the-urals",
+      "position": "50% 24%"
+    },
+    {
+      "id": "uji-cross-the-river-by-the-small-islands",
+      "position": "50% 52%"
+    },
+    {
+      "id": "mendoza-read-the-ground-beneath-the-cabildo",
+      "position": "50% 69%"
+    },
+    {
+      "id": "ubud-follow-the-campuhan-ridge-between-the-valleys",
+      "position": "50% 44%"
+    },
+    {
+      "id": "las-vegas-follow-a-quiet-phrase-at-reynolds-hall",
+      "position": "50% 58%"
+    },
+    {
+      "id": "naoshima-watch-a-ferry-port-under-one-roof",
+      "position": "50% 79%"
+    },
+    {
+      "id": "yarra-follow-the-waterworks-into-a-garden",
+      "position": "50% 61%"
+    },
+    {
+      "id": "jerez-listen-for-the-answer-at-a-tabanco",
+      "position": "50% 62%"
+    },
+    {
+      "id": "lofoten-see-why-a-church-needed-so-many-seats",
+      "position": "50% 12%"
+    },
+    {
+      "id": "nice-two-shores-from-castle-hill",
+      "position": "50% 39%"
+    },
+    {
+      "id": "fukuoka-follow-a-silk-thread-on-a-hakata-loom",
+      "position": "50% 62%"
+    },
+    {
+      "id": "follow-a-material-through-quitos-pre-columbian-collection",
+      "position": "50% 61%"
+    },
+    {
+      "id": "compare-the-structure-of-two-indian-textiles-in-ahmedabad",
+      "position": "50% 62%"
+    },
+    {
+      "id": "antwerp-sint-annatunnel-wooden-escalators",
+      "position": "50% 53%"
+    },
+    {
+      "id": "brussels-mim-listen-to-instruments",
+      "position": "50% 73%"
+    },
+    {
+      "id": "montevideo-torres-garcia-museum",
+      "position": "50% 69%"
+    },
+    {
+      "id": "hong-kong-mplus-everyday-design",
+      "position": "50% 37%"
+    },
+    {
+      "id": "cacheuta-termas-mendoza-spa",
+      "position": "50% 65%"
+    },
+    {
+      "id": "melbourne-attica-native-ingredients",
+      "position": "50% 71%"
+    },
+    {
+      "id": "ilhavo-vista-alegre-porcelain-painting",
+      "position": "50% 68%"
+    },
+    {
+      "id": "bucharest-therme-palm",
+      "position": "50% 86%"
+    },
+    {
+      "id": "singapore-tuft-club",
+      "position": "85% 62%"
+    },
+    {
+      "id": "madrid-cerralbo-interiors",
+      "position": "50% 36%"
+    },
+    {
+      "id": "buenos-aires-fileteado-introduction",
+      "position": "28% 94%"
+    },
+    {
+      "id": "lisbon-graca-tile-painting",
+      "position": "50% 80%"
+    },
+    {
+      "id": "valencia-llotja-stone-columns",
+      "position": "50% 26%"
+    },
+    {
+      "id": "santiago-mim-experiment",
+      "position": "50% 72%"
+    },
+    {
+      "id": "athens-kotsanas-mechanisms",
+      "position": "50% 46%"
+    },
+    {
+      "id": "london-dennis-severs-silent",
+      "position": "50% 58%"
+    },
+    {
+      "id": "wellington-kelburn-cable-car",
+      "position": "50% 68%"
+    },
+    {
+      "id": "amsterdam-attic-church",
+      "position": "50% 61%"
+    },
+    {
+      "id": "cape-town-zeitz-guided",
+      "position": "50% 29%"
+    },
+    {
+      "id": "taipei-cookinn-dumplings",
+      "position": "50% 61%"
+    },
+    {
+      "id": "fez-clay-to-mosaic",
+      "position": "50% 37%"
+    },
+    {
+      "id": "edinburgh-public-ceilidh",
+      "position": "50% 66%"
+    },
+    {
+      "id": "biarritz-basque-pelota-initiation",
+      "position": "50% 59%"
+    },
+    {
+      "id": "quebec-outaouais-sugar-shack",
+      "position": "50% 36%"
+    },
+    {
+      "id": "barcelona-castells-merce",
+      "position": "50% 40%"
+    },
+    {
+      "id": "tsaghkunk-lavash",
+      "position": "50% 84%"
+    },
+    {
+      "id": "luang-prabang-natural-dye",
+      "position": "50% 54%"
+    },
+    {
+      "id": "vienna-heuriger",
+      "position": "50% 70%"
+    }
+  ],
+  "holds": [
+    "Museum der Dinge retained its current entrance. Available interior documentation did not establish the permanent open storage display or permission from the venue.",
+    "An unverified performance photo categorised as Blue Note Tokyo was rejected. Its description does not establish the venue.",
+    "The Tuft Club and Fileteado workshops retain their original credited photos with the tools in frame. No new reuse terms inferred."
+  ]
+}

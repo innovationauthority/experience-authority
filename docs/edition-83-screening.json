@@ -2789,8 +2789,8 @@
     "nearestLocal": null,
     "decision": "advance",
     "origin": "replacement",
-    "photo": "https://commons.wikimedia.org/wiki/File:Al_Qudra_cycle_path_2018_09.jpg",
-    "asset": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Al_Qudra_cycle_path_2018_09.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Al_Qudra_cycle_path_2018_15.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/9/96/Al_Qudra_cycle_path_2018_15.jpg",
     "author": "Nicor",
     "license": "CC BY-SA 4.0",
     "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -2799,11 +2799,11 @@
       2268
     ],
     "workingSize": [
-      1280,
-      720
+      2400,
+      1350
     ],
-    "fileHash": "cf824942540a23cfe43f4d97f518404c2c1521c3edcf8744ef43b10ccee91097",
-    "file": "full83/Y5z-c1",
+    "fileHash": "b4ade2102b0e5c990c916c33aab3e97225cdde402f0e50a721cfdd598e63b322",
+    "file": "public/images/guides/dubai-ride-a-short-section-of-the-al-qudra-cycle-track.jpg",
     "credit": "Image: Nicor / Wikimedia Commons ↗",
     "slug": "dubai-ride-a-short-section-of-the-al-qudra-cycle-track"
   },

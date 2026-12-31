@@ -734,7 +734,7 @@ const drafts = [
     responsibility:
       "Choose the correct first or second show and read the seating plan before paying. The music charge and food or drink bill are separate. Age restrictions vary by seating and performance: younger guests are generally limited to qualifying first-show seats with an adult, and preschool children are not admitted. Confirm any under-eighteen booking directly. Follow the venue’s recording rules and ask about mobility needs before selecting a seat.",
     evidence:
-      "The official reservation and FAQ pages document the live-show booking process, charges and age conditions. EA has not attended or reviewed a performer. The room photograph does not promise a particular lineup or table.",
+      "The official reservation and FAQ pages document the live-show booking process, charges and age conditions. EA has not attended or reviewed a performer. The photograph shows the entrance in Minami-Aoyama. Check the programme and seating plan for your date.",
     duration:
       "One booked set, with arrival and meal time confirmed for that performance",
     participation: "Seated live-music performance",

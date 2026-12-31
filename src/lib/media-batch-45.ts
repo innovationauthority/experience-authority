@@ -111,24 +111,23 @@ export const mediaBatch45: readonly GuideMedia[] = [
   {
     guideId: "berlin-tempelhofer-cycle",
     src: "/images/guides/berlin-tempelhofer-cycle.jpg",
-    title: "Runway Tempelhofer Feld 2024-05-05 01",
-    alt: "A white runway stripe leads across the open expanse of Berlin’s Tempelhofer Feld beneath a bank of cloud.",
-    photographer: "Leonhard Lenz",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Runway_Tempelhofer_Feld_2024-05-05_01.jpg",
-    licenseName: "CC0 1.0",
-    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    title: "Cycling on the former Tempelhof runway",
+    alt: "Cyclists and walkers share the runway markings as kites fly over the grass at Tempelhofer Feld.",
+    photographer: "Robert Aehnelt",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Tempelhofer_Park_1.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-22",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-10-14",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-22",
+      checkedOn: "2026-12-31",
       rationale:
-        "A white runway stripe leads across the open expanse of Berlin’s Tempelhofer Feld beneath a bank of cloud. The runway surface and its markings show how much of the airfield remains in the park. Follow current cycling signs.",
+        "The bikes give the stripes a scale that was missing from the empty runway.",
     },
     depiction:
-      "The runway surface and its markings show how much of the airfield remains in the park. Follow current cycling signs. Resized for web and cropped responsively.",
+      "Tempelhofer Park in May 2010. Follow the current signs for cycling and shared access. Cropped responsively. Crops under CC BY-SA 3.0.",
   },
   official(
     "auckland-cup-sailing",

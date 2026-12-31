@@ -787,14 +787,27 @@ h3 {
   }
 }
 
-.context-photo-label {
+.guide-photo-caption {
   position: absolute;
-  inset: auto auto 42px 13px;
-  max-width: calc(100% - 26px);
-  padding: 3px 7px;
-  background: #102632;
+  inset: auto 8px 8px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  pointer-events: none;
+}
+.prototype-detail-photo .guide-photo-caption .image-source-badge {
+  position: static;
+  max-width: 100%;
+  pointer-events: auto;
+}
+.context-photo-label {
+  align-self: flex-start;
+  padding: 4px 7px;
+  background: rgb(35 35 35 / 78%);
   color: #fff;
-  font-size: 12px;
-  line-height: 1.4;
+  font-size: 11px;
+  line-height: 1.25;
   pointer-events: none;
 }

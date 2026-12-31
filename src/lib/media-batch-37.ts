@@ -112,26 +112,25 @@ export const mediaBatch37: readonly GuideMedia[] = [
   },
   {
     guideId: "mahe-cap-lazare-moutya",
-    src: "/images/guides/seychelles-moutya-night.png",
-    alt: "Moutya dancers move around a fire at Cap Lazare after dark as drummers sit at the edge of the circle.",
-    title: "Moutya at Cap Lazare",
-    photographer: "Petit Futé. Individual photographer not named",
+    src: "/images/guides/seychelles-moutya-night.jpg",
+    title: "Moutya by the water in Seychelles",
+    alt: "Dancers and a seated drummer gather around a beach fire with green hills across the water in Seychelles.",
+    photographer: "Gerard Larose, Seychelles Tourism Board",
     sourceUrl:
-      "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
-    licenseName:
-      "Third-party source photograph. Reuse rights not independently cleared",
-    licenseUrl:
-      "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-09-19",
+      "https://commons.wikimedia.org/wiki/File:Moutya_dance_Seychelles.jpg",
+    licenseName: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-31",
+    firstPublishedOn: "2026-09-19",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-19",
+      checkedOn: "2026-12-31",
       rationale:
-        "Fire, drummers and dancers share one clear frame. The image communicates the actual named evening without resort colour, empty beach luxury or generic performance stock.",
+        "The footwork, drum and fire are all visible without a promotional caption printed on the photograph.",
     },
     depiction:
-      "A moutya presentation at Cap Lazare published by Petit Futé. It does not identify the performers, date or photographer, establish the current event format or prove an EA visit. Reuse rights have not been independently cleared.",
+      "Moutya in Seychelles in daylight, photographed in 2018. This image of the tradition is separate from the evening at Cap Lazare. Cropped responsively.",
   },
   {
     guideId: "barbados-public-road-tennis",

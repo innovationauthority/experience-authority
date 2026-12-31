@@ -325,24 +325,24 @@ export const mediaBatch63: readonly GuideMedia[] = [
   {
     guideId: "tokyo-blue-note-live",
     src: "/images/guides/tokyo-blue-note-live.jpg",
-    title: "Tables and a blue-lit stage inside Blue Note Tokyo",
-    alt: "Tables and a blue-lit stage inside Blue Note Tokyo",
-    photographer: "Blue Note Tokyo",
-    sourceUrl: "https://www.bluenote.co.jp/jp/",
-    licenseName:
-      "Official source photograph. Reuse rights not independently cleared",
-    licenseUrl: "https://www.bluenote.co.jp/jp/",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-11-01",
+    title: "The entrance to Blue Note Tokyo",
+    alt: "The dark entrance and musician silhouettes on the street frontage of Blue Note Tokyo in Minami-Aoyama.",
+    photographer: "Kazuhisa OTSUBO",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Blue_Note_Jazz_Club_Tokyo,_Minami-Aoyama_-_Oct_20,_2024.jpg",
+    licenseName: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-11-01",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-11-01",
+      checkedOn: "2026-12-31",
       rationale:
-        "Tables and a blue-lit stage inside Blue Note Tokyo. Subject and source visually checked, with usable framing for responsive guide and card layouts.",
+        "The street view makes the entrance recognisable, without the black bands in the former stage image.",
     },
     depiction:
-      "Documentary photograph published by the named official source. Reuse rights have not been independently cleared. Attribution is not permission. No EA attendance or partnership is implied. Resized and compressed for web display.",
+      "The club entrance in October 2024. The façade does not establish a performance date or line-up. Cropped responsively.",
   },
   {
     guideId: "reykjavik-harpa-symphony",

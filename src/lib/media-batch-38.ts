@@ -47,26 +47,25 @@ export const mediaBatch38: readonly GuideMedia[] = [
   },
   {
     guideId: "isle-of-palms-sweetgrass-class",
-    src: "/images/guides/charleston-sweetgrass.png",
-    alt: "Charleston basket maker Sarah Edwards-Hammond sits beside finished sweetgrass baskets in the Lowcountry.",
-    title: "Sarah Edwards-Hammond with sweetgrass baskets",
-    photographer: "Explore Charleston. Individual photographer not named",
+    src: "/images/guides/charleston-sweetgrass.jpg",
+    title: "Making a sweetgrass basket in Charleston",
+    alt: "A basket maker in Charleston’s City Market works on a coiled basket with long strands of sweetgrass in her hands.",
+    photographer: "Mattstone911",
     sourceUrl:
-      "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
-    licenseName:
-      "Official destination listing photograph. Reuse rights not independently cleared",
-    licenseUrl:
-      "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
-    rightsBasis: "official_source",
-    rightsCheckedOn: "2026-09-19",
+      "https://commons.wikimedia.org/wiki/File:Sweetgrass_Basket_Maker.jpg",
+    licenseName: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    rightsBasis: "documented_license",
+    rightsCheckedOn: "2026-12-31",
+    firstPublishedOn: "2026-09-19",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-19",
+      checkedOn: "2026-12-31",
       rationale:
-        "The maker remains the clear subject and several finished coils show the visual range of the practice. The portrait is warm, dignified and specific rather than decorative craft stock.",
+        "The open coil and strands show the maker’s handwork. A location label distinguishes the market from the class.",
     },
     depiction:
-      "Sarah Edwards-Hammond with finished sweetgrass baskets in the photograph used by the current Explore Charleston class listing. It does not show the class in progress, guarantee its instructor for every date or prove an EA visit. Reuse rights have not been independently cleared.",
+      "Charleston City Market, July 2012. The maker is demonstrating the regional craft in a different setting. This is not a photograph of the instructor or the class at Sweetgrass Inn. Cropped responsively. Crops under CC BY-SA 3.0.",
   },
   {
     guideId: "kyrgyzstan-public-yurt-installation",

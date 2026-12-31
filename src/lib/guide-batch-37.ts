@@ -304,7 +304,7 @@ export const guideBatch37: PublicExperience[] = [
     demo: false,
     ...guideImage("mahe-cap-lazare-moutya"),
     kernel:
-      "Choose the Moutya Night currently listed at Cap Lazare Nature Reserve and confirm a specific operating date. Arrive for the explanation as well as the performance. Let the heated drum, call, movement and Creole language stay connected to the history named by the hosts rather than flattening the evening into a resort dance show.",
+      "Ask Cap Lazare Nature Reserve for a confirmed Moutya Night date. Arrive for the explanation as well as the performance. Let the heated drum, call, movement and Creole language stay connected to the history named by the hosts rather than flattening the evening into a resort dance show.",
     rootedness:
       "UNESCO describes moutya as a drum, dance and song tradition rooted in the lives and resistance of enslaved people in Seychelles. A commercial public evening can make the form visible, but the venue is not automatically the cultural authority and one performance cannot contain the tradition's full social meaning.",
     shift:
@@ -312,9 +312,9 @@ export const guideBatch37: PublicExperience[] = [
     humanReturn:
       "The beat becomes harder to consume as background once the history beneath the drum is allowed to remain audible.",
     responsibility:
-      "Confirm the current date, performers, historical interpretation, transport, food, accessibility and photography rules directly. Treat the performance as work. Do not interrupt, imitate or record closely without permission. The photograph shows a moutya presentation at Cap Lazare, but not a guaranteed cast, exact date or EA visit.",
+      "Confirm the current date, performers, historical interpretation, transport, food, accessibility and photography rules directly. Treat the performance as work. Do not interrupt, imitate or record closely without permission. The photograph shows a daytime performance of moutya in Seychelles. The evening at Cap Lazare has its own setting and performers.",
     evidence:
-      "Seychelles' official tourism platform currently lists Moutya Night at Cap Lazare through 24 December 2026 with a performance, demonstration and food elements. UNESCO supplies cultural context. These sources support a dated public programme, not independent cultural validation, performer names, payment terms, an unchanged format or EA attendance.",
+      "The Seychelles tourism calendar listed Moutya Night at Cap Lazare through 24 December 2026 with a performance, demonstration and food elements. UNESCO supplies cultural context. These sources support a dated public programme, not independent cultural validation, performer names, payment terms, an unchanged format or EA attendance.",
     duration:
       "An evening programme. Confirm the exact start, finish and return transport before booking",
     participation:
@@ -348,7 +348,7 @@ export const guideBatch37: PublicExperience[] = [
         {
           title: "Petit Futé: Cap Lazare",
           url: "https://www.petitfute.co.uk/v62050-baie-lazare/c1165-restaurants/c1029-cuisine-regionale/2027833-cap-lazare-nature-reserve-restaurant.html",
-          note: "Exact photograph source for the performance image. Reuse rights are not independently cleared.",
+          note: "Venue background only. Check the next performance with the organiser.",
         },
       ],
     },
