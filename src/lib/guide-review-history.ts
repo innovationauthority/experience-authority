@@ -29399,3 +29399,475 @@ const beforeWinterCheck: Record<string,GuideReview> = {
   }
 };
 for(const [slug,review] of Object.entries(beforeWinterCheck)){(guideReviewHistory[slug]??=[]).push(review)}
+
+// Keep the evidence available before the visitor-access review.
+const beforeVisitorReview: Record<string,GuideReview> = {
+  "naoshima-chichu-daylight": {
+    "basis": "public_sources",
+    "scope": "public_admission",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-28",
+    "reviewBy": "2027-01-11",
+    "accessUrl": "https://naoshima.net/en/art/art_museum/",
+    "sources": [
+      {
+        "url": "https://naoshima.net/en/art/art_museum/",
+        "title": "Naoshima Tourism Association · Chichu Art Museum",
+        "note": "Museum setting, permanent works and visitor information."
+      },
+      {
+        "url": "https://naoshima.net/en/wn/wn-7576/",
+        "title": "Naoshima Tourism Association · winter closures",
+        "note": "The town lists separate maintenance dates for Chichu and the individual Art House Project sites."
+      },
+      {
+        "url": "https://www.japan-guide.com/e/e5477.html",
+        "title": "Japan Guide · Chichu",
+        "note": "Access from the port and admission arrangements. Check ticket availability before sailing."
+      }
+    ]
+  },
+  "let-the-ballad-move-the-circle": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27",
+    "reviewBy": "2027-01-14",
+    "accessUrl": "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance18",
+    "sources": [
+      {
+        "title": "Visit Faroe Islands: Faroese chain dance for children and their parents",
+        "url": "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance18",
+        "note": "The 15 January listing identifies the audience, venue and winter ballad format. Verify details before travelling."
+      },
+      {
+        "title": "Visit Faroe Islands: chain dance for beginners",
+        "url": "https://visitfaroeislands.com/en/whatson/events/event/faroese-chain-dance-for-beginners",
+        "note": "Earlier official event context and exact photograph source. Its old Tuesday schedule is not presented as current access."
+      }
+    ]
+  },
+  "hear-the-drum-after-sunset": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27",
+    "reviewBy": "2027-01-21",
+    "accessUrl": "https://www.creoletravelservices.com/activity/moutya-night-experience-at-cap-lazare-nature-reserve/",
+    "sources": [
+      {
+        "title": "Creole Travel Services: Moutya Night at Cap Lazare",
+        "url": "https://www.creoletravelservices.com/activity/moutya-night-experience-at-cap-lazare-nature-reserve/",
+        "note": "The organiser describes the evening, transport arrangements and alternate Thursday format. Ask for a dated confirmation."
+      },
+      {
+        "title": "UNESCO: Moutya",
+        "url": "https://ich.unesco.org/en/RL/moutya-01690",
+        "note": "Cultural and historical context. It does not validate the commercial event."
+      }
+    ]
+  },
+  "ride-the-avenue-when-the-cars-step-aside": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-28",
+    "reviewBy": "2027-01-25",
+    "accessUrl": "https://redcra.org/ciclovias/muevete-en-bici-cdmx/",
+    "sources": [
+      {
+        "title": "Ciclovías Recreativas de las Américas: Muévete en Bici",
+        "url": "https://redcra.org/ciclovias/muevete-en-bici-cdmx/",
+        "note": "Sunday hours, types of access and links to the city’s route announcements."
+      },
+      {
+        "title": "Mexico City: 2026 Sunday ride calendar",
+        "url": "https://concursodigital.finanzas.cdmx.gob.mx/storage/oportunidades/BaseAnexo_6420/anexo_tecnico.pdf#page=2",
+        "note": "The official 2026 calendar distinguishes the December Sunday rides from the night ride."
+      }
+    ]
+  },
+  "yokohama-meet-lucy-the-pipe-organ-on-yokohamas-waterfront": {
+    "scope": "public_programme",
+    "accessUrl": "https://yokohama-minatomiraihall.jp/en/concert/archive/recommend/2027/01/4406.html",
+    "sources": [
+      {
+        "title": "Yokohama Minato Mirai Hall · Yokohama",
+        "url": "https://yokohama-minatomiraihall.jp/en/concert/archive/recommend/2027/01/4406.html",
+        "note": "Choose a dated organ recital at Minato Mirai Hall. Check the Organ 1 Dollar programme for January 2027 or select the next confirmed date."
+      },
+      {
+        "title": "yokohama-minatomiraihall.jp · Yokohama Minato Mirai Hall",
+        "url": "https://yokohama-minatomiraihall.jp/en/information/untitled/index.html",
+        "note": "Yokohama Minato Mirai Hall · Pipe Organ ｜ pipeorgan\"Lucy\" ｜ Facility ｜ YOKOHAMA MINATO MIRAI HALL (yokohama-minatomiraihall.jp)"
+      }
+    ],
+    "reviewBy": "2027-01-27",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  },
+  "asuncion-follow-the-bay-from-the-costanera": {
+    "scope": "public_admission",
+    "accessUrl": "https://www.asuncion.gov.py/cultura-turismo/paseo-de-la-guarania-se-erige-en-el-espacio-turista-roga-de-la-costanera-como-un-homenaje-al-creador-de-este-genero-musical-jose-asuncion-flores",
+    "sources": [
+      {
+        "title": "Municipalidad de Asunción: Turista Róga and the Costanera",
+        "url": "https://www.asuncion.gov.py/cultura-turismo/paseo-de-la-guarania-se-erige-en-el-espacio-turista-roga-de-la-costanera-como-un-homenaje-al-creador-de-este-genero-musical-jose-asuncion-flores",
+        "note": "Identifies the public waterfront starting point."
+      },
+      {
+        "title": "Municipalidad de Asunción: bird guide",
+        "url": "https://www.asuncion.gov.py/wp-content/uploads/2022/11/Gui%CC%81a-de-Aves.pdf#page=11",
+        "note": "Describes the bay habitats and the changes associated with the Costanera."
+      },
+      {
+        "title": "Asunción City: Costanera route",
+        "url": "https://asuncioncity.com/en/place/costanera-de-asuncion/",
+        "note": "Describes the public promenade and the view across the bay."
+      }
+    ],
+    "reviewBy": "2027-01-28",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17"
+  },
+  "baku-ride-the-grade-above-the-boulevard": {
+    "scope": "public_admission",
+    "accessUrl": "https://b04-ep-media-prod.azureedge.net/pickerdocuments/ATB_Baku_City_Broshure_ENG_572681_original.pdf#page=12",
+    "sources": [
+      {
+        "title": "Azerbaijan Tourism Board: Baku city guide",
+        "url": "https://b04-ep-media-prod.azureedge.net/pickerdocuments/ATB_Baku_City_Broshure_ENG_572681_original.pdf#page=12",
+        "note": "Azerbaijan Tourism’s brochure identifies the funicular and its waterfront connection."
+      },
+      {
+        "title": "Inn.az: Baku funicular visitor guide",
+        "url": "https://inn.az/en/blog/baku-funicular-ticket-prices-opening-hours-and-visitor-guide-for-2026",
+        "note": "Corroborates station locations and operational access. Confirm the timetable on the day."
+      }
+    ],
+    "reviewBy": "2027-01-28",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17"
+  },
+  "coil-the-lowcountry-one-stitch-at-a-time": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17",
+    "reviewBy": "2027-01-28",
+    "accessUrl": "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
+    "sources": [
+      {
+        "title": "Explore Charleston: Sweetgrass Basket Making Class",
+        "url": "https://www.charlestoncvb.com/events/sweetgrass-basket-making-class~27880/",
+        "note": "Tourism office event window and rules for the two-hour hands-on class."
+      },
+      {
+        "title": "National Park Service: Discover the Gullah Geechee Cultural Heritage Corridor",
+        "url": "https://www.nps.gov/thingstodo/gullah-geechee-cultural-heritage-corridor.htm",
+        "note": "The National Park Service describes sweetgrass basketry and its history in the Lowcountry. It does not assess the class."
+      }
+    ]
+  },
+  "book-a-short-sulphur-bath-under-tbilisis-brick-domes": {
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17",
+    "scope": "public_admission",
+    "reviewBy": "2027-01-30",
+    "accessUrl": "https://chreliabano.ge/en",
+    "sources": [
+      {
+        "title": "Chreli Abano room selection",
+        "url": "https://chreliabano.ge/en",
+        "note": "Room inventory, times and booking path. Room layouts and quoted prices can differ."
+      },
+      {
+        "title": "Tbilisi sulphur baths, Georgia Travel",
+        "url": "https://georgia.travel/tbilisi-sulfur-baths",
+        "note": "Provides background, itinerary or practical details for the visit described here."
+      }
+    ]
+  },
+  "montevideo-las-llamadas-candombe-parade": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-11-04",
+    "reviewBy": "2027-01-31",
+    "accessUrl": "https://www.montevideo.gub.uy/noticias/el-carnaval-ya-tiene-fechas-0",
+    "sources": [
+      {
+        "title": "Intendencia de Montevideo: 2027 Carnival dates",
+        "url": "https://www.montevideo.gub.uy/noticias/el-carnaval-ya-tiene-fechas-0",
+        "note": "Confirms the Desfile de Llamadas dates and Isla de Flores. The January inaugural parade is a separate event."
+      },
+      {
+        "title": "Intendencia de Montevideo: Desfile de Llamadas",
+        "url": "https://montevideo.gub.uy/area-tematica/cultura-y-tiempo-libre/carnaval-y-llamadas/desfile-de-llamadas",
+        "note": "Standing parade description and the customary route between Zelmar Michelini and Minas."
+      },
+      {
+        "title": "Intendencia de Montevideo: Carnival and Llamadas",
+        "url": "https://montevideo.gub.uy/area-tematica/cultura-y-tiempo-libre/carnaval-y-llamadas",
+        "note": "Official updates hub for parade arrangements, announcements and visitor notices."
+      },
+      {
+        "title": "UNESCO: candombe and its socio-cultural space",
+        "url": "https://ich.unesco.org/en/RL/candombe-and-its-socio-cultural-space-a-community-practice-00182",
+        "note": "Describes candombe as an Afro-Uruguayan community practice in Barrio Sur, Palermo and Cordón."
+      }
+    ]
+  },
+  "follow-the-landscape-through-a-menu-in-tokyo": {
+    "basis": "public_sources",
+    "scope": "public_hospitality",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17",
+    "reviewBy": "2027-01-31",
+    "accessUrl": "https://www.narisawa-yoshihiro-en.com/reservation",
+    "sources": [
+      {
+        "title": "Narisawa: reservations",
+        "url": "https://www.narisawa-yoshihiro-en.com/reservation",
+        "note": "January booking window, party size, minimum age and cancellation terms."
+      },
+      {
+        "title": "Narisawa: philosophy",
+        "url": "https://www.narisawa-yoshihiro.com/philosophy",
+        "note": "Chef’s explanation of satoyama as a culinary reference."
+      },
+      {
+        "title": "Narisawa: menu",
+        "url": "https://www.narisawa-yoshihiro.com/menu",
+        "note": "Seasonal menu and advance dietary arrangements."
+      }
+    ]
+  },
+  "take-fukuokas-exterior-tube-slide-beside-the-baseball-dome": {
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27",
+    "scope": "public_programme",
+    "reviewBy": "2027-02-07",
+    "accessUrl": "https://e-zofukuoka.com/zekkei-brothers/subezo",
+    "sources": [
+      {
+        "title": "BOSS E・ZO Fukuoka: Sube-Zo",
+        "url": "https://e-zofukuoka.com/zekkei-brothers/subezo",
+        "note": "Current slide, timed entry and rider requirements. The video service is separate."
+      },
+      {
+        "title": "BOSS E・ZO Fukuoka: daily facilities schedule",
+        "url": "https://e-zofukuoka.com/schedule/",
+        "note": "Date-specific facility hours and weather notes. Confirm the selected day."
+      },
+      {
+        "title": "Fukuoka city visitor directory entry",
+        "url": "https://gofukuoka.jp/en/spots/detail/194696",
+        "note": "Provides background, itinerary or practical details for the visit described here."
+      },
+      {
+        "title": "Fukuoka City Subway | Airport Line map",
+        "url": "https://subway.city.fukuoka.lg.jp/eng/route/",
+        "note": "The public transport link between the Hakata, Tojinmachi and Akasaka stops."
+      }
+    ]
+  },
+  "give-londons-lunch-hour-to-live-chamber-music": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27",
+    "reviewBy": "2027-02-07",
+    "accessUrl": "https://media.wigmore-hall.org.uk/documents/P1_2627_digital_new.pdf#page=116",
+    "sources": [
+      {
+        "title": "Wigmore Hall · Spring and Summer Preview",
+        "url": "https://media.wigmore-hall.org.uk/documents/P1_2627_digital_new.pdf#page=116",
+        "note": "January and February 2027 calendar, including the piano recital on 1 February at 13:00."
+      },
+      {
+        "title": "Wigmore Hall: 2026/27 season announcement",
+        "url": "https://media.wigmore-hall.org.uk/documents/Wigmore_Hall_-_2026.27_Season_Announcement_Press_Release.pdf",
+        "note": "Official confirmation of the Monday lunchtime series."
+      }
+    ]
+  },
+  "tbilisi-try-khinkali-with-and-without-herbs": {
+    "scope": "public_hospitality",
+    "accessUrl": "https://daphna.ge/",
+    "sources": [
+      {
+        "title": "Café Daphna: Tbilisi address and hours",
+        "url": "https://daphna.ge/",
+        "note": "Restaurant’s public branch and menu information."
+      },
+      {
+        "title": "Café Daphna: live Tbilisi menu",
+        "url": "https://menu.ps.me/l2azNuLR4EQ",
+        "note": "Describes the kalakuri and mtiuluri fillings and publishes the image of its kalakuri order."
+      },
+      {
+        "title": "Geo Restaurants: Café Daphna in Tbilisi",
+        "url": "https://www.georestaurants.com/en/restaurants/cafe-daphna",
+        "note": "Identifies the restaurant’s Georgian food and the role of different khinkali fillings on the menu."
+      }
+    ],
+    "reviewBy": "2027-02-08",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17"
+  },
+  "venice-through-an-oar": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-22",
+    "reviewBy": "2027-02-08",
+    "accessUrl": "https://rowvenice.org/venetian-rowing-lessons/",
+    "sources": [
+      {
+        "title": "Row Venice: lessons and rates",
+        "url": "https://rowvenice.org/venetian-rowing-lessons/",
+        "note": "Row Venice lists an 80-minute introduction with a moored practice before the boat departs."
+      },
+      {
+        "title": "Row Venice: association and activity",
+        "url": "https://rowvenice.org/",
+        "note": "The organiser’s account of its instructors, traditional craft and teaching activity. It is not independent impact evidence."
+      }
+    ]
+  },
+  "vancouver-flyover-awaken-canada": {
+    "basis": "public_sources",
+    "scope": "public_programme",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-17",
+    "reviewBy": "2027-02-09",
+    "accessUrl": "https://www.experienceflyover.com/vancouver/experience/",
+    "sources": [
+      {
+        "title": "Official visitor information",
+        "url": "https://www.experienceflyover.com/vancouver/experience/",
+        "note": "Flyover’s public Vancouver listing identifies show options and the timed ticket route."
+      },
+      {
+        "title": "Programme and visitor context",
+        "url": "https://www.experienceflyover.com/vancouver/plan-your-visit/faqs/",
+        "note": "Programme or location context for planning this particular experience."
+      }
+    ]
+  },
+  "a-morning-at-the-hawker-table": {
+    "basis": "public_sources",
+    "scope": "public_hospitality",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-04",
+    "reviewBy": "2027-02-15",
+    "accessUrl": "https://www.nea.gov.sg/docs/default-source/hawker-centres-documents/list-of-hcs_-16-november-2026.pdf",
+    "sources": [
+      {
+        "title": "National Environment Agency: markets and hawker centres",
+        "url": "https://www.nea.gov.sg/docs/default-source/hawker-centres-documents/list-of-hcs_-16-november-2026.pdf",
+        "note": "The November 2026 list names individual centres and addresses. Check the chosen venue and stall for closures or opening times."
+      },
+      {
+        "title": "National Environment Agency: Hawker Culture",
+        "url": "https://www.nea.gov.sg/our-services/hawker-management/programmes-and-grants/hawker-culture",
+        "note": "Government context for hawker centres as communal dining spaces and for the 2020 UNESCO inscription. It does not recommend or validate a particular stall."
+      },
+      {
+        "title": "National Heritage Board: Hawker Culture",
+        "url": "https://www.roots.gov.sg/ich-landing/ich/hawker-culture",
+        "note": "Public heritage context on the social practice of dining and mingling at Singapore hawker centres. It is not current access evidence for a named venue."
+      }
+    ]
+  },
+  "ponikla-look-down-the-staggered-houses-of-curious-lane": {
+    "scope": "public_observation",
+    "accessUrl": "https://www.krkonose.eu/zvedava-ulicka",
+    "sources": [
+      {
+        "title": "krkonose.eu · Zvědavá ulička, Jilemnice",
+        "url": "https://www.krkonose.eu/zvedava-ulicka",
+        "note": "Use the public road and keep out of occupied yards."
+      },
+      {
+        "title": "visitczechia.com · Zvědavá ulička, Jilemnice",
+        "url": "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/folk-architecture-and-historic-settlements/a-krkonose-folk-architecture",
+        "note": "Each offset gives another timber house a view down the street."
+      }
+    ],
+    "reviewBy": "2027-02-20",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  },
+  "gateshead-walk-the-curve-of-gatesheads-tilting-footbridge": {
+    "scope": "public_observation",
+    "accessUrl": "https://newcastlegateshead.com/business-directory/things-to-do/gateshead-millennium-bridge/p3",
+    "sources": [
+      {
+        "title": "Gateshead Millennium Bridge · Gateshead",
+        "url": "https://newcastlegateshead.com/business-directory/things-to-do/gateshead-millennium-bridge/p3",
+        "note": "Check pedestrian access and announced openings. The deck closes during tilts. Observe from the quay only if one is scheduled."
+      },
+      {
+        "title": "co-curate.ncl.ac.uk · Gateshead Millennium Bridge",
+        "url": "https://co-curate.ncl.ac.uk/gateshead-millennium-bridge/",
+        "note": "Gateshead Millennium Bridge · Gateshead Millennium Bridge | Co-Curate (co-curate.ncl.ac.uk)"
+      }
+    ],
+    "reviewBy": "2027-02-24",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  },
+  "sao-lourenco-order-cheese-bread-with-the-coffee": {
+    "scope": "public_hospitality",
+    "accessUrl": "https://saolourencocvb.com.br/perfil/cafe-da-mara-coffee-coffee/",
+    "sources": [
+      {
+        "title": "São Lourenço visitors bureau: Café da Mara",
+        "url": "https://saolourencocvb.com.br/perfil/cafe-da-mara-coffee-coffee/",
+        "note": "Names the café, specialty coffee and pão de queijo."
+      },
+      {
+        "url": "https://minasgerais.com.br/pt/blog/artigo/o-que-e-minas-gerais-para-voce",
+        "title": "Turismo em Minas Gerais: food in Minas",
+        "note": "Regional context for coffee and pão de queijo. The café listing is the source for the menu."
+      }
+    ],
+    "reviewBy": "2027-03-04",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-22"
+  },
+  "san-francisco-watch-the-wheels-pulling-san-franciscos-cable-cars": {
+    "scope": "public_admission",
+    "accessUrl": "https://www.cablecarmuseum.org/info.html",
+    "sources": [
+      {
+        "title": "San Francisco Cable Car Museum · San Francisco",
+        "url": "https://www.cablecarmuseum.org/info.html",
+        "note": "The museum lists admission, the street address, ramp access and holiday exceptions."
+      },
+      {
+        "title": "cablecarmuseum.org · San Francisco Cable Car Museum",
+        "url": "https://www.cablecarmuseum.org/museum.html",
+        "note": "San Francisco Cable Car Museum · About the San Francisco Cable Car Museum (cablecarmuseum.org)"
+      }
+    ],
+    "reviewBy": "2027-02-24",
+    "basis": "public_sources",
+    "requiresSpecialPermission": false,
+    "checkedOn": "2026-12-27"
+  }
+};
+for (const [slug, review] of Object.entries(beforeVisitorReview)) {
+  (guideReviewHistory[slug] ??= []).push(review);
+}

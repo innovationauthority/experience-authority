@@ -105,7 +105,7 @@ export function HomeHero({
               </span>
             </Link>
             <Link className="cover-both" href={href + "#local-pair"}>
-              <span>See both stops</span>{" "}
+              <span>See both</span>{" "}
               <ArrowRight size={16} aria-hidden="true" />
             </Link>
             <ImageCredit preview media={second} />

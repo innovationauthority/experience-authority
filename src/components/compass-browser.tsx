@@ -145,7 +145,9 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
   const nearby = matches.length ? undefined : nearbySearchArea(items, query);
   // Show other local choices separately, never as matches for an unverified need.
   const localOptions =
-    nearby && !sensitiveRequest.test(q ?? "")
+    nearby &&
+    (query.interest || query.field || query.mode) &&
+    !sensitiveRequest.test(q ?? "")
       ? orderFinderMatches(items, {
           ...query,
           q: "",
@@ -527,7 +529,13 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
       </div>
       {!matches.length ? (
         <div className="finder-empty">
-          <h3>No guide matches these filters.</h3>
+          <h3>
+            {nearby && q ? (
+              <>No exact match for “{q}” in our guides.</>
+            ) : (
+              "No guide matches these filters."
+            )}
+          </h3>
           {sensitiveRequest.test(query.q ?? "") && (
             <p>
               We couldn’t verify every requirement. Check directly with the

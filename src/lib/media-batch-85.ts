@@ -90,25 +90,24 @@ export const mediaBatch85: GuideMedia[] = [
   },
   {
     guideId: "milwaukee-pull-up-a-stool-for-a-milwaukee-fish-fry",
-    title: "An early view of the trading floor at Milwaukee Public Market",
+    title: "Walleye Fry at St. Paul Fish Company",
     src: "/images/guides/milwaukee-pull-up-a-stool-for-a-milwaukee-fish-fry.jpg",
-    alt: "An early view of the trading floor at Milwaukee Public Market.",
-    photographer:
-      "Jeramey Jannene from Milwaukee, WI, United States of America",
-    sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Market_Interior.jpg",
-    licenseName: "CC BY 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
-    rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-12-27",
+    alt: "A crisp fillet of walleye laid across fries with slaw and sauce at St. Paul Fish Company.",
+    photographer: "St. Paul Fish Company",
+    sourceUrl: "https://www.stpaulfish.com/dt_gallery/food/",
+    licenseName:
+      "Official source image. Reuse rights not independently cleared",
+    licenseUrl: "https://www.stpaulfish.com/dt_gallery/food/",
+    rightsBasis: "official_source",
+    rightsCheckedOn: "2026-12-31",
     firstPublishedOn: "2026-12-27",
     depiction:
-      "An early view of the trading floor at Milwaukee Public Market. Web copy resized with responsive display crops.",
+      "A crisp fillet of walleye laid across fries with slaw and sauce at St. Paul Fish Company. Web copy resized with responsive display crops. The gallery does not name a photographer.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-12-27",
+      checkedOn: "2026-12-31",
       rationale:
-        "An early view of the trading floor at Milwaukee Public Market. Web copy resized with responsive display crops.",
+        "The restaurant identifies this plate as its Walleye Fry. The crust, fries and sides remain legible on a small card.",
     },
   },
   {

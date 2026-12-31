@@ -73,7 +73,12 @@ export function finderLimit(value?: string) {
 export function nearbySearchArea(items: FinderItem[], query: FinderQuery) {
   const terms = searchTerms(query.q ?? "");
   if (terms.length < 2) return;
-  const phrase = " " + terms.join(" ") + " ";
+  // Reserve the entire place name before considering a nested name (York).
+  const phrase = (" " + terms.join(" ") + " ").replace(
+    /\bnew york\b(?! city\b)/g,
+    "new york city",
+  );
+  const newYork = phrase.includes(" new york city ");
   const candidates = new Map<
     string,
     { name: string; place: string; region: string }
@@ -91,6 +96,7 @@ export function nearbySearchArea(items: FinderItem[], query: FinderQuery) {
       item.place,
     );
     const token = searchTerms(name).join(" ");
+    if (newYork && token === "york") continue;
     if (
       token.length >= 3 &&
       phrase.includes(" " + token + " ") &&
@@ -108,7 +114,7 @@ export function nearbySearchArea(items: FinderItem[], query: FinderQuery) {
 // Only offer a correction. Never silently change a destination or remove a qualifier.
 export function suggestedCity(items: FinderItem[], query: FinderQuery) {
   const word = normalizeSearch(query.q ?? "").trim();
-  if (!/^[\p{L}]{4,32}$/u.test(word)) return;
+  if (!word || word.length > 80) return;
   const names = new Set<string>();
   for (const item of items) {
     if (

@@ -1,7 +1,7 @@
 {
   "/experiences/san-francisco-watch-the-wheels-pulling-san-franciscos-cable-cars": {
-    "availableFrom": "2026-12-27",
-    "reviewBy": "2027-02-24",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-03-07",
     "countrySlug": "united-states",
     "regionSlug": "san-francisco"
   },
@@ -990,7 +990,7 @@
     "regionSlug": "carson"
   },
   "/experiences/yokohama-meet-lucy-the-pipe-organ-on-yokohamas-waterfront": {
-    "availableFrom": "2026-12-27",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-01-27",
     "countrySlug": "japan",
     "regionSlug": "yokohama"
@@ -1008,7 +1008,7 @@
     "regionSlug": "palermo"
   },
   "/experiences/gateshead-walk-the-curve-of-gatesheads-tilting-footbridge": {
-    "availableFrom": "2026-12-27",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-02-24",
     "countrySlug": "united-kingdom",
     "regionSlug": "gateshead"
@@ -2760,7 +2760,7 @@
     "regionSlug": "tbilisi"
   },
   "/experiences/tbilisi-try-khinkali-with-and-without-herbs": {
-    "availableFrom": "2026-12-17",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-02-08",
     "countrySlug": "georgia",
     "regionSlug": "tbilisi"
@@ -3030,8 +3030,8 @@
     "regionSlug": "asuncion"
   },
   "/experiences/asuncion-follow-the-bay-from-the-costanera": {
-    "availableFrom": "2026-12-17",
-    "reviewBy": "2027-01-28",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-03-02",
     "countrySlug": "paraguay",
     "regionSlug": "asuncion"
   },
@@ -3372,7 +3372,7 @@
     "regionSlug": "sao-lourenco"
   },
   "/experiences/sao-lourenco-order-cheese-bread-with-the-coffee": {
-    "availableFrom": "2026-12-22",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-03-04",
     "countrySlug": "brazil",
     "regionSlug": "sao-lourenco"
@@ -3420,8 +3420,8 @@
     "regionSlug": "baku"
   },
   "/experiences/baku-ride-the-grade-above-the-boulevard": {
-    "availableFrom": "2026-12-17",
-    "reviewBy": "2027-01-28",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-02-18",
     "countrySlug": "azerbaijan",
     "regionSlug": "baku"
   },
@@ -3846,7 +3846,7 @@
     "regionSlug": "antwerp"
   },
   "/experiences/take-fukuokas-exterior-tube-slide-beside-the-baseball-dome": {
-    "availableFrom": "2026-12-27",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-02-07",
     "countrySlug": "japan",
     "regionSlug": "fukuoka"
@@ -3966,7 +3966,7 @@
     "regionSlug": "sao-lourenco"
   },
   "/experiences/book-a-short-sulphur-bath-under-tbilisis-brick-domes": {
-    "availableFrom": "2026-12-17",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-01-30",
     "countrySlug": "georgia",
     "regionSlug": "tbilisi"
@@ -4260,7 +4260,7 @@
     "regionSlug": "montevideo"
   },
   "/experiences/montevideo-las-llamadas-candombe-parade": {
-    "availableFrom": "2026-11-04",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-01-31",
     "countrySlug": "uruguay",
     "regionSlug": "montevideo"
@@ -4800,8 +4800,8 @@
     "regionSlug": "hanoi"
   },
   "/experiences/vancouver-flyover-awaken-canada": {
-    "availableFrom": "2026-12-17",
-    "reviewBy": "2027-02-09",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-03-04",
     "countrySlug": "canada",
     "regionSlug": "vancouver"
   },
@@ -5064,7 +5064,7 @@
     "regionSlug": "kopavogur"
   },
   "/experiences/naoshima-chichu-daylight": {
-    "availableFrom": "2026-12-28",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-01-11",
     "countrySlug": "japan",
     "regionSlug": "naoshima"
@@ -5160,7 +5160,7 @@
     "regionSlug": "istanbul"
   },
   "/experiences/follow-the-landscape-through-a-menu-in-tokyo": {
-    "availableFrom": "2026-12-17",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-01-31",
     "countrySlug": "japan",
     "regionSlug": "tokyo"
@@ -6216,7 +6216,7 @@
     "regionSlug": "nacka"
   },
   "/experiences/give-londons-lunch-hour-to-live-chamber-music": {
-    "availableFrom": "2026-12-27",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-02-07",
     "countrySlug": "united-kingdom",
     "regionSlug": "london"
@@ -7674,7 +7674,7 @@
     "regionSlug": "nyungwe"
   },
   "/experiences/coil-the-lowcountry-one-stitch-at-a-time": {
-    "availableFrom": "2026-12-17",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-01-28",
     "countrySlug": "united-states",
     "regionSlug": "south-carolina-lowcountry"
@@ -7746,14 +7746,14 @@
     "regionSlug": "prizren"
   },
   "/experiences/let-the-ballad-move-the-circle": {
-    "availableFrom": "2026-12-27",
+    "availableFrom": "2026-12-31",
     "reviewBy": "2027-01-14",
     "countrySlug": "faroe-islands",
     "regionSlug": "torshavn"
   },
   "/experiences/hear-the-drum-after-sunset": {
-    "availableFrom": "2026-12-27",
-    "reviewBy": "2027-01-21",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-02-11",
     "countrySlug": "seychelles",
     "regionSlug": "mahe"
   },
@@ -8298,8 +8298,8 @@
     "regionSlug": "istanbul"
   },
   "/experiences/ride-the-avenue-when-the-cars-step-aside": {
-    "availableFrom": "2026-12-28",
-    "reviewBy": "2027-01-25",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-02-13",
     "countrySlug": "mexico",
     "regionSlug": "mexico-city"
   },
@@ -8472,8 +8472,8 @@
     "regionSlug": "asturias"
   },
   "/experiences/a-morning-at-the-hawker-table": {
-    "availableFrom": "2026-12-04",
-    "reviewBy": "2027-02-15",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-03-05",
     "countrySlug": "singapore",
     "regionSlug": "singapore"
   },
@@ -8526,8 +8526,8 @@
     "regionSlug": "tampere"
   },
   "/experiences/venice-through-an-oar": {
-    "availableFrom": "2026-12-22",
-    "reviewBy": "2027-02-08",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-03-03",
     "countrySlug": "italy",
     "regionSlug": "venice"
   },
@@ -9738,8 +9738,8 @@
     "regionSlug": "ponikla"
   },
   "/experiences/ponikla-look-down-the-staggered-houses-of-curious-lane": {
-    "availableFrom": "2026-12-27",
-    "reviewBy": "2027-02-20",
+    "availableFrom": "2026-12-31",
+    "reviewBy": "2027-03-06",
     "countrySlug": "czechia",
     "regionSlug": "ponikla"
   },

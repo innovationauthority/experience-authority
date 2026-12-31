@@ -1,4 +1,5 @@
 "use client";
+import { publicCatalogue } from "@/lib/passport-catalogue-client";
 import { matchDay } from "@/lib/day-guidance";
 import { useDayGuidance } from "./use-day-guidance";
 
@@ -77,12 +78,11 @@ export function TripPlanner({
   useEffect(() => {
     if (!needsCatalogue || catalogue) return;
     const controller = new AbortController();
-    fetch("/api/passport-catalogue?view=plan", { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw new Error("Catalogue unavailable");
-        return response.json();
+    publicCatalogue
+      .plan()
+      .then((items) => {
+        if (!controller.signal.aborted) setCatalogue(items);
       })
-      .then(setCatalogue)
       .catch(() => {
         if (!controller.signal.aborted) setCatalogueError(true);
       });

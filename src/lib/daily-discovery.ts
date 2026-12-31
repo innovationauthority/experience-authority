@@ -16,6 +16,8 @@ import { discoveryEdition55 } from "./daily-discovery-batch-55";
 import { discoveryEdition56 } from "./daily-discovery-batch-56";
 
 export type Discovery = {
+  brief?: string;
+  planningNote?: string;
   date: string;
   slug: string;
   title: string;

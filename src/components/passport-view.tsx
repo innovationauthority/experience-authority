@@ -1,5 +1,5 @@
 "use client";
-import { restoreCredit } from "@/lib/passport-wire";
+import { publicCatalogue } from "@/lib/passport-catalogue-client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -40,13 +40,10 @@ export function PassportView({
     if (!needsCatalogue || catalogue) return;
     const controller = new AbortController();
     // Every reader fetches the same public data. Saved IDs stay in the browser.
-    fetch("/api/passport-catalogue?view=compact", { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw new Error("Passport catalogue unavailable");
-        return response.json() as Promise<PassportExperience[]>;
-      })
+    publicCatalogue
+      .passport()
       .then((items) => {
-        if (!controller.signal.aborted) setCatalogue(items.map(restoreCredit));
+        if (!controller.signal.aborted) setCatalogue(items);
       })
       .catch(() => {
         if (!controller.signal.aborted) setFailed(true);

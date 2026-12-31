@@ -1074,24 +1074,25 @@ export const publicGuideMedia: readonly GuideMedia[] = [
   },
   {
     guideId: "vienna-heuriger",
+    title: "Heurigen Jause at Mayer am Pfarrplatz",
     src: "/images/guides/mayer-pfarrplatz-courtyard.jpg",
-    alt: "Green tables beneath a grapevine canopy in the courtyard of Mayer am Pfarrplatz, Vienna.",
-    title: "Heuriger Mayer am Pfarrplatz 3.jpg",
-    photographer: "Geolina163",
+    alt: "A board of cold cuts, pickles and peppers between glasses of wine at Mayer am Pfarrplatz in Vienna.",
+    photographer: "Naturpuur",
     sourceUrl:
-      "https://commons.wikimedia.org/wiki/File:Heuriger_Mayer_am_Pfarrplatz_3.jpg",
+      "https://commons.wikimedia.org/wiki/File:Heurigen_Jause_beim_Mayer,_Wirtshaus_am_Pfarrplatz_2,_Wien_D%C3%B6bling.jpg",
     licenseName: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     rightsBasis: "documented_license",
-    rightsCheckedOn: "2026-09-12",
+    rightsCheckedOn: "2026-12-31",
+    firstPublishedOn: "2026-09-12",
+    depiction:
+      "A board of cold cuts, pickles and peppers between glasses of wine at Mayer am Pfarrplatz in Vienna. Web copy resized with responsive display crops.",
     visualReview: {
       outcome: "approved",
-      checkedOn: "2026-09-12",
+      checkedOn: "2026-12-31",
       rationale:
-        "Lush overhead canopy, bold place-specific colour and a strong vertical frame.",
+        "The meal at Mayer am Pfarrplatz gives the reader a view from the table. The centre of the board holds up at narrow widths.",
     },
-    depiction:
-      "The actual courtyard of Mayer am Pfarrplatz, photographed in 2025. It does not document an EA visit.",
   },
   {
     guideId: "grenada-belmont-cacao",

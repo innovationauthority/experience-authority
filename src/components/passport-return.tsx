@@ -51,7 +51,7 @@ export function FrontShortcuts({
     <div className="front-shortcuts">
       {today && (
         <Link href="/today">
-          Today
+          <span className="daily-label">Today</span>
           {date && (
             <time dateTime={date}>
               {new Intl.DateTimeFormat("en-GB", {

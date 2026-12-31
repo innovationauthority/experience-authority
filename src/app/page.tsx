@@ -287,7 +287,7 @@ export default async function Home() {
     <div className="front-page front-width">
       <HomeHero item={lead} planHref={localPlan} companion={localPair?.item} />
       <FrontShortcuts
-        title={discovery?.title}
+        title={discovery?.brief ?? discovery?.title}
         date={discovery?.date}
         today={
           discovery?.date === today
@@ -311,7 +311,7 @@ export default async function Home() {
               <Photo
                 src={dayPhoto.src}
                 alt={dayPhoto.alt}
-                sizes="(max-width:740px) 40vw, 31vw"
+                sizes="(max-width:740px) 94vw, 48vw"
               />
             </Link>
             <ImageCredit preview media={dayPhoto} />

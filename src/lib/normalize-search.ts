@@ -67,6 +67,11 @@ const questionWords = new Set([
 // Only add terms supported by a specific public programme. Preserve
 // qualifiers such as age, free entry, language and accessibility in searches.
 export const activityVocabulary: Record<string, string> = {
+  "eat-currywurst-beneath-berlins-elevated-railway":
+    "street food sausage imbiss curry wurst",
+  "fukuoka-eat-ramen-at-an-akasaka-yatai": "street food stall",
+  "make-a-brussels-pause-out-of-a-portion-of-frites": "street food fries chips",
+
   "falkirk-go-up-a-canal-without-climbing-a-staircase-of-locks":
     "rotating boat lift canals",
   "waterford-watch-the-first-cut-change-a-waterford-crystal-blank":
@@ -348,10 +353,24 @@ export const sensitiveRequest =
   /\b(?:wheelchair|step[- ]free|accessible|vegan|gluten|allergy|children|child|kids|free|tonight|tomorrow|today|open now|without booking)\b/i;
 
 // Both search surfaces offer a destination correction, never an automatic redirect.
-export function citySpellingMatch(word: string, name: string) {
-  if (!/^[\p{L}]{4,32}$/u.test(word) || sensitiveRequest.test(word))
+export function citySpellingMatch(word: string, name: string): boolean {
+  if (
+    !/^[\p{L}]{2,32}(?: [\p{L}]{2,32}){0,3}$/u.test(word) ||
+    word.length < 4 ||
+    sensitiveRequest.test(word)
+  )
     return false;
   const candidate = normalizeSearch(name);
+  const parts = word.split(" ");
+  const target = candidate.split(" ");
+  if (parts.length !== target.length) return false;
+  if (parts.length > 1) {
+    const changed = parts.flatMap((part, i) => (part === target[i] ? [] : [i]));
+    return (
+      changed.length === 1 &&
+      citySpellingMatch(parts[changed[0]], target[changed[0]])
+    );
+  }
   if (candidate === word || Math.abs(candidate.length - word.length) > 1)
     return false;
   let i = 0;

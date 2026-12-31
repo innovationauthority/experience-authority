@@ -1,0 +1,20 @@
+[
+  {
+    "id": "vienna-heuriger",
+    "source": "https://commons.wikimedia.org/wiki/File:Heurigen_Jause_beim_Mayer,_Wirtshaus_am_Pfarrplatz_2,_Wien_D%C3%B6bling.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Heurigen_Jause_beim_Mayer%2C_Wirtshaus_am_Pfarrplatz_2%2C_Wien_D%C3%B6bling.jpg",
+    "credit": "Naturpuur",
+    "license": "CC BY-SA 4.0",
+    "anchor": "50% 48%",
+    "reason": "The meal at Mayer am Pfarrplatz gives the reader a view from the table. The centre of the board holds up at narrow widths."
+  },
+  {
+    "id": "milwaukee-pull-up-a-stool-for-a-milwaukee-fish-fry",
+    "source": "https://www.stpaulfish.com/dt_gallery/food/",
+    "asset": "https://www.stpaulfish.com/wp-content/uploads/2020/09/Walleye-Fry.jpg",
+    "credit": "St. Paul Fish Company",
+    "license": "Official source image. Reuse rights not independently cleared",
+    "anchor": "50% 54%",
+    "reason": "The restaurant identifies this plate as its Walleye Fry. The crust, fries and sides remain legible on a small card."
+  }
+]

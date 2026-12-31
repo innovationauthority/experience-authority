@@ -1509,11 +1509,11 @@ const records: Omit<
       "Break through the crust while the fish is hot and try the first bite before adding anything.",
     responsibility: "Ask about fish species and shared fryers before ordering.",
     evidence:
-      "The linked sources describe St. Paul Fish Company, Milwaukee Public Market and its setting. EA has not visited or confirmed availability for a particular date.",
+      "The market confirms the location and the restaurant publishes the menu. A seat at the counter and a particular fish depend on the day.",
     duration: "EA suggests 45 minutes.",
     participation: "Order on site.",
     access:
-      "Check the fish fry menu and counter hours. Find the fish counter inside Milwaukee Public Market. Sunday trading finishes earlier than on Saturday.",
+      "Find the St. Paul counter inside Milwaukee Public Market. Ask which fish is frying today. The menu lists a walleye fry, the plate pictured here. Check the counter’s hours before heading over.",
     guideReview: {
       scope: "public_hospitality",
       accessUrl:
@@ -1524,6 +1524,11 @@ const records: Omit<
             "milwaukeepublicmarket.org · St. Paul Fish Company, Milwaukee Public Market",
           url: "https://milwaukeepublicmarket.org/vendors/st-paul-fish-company",
           note: "Check the fish fry menu and counter hours. Ask about fish species and shared fryers before ordering.",
+        },
+        {
+          title: "St. Paul Fish Company · Public Market menu",
+          url: "https://www.stpaulfish.com/st-paul-fish-company-public-market/menu/",
+          note: "The restaurant lists its fish fry choices, including walleye. The day’s catch may vary.",
         },
         {
           title:

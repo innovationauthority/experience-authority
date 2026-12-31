@@ -275,7 +275,7 @@ export const homeCovers = [
     place: "Higashiyama, Kyoto",
     position: "50% 31%",
     description:
-      "Watch the host’s wrist at Flower Teahouse. Then take the bamboo whisk and see how a change of pace alters the foam.",
+      "Take the bamboo whisk. Watch how the foam changes as you pick up speed.",
     time: "45 minutes",
     related: [
       {

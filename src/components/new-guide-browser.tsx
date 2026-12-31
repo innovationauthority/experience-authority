@@ -1,4 +1,5 @@
 "use client";
+import { releaseLead } from "@/lib/release-lead";
 import { readCard, type CardRow } from "@/lib/card-wire";
 
 import Link from "next/link";
@@ -341,6 +342,13 @@ export function NewGuideBrowser({
                 </h2>
               </div>
             </div>
+            {!hasFilters &&
+              date === items[0]?.date &&
+              releaseLead.slugs.every((slug, i) => group[i]?.slug === slug) && (
+                <p className="release-lede">
+                  <strong>Three to start with.</strong> {releaseLead.line}
+                </p>
+              )}
             <ProgressiveGrid
               key={`${date}:${period}:${interest}:${country}:${region}:${personal}`}
               heading={`Guides published ${label}`}

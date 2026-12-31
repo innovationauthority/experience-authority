@@ -152,7 +152,7 @@ export function searchSuggestions(
       destination: href,
       title: `${area.count} ${area.count === 1 ? "experience" : "experiences"} in ${area.country}`,
     }));
-  if (!matches.length && !places.length && !time && terms.length === 1) {
+  if (!matches.length && !places.length && !time && terms.length > 0) {
     const alternatives = [...index.areas].filter(([, area]) =>
       citySpellingMatch(needle, area.name),
     );

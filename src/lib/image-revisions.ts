@@ -208,7 +208,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/cork-line-up-corks-cathedral-spires-from-the-fort.jpg": "1525bc1e10cd",
   "/images/guides/cork-stand-where-the-prison-wings-meet.jpg": "c37429d39d44",
   "/images/guides/milwaukee-look-behind-the-reception-rooms-at-pabst-mansion.jpg": "9f00cdf386b1",
-  "/images/guides/milwaukee-pull-up-a-stool-for-a-milwaukee-fish-fry.jpg": "242bd7787985",
+  "/images/guides/milwaukee-pull-up-a-stool-for-a-milwaukee-fish-fry.jpg": "72f00a40dfcd",
   "/images/guides/waterford-catch-the-gold-in-a-medieval-stitch.jpg": "368259f82b52",
   "/images/guides/waterford-find-the-prison-inside-a-viking-tower.jpg": "99a3a61c11aa",
   "/images/guides/ottawa-break-a-hot-pastry-at-the-edge-of-byward-market.jpg": "1b67c1bee4c4",
@@ -1674,7 +1674,7 @@ export const imageRevisions: Record<string, string> = {
   "/images/guides/loiza-copi-bomba.jpg": "5f78aeda0084",
   "/images/guides/make-room-in-the-steam.jpg": "47b0ca04c533",
   "/images/guides/malta-village-festa.jpg": "c6436d1b1346",
-  "/images/guides/mayer-pfarrplatz-courtyard.jpg": "195d40cdc5d8",
+  "/images/guides/mayer-pfarrplatz-courtyard.jpg": "cca98f11b458",
   "/images/guides/mexico-city-sunday-ride.jpg": "1c21ccc4f8a6",
   "/images/guides/mexico-city-arena-mexico.jpg": "198c4f7ecc7c",
   "/images/guides/mossman-guided-rainforest.jpg": "1e533bd42a3b",
@@ -2258,7 +2258,7 @@ export const imageRevisions: Record<string, string> = {
 
 // A single manifest fingerprint fits Next's bounded localPatterns allowlist.
 // Tests require it to change when any original is added or replaced.
-export const imageEdition = "5c19b7ca7eac";
+export const imageEdition = "cdf5c1aa87de";
 
 export function imageSource(src: string) {
   return imageRevisions[src] ? `${src}?v=${imageEdition}` : src;

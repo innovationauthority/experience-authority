@@ -348,8 +348,23 @@
   padding-block: 14px;
 }
 
-.daily-brief::before {
-  content: "/ ";
+.front-shortcuts .daily-label {
+  border-inline-start: 3px solid var(--ea-orange, #ff5220);
+  padding-inline-start: 8px;
+  font-weight: 700;
+}
+.front-page .front-shortcuts .daily-brief {
+  font-size: clamp(15px, 1.14vw, 18px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.28;
+}
+@media (min-width: 741px) {
+  .front-shortcuts .daily-brief {
+    padding-inline-start: 14px;
+    margin-inline-start: 6px;
+    border-inline-start: 1px solid var(--ea-line);
+  }
 }
 @media (max-width: 740px) {
   .front-page .front-shortcuts {
@@ -471,8 +486,21 @@
   font-size: 15px;
 }
 .trip-overview .day-moment {
-  display:block;
-  font-size: .875rem;
+  display: block;
+  font-size: 0.875rem;
   font-weight: 400;
-  margin-bottom: .2em;
+  margin-bottom: 0.2em;
+}
+
+.daily-page .page-intro .daily-advisory,
+.new-guides-page .release-lede {
+  max-width: 64ch;
+  font-size: clamp(16px, 1.3vw, 20px);
+  line-height: 1.4;
+  text-wrap: pretty;
+  margin: 0 0 20px;
+}
+.daily-page .page-intro .daily-advisory {
+  border-inline-start: 3px solid var(--ea-orange, #ff5220);
+  padding-inline-start: 12px;
 }

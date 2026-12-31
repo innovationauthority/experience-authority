@@ -55,15 +55,46 @@ const due = current
         .filter((c) => c.stops.some((s) => s.slug === slug))
         .map((c) => "day/" + c.slug),
     ];
-    return [{ slug, due: review.reviewBy, uses, access: review.accessUrl }];
+    const hosts = new Set(
+      review.sources.map((s) => new URL(s.url).hostname.replace(/^www\./, "")),
+    );
+    return [
+      {
+        slug,
+        due: review.reviewBy,
+        uses,
+        access: review.accessUrl,
+        sourceHosts: hosts.size,
+      },
+    ];
   })
   .sort(
     (a, b) =>
       a.due.localeCompare(b.due) ||
       b.uses.length - a.uses.length ||
+      a.sourceHosts - b.sourceHosts ||
       a.slug.localeCompare(b.slug),
   );
 
+// Work backwards from the deadlines so a large edition does not come
+// up for review all at once. These are suggestions, never new review dates.
+const dayMs = 86400000;
+const targetPerDay = 32;
+const bufferDays = 3;
+const datesByIndex: number[] = [];
+const start = Date.parse(today);
+for (let i = due.length - 1; i >= 0; --i) {
+  const later = datesByIndex[i + targetPerDay];
+  datesByIndex[i] = Math.min(
+    Date.parse(due[i].due) - bufferDays * dayMs,
+    later === undefined ? Infinity : later - dayMs,
+  );
+}
+const queue = due.map((row, i) => ({
+  ...row,
+  reviewOn: iso(new Date(Math.max(start, datesByIndex[i]))),
+  needsCatchUp: datesByIndex[i] < start,
+}));
 const after = iso(new Date(Date.parse(through) + 86400000));
 const retained = current.filter((g) => canPublishGuide(g, after));
 const keptDays = new Set(
@@ -96,7 +127,12 @@ console.log(
         .map((d) => d.date)
         .sort()
         .at(-1),
-      queue: due,
+      reviewPlan: {
+        targetPerDay,
+        bufferDays,
+        catchUp: queue.filter((row) => row.needsCatchUp).length,
+      },
+      queue,
     },
     null,
     2,

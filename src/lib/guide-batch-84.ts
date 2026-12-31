@@ -24,7 +24,7 @@ const records: Omit<
     duration: "EA suggests about 60 minutes, excluding queues.",
     participation: "Visit the public displays.",
     access:
-      "Check museum hours and cable car service separately. The public route overlooks working machinery. Visitors stay off the operating floor. No EA booking is required or offered.",
+      "Admission is free. Head to 1201 Mason Street at Washington Street. The entrance ramp is on Washington. Check the museum’s opening day separately from the cable car timetable.",
     guideReview: {
       scope: "public_admission",
       accessUrl: "https://www.cablecarmuseum.org/info.html",
@@ -32,7 +32,7 @@ const records: Omit<
         {
           title: "San Francisco Cable Car Museum · San Francisco",
           url: "https://www.cablecarmuseum.org/info.html",
-          note: "Check museum hours and cable car service separately. The public route overlooks working machinery. Visitors stay off the operating floor.",
+          note: "The museum lists admission, the street address, ramp access and holiday exceptions.",
         },
         {
           title: "cablecarmuseum.org · San Francisco Cable Car Museum",

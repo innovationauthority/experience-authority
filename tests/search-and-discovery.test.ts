@@ -9,6 +9,8 @@ import {
 } from "../src/lib/catalog";
 import {
   orderFinderMatches,
+  nearbySearchArea,
+  suggestedCity,
   discoveryProfiles,
 } from "../src/lib/experience-finder";
 import { searchIndex, searchSuggestions } from "../src/lib/home-search";
@@ -105,4 +107,32 @@ test("dated leads are licensed, eligible and replaceable, and nature changes acr
       String(gap) + " days: " + repeats.length,
     );
   }
+});
+
+test("local suggestions keep a whole city and the activity in both search surfaces", () => {
+  for (const q of ["New York jazz", "New York City pottery", "NYC jazz"]) {
+    assert.equal(nearbySearchArea(guides, { q })?.region, "new-york-city");
+    assert.equal(
+      nearbySearchArea(guides, { q, place: "united-kingdom" }),
+      undefined,
+    );
+  }
+  assert.equal(nearbySearchArea(guides, { q: "York jazz" })?.region, "york");
+  assert.equal(suggestedCity(guides, { q: "San Fransisco" }), "San Francisco");
+  assert.equal(
+    searchSuggestions(index, "San Fransisco")[0]?.place,
+    "San Francisco",
+  );
+  assert.equal(
+    suggestedCity(guides, { q: "San Fransisco tonight" }),
+    undefined,
+  );
+  for (const q of ["Berlin street food", "street food in Berlin"]) {
+    assert.match(orderFinderMatches(guides, { q })[0]?.slug, /currywurst/);
+    assert.match(searchSuggestions(index, q)[0]?.slug, /currywurst/);
+  }
+  assert.equal(
+    orderFinderMatches(guides, { q: "vegan Berlin street food" }).length,
+    0,
+  );
 });

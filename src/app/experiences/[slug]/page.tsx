@@ -393,7 +393,6 @@ export default async function Experience({ params, searchParams }: Props) {
             </section>
             <section className="story-section" id="before-you-go">
               <h2>Before you go</h2>
-              <p>{item.responsibility}</p>
               {item.guideReview && (
                 <div className="detail-decision-band" id="practical-fit">
                   <div>
@@ -406,6 +405,7 @@ export default async function Experience({ params, searchParams }: Props) {
                   </div>
                 </div>
               )}
+              <p>{item.responsibility}</p>
             </section>
             <LocalNote slug={item.slug} />
             {duo && (
@@ -446,33 +446,23 @@ export default async function Experience({ params, searchParams }: Props) {
               </details>
             )}
 
-            <section className="story-section">
-              <h2>What we know. What we don’t.</h2>
-              <p>{item.evidence}</p>
-              {item.demo && (
-                <p>
-                  No local reviewer, holder, source-based assessment or
-                  validation date has been assigned. A live entry requires all
-                  relevant checks before publication.
-                </p>
-              )}
-            </section>
+            {!item.guideReview && (
+              <section className="story-section">
+                <h2>What we know. What we don’t.</h2>
+                <p>{item.evidence}</p>
+                {item.demo && (
+                  <p>
+                    No local reviewer, holder, source-based assessment or
+                    validation date has been assigned. A live entry requires all
+                    relevant checks before publication.
+                  </p>
+                )}
+              </section>
+            )}
             {item.guideReview && (
               <section className="story-section source-section" id="sources">
                 <h2>Sources and checks</h2>
-                <p>
-                  Public sources checked{" "}
-                  <time dateTime={item.guideReview.checkedOn}>
-                    {new Intl.DateTimeFormat("en-GB", {
-                      day: "numeric",
-                      month: "long",
-                      year: "numeric",
-                      timeZone: "UTC",
-                    }).format(new Date(item.guideReview.checkedOn))}
-                  </time>
-                  . This date records a desk check, not a visit. Sources from
-                  the same organisation are not independent corroboration.
-                </p>
+                <p>{item.evidence}</p>
                 <ol className="source-list">
                   {item.guideReview.sources.map((source) => (
                     <li key={source.url}>

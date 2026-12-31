@@ -1,3 +1,4 @@
+import { releaseLead } from "./release-lead";
 import {
   browseInterests,
   matchesInterest,
@@ -8,6 +9,7 @@ import { publishedReleases } from "./releases";
 import { cardRow } from "./card-wire";
 import { toCardExperience } from "./catalog-projections";
 const spotlightOrder = [
+  ...releaseLead.slugs,
   "watch-rio-build-the-parade-before-carnaval",
   "let-the-delta-decide-the-route",
   "begin-haida-gwaii-with-haida-voices",

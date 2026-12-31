@@ -21,7 +21,7 @@ try {
       ["/", ".front-picks .front-card .front-photo", width <= 740 ? 1 : 1.5],
       ["/", ".front-city-grid .front-photo", width <= 740 ? 1 : 1.5],
       ["/", ".ea-duet .duet-frame", width <= 740 ? 1 : 1.5],
-      ["/", ".front-day .front-photo", width <= 740 ? 1 : 1.5],
+      ["/", ".front-day .front-photo", 1.5],
       ["/", ".front-today .front-photo", width <= 740 ? 1 : 1.5],
       ["/", ".front-collections .front-photo", width <= 740 ? 1 : 1.5],
       ["/explore", ".experience-card .card-image"],
@@ -89,8 +89,23 @@ try {
         const sizes = await frames.evaluateAll((nodes) =>
           nodes.map((node) => [node.clientWidth, node.clientHeight]),
         );
+        // The local day is an editorial feature. On phones it spans the
+        // full column, while the nearby cards use square thumbnails.
+        const dayFeature = selector === ".front-day .front-photo";
+        if (dayFeature) {
+          const section = await page
+            .locator(".front-day")
+            .evaluate((el) => el.clientWidth);
+          const fraction = sizes[0][0] / section;
+          assert.ok(
+            width <= 740
+              ? Math.abs(1 - fraction) < 0.01
+              : fraction >= 0.45 && fraction <= 0.55,
+            "The day photograph should fill its editorial column",
+          );
+        }
         if (!referenceSizes.has(path)) referenceSizes.set(path, sizes[0]);
-        const expected = referenceSizes.get(path);
+        const expected = dayFeature ? sizes[0] : referenceSizes.get(path);
         for (const [w, h] of sizes) {
           assert.ok(
             Math.abs(w - expected[0]) <= 1 && Math.abs(h - expected[1]) <= 1,

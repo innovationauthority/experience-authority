@@ -83,6 +83,9 @@ export default async function Today({ searchParams }: Props) {
         eyebrow={`${current.date === today ? "Daily discovery" : "From the discovery archive"} / ${editionDate(current.date)}`}
         title={current.title}
       >
+        {current.planningNote && (
+          <p className="daily-advisory">{current.planningNote}</p>
+        )}
         <nav className="edition-nav" aria-label="Daily discoveries">
           {editions[editions.indexOf(current) - 1] && (
             <Link
@@ -116,6 +119,10 @@ export default async function Today({ searchParams }: Props) {
             {item.place} / {item.country}
           </p>
           <p className="daily-angle">{current.angle}</p>
+          <div className="daily-notice">
+            <h2>One thing to notice</h2>
+            <p>{current.notice}</p>
+          </div>
           <DailyGuideLink
             className="button button-dark daily-guide-action"
             guideSlug={item.slug}
@@ -123,10 +130,6 @@ export default async function Today({ searchParams }: Props) {
           >
             Read the guide ↗
           </DailyGuideLink>
-          <div className="daily-notice">
-            <h2>One thing to notice</h2>
-            <p>{current.notice}</p>
-          </div>
           <ExperienceActions item={item} />
         </div>
       </article>
