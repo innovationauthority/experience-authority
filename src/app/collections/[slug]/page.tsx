@@ -66,6 +66,14 @@ export default async function Collection({ params }: Props) {
       <div className="collection-detail-hero">
         <PageIntro eyebrow="An editorial thread" title={`${collection.title}.`}>
           <p>{collection.promise}</p>
+          {lead && (
+            <Link
+              className="text-link collection-lead-link"
+              href={"/experiences/" + lead.slug}
+            >
+              {lead.title} ↗
+            </Link>
+          )}
         </PageIntro>
         {lead && leadMedia && (
           <figure className="collection-detail-cover">
@@ -84,11 +92,13 @@ export default async function Collection({ params }: Props) {
           </figure>
         )}
       </div>
-      <details className="collection-editorial-intro">
-        <summary>Why these experiences belong together</summary>
-        <p>{collection.intro}</p>
-      </details>
-      <div className="collection-share-row">
+      <div className="collection-tools">
+        <details className="collection-editorial-intro">
+          <summary>About this collection</summary>
+          <p>{collection.intro}</p>
+          <p>{collection.visitorUse}</p>
+          <p>{collection.returnAndShare}</p>
+        </details>
         <ShareButton
           title={collection.title}
           text={collection.promise}
@@ -96,62 +106,19 @@ export default async function Collection({ params }: Props) {
           label="Share this collection"
         />
       </div>
-      <aside className="pathway-use" aria-label="How to use this pathway">
-        <div>
-          <p className="eyebrow">How to use this pathway</p>
-          <p>{collection.visitorUse}</p>
-        </div>
-        <div>
-          <p className="eyebrow">Keep the thread going</p>
-          <p>{collection.returnAndShare}</p>
-        </div>
-      </aside>
       {items.length ? (
-        <>
-          <section
-            className="collection-start"
-            aria-labelledby="collection-start-title"
-          >
-            <div className="section-heading">
-              <div>
-                <p className="eyebrow">Start here</p>
-                <h2 id="collection-start-title">A few ways into the thread.</h2>
-              </div>
-            </div>
-            <p className="section-note">
-              Different places, one shared curiosity. Begin with an experience
-              that speaks to you, then explore the rest.
-            </p>
-            <div className="experience-grid">
-              {opening.map((item) => (
-                <ExperienceCard key={item.id} item={item} />
-              ))}
-            </div>
-          </section>
-          {remaining.length > 0 && (
-            <details className="collection-continue">
-              <summary>
-                Explore {remaining.length} more experiences in this collection
-              </summary>
-              <div className="section-heading">
-                <div>
-                  <p className="eyebrow">Keep exploring</p>
-                  <h2 id="collection-continue-title">
-                    More along the same thread.
-                  </h2>
-                </div>
-              </div>
-              <ProgressiveGrid
-                heading="Experiences in this collection"
-                surface={`collection-${collection.slug}`}
-              >
-                {remaining.map((item, index) => (
-                  <ExperienceCard key={item.id} item={item} index={index} />
-                ))}
-              </ProgressiveGrid>
-            </details>
-          )}
-        </>
+        <ProgressiveGrid
+          initialCount={6}
+          step={6}
+          heading="Experiences in this collection"
+          surface={`collection-${collection.slug}`}
+        >
+          {[...opening, ...remaining]
+            .filter((item) => item.id !== lead?.id)
+            .map((item, index) => (
+              <ExperienceCard key={item.id} item={item} index={index} />
+            ))}
+        </ProgressiveGrid>
       ) : (
         <EmptyState>
           <p>

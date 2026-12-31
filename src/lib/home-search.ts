@@ -18,6 +18,7 @@ export type SearchEntry = {
   field: string;
   keywords: string;
   area?: string;
+  countryHref?: string;
   href?: string;
   photo?: { src: string; focus?: string };
 };
@@ -74,7 +75,16 @@ export function searchIndex(entries: SearchEntry[]) {
       ),
     };
   });
-  return { areas, guides };
+  const countries = new Map<string, { name: string; count: number }>();
+  for (const { item } of guides) {
+    const href =
+      item.countryHref ?? item.href?.split("/").slice(0, 3).join("/");
+    if (!href) continue;
+    const country = countries.get(href) ?? { name: item.country, count: 0 };
+    country.count++;
+    countries.set(href, country);
+  }
+  return { areas, guides, countries };
 }
 
 export function searchSuggestions(
@@ -170,8 +180,18 @@ export function searchSuggestions(
       ];
     }
   }
+  const countries = [...index.countries]
+    .filter(([, c]) => normalizeSearch(c.name) === needle)
+    .map(([href, c]) => ({
+      slug: href,
+      place: c.name,
+      country: c.name,
+      destination: href,
+      title: c.count + (c.count === 1 ? " experience" : " experiences"),
+    }));
   const exactPlaces = places.filter(({ score }) => score >= 40);
   return [
+    ...countries,
     ...exactPlaces,
 
     ...matches

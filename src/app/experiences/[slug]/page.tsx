@@ -2,6 +2,7 @@ import { LocalNote } from "@/components/local-note";
 import { companion } from "@/lib/discovery-pairs";
 import { ViewTransition } from "react";
 import Link from "next/link";
+import { GuideReturn } from "@/components/guide-return";
 import { visitAccess } from "@/lib/visit-access";
 import { guidePhotoSizes } from "@/lib/image-sizing";
 import { notFound } from "next/navigation";
@@ -180,16 +181,12 @@ export default async function Experience({ params, searchParams }: Props) {
     matchesInterest(item, entry),
   );
   const duo = companion(item, getExperiences());
-  const connections = duo
-    ? [
-        ...connectedExperiences(item, [duo.item]),
-        ...connectedExperiences(
-          item,
-          getExperiences().filter((other) => other.id !== duo.item.id),
-          2,
-        ),
-      ]
-    : connectedExperiences(item, getExperiences());
+  const connections = connectedExperiences(
+    item,
+    duo
+      ? getExperiences().filter((other) => other.id !== duo.item.id)
+      : getExperiences(),
+  );
   const chapter = resolveCityChapters(getExperiences()).find((chapter) =>
     chapter.stops.some((stop) => stop.slug === item.slug),
   );
@@ -208,11 +205,7 @@ export default async function Experience({ params, searchParams }: Props) {
           ) : destinationHref ? (
             <a href={destinationHref}>← Back to destination</a>
           ) : (
-            <Link href={compassHref}>
-              {compassHref === "/explore"
-                ? "← Back to Compass"
-                : "← Back to results"}
-            </Link>
+            <GuideReturn slug={item.slug} href={compassHref} />
           )}
         </nav>
         <div className="detail-toolbar-actions">
@@ -276,11 +269,6 @@ export default async function Experience({ params, searchParams }: Props) {
           </div>
           <h1 id="experience-title">{item.title}</h1>
           <p className="prototype-detail-summary">{item.summary}</p>
-          {item.guideReview && (
-            <div className="detail-start-actions">
-              <ExperienceActions item={item} guidePrimary />
-            </div>
-          )}
           <dl className="prototype-detail-facts">
             <div>
               <dt>Place</dt>
@@ -325,6 +313,11 @@ export default async function Experience({ params, searchParams }: Props) {
               <dd>{item.duration}</dd>
             </div>
           </dl>
+          {item.guideReview && (
+            <div className="detail-start-actions">
+              <ExperienceActions item={item} guidePrimary />
+            </div>
+          )}
         </header>
       </section>
       <div className="wrap">
@@ -411,14 +404,23 @@ export default async function Experience({ params, searchParams }: Props) {
                   </p>
                   <h2>{duo.line}</h2>
                   <p>{duo.pair.tip}</p>
-                  <p>
-                    <Link
-                      className="text-link"
-                      href={`/experiences/${duo.item.slug}`}
-                    >
-                      {duo.item.title} ↗
-                    </Link>
-                  </p>
+                  <ol className="pair-steps">
+                    {duo.pair.stops.map((stop) => (
+                      <li key={stop.id}>
+                        {stop.id === item.id ? (
+                          <strong>{stop.title}</strong>
+                        ) : (
+                          <Link
+                            className="text-link"
+                            href={"/experiences/" + stop.slug}
+                          >
+                            {stop.title} ↗
+                          </Link>
+                        )}
+                        <span>{stop.duration}</span>
+                      </li>
+                    ))}
+                  </ol>
                 </div>
                 <SaveJourney
                   secondDay={duo.pair.secondDay}

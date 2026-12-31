@@ -66,7 +66,7 @@ export function Header() {
   const links = [
     ["/explore", "Explore"],
     ["/places", "Destinations"],
-    ["/collections", "Collections"],
+
     ["/journal", "Journal"],
   ];
   const count = Object.keys(data.saved).length;
@@ -120,12 +120,7 @@ export function Header() {
           id="main-navigation"
           data-open={open}
         >
-          {[
-            ...links,
-            ["/today", "Today"],
-            ["/new", "New guides"],
-            ["/plan", "Plan"],
-          ].map(([href, label]) => (
+          {[...links, ["/plan", "Plan"]].map(([href, label]) => (
             <Link
               key={href}
               href={href}
@@ -134,7 +129,7 @@ export function Header() {
                   ? "page"
                   : undefined
               }
-              className={href === "/new" ? "front-mobile" : undefined}
+
               onClick={() => setOpen(false)}
             >
               {label}
@@ -182,6 +177,9 @@ export function Footer({
           </Link>
           <Link href="/plan">
             Plan a journey <ArrowRight size={15} />
+          </Link>
+          <Link href="/today">
+            Today <ArrowRight size={15} />
           </Link>
           <Link href="/new">
             New guides <ArrowRight size={15} />

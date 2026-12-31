@@ -125,12 +125,12 @@
     display: block;
   }
   .experience-page .prototype-detail-copy .detail-start-actions {
-    grid-row: 5;
-    margin: 12px var(--ea-page-inset) 0;
+    grid-row: 6;
+    margin: 8px var(--ea-page-inset) 18px;
   }
   .experience-page .prototype-detail-facts {
-    grid-row: 6;
-    margin: 12px var(--ea-page-inset) 20px;
+    grid-row: 5;
+    margin: 14px var(--ea-page-inset) 0;
     padding-top: 12px;
   }
   .experience-page .detail-toolbar {

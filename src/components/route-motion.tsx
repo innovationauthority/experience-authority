@@ -1,5 +1,6 @@
 "use client";
 
+import { rememberGuideOrigin } from "./guide-return";
 import { usePathname } from "next/navigation";
 import { ViewTransition, type ReactNode } from "react";
 
@@ -14,7 +15,7 @@ export function RouteMotion({ children }: { children: ReactNode }) {
       exit="ea-route"
       share="ea-route"
     >
-      <div>{children}</div>
+      <div onClickCapture={rememberGuideOrigin}>{children}</div>
     </ViewTransition>
   );
 }

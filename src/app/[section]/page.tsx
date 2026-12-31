@@ -124,12 +124,9 @@ export default async function Page({ params, searchParams }: Props) {
           <article className="prose">
             <section>
               <h2>Photography.</h2>
+              <CreditSearch />
               <h3>City photographs.</h3>
-              <p>
-                These views introduce a city. Individual experiences have their
-                own photographs below.
-              </p>
-              <ul>
+              <ul id="city-credits">
                 {Object.entries(cityPortraits).map(([city, photo]) => (
                   <li id={"city-" + city} key={city}>
                     <a href={photo.sourceUrl} target="_blank" rel="noreferrer">
@@ -145,7 +142,7 @@ export default async function Page({ params, searchParams }: Props) {
                 ))}
               </ul>
               <h3>Compass guides.</h3>
-              <CreditSearch />
+
               <ul id="guide-credits">
                 {publicGuideMedia.map((media) => (
                   <li id={`media-${media.guideId}`} key={media.guideId}>
@@ -163,6 +160,14 @@ export default async function Page({ params, searchParams }: Props) {
                   </li>
                 ))}
               </ul>
+              <button
+                hidden
+                id="more-credits"
+                className="button button-outline"
+                type="button"
+              >
+                Show more credits
+              </button>
               <p>
                 Unsplash photographs are used under the{" "}
                 <a

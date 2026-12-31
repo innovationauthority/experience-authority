@@ -84,7 +84,12 @@ export function HomeHero({
           </p>
         </div>
         <div className="front-open">
-          <Link className="front-link" href={href}>
+          <Link
+            tabIndex={-1}
+            aria-hidden="true"
+            className="front-link"
+            href={href}
+          >
             Open the guide{" "}
             <ArrowRight size={29} strokeWidth={1.5} aria-hidden="true" />
           </Link>
@@ -103,10 +108,7 @@ export function HomeHero({
                 <small>Pair it with</small>
                 {companion.title}
               </span>
-            </Link>
-            <Link className="cover-both" href={href + "#local-pair"}>
-              <span>See both</span>{" "}
-              <ArrowRight size={16} aria-hidden="true" />
+              <ArrowRight size={19} aria-hidden="true" />
             </Link>
             <ImageCredit preview media={second} />
           </div>
@@ -119,6 +121,8 @@ export function HomeHero({
       <figure className="front-visual">
         <Link
           className="front-photo"
+          tabIndex={-1}
+          aria-hidden="true"
           href={href}
           aria-label={`Explore ${item.title}`}
         >

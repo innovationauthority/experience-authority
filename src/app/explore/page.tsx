@@ -1,4 +1,5 @@
 import { cardRow } from "@/lib/card-wire";
+import Link from "next/link";
 import { Suspense } from "react";
 import { CompassBrowser } from "@/components/compass-browser";
 import { getExperiences } from "@/lib/data";
@@ -23,8 +24,17 @@ export default function Explore() {
     <div className="wrap compass-page">
       <header className="compass-title">
         <h1>Compass</h1>
+        <Link className="text-link" href="/collections">
+          Collections ↗
+        </Link>
       </header>
-      <Suspense fallback={<p role="status">Loading experiences…</p>}>
+      <Suspense
+        fallback={
+          <p className="opening-workspace" role="status">
+            Loading experiences…
+          </p>
+        }
+      >
         <CompassBrowser
           rows={items.map((item) => cardRow(toCardExperience(item)))}
         />

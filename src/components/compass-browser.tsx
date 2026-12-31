@@ -1,6 +1,11 @@
 "use client";
 import { readCard, type CardRow } from "@/lib/card-wire";
-import { sensitiveRequest, searchDuration } from "@/lib/normalize-search";
+import { LocationPicker } from "./location-picker";
+import {
+  normalizeSearch,
+  sensitiveRequest,
+  searchDuration,
+} from "@/lib/normalize-search";
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
@@ -128,7 +133,32 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
       ),
     [items],
   );
-  const areas = useMemo(() => areaOptions(items, place), [items, place]);
+  const areas = useMemo(() => areaOptions(items), [items]);
+  const locations = useMemo(
+    () => [
+      ...places.map(([key, label]) => ({ key, label, name: label })),
+      ...areas.map((a) => ({ ...a, name: a.label.split(",")[0] })),
+    ],
+    [places, areas],
+  );
+  const exact =
+    q && !place && !interest && !field && !mode && !time
+      ? locations.filter((x) => normalizeSearch(x.name) === normalizeSearch(q))
+      : [];
+  const destination = exact.length === 1 ? exact[0] : undefined;
+  const [phone, setPhone] = useState(false);
+  useEffect(() => {
+    const media = matchMedia("(max-width: 700px)");
+    const sync = () => setPhone(media.matches);
+    sync();
+    media.addEventListener("change", sync);
+    return () => media.removeEventListener("change", sync);
+  }, []);
+  const listView =
+    view === "list" ||
+    (!view &&
+      phone &&
+      Boolean(q || place || interest || field || mode || time));
   const interests = useMemo(
     () =>
       browseInterests.filter((option) =>
@@ -168,9 +198,10 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
     },
     {
       key: "place",
-      label: place
-        ? (places.find(([slug]) => slug === place)?.[1] ?? place)
-        : "",
+      label:
+        place && !region
+          ? (places.find(([slug]) => slug === place)?.[1] ?? place)
+          : "",
     },
     {
       key: "region",
@@ -199,7 +230,9 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
         : "",
     },
   ].filter(({ label }) => label);
-  const moreCount = [region, mode, time].filter(Boolean).length;
+  const moreCount = [mode, time, phone && interest, phone && place].filter(
+    Boolean,
+  ).length;
 
   function change(patch: FinderQuery, preserveCount = false) {
     setDraft(null);
@@ -250,10 +283,40 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
           ...query,
           [key]: "",
           ...(key === "place" && { region: "" }),
+          ...(key === "region" && { place: "" }),
         }),
       ),
     );
 
+  const primaryFilters = (
+    <>
+      <label>
+        <span>Interest</span>
+        <select
+          name="interest"
+          value={interest}
+          onChange={(event) =>
+            change({ interest: event.target.value, field: "" })
+          }
+        >
+          <option value="">All interests</option>
+          {interests.map((option) => (
+            <option key={option.slug} value={option.slug}>
+              {option.name}
+            </option>
+          ))}
+        </select>
+      </label>
+      <LocationPicker
+        options={locations}
+        value={region ? place + "|" + region : place || ""}
+        choose={(key) => {
+          const [country, city] = key.split("|");
+          change({ place: country, region: city || "" });
+        }}
+      />
+    </>
+  );
   return (
     <div className="compass-browser">
       <form
@@ -264,6 +327,12 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
         role="search"
         onSubmit={(event) => {
           event.preventDefault();
+          if (destination) {
+            window.location.assign(
+              "/places/" + destination.key.replace("|", "/"),
+            );
+            return;
+          }
           change({ q: searchInput.current?.value.trim() ?? "" });
           trackEaEvent("compass_search");
           results.current?.focus({ preventScroll: true });
@@ -292,41 +361,7 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
             </button>
           </div>
         </div>
-        <label>
-          <span>Interest</span>
-          <select
-            name="interest"
-            value={interest}
-            onChange={(event) =>
-              change({ interest: event.target.value, field: "" })
-            }
-          >
-            <option value="">All interests</option>
-            {interests.map((option) => (
-              <option key={option.slug} value={option.slug}>
-                {option.name}
-              </option>
-            ))}
-          </select>
-        </label>
-        <label>
-          <span>Country</span>
-          <select
-            name="place"
-            aria-label="Country or territory"
-            value={place}
-            onChange={(event) =>
-              change({ place: event.target.value, region: "" })
-            }
-          >
-            <option value="">Anywhere</option>
-            {places.map(([slug, name]) => (
-              <option key={slug} value={slug}>
-                {name}
-              </option>
-            ))}
-          </select>
-        </label>
+        {!phone && primaryFilters}
         <button
           ref={filterButton}
           type="button"
@@ -336,7 +371,10 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
           onClick={() => setFiltersOpen(!filtersOpen)}
         >
           <span>
-            <strong>More filters{moreCount > 0 && ` (${moreCount})`}</strong>
+            <strong>
+              {phone ? "Filters" : "More filters"}
+              {moreCount > 0 && ` (${moreCount})`}
+            </strong>
           </span>
           {filtersOpen ? (
             <Minus size={20} aria-hidden="true" />
@@ -349,24 +387,7 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
           id="compass-filters"
           hidden={!filtersOpen}
         >
-          <label>
-            <span>City or area</span>
-            <select
-              name="region"
-              value={region ? `${place}|${region}` : ""}
-              onChange={(event) => {
-                const [country, city] = event.target.value.split("|");
-                change({ place: country || place, region: city || "" });
-              }}
-            >
-              <option value="">{place ? "Any area here" : "Anywhere"}</option>
-              {areas.map(({ key, label }) => (
-                <option key={key} value={key}>
-                  {label}
-                </option>
-              ))}
-            </select>
-          </label>
+          {phone && primaryFilters}
           <label>
             <span>Participation</span>
             <select
@@ -451,7 +472,11 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
                 type="button"
                 aria-label={`Remove ${label}`}
                 onClick={() => {
-                  change({ [key]: "", ...(key === "place" && { region: "" }) });
+                  change({
+                    [key]: "",
+                    ...(key === "place" && { region: "" }),
+                    ...(key === "region" && { place: "" }),
+                  });
                   results.current?.focus({ preventScroll: true });
                 }}
               >
@@ -459,6 +484,14 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
                 <X size={14} aria-hidden="true" />
               </button>
             ))}
+          {destination && (
+            <Link
+              className="compass-destination text-link"
+              href={"/places/" + destination.key.replace("|", "/")}
+            >
+              Explore {destination.name} ↗
+            </Link>
+          )}
           {(active.length > 1 || parts) && (
             <button
               type="button"
@@ -510,15 +543,15 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
               <button
                 type="button"
                 aria-label="Grid view"
-                aria-pressed={view !== "list"}
-                onClick={() => change({ view: "" }, true)}
+                aria-pressed={!listView}
+                onClick={() => change({ view: "grid" }, true)}
               >
                 <LayoutGrid size={18} aria-hidden="true" />
               </button>
               <button
                 type="button"
                 aria-label="List view"
-                aria-pressed={view === "list"}
+                aria-pressed={listView}
                 onClick={() => change({ view: "list" }, true)}
               >
                 <List size={19} aria-hidden="true" />
@@ -669,16 +702,14 @@ export function CompassBrowser({ rows }: { rows: CardRow[] }) {
             }
           }}
         >
-          <div
-            className={`experience-grid ${view === "list" ? "list-view" : ""}`}
-          >
+          <div className={`experience-grid ${listView ? "list-view" : ""}`}>
             {visible.map((item, position) => (
               <ExperienceCardView
                 key={item.id}
                 item={item}
                 index={position}
                 eager={position === 0}
-                rowOnPhone={view === "list"}
+                rowOnPhone={listView}
                 animatePhoto
                 returnTo={finderUrl(query) + "#compass-results"}
               />

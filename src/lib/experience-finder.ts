@@ -289,7 +289,20 @@ export function finderUrl(query: FinderQuery) {
   const params = new URLSearchParams();
   for (const key of finderKeys) {
     const value = query[key]?.trim();
-    if (value && !(key === "view" && value === "grid")) params.set(key, value);
+    if (
+      value &&
+      !(
+        key === "view" &&
+        value === "grid" &&
+        !query.q?.trim() &&
+        !query.place &&
+        !query.interest &&
+        !query.field &&
+        !query.mode &&
+        !query.time
+      )
+    )
+      params.set(key, value);
   }
   return `/explore${params.size ? `?${params}` : ""}`;
 }

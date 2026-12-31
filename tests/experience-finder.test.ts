@@ -120,3 +120,15 @@ test("the header and Compass recognise food in London without dropping qualifica
     undefined,
   );
 });
+
+test("a mobile visitor can return to the explicitly selected grid after filtering", () => {
+  for (const filters of [
+    { q: "Kyoto" },
+    { place: "japan", region: "kyoto" },
+    { interest: "eat-drink" },
+  ]) {
+    const target = finderUrl({ ...filters, view: "grid" }) + "#compass-results";
+    assert.match(target, /view=grid/);
+    assert.equal(compassReturnHref(target), target);
+  }
+});

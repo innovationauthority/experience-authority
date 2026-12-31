@@ -255,14 +255,12 @@
   .compass-finder {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .compass-finder .compass-query {
+  .compass-finder > .compass-query {
     grid-column: 1 / -1;
     border-right: 0;
     border-bottom: 1px solid var(--ea-night);
   }
-  .compass-finder > label:nth-child(3) {
-    border-right: 0;
-  }
+
   .compass-filter-button {
     grid-column: 1 / -1;
     min-height: 44px;
@@ -278,11 +276,6 @@
   }
   .compass-extra {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .compass-extra label:first-child {
-    grid-column: 1 / -1;
-    border-right: 0;
-    border-bottom: 1px solid var(--ea-night);
   }
   .compass-results-bar {
     scroll-margin-top: 10px;
@@ -335,5 +328,111 @@
   .compass-display {
     width: 100%;
     justify-content: space-between;
+  }
+}
+
+.compass-finder .location-picker {
+  position: relative;
+  grid-column: auto;
+  border-bottom: none;
+}
+.location-picker .compass-input button {
+  display: grid;
+  place-items: center;
+  min-width: 40px;
+  height: 100%;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+.location-picker input {
+  min-width: 0;
+  font: inherit;
+  font-size: 16px;
+  text-overflow: ellipsis;
+}
+#location-options {
+  position: absolute;
+  top: calc(100% - 5px);
+  right: 0;
+  width: max(100%, min(310px, 85vw));
+  max-height: min(37dvh, 330px);
+  overflow: auto;
+  background: white;
+  border: 1px solid var(--ea-night);
+  box-shadow: 0 10px 24px #23232318;
+  overscroll-behavior: contain;
+  z-index: 5;
+}
+#location-options [role="option"] {
+  padding: 13px;
+  min-height: 44px;
+  font-size: 16px;
+  cursor: pointer;
+}
+#location-options [aria-selected="true"],
+#location-options [role="option"]:hover {
+  background: var(--ea-night);
+  color: white;
+}
+.compass-extra {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.compass-destination {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+@media (max-width: 700px) {
+  .compass-title {
+    gap: 10px;
+    align-items: center;
+  }
+  .compass-title .text-link {
+    font-size: 14px;
+  }
+  .compass-extra > :nth-child(even) {
+    border-inline-end: 0;
+  }
+  .compass-extra > :nth-child(n + 3) {
+    border-top: 1px solid var(--ea-night);
+  }
+  .compass-finder > label,
+  .compass-finder > .location-picker {
+    display: none;
+  }
+  .compass-finder > .compass-query:first-child {
+    gap: 0;
+  }
+  .compass-finder > .compass-query > label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .compass-title {
+    margin-bottom: 12px;
+  }
+  .compass-results-bar {
+    margin-top: 12px;
+  }
+  .compass-active {
+    align-items: center;
+  }
+  .compass-active .compass-destination {
+    margin-left: auto;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  .location-picker .compass-input {
+    padding-left: 7px;
+    gap: 0;
+  }
+  .location-picker .compass-input button {
+    min-width: 30px;
+  }
+  .compass-finder .location-picker label {
+    letter-spacing: 0.035em;
   }
 }

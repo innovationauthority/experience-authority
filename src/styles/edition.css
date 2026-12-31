@@ -943,7 +943,7 @@
     gap: 0;
   }
   .front-page .front-shortcuts:has(a[href^="/plan"]) a[href="/today"] {
-    display: none;
+    display: flex;
   }
   .front-page .front-shortcuts a[href^="/plan"] {
     width: 100%;
@@ -1159,4 +1159,95 @@
   .destination-page .destination-time-link strong {
     font-size: 15px;
   }
+}
+
+/* Keep the footer below the fold while private data and results load. */
+:is(.passport-page, .compass-page, .plan-workspace) {
+  min-height: calc(100svh - 48px);
+}
+.opening-workspace {
+  min-height: 58svh;
+  padding-top: 24px;
+}
+.passport-grid .quick-day {
+  margin-top: 10px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.passport-grid .passport-entry-controls {
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.saved-stop-add {
+  white-space: normal;
+  height: auto;
+  text-align: left;
+  max-width: 100%;
+  line-height: 1.35;
+}
+.trip-planner .journey-start {
+  margin-block: 24px;
+}
+.collection-tools {
+  display: flex;
+  gap: 8px 24px;
+  align-items: flex-start;
+  justify-content: space-between;
+  border-block: 1px solid var(--ea-line);
+  margin-block: 24px 32px;
+  padding: 8px 0;
+}
+.collection-tools .collection-editorial-intro {
+  margin: 0;
+  border: 0;
+  flex: 1;
+}
+.collection-tools .collection-editorial-intro summary {
+  min-height: 44px;
+  padding-block: 10px;
+  font-size: 16px;
+}
+.collection-tools .collection-editorial-intro p {
+  font-size: 17px;
+  max-width: 60ch;
+  margin: 12px 0;
+}
+.collection-lead-link {
+  display: inline-block;
+  margin-top: 18px;
+  line-height: 1.35;
+}
+.pair-steps {
+  padding-left: 1.3em;
+  margin: 20px 0 0;
+}
+.pair-steps li {
+  margin-top: 14px;
+}
+.pair-steps span {
+  display: block;
+  font-size: 15px;
+  margin-top: 4px;
+  line-height: 1.4;
+}
+.front-cover .cover-pair .lead-plan svg {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+@media (max-width: 600px) {
+  .collection-tools {
+    flex-wrap: wrap;
+  }
+  .collection-tools .collection-editorial-intro {
+    flex-basis: 100%;
+  }
+}
+
+#more-credits[hidden],
+#city-credits li[hidden] {
+  display: none;
+}
+.credit-search {
+  margin-block: 16px 32px;
 }

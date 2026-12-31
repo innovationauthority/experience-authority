@@ -29,6 +29,9 @@ function indexFor(day: string) {
       place,
       country,
       field,
+      ...(!regionSlug && countrySlug
+        ? { countryHref: "/places/" + countrySlug }
+        : {}),
       photo: image
         ? { src: imageSource(image), focus: photoFocus[image] }
         : undefined,

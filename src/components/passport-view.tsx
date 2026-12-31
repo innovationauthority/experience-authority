@@ -130,7 +130,9 @@ export function PassportView({
           </button>
         </EmptyState>
       ) : !ready || (needsCatalogue && !catalogue) ? (
-        <p role="status">Opening your local Passport…</p>
+        <p className="opening-workspace" role="status">
+          Opening your local Passport…
+        </p>
       ) : view === "plan" ? (
         <TripPlanner initialItems={items} catalogueIncluded />
       ) : view === "compare" ? (
@@ -235,6 +237,7 @@ export function PassportView({
           {saved.map((item, i) => (
             <div key={item.id}>
               <ExperienceCard item={item} index={i} />
+              <AddToDay id={item.id} />
               <div className="passport-entry-controls">
                 <label>
                   Keep in
@@ -252,13 +255,16 @@ export function PassportView({
                     ))}
                   </select>
                 </label>
-                <button
-                  className="compare-toggle"
-                  aria-pressed={data.compare.includes(item.id)}
-                  onClick={() => toggleCompare(item.id)}
-                >
-                  {data.compare.includes(item.id) ? "Comparing" : "Compare"}
-                </button>
+                {(Object.keys(data.saved).length > 1 ||
+                  data.compare.length > 0) && (
+                  <button
+                    className="compare-toggle"
+                    aria-pressed={data.compare.includes(item.id)}
+                    onClick={() => toggleCompare(item.id)}
+                  >
+                    {data.compare.includes(item.id) ? "Comparing" : "Compare"}
+                  </button>
+                )}
               </div>
             </div>
           ))}

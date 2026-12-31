@@ -67,7 +67,7 @@ export default async function PlanPage({
       href: "/plan?edit=" + edit.slug,
       name: edit.name,
       country: edit.stops[0].item.country,
-      title: edit.title,
+      title: "Build your own · " + edit.title,
     })),
   ].sort((a, b) => a.name.localeCompare(b.name, "en"));
   const selectedEdit =

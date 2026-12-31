@@ -148,3 +148,17 @@ test("under an hour calls for an upper bound below 60 minutes", () => {
     "a-bowl-of-attention",
   );
 });
+
+test("exact countries and cities take precedence without redirecting an activity query", () => {
+  const match = searchSuggestions(index, "Japan")[0];
+  assert.equal(match.destination, "/places/japan");
+  assert.equal(
+    match.title,
+    guides.filter((g) => g.countrySlug === "japan").length + " experiences",
+  );
+  assert.equal(
+    searchSuggestions(index, "Kyoto")[0].destination,
+    "/places/japan/kyoto",
+  );
+  assert.equal(searchSuggestions(index, "Kyoto tea")[0].destination, undefined);
+});

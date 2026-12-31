@@ -221,13 +221,13 @@ export function TripPlanner({
   const guidance = matchDay(dayIndex, dayEntries);
   const localIdeas = journeySuggestions(trip, items, activeDay);
   const suggested = items.find((item) => item.id === suggestedItemId);
-  if ((!ready || !passportReady) && (suggested || proposal))
-    return <p role="status">Opening your journey…</p>;
-  if (
-    needsCatalogue &&
-    !catalogue &&
-    trip.entries.some(({ id }) => !initialItems.some((item) => item.id === id))
-  )
+  if (!ready || !passportReady)
+    return (
+      <p className="opening-workspace" role="status">
+        Opening your journey…
+      </p>
+    );
+  if (needsCatalogue && !catalogue)
     return catalogueError ? (
       <p role="status">
         The catalogue couldn’t load. Your plan is still saved here.{" "}
@@ -242,7 +242,9 @@ export function TripPlanner({
         </button>
       </p>
     ) : (
-      <p role="status">Opening your saved stops…</p>
+      <p className="opening-workspace" role="status">
+        Opening your saved stops…
+      </p>
     );
   // Never hide or replace an existing draft, including a notes-only journey.
   const hasDraft = hasTripDraft(trip);
@@ -275,6 +277,9 @@ export function TripPlanner({
   );
   const directFromDestination = Boolean(proposal?.destinationHref);
   const showTripIntro = !proposal || hasDraft;
+  const hasNewStops = proposal?.choices.some(
+    (choice) => !trip.entries.some((entry) => entry.id === choice.id),
+  );
   const ProposalHeading = showTripIntro ? "h3" : "h2";
   const ChoiceHeading = showTripIntro ? "h4" : "h3";
   return (
@@ -289,28 +294,19 @@ export function TripPlanner({
           </h2>
 
           <p className="small-note">
-            Saved on this device. Check availability and book directly with each
-            host.
+            Saved in this browser. Check availability with each host.
           </p>
         </div>
       )}
-      {proposal && (
+      {proposal && hasNewStops && (
         <details
           className={`trip-proposal-fold${proposal.dayTitle && !hasDraft ? " trip-ready-day" : ""}`}
-          open={
-            !hasDraft ||
-            Boolean(
-              proposal.dayTitle &&
-              proposal.choices.some(
-                (c) => !trip.entries.some((e) => e.id === c.id),
-              ),
-            )
-          }
+          open={!hasDraft || Boolean(proposal.dayTitle)}
         >
           <summary>
             {proposal.destinationHref
               ? `Start in ${proposal.name}`
-              : `Choose from the ${proposal.name} edit`}
+              : `Choose stops in ${proposal.name}`}
           </summary>
           <form
             className="trip-proposal"
@@ -349,30 +345,25 @@ export function TripPlanner({
             </div>
             {proposal.dayTitle && !choosingStops && (
               <div className="trip-proposal-actions">
-                {proposal.choices.some(
-                  (choice) =>
-                    !trip.entries.some((entry) => entry.id === choice.id),
-                ) && (
-                  <button
-                    className="button button-dark"
-                    type="button"
-                    onClick={() =>
-                      addProposedStops(
-                        proposal.choices.map(({ id }) => ({
-                          id,
-                          day: activeDay,
-                        })),
-                      )
-                    }
-                  >
-                    {proposal.choices.some((choice) =>
-                      trip.entries.some((e) => e.id === choice.id),
+                <button
+                  className="button button-dark"
+                  type="button"
+                  onClick={() =>
+                    addProposedStops(
+                      proposal.choices.map(({ id }) => ({
+                        id,
+                        day: activeDay,
+                      })),
                     )
-                      ? "Add remaining stops"
-                      : "Add all " + proposal.choices.length + " stops"}{" "}
-                    to day {activeDay}
-                  </button>
-                )}
+                  }
+                >
+                  {proposal.choices.some((choice) =>
+                    trip.entries.some((e) => e.id === choice.id),
+                  )
+                    ? "Add remaining stops"
+                    : "Add all " + proposal.choices.length + " stops"}{" "}
+                  to day {activeDay}
+                </button>
                 <button
                   className="button button-outline"
                   type="button"
@@ -560,7 +551,15 @@ export function TripPlanner({
           </label>
         </details>
       )}
-      {available.length > 0 ? (
+      {available.length === 1 ? (
+        <button
+          type="button"
+          className="button button-dark saved-stop-add"
+          onClick={() => addToDay(available[0].id)}
+        >
+          Add {available[0].title} to day {activeDay} +
+        </button>
+      ) : available.length > 0 ? (
         <label className="trip-add">
           Add a saved experience
           <select
@@ -630,32 +629,10 @@ export function TripPlanner({
           ))}
         </div>
       )}
-      {dayEntries.length > 1 && (
-        <nav
-          id="your-plan-stops"
-          tabIndex={-1}
-          className="trip-overview"
-          aria-label="Day at a glance"
-        >
-          <ol>
-            {dayEntries.map((entry, i) => (
-              <li key={entry.id}>
-                <a href={"#stop-" + entry.id}>
-                  {guidance && (
-                    <span className="day-moment">{guidance.moments[i]}</span>
-                  )}
-                  {items.find((item) => item.id === entry.id)?.title ??
-                    "Guide currently unavailable"}
-                </a>
-              </li>
-            ))}
-          </ol>
-          {sharedStops && (
-            <a className="text-link" href="#share-plan">
-              Share this plan ↓
-            </a>
-          )}
-        </nav>
+      {dayEntries.length > 0 && sharedStops && (
+        <a className="text-link" href="#share-plan">
+          Share this plan ↓
+        </a>
       )}
       {proposalMessage && (
         <p id="trip-proposal-result" role="status">
@@ -664,7 +641,7 @@ export function TripPlanner({
       )}
       <ol
         className="trip-entries"
-        id={dayEntries.length > 1 ? undefined : "your-plan-stops"}
+        id="your-plan-stops"
         aria-label="Your planned experiences"
         tabIndex={-1}
       >
@@ -722,6 +699,9 @@ export function TripPlanner({
                         </div>
                       )}
                       <p className="eyebrow">
+                        {entry.day === activeDay && guidance && (
+                          <>{guidance.moments[dayEntries.indexOf(entry)]} · </>
+                        )}
                         {item.place} / {item.country}
                       </p>
                       <h3>
@@ -1000,15 +980,23 @@ export function TripPlanner({
           <pre className="trip-print-copy">{tripText(trip, items, true)}</pre>
         </>
       )}
-      <p className="small-note" role="status">
-        {message ||
-          "Your plan stays on this device. Download a copy to keep it elsewhere."}
-      </p>
-      {!!plans?.length && (
-        <details className="other-plans">
-          <summary>Browse other day plans</summary>
-          <DayPicker key={proposal?.slug} plans={plans} />
-        </details>
+      {message && (
+        <p className="small-note" role="status">
+          {message}
+        </p>
+      )}
+      {!!plans?.length && !hasDraft && !proposal && !suggested ? (
+        <section className="journey-start">
+          <h3>Or find a day plan</h3>
+          <DayPicker plans={plans} />
+        </section>
+      ) : (
+        !!plans?.length && (
+          <details className="other-plans">
+            <summary>Browse other day plans</summary>
+            <DayPicker key={proposal?.slug} plans={plans} />
+          </details>
+        )
       )}
     </section>
   );

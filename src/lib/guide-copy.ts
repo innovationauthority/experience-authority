@@ -13,6 +13,7 @@ const edits: Record<
       | "rootedness"
       | "shift"
       | "duration"
+      | "responsibility"
       | "access"
     >
   >
@@ -91,6 +92,11 @@ const edits: Record<
   },
   "a-bowl-of-attention": {
     title: "Whisk matcha in Kyoto",
+    duration: "45 minutes · English · Ages 6+",
+    responsibility:
+      "Allow time to find the upstairs room. Check mobility arrangements before paying. Ask before photographing guests, turn off the flash and leave video off.",
+    access:
+      "Reserve the shared session at Flower Teahouse. Check the address in your confirmation and discuss dietary needs when booking.",
     summary:
       "Watch a host prepare tea at Kyoto’s Flower Teahouse. Then try to bring a fine foam to the surface of your own bowl.",
     kernel:
