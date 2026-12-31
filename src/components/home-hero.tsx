@@ -1,3 +1,4 @@
+import { ExperienceMark } from "./experience-mark";
 import Link from "next/link";
 import { ViewTransition } from "react";
 import Image from "next/image";
@@ -50,6 +51,7 @@ export function HomeHero({
       <div className="front-copy">
         <div className="front-meta-row">
           <div className="front-kicker">
+            <ExperienceMark />
             <strong>{card.category}</strong>
             <span>
               <Link href={destination}>{cover?.place ?? item.place}</Link>

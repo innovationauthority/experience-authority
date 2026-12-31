@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ArrowUpRight, Bookmark, Menu, X } from "lucide-react";
 import { PagePhotoCredits } from "./page-photo-credits";
-import { Horizon } from "./horizon";
+import { ExperienceMark } from "./experience-mark";
 import { HomeDiscovery } from "./home-discovery";
 import { usePassport } from "./passport-provider";
 import { AnalyticsPreferencesButton } from "./analytics-consent";
@@ -16,9 +16,15 @@ export function Wordmark({ light = false }: { light?: boolean }) {
       className={light ? "ea-signature inverse" : "ea-signature"}
       aria-label="Experience Authority home"
     >
-      <Horizon />
       <span>
-        <b>Experience</b> Authority
+        <b>
+          E
+          <span className="ea-letter-x">
+            x<ExperienceMark />
+          </span>
+          perience
+        </b>{" "}
+        Authority
       </span>
     </Link>
   );

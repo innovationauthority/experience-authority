@@ -1,4 +1,4 @@
-import { Horizon } from "@/components/horizon";
+import { ExperienceMark } from "@/components/experience-mark";
 import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -35,8 +35,13 @@ export default async function Image() {
           gap: 10,
         }}
       >
-        <Horizon size={54} />
-        <span style={{ fontWeight: 600 }}>Experience</span>
+        <div style={{ display: "flex", alignItems: "center", fontWeight: 600 }}>
+          <span>E</span>
+          <div style={{ display: "flex", marginTop: 4, marginRight: -2 }}>
+            <ExperienceMark height={30} ink="#fdfcf9" />
+          </div>
+          <span>perience</span>
+        </div>
         <span>Authority</span>
       </div>
       <div
